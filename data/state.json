@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 228,
-  "last_run": "2026-11-28T18:48:50.189539+00:00",
+  "runs": 229,
+  "last_run": "2026-11-28T19:22:15.530693+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 72,
-      "fail": 41,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-11-28T18:18:03.599417+00:00"
+      "fail": 42,
+      "last_ok": false,
+      "last_error": "post failed or skipped",
+      "last_run": "2026-11-28T19:22:23.205825+00:00"
     },
     "mastodon.social": {
       "success": 19,
-      "fail": 54,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-11-28T18:18:03.603136+00:00"
+      "fail": 55,
+      "last_ok": false,
+      "last_error": "post failed or skipped",
+      "last_run": "2026-11-28T19:24:06.981355+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-28T18:18:03.599419+00:00",
-    "mastodon.social": "2026-11-28T18:18:03.603138+00:00"
+    "Adsterra Blogger": "2026-11-28T19:22:23.205829+00:00",
+    "mastodon.social": "2026-11-28T19:24:06.981358+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-28",
-      "count": 17
+      "count": 18
     },
     "mastodon.social": {
       "date": "2026-11-28",
-      "count": 17
+      "count": 18
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-28T18:48:50.190961+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-28T18:48:50.207137+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-28T19:22:15.532046+00:00"
     }
   ],
   "posted_urls": [],
@@ -538,6 +532,14 @@
     "BlueSky Trend": {
       "fails": 1,
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
+    },
+    "Adsterra Blogger": {
+      "fails": 1,
+      "next_retry": "2026-11-28T19:52:23.204704+00:00"
+    },
+    "mastodon.social": {
+      "fails": 1,
+      "next_retry": "2026-11-28T19:54:06.980222+00:00"
     }
   },
   "posted_promo_accounts": {
