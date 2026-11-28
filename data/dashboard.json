@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T23:40:01.867969+00:00",
-  "last_run": "2026-11-28T23:39:01.013892+00:00",
-  "runs": 238,
+  "generated_at": "2026-11-28T23:42:11.691573+00:00",
+  "last_run": "2026-11-28T23:42:06.564534+00:00",
+  "runs": 239,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-28T23:39:01.015707+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-28T23:42:06.566097+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-28T23:42:06.567253+00:00"
     }
   ],
   "dry_run": false,
@@ -319,6 +307,60 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-28T23:42:11.499615+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-28T23:42:11.498151+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-28T23:42:11.159958+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-28T23:42:06.568336+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-28T23:42:06.567261+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-28T23:42:06.566105+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #239 started (--only blogger)",
+      "created_at": "2026-11-28T23:42:06.564556+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-28T23:40:01.871514+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Victoria holds state election', \"Trump's agenda after midterm elections\", 'Earthquake off Manhattan Beach', 'Thanksgiving Day celebrations', \"Death of WWE's Bronson Reed\"]",
+      "created_at": "2026-11-28T23:40:01.864593+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Iran war live: Army says drone shot down, vows Hor' (, the photo shows the national flag of Iran, which relates to the subject of the news headline concerning Iran's military actions.)",
       "created_at": "2026-11-28T23:39:28.533166+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war live: Army says drone shot down, vows Hormuz to rem'",
-      "created_at": "2026-11-28T23:39:22.235069+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war live: Army says drone shot down, vows Hormuz to rem'",
-      "created_at": "2026-11-28T23:39:22.119216+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran war live: Army says drone shot down, vows Hormuz to rem'",
-      "created_at": "2026-11-28T23:39:22.022949+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran war live: Army says drone shot down, vows Hormuz to rem'",
-      "created_at": "2026-11-28T23:39:22.004661+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-28T23:39:21.825852+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-28T23:39:21.824817+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Army says drone shot down, vows Hor'): https://axar.az/media/2024/07/31/iran-tehran.jpg (page: https://en.tempo.co/read/2124223/trump-threatens-renewed-iran-strikes-in-early-2027-if-talks-fail |  - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-28T23:39:21.823798+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Army says drone shot down, vows Hor'): https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg (page: https://en.axar.az/news/world/1151835.html | Iran accuses US of using AI in attacks, calls for UN ov - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-28T23:39:21.822580+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Army says drone shot down, vows Hor'): https://cebudailynews.inquirer.net/files/2026/11/Iran-map-stock-04192024.jpg (page: https://www.reporterworldnews.com/news/world/2026/11/25/iran-accuses-us-ai-powered-attacks-calls-for - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-28T23:39:21.821453+00:00",
       "card": ""
     }
   ]
