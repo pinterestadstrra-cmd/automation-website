@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 222,
-  "last_run": "2026-11-28T15:46:20.498982+00:00",
+  "runs": 223,
+  "last_run": "2026-11-28T16:32:22.190576+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 71,
-      "fail": 39,
+      "fail": 40,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-28T15:45:11.764220+00:00"
+      "last_run": "2026-11-28T16:33:01.569828+00:00"
     },
     "mastodon.social": {
       "success": 18,
-      "fail": 52,
+      "fail": 53,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-28T15:45:38.460113+00:00"
+      "last_run": "2026-11-28T16:34:37.833106+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-28T15:45:11.764223+00:00",
-    "mastodon.social": "2026-11-28T15:45:38.460119+00:00"
+    "Adsterra Blogger": "2026-11-28T16:33:01.569831+00:00",
+    "mastodon.social": "2026-11-28T16:34:37.833108+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-28",
-      "count": 14
+      "count": 15
     },
     "mastodon.social": {
       "date": "2026-11-28",
-      "count": 14
+      "count": 15
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-28T15:46:20.500440+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-28T15:46:20.501544+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-28T16:32:22.192013+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 22,
+      "fails": 23,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 22,
+      "fails": 23,
       "next_retry": ""
     }
   },
@@ -634,6 +628,16 @@
         "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3l3U1BDMmhQaVMyZFFHOC1xZmVMQVpuU3FWSjVOZy1ZRzE4UTJVSExHcXpkYzBkYk40S01zZGhwRFJvVnphU2VSd0VpZlo5d3RkN3B5bFZaWUJUeGJYc3hpMkc2ZlVDaG44WWw5eC1rX25mallNT1NrMnYySVNWTklHVlE3UkJ1cWlyTkRJNXRKUQ?oc=5",
         "hook": "Wait, did Trump just flip on Ukraine?! 😳 And now a drone has actually struck Russia's second-biggest city. This is escalating fast.",
         "prepared_at": "2026-11-28T14:07:25.516439+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Khamenei adviser warns Iraq not to become ‘tool of Trump’ - Al Jazeera",
+        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzBBRkZMZURBWnVObzlNUWJSQ2RMMmRtSUdWN1QwMVpaZExyRVNwOFBHRXRnTDhvaG1mR3dITTdJSUdVclFUcEwtQkx3RDYtVjA1LXpjZkFJcDdaTVR3RUQxZWZWTzRmSUdYRUNyWHNoc1dnM0JhQVhnM0NOaHNRa0hJLWQtSUJzalFCVUNRNWxDaVhYemRoYjV5MnZGSUw1ODY2ZE5NNkU5dHBSTFdFcGdhaUZjcFB5YXIyZ3dzc9IBxAFBVV95cUxPX0I3SFpIUU1YREVJdEV3MjFZd2VtcjRlQmFTd3lBYUxub295Qk5WX25vbEdMNlQ3clhNZmdRUjZOUGJab0Z3b1IwTlRuSEM4NmRyajJteUFWQnBQWTZrbWRPOW8wU2Eyb0Fxc0ZFNVVkV0Iwd3RXbkxtWEZjdGZRcEZUR1BveHg4RkF1MjNIMnE2Mkg2Si1vVnBaUTVqWkdFaUtJUUhXMmRSUFhMMTZjZllDQTRHa1ZSTE44WVJJMUZnX05F?oc=5",
+        "hook": "Khamenei's top adviser just dropped a severe warning to Iraq: do NOT become a \"tool of Trump.\" Things are escalating FAST right now.",
+        "prepared_at": "2026-11-28T16:32:59.383396+00:00"
       }
     ]
   },
