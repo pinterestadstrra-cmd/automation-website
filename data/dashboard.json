@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T19:24:07.214603+00:00",
-  "last_run": "2026-11-28T19:22:15.530693+00:00",
-  "runs": 229,
+  "generated_at": "2026-11-28T19:53:41.858886+00:00",
+  "last_run": "2026-11-28T19:53:38.286627+00:00",
+  "runs": 230,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,11 +86,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T01:37:23.205829+06:00",
-        "2026-11-29T01:52:23.205829+06:00",
         "2026-11-29T02:07:23.205829+06:00",
         "2026-11-29T02:22:23.205829+06:00",
-        "2026-11-29T02:37:23.205829+06:00"
+        "2026-11-29T02:37:23.205829+06:00",
+        "2026-11-29T02:52:23.205829+06:00",
+        "2026-11-29T03:07:23.205829+06:00"
       ],
       "next_post_times": [
         "2026-11-29T02:08:00+06:00",
@@ -158,11 +158,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T01:39:06.981358+06:00",
         "2026-11-29T01:54:06.981358+06:00",
         "2026-11-29T02:09:06.981358+06:00",
         "2026-11-29T02:24:06.981358+06:00",
-        "2026-11-29T02:39:06.981358+06:00"
+        "2026-11-29T02:39:06.981358+06:00",
+        "2026-11-29T02:54:06.981358+06:00"
       ],
       "next_post_times": [
         "2026-11-29T02:04:00+06:00",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-28T19:22:15.532046+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-28T19:53:38.288116+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-28T19:53:38.289253+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
+    "Trump renames AI \"Super Intelligence\"",
+    "Elon Musk's government subsidies",
     "Earthquake off Manhattan Beach",
-    "Musk's USAID cuts and child deaths",
-    "Millions of children lose SNAP",
     "Macy's Thanksgiving Day Parade",
-    "Thanksgiving Day celebrations",
-    "Nvidia reinstates Jensen Huang",
     "Anthropic's Claude AI outage and use",
-    "Bird photography",
-    "\"Define cinema with a photo\" trend",
-    "PJ Gallagher dies at 51"
+    "Nvidia reinstates Jensen Huang",
+    "Manchester United relegation fears",
+    "Aaron Rodgers reportedly out",
+    "Spurs vs. Lakers NBA Cup game",
+    "Gates Foundation funds AI school tools"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-28T19:53:41.670648+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-28T19:53:41.669266+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-28T19:53:41.450608+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-28T19:53:38.290506+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-28T19:53:38.289261+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-28T19:53:38.288125+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #230 started (--only blogger)",
+      "created_at": "2026-11-28T19:53:38.286653+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-28T19:24:07.216641+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Earthquake off Manhattan Beach', \"Musk's USAID cuts and child deaths\", 'Millions of children lose SNAP', \"Macy's Thanksgiving Day Parade\", 'Thanksgiving Day celebrations']",
+      "created_at": "2026-11-28T19:24:07.211597+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "openverse: 5 result(s) for 'Russia'",
       "created_at": "2026-11-28T19:22:28.162005+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-28T19:22:28.120241+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-28T19:22:28.119326+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Russia and Ukraine strike energy infrastructure, a' - trying entity search 'Russia'",
-      "created_at": "2026-11-28T19:22:28.118390+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine strike energy infrastructure, a'): http://wallpapercave.com/wp/wp1903232.jpg (page: https://www.thecourier.co.uk/fp/news/uk-world/273283/russia-love-remarkable-tales-east-coast-scots-t - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-11-28T19:22:28.117473+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine strike energy infrastructure, a'): https://maps-russia.com/img/0/political-map-of-russia.jpg (page: http://wallpapercave.com/russian-flag-wallpapers | Political map of Russia - Political map Russia (E - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-11-28T19:22:28.116471+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine strike energy infrastructure, a'): https://www.thenation.com/wp-content/uploads/2018/09/st-petersburg-russia-ap-img.jpg (page: https://maps-russia.com/political-map-of-russia | Dialogue Is the Best Medicine: Citizens Speak Out  - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-11-28T19:22:28.115444+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine strike energy infrastructure, a'): https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1 (page: https://www.thenation.com/article/archive/dialogue-is-the-best-medicine-citizens-speak-out-against-r - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-11-28T19:22:28.114424+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine strike energy infrastructure, a'): https://upload.wikimedia.org/wikipedia/commons/5/5d/Sergiy_Kyslytsya_and_Chrystia_Freeland_2025_%281 (page: https://commons.wikimedia.org/w/index.php?curid=202843982 | Sergiy Kyslytsya and Chrystia Freeland 2 - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-11-28T19:22:28.113315+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://upload.wikimedia.org/wikipedia/commons/d/d1/Ukraine_proposes_to_adopt_a_resolution_condemnin",
-      "created_at": "2026-11-28T19:22:28.111788+00:00",
       "card": ""
     }
   ]
