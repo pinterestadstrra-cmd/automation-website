@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T18:18:03.696798+00:00",
-  "last_run": "2026-11-28T18:17:58.737339+00:00",
-  "runs": 227,
+  "generated_at": "2026-11-28T18:48:52.969329+00:00",
+  "last_run": "2026-11-28T18:48:50.189539+00:00",
+  "runs": 228,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,11 +86,11 @@
       "runs_today": 17,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T00:33:03.599419+06:00",
-        "2026-11-29T00:48:03.599419+06:00",
         "2026-11-29T01:03:03.599419+06:00",
         "2026-11-29T01:18:03.599419+06:00",
-        "2026-11-29T01:33:03.599419+06:00"
+        "2026-11-29T01:33:03.599419+06:00",
+        "2026-11-29T01:48:03.599419+06:00",
+        "2026-11-29T02:03:03.599419+06:00"
       ],
       "next_post_times": [
         "2026-11-29T00:58:00+06:00",
@@ -158,11 +158,11 @@
       "runs_today": 17,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T00:33:03.603138+06:00",
-        "2026-11-29T00:48:03.603138+06:00",
         "2026-11-29T01:03:03.603138+06:00",
         "2026-11-29T01:18:03.603138+06:00",
-        "2026-11-29T01:33:03.603138+06:00"
+        "2026-11-29T01:33:03.603138+06:00",
+        "2026-11-29T01:48:03.603138+06:00",
+        "2026-11-29T02:03:03.603138+06:00"
       ],
       "next_post_times": [
         "2026-11-29T00:58:00+06:00",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-28T18:17:58.738806+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-28T18:48:50.190961+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-28T18:48:50.207137+00:00"
     }
   ],
   "dry_run": false,
@@ -307,18 +295,72 @@
   },
   "trending": [
     "NBC pulls ad on Israel aid",
-    "\"Define cinema with a photo\" trend",
-    "Millions of children lose SNAP",
     "Earthquake off Manhattan Beach",
     "Macy's Thanksgiving Day Parade",
-    "Grand Theft Auto VI",
-    "Nvidia reinstates Jensen Huang",
+    "Musk's USAID cuts and child deaths",
+    "GTA 6's Jason and Lucia",
     "Thanksgiving Day celebrations",
-    "Holiday food bank donations",
-    "FCC approves SpaceX Starmind satellites"
+    "Anthropic's Claude AI outage and use",
+    "WWE's AI-voiced Bronson Reed tribute",
+    "Dune: Part Three faces Avengers: Doomsday",
+    "NBA Cup group play games"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-28T18:48:52.787028+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-28T18:48:52.785539+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-28T18:48:52.417866+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-28T18:48:50.208284+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-28T18:48:50.207146+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-28T18:48:50.190969+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #228 started (--only blogger)",
+      "created_at": "2026-11-28T18:48:50.189564+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-28T18:18:03.699305+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['NBC pulls ad on Israel aid', '\"Define cinema with a photo\" trend', 'Millions of children lose SNAP', 'Earthquake off Manhattan Beach', \"Macy's Thanksgiving Day Parade\"]",
+      "created_at": "2026-11-28T18:18:03.693559+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: not a posting time)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Ukraine’s Deep Strikes Grow in Scale and Scope Acr' (. The photo shows Ukrainian President Volodymyr Zelensky, who leads the country carrying out the actions described in the headline.)",
       "created_at": "2026-11-28T17:28:33.096169+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/3907/14630940496_a9c96d4f8e_b.jpg",
-      "created_at": "2026-11-28T17:28:26.886706+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine'",
-      "created_at": "2026-11-28T17:28:26.766288+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine'",
-      "created_at": "2026-11-28T17:28:26.584922+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Ukraine'",
-      "created_at": "2026-11-28T17:28:26.371984+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Ukraine'",
-      "created_at": "2026-11-28T17:28:26.311310+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-28T17:28:25.743464+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-28T17:28:25.742436+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Ukraine’s Deep Strikes Grow in Scale and Scope Acr' - trying entity search 'Ukraine'",
-      "created_at": "2026-11-28T17:28:25.741444+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine’s Deep Strikes Grow in Scale and Scope Acr'): https://as2.ftcdn.net/v2/jpg/05/93/72/17/1000_F_593721780_ri6Po927Jyni46FX8b2hScsw4s1SZl0a.jpg (page: https://stock.adobe.com/images/war-in-ukraine-2024-russian-invasion-with-key-cities-and-direction-ve - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-11-28T17:28:25.740450+00:00",
       "card": ""
     }
   ]
