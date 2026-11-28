@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 224,
-  "last_run": "2026-11-28T16:48:52.974525+00:00",
+  "runs": 225,
+  "last_run": "2026-11-28T17:27:14.842335+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 71,
-      "fail": 40,
+      "fail": 41,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-28T16:33:01.569828+00:00"
+      "last_run": "2026-11-28T17:28:22.631322+00:00"
     },
     "mastodon.social": {
       "success": 18,
-      "fail": 53,
+      "fail": 54,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-28T16:34:37.833106+00:00"
+      "last_run": "2026-11-28T17:29:07.104075+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-28T16:33:01.569831+00:00",
-    "mastodon.social": "2026-11-28T16:34:37.833108+00:00"
+    "Adsterra Blogger": "2026-11-28T17:28:22.631325+00:00",
+    "mastodon.social": "2026-11-28T17:29:07.104078+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-28",
-      "count": 15
+      "count": 16
     },
     "mastodon.social": {
       "date": "2026-11-28",
-      "count": 15
+      "count": 16
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-28T16:48:52.976177+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-28T16:48:52.977803+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-28T17:27:14.843748+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     }
   },
@@ -627,16 +621,6 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Ukraine war latest: Drone hits Russia's second-largest city - as Trump appears to change statement on conflict - Sky News",
-        "photo_url": "https://as1.ftcdn.net/v2/jpg/08/13/14/12/1000_F_813141283_HuuU5esoeVGBTfNj1BGRWZGRIAXKkhSl.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war latest: Drone hits Russia's second-largest city - as Trump appears to change statement on conflict - Sky News",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3l3U1BDMmhQaVMyZFFHOC1xZmVMQVpuU3FWSjVOZy1ZRzE4UTJVSExHcXpkYzBkYk40S01zZGhwRFJvVnphU2VSd0VpZlo5d3RkN3B5bFZaWUJUeGJYc3hpMkc2ZlVDaG44WWw5eC1rX25mallNT1NrMnYySVNWTklHVlE3UkJ1cWlyTkRJNXRKUQ?oc=5",
-        "hook": "Wait, did Trump just flip on Ukraine?! 😳 And now a drone has actually struck Russia's second-biggest city. This is escalating fast.",
-        "prepared_at": "2026-11-28T14:07:25.516439+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran war live: Khamenei adviser warns Iraq not to become ‘tool of Trump’ - Al Jazeera",
         "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
         "photo_source": "bing-images",
@@ -644,15 +628,25 @@
         "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzBBRkZMZURBWnVObzlNUWJSQ2RMMmRtSUdWN1QwMVpaZExyRVNwOFBHRXRnTDhvaG1mR3dITTdJSUdVclFUcEwtQkx3RDYtVjA1LXpjZkFJcDdaTVR3RUQxZWZWTzRmSUdYRUNyWHNoc1dnM0JhQVhnM0NOaHNRa0hJLWQtSUJzalFCVUNRNWxDaVhYemRoYjV5MnZGSUw1ODY2ZE5NNkU5dHBSTFdFcGdhaUZjcFB5YXIyZ3dzc9IBxAFBVV95cUxPX0I3SFpIUU1YREVJdEV3MjFZd2VtcjRlQmFTd3lBYUxub295Qk5WX25vbEdMNlQ3clhNZmdRUjZOUGJab0Z3b1IwTlRuSEM4NmRyajJteUFWQnBQWTZrbWRPOW8wU2Eyb0Fxc0ZFNVVkV0Iwd3RXbkxtWEZjdGZRcEZUR1BveHg4RkF1MjNIMnE2Mkg2Si1vVnBaUTVqWkdFaUtJUUhXMmRSUFhMMTZjZllDQTRHa1ZSTE44WVJJMUZnX05F?oc=5",
         "hook": "Khamenei's top adviser just dropped a severe warning to Iraq: do NOT become a \"tool of Trump.\" Things are escalating FAST right now.",
         "prepared_at": "2026-11-28T16:32:59.383396+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports - CBS News",
+        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/cargo-shi-gulf-near-strait-of-hormuz.jpg?ve=1&tl=1",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports - CBS News",
+        "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
+        "hook": "U.S. forces just took down a commercial ship trying to smash through the Iran port blockade! Things are escalating fast. 🚨",
+        "prepared_at": "2026-11-28T17:28:18.562142+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-26": {
-      "mastodon.social": 6
-    },
     "2026-11-25": {
       "mastodon.social": 9
+    },
+    "2026-11-26": {
+      "mastodon.social": 6
     }
   },
   "last_mastodon_post_at": {
