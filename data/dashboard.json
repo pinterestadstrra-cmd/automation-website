@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T21:20:25.825241+00:00",
-  "last_run": "2026-11-28T21:13:22.741041+00:00",
-  "runs": 233,
+  "generated_at": "2026-11-28T21:45:35.527798+00:00",
+  "last_run": "2026-11-28T21:45:30.590876+00:00",
+  "runs": 234,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,11 +86,11 @@
       "runs_today": 20,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T03:29:25.825123+06:00",
-        "2026-11-29T03:44:25.825123+06:00",
         "2026-11-29T03:59:25.825123+06:00",
         "2026-11-29T04:14:25.825123+06:00",
-        "2026-11-29T04:29:25.825123+06:00"
+        "2026-11-29T04:29:25.825123+06:00",
+        "2026-11-29T04:44:25.825123+06:00",
+        "2026-11-29T04:59:25.825123+06:00"
       ],
       "next_post_times": [
         "2026-11-29T03:52:00+06:00",
@@ -158,11 +158,11 @@
       "runs_today": 20,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T03:35:25.720980+06:00",
         "2026-11-29T03:50:25.720980+06:00",
         "2026-11-29T04:05:25.720980+06:00",
         "2026-11-29T04:20:25.720980+06:00",
-        "2026-11-29T04:35:25.720980+06:00"
+        "2026-11-29T04:35:25.720980+06:00",
+        "2026-11-29T04:50:25.720980+06:00"
       ],
       "next_post_times": [
         "2026-11-29T03:54:00+06:00",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-28T21:13:22.742721+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-28T21:45:30.592511+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-28T21:45:30.593850+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Earthquake off Manhattan Beach",
     "Trump renames AI \"Super Intelligence\"",
-    "Victoria votes in state election",
+    "Trump family crypto token crash",
+    "Earthquake off Manhattan Beach",
     "Macy's Thanksgiving Day Parade",
-    "Thanksgiving Day celebrations",
-    "GTA 6's Jason and Lucia",
-    "Manchester United relegation fears",
-    "\"Define cinema with a photo\" trend",
     "Death of WWE's Bronson Reed",
-    "Day to end violence against women"
+    "Thanksgiving Day celebrations",
+    "Ohio State vs. Michigan",
+    "Avengers: Doomsday fan theories",
+    "\"Define cinema with a photo\" trend",
+    "Anthropic's Claude AI outage and use"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-28T21:45:35.438933+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-28T21:45:35.437047+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-28T21:45:35.125385+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-28T21:45:30.594997+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-28T21:45:30.593858+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-28T21:45:30.592521+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #234 started (--only blogger)",
+      "created_at": "2026-11-28T21:45:30.590897+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-28T21:20:25.828715+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Earthquake off Manhattan Beach', 'Trump renames AI \"Super Intelligence\"', 'Victoria votes in state election', \"Macy's Thanksgiving Day Parade\", 'Thanksgiving Day celebrations']",
+      "created_at": "2026-11-28T21:20:25.822102+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "wikimedia: search HTTP 429 for 'Democrats want end Trump s'",
       "created_at": "2026-11-28T21:18:59.882704+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Democrats want end Trump s'",
-      "created_at": "2026-11-28T21:18:59.863461+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-28T21:18:59.734721+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-28T21:18:59.733493+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats want to end Trump’s Iran war. But how di'): https://bloximages.newyork1.vip.townnews.com/actionnewsnow.com/content/tncms/assets/v3/editorial/8/1 (page: https://www.yahoo.com/news/politics/articles/democrats-56-senate-seats-enough-110000250.html | Democ - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-11-28T21:18:59.732405+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats want to end Trump’s Iran war. But how di'): https://d.latintimes.com/en/full/595076/house-democrats-hold-leadership-elections-120th-congress.jpg (page: https://www.actionnewsnow.com/news/democrats-have-gained-control-in-more-states-that-could-change-th - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-11-28T21:18:59.731088+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://www.usnews.com/dims4/USNEWS/d565516/2147483647/thumbnail/970x647/quality/85/?url=https:%2F%2",
-      "created_at": "2026-11-28T21:18:59.729564+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "download_image error: HTTPSConnectionPool(host='www.usnews.com', port=443): Read timed out. (read timeout=30)",
-      "created_at": "2026-11-28T21:18:59.727678+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats want to end Trump’s Iran war. But how di'): https://americanbazaaronline.com/wp-content/uploads/2026/11/Democratic-Party--1200x800.png (page: https://www.usnews.com/news/world/articles/2026-11-21/democrats-won-big-in-the-midterms-so-now-what  - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-11-28T21:18:29.634286+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Democrats want to end Trump’s Iran war. But how different ar'",
-      "created_at": "2026-11-28T21:18:29.631752+00:00",
       "card": ""
     }
   ]
