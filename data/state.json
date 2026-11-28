@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 230,
-  "last_run": "2026-11-28T19:53:38.286627+00:00",
+  "runs": 231,
+  "last_run": "2026-11-28T20:20:04.781201+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 72,
-      "fail": 42,
+      "fail": 43,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-28T19:22:23.205825+00:00"
+      "last_run": "2026-11-28T20:21:06.153066+00:00"
     },
     "mastodon.social": {
       "success": 19,
-      "fail": 55,
+      "fail": 56,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-28T19:24:06.981355+00:00"
+      "last_run": "2026-11-28T20:23:04.039962+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-28T19:22:23.205829+00:00",
-    "mastodon.social": "2026-11-28T19:24:06.981358+00:00"
+    "Adsterra Blogger": "2026-11-28T20:21:06.153071+00:00",
+    "mastodon.social": "2026-11-28T20:23:04.039965+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-28",
-      "count": 18
+      "count": 19
     },
     "mastodon.social": {
       "date": "2026-11-28",
-      "count": 18
+      "count": 19
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-28T19:53:38.288116+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-28T19:53:38.289253+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-28T20:20:04.782987+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,12 +534,12 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 1,
-      "next_retry": "2026-11-28T19:52:23.204704+00:00"
+      "fails": 2,
+      "next_retry": "2026-11-28T20:51:06.151819+00:00"
     },
     "mastodon.social": {
-      "fails": 1,
-      "next_retry": "2026-11-28T19:54:06.980222+00:00"
+      "fails": 2,
+      "next_retry": "2026-11-28T20:53:04.038601+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -627,16 +621,6 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Khamenei adviser warns Iraq not to become ‘tool of Trump’ - Al Jazeera",
-        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzBBRkZMZURBWnVObzlNUWJSQ2RMMmRtSUdWN1QwMVpaZExyRVNwOFBHRXRnTDhvaG1mR3dITTdJSUdVclFUcEwtQkx3RDYtVjA1LXpjZkFJcDdaTVR3RUQxZWZWTzRmSUdYRUNyWHNoc1dnM0JhQVhnM0NOaHNRa0hJLWQtSUJzalFCVUNRNWxDaVhYemRoYjV5MnZGSUw1ODY2ZE5NNkU5dHBSTFdFcGdhaUZjcFB5YXIyZ3dzc9IBxAFBVV95cUxPX0I3SFpIUU1YREVJdEV3MjFZd2VtcjRlQmFTd3lBYUxub295Qk5WX25vbEdMNlQ3clhNZmdRUjZOUGJab0Z3b1IwTlRuSEM4NmRyajJteUFWQnBQWTZrbWRPOW8wU2Eyb0Fxc0ZFNVVkV0Iwd3RXbkxtWEZjdGZRcEZUR1BveHg4RkF1MjNIMnE2Mkg2Si1vVnBaUTVqWkdFaUtJUUhXMmRSUFhMMTZjZllDQTRHa1ZSTE44WVJJMUZnX05F?oc=5",
-        "hook": "Khamenei's top adviser just dropped a severe warning to Iraq: do NOT become a \"tool of Trump.\" Things are escalating FAST right now.",
-        "prepared_at": "2026-11-28T16:32:59.383396+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports - CBS News",
         "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/cargo-shi-gulf-near-strait-of-hormuz.jpg?ve=1&tl=1",
         "photo_source": "bing-images",
@@ -644,6 +628,16 @@
         "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
         "hook": "U.S. forces just took down a commercial ship trying to smash through the Iran port blockade! Things are escalating fast. 🚨",
         "prepared_at": "2026-11-28T17:28:18.562142+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Army says drone shot down, vows Hormuz to remain closed - Al Jazeera",
+        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Army says drone shot down, vows Hormuz to remain closed - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzBBRkZMZURBWnVObzlNUWJSQ2RMMmRtSUdWN1QwMVpaZExyRVNwOFBHRXRnTDhvaG1mR3dITTdJSUdVclFUcEwtQkx3RDYtVjA1LXpjZkFJcDdaTVR3RUQxZWZWTzRmSUdYRUNyWHNoc1dnM0JhQVhnM0NOaHNRa0hJLWQtSUJzalFCVUNRNWxDaVhYemRoYjV5MnZGSUw1ODY2ZE5NNkU5dHBSTFdFcGdhaUZjcFB5YXIyZ3dzc9IBxAFBVV95cUxPX0I3SFpIUU1YREVJdEV3MjFZd2VtcjRlQmFTd3lBYUxub295Qk5WX25vbEdMNlQ3clhNZmdRUjZOUGJab0Z3b1IwTlRuSEM4NmRyajJteUFWQnBQWTZrbWRPOW8wU2Eyb0Fxc0ZFNVVkV0Iwd3RXbkxtWEZjdGZRcEZUR1BveHg4RkF1MjNIMnE2Mkg2Si1vVnBaUTVqWkdFaUtJUUhXMmRSUFhMMTZjZllDQTRHa1ZSTE44WVJJMUZnX05F?oc=5",
+        "hook": "WHOA. The Iranian army just shot down a drone—and they swear the Strait of Hormuz is staying SHUT. This is escalating fast. 🚨",
+        "prepared_at": "2026-11-28T20:21:04.574664+00:00"
       }
     ]
   },
