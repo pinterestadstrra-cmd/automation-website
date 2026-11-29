@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T15:17:58.594293+00:00",
-  "last_run": "2026-11-29T15:17:26.358575+00:00",
-  "runs": 266,
+  "generated_at": "2026-11-29T15:45:41.039090+00:00",
+  "last_run": "2026-11-29T15:45:38.800019+00:00",
+  "runs": 267,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,11 +86,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T21:32:32.249488+06:00",
         "2026-11-29T21:47:32.249488+06:00",
         "2026-11-29T22:02:32.249488+06:00",
         "2026-11-29T22:17:32.249488+06:00",
-        "2026-11-29T22:32:32.249488+06:00"
+        "2026-11-29T22:32:32.249488+06:00",
+        "2026-11-29T22:47:32.249488+06:00"
       ],
       "next_post_times": [
         "2026-11-29T21:54:00+06:00",
@@ -158,11 +158,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T21:32:58.390434+06:00",
         "2026-11-29T21:47:58.390434+06:00",
         "2026-11-29T22:02:58.390434+06:00",
         "2026-11-29T22:17:58.390434+06:00",
-        "2026-11-29T22:32:58.390434+06:00"
+        "2026-11-29T22:32:58.390434+06:00",
+        "2026-11-29T22:47:58.390434+06:00"
       ],
       "next_post_times": [
         "2026-11-29T22:09:00+06:00",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-29T15:17:26.359996+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-29T15:45:38.801347+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-29T15:45:38.802481+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Hobbies women find attractive",
-    "Spain heads to snap election",
-    "Trump family crypto token crash",
+    "MAGA group recruits for \"cold civil war\"",
     "New Umineko anime announced",
     "Mike Love dies at 85",
-    "Everton vs. Liverpool derby",
+    "Trump family crypto token crash",
+    "Hobbies women find attractive",
     "Nvidia reinstates Jensen Huang",
+    "Bird photography",
+    "GTA VI's Jason and Lucia",
     "Ohio State vs. Michigan",
-    "Macy's Thanksgiving Day Parade",
-    "Day to end violence against women"
+    "Regulators shut United Fidelity Bank"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-29T15:45:40.766987+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-29T15:45:40.753545+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-29T15:45:40.424634+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-29T15:45:38.803475+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-29T15:45:38.802487+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-29T15:45:38.801355+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #267 started (--only blogger)",
+      "created_at": "2026-11-29T15:45:38.800043+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-29T15:17:58.596298+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Hobbies women find attractive', 'Spain heads to snap election', 'Trump family crypto token crash', 'New Umineko anime announced', 'Mike Love dies at 85']",
+      "created_at": "2026-11-29T15:17:58.579036+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "worker run finished",
       "created_at": "2026-11-29T14:49:59.683757+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Trump family crypto token crash', 'New Umineko anime announced', 'UK may extend TV license to streamers', 'Mike Love dies at 85', 'Bird photography']",
-      "created_at": "2026-11-29T14:49:59.671831+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-11-29T14:49:59.507789+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-11-29T14:49:59.505503+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-11-29T14:49:58.285145+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-11-29T14:49:53.760328+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "created_at": "2026-11-29T14:49:53.758755+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] No Bluesky accounts - posts and replies are skipped",
-      "created_at": "2026-11-29T14:49:53.756932+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #265 started (--only blogger)",
-      "created_at": "2026-11-29T14:49:53.755031+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-11-29T14:30:04.684566+00:00",
       "card": ""
     }
   ]
