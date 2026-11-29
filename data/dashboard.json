@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T02:17:48.176480+00:00",
-  "last_run": "2026-11-29T02:16:33.135807+00:00",
-  "runs": 243,
+  "generated_at": "2026-11-29T02:45:56.136627+00:00",
+  "last_run": "2026-11-29T02:44:12.684717+00:00",
+  "runs": 244,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 1
   },
   "settings": {
     "paused": "False",
@@ -42,8 +42,8 @@
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-29T01:50:13.760977+00:00",
-    "mastodon.social": "2026-11-29T01:50:43.202848+00:00"
+    "Adsterra Blogger": "2026-11-29T02:44:44.814110+00:00",
+    "mastodon.social": "2026-11-29T02:45:55.974509+00:00"
   },
   "file_card_stats": {
     "BlueSky Trend": {
@@ -55,17 +55,17 @@
     },
     "Adsterra Blogger": {
       "success": 72,
-      "fail": 49,
+      "fail": 50,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T01:50:13.760975+00:00"
+      "last_run": "2026-11-29T02:44:44.814108+00:00"
     },
     "mastodon.social": {
       "success": 20,
-      "fail": 61,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-11-29T01:50:43.202845+00:00"
+      "fail": 62,
+      "last_ok": false,
+      "last_error": "post failed or skipped",
+      "last_run": "2026-11-29T02:45:55.974504+00:00"
     }
   },
   "file_cards": [
@@ -82,15 +82,15 @@
       "interval_minutes": 15,
       "posts_per_day": 24,
       "schedule_times": [],
-      "last_run": "2026-11-29T01:50:13.760977+00:00",
-      "runs_today": 2,
+      "last_run": "2026-11-29T02:44:44.814110+00:00",
+      "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T08:20:13.760977+06:00",
-        "2026-11-29T08:35:13.760977+06:00",
-        "2026-11-29T08:50:13.760977+06:00",
-        "2026-11-29T09:05:13.760977+06:00",
-        "2026-11-29T09:20:13.760977+06:00"
+        "2026-11-29T08:59:44.814110+06:00",
+        "2026-11-29T09:14:44.814110+06:00",
+        "2026-11-29T09:29:44.814110+06:00",
+        "2026-11-29T09:44:44.814110+06:00",
+        "2026-11-29T09:59:44.814110+06:00"
       ],
       "next_post_times": [
         "2026-11-29T08:56:00+06:00",
@@ -100,7 +100,7 @@
         "2026-11-29T12:56:00+06:00"
       ],
       "success": 72,
-      "fail": 49,
+      "fail": 50,
       "last_error": "post failed or skipped",
       "color": "",
       "notes": "",
@@ -145,7 +145,7 @@
       "name": "mastodon.social",
       "type": "mastodon_post",
       "status": "active",
-      "computed_status": "active",
+      "computed_status": "error",
       "link": "https://shorturl.at/eZnco",
       "subreddit": "",
       "community": "",
@@ -154,15 +154,15 @@
       "interval_minutes": 15,
       "posts_per_day": 24,
       "schedule_times": [],
-      "last_run": "2026-11-29T01:50:43.202848+00:00",
-      "runs_today": 2,
+      "last_run": "2026-11-29T02:45:55.974509+00:00",
+      "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T08:20:43.202848+06:00",
-        "2026-11-29T08:35:43.202848+06:00",
-        "2026-11-29T08:50:43.202848+06:00",
-        "2026-11-29T09:05:43.202848+06:00",
-        "2026-11-29T09:20:43.202848+06:00"
+        "2026-11-29T09:00:55.974509+06:00",
+        "2026-11-29T09:15:55.974509+06:00",
+        "2026-11-29T09:30:55.974509+06:00",
+        "2026-11-29T09:45:55.974509+06:00",
+        "2026-11-29T10:00:55.974509+06:00"
       ],
       "next_post_times": [
         "2026-11-29T08:56:00+06:00",
@@ -172,8 +172,8 @@
         "2026-11-29T12:54:00+06:00"
       ],
       "success": 20,
-      "fail": 61,
-      "last_error": "",
+      "fail": 62,
+      "last_error": "post failed or skipped",
       "color": "",
       "notes": "",
       "source": "trending",
@@ -214,12 +214,30 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "primonewstoday.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "primonewstoday.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [],
+  "mastodon_accounts_detail": [
+    {
+      "key": "mastodon.social",
+      "instance": "https://mastodon.social",
+      "username": "",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -234,12 +252,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "1 account(s)"
     },
     "reddit": {
       "ok": false,
@@ -254,8 +272,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": false,
-      "detail": "no MASTODON_ACCOUNTS secret"
+      "ok": true,
+      "detail": "1 account(s)"
     },
     "telegram": {
       "ok": false,
@@ -276,16 +294,10 @@
   },
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-29T02:16:33.137516+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-29T02:16:33.138852+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-29T02:44:12.686062+00:00"
     }
   ],
   "dry_run": false,
@@ -294,317 +306,317 @@
     "open": false
   },
   "trending": [
-    "Alleged abuse in ICE detention",
-    "Trump's agenda after midterm elections",
     "Earthquake off Manhattan Beach",
-    "Macy's Thanksgiving Day Parade",
-    "GTA VI's Jason and Lucia",
+    "Trump family crypto token crash",
+    "Iran Starlink use allegations",
     "Alanis Morissette uses ChatGPT for parenting",
-    "World tops 2C for six straight days",
+    "FCC approves SpaceX Starmind satellites",
+    "GTA VI's Jason and Lucia",
+    "Anthropic's Claude AI outage and use",
+    "Thanksgiving Day celebrations",
     "Nvidia reinstates Jensen Huang",
-    "Day to end violence against women",
-    "Thanksgiving Day celebrations"
+    "Macy's Thanksgiving Day Parade"
   ],
   "recent_posts": [],
   "logs": [
     {
       "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-11-29T02:17:48.014295+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-11-29T02:17:48.012501+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-      "created_at": "2026-11-29T02:17:47.814410+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-11-29T02:16:33.140168+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "created_at": "2026-11-29T02:16:33.138859+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] No Bluesky accounts - posts and replies are skipped",
-      "created_at": "2026-11-29T02:16:33.137525+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #243 started (--only blogger)",
-      "created_at": "2026-11-29T02:16:33.135830+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-11-29T01:50:43.223277+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Victoria holds state election', 'Iran Starlink use allegations', 'Thanksgiving Day celebrations', 'Earthquake off Manhattan Beach', \"Macy's Thanksgiving Day Parade\"]",
-      "created_at": "2026-11-29T01:50:43.219159+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'mastodon.social' ran (skipped: no fresh news)",
-      "created_at": "2026-11-29T01:50:43.202879+00:00",
-      "card": "mastodon.social"
-    },
-    {
-      "level": "warning",
-      "message": "card 'mastodon.social': no fresh news - Mastodon post skipped",
-      "created_at": "2026-11-29T01:50:43.202073+00:00",
-      "card": "mastodon.social"
-    },
-    {
-      "level": "info",
-      "message": "reddit: no news available in Political / War - skipping",
-      "created_at": "2026-11-29T01:50:43.198769+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: no news available in Political / War - skipping (no fallback to other categories)",
-      "created_at": "2026-11-29T01:50:29.185401+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: photo search done - 0 candidate(s) tried, 0 fresh stories with a photo attempt, 0 real-photo search(es), no usable photo",
-      "created_at": "2026-11-29T01:50:29.184013+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'mastodon.social': settings type=mastodon_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=False others=False 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0 instance=mastodon.social",
-      "created_at": "2026-11-29T01:50:13.762695+00:00",
-      "card": "mastodon.social"
-    },
-    {
-      "level": "info",
-      "message": "card 'mastodon.social': settings type=mastodon_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=False others=False 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0 instance=mastodon.social",
-      "created_at": "2026-11-29T01:50:13.761806+00:00",
-      "card": "mastodon.social"
-    },
-    {
-      "level": "info",
-      "message": "card 'Adsterra Blogger' ran (skipped: post failed or skipped)",
-      "created_at": "2026-11-29T01:50:13.761015+00:00",
-      "card": "Adsterra Blogger"
-    },
-    {
-      "level": "info",
-      "message": "card 'Adsterra Blogger': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-11-29T01:50:13.760360+00:00",
-      "card": "Adsterra Blogger"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-11-29T01:50:13.759173+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 773x435 (ratio 1.78) - unchanged",
-      "created_at": "2026-11-29T01:50:13.707742+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 773x435 (ratio 1.78) - kept, no crop",
-      "created_at": "2026-11-29T01:50:13.707038+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Adsterra Blogger': posted from ready queue - 'Iran war live: Army says drone shot down, vows Hormuz to rem'",
-      "created_at": "2026-11-29T01:50:13.705526+00:00",
-      "card": "Adsterra Blogger"
-    },
-    {
-      "level": "info",
-      "message": "card 'Adsterra Blogger': settings type=bluesky_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 10/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-11-29T01:50:13.617165+00:00",
-      "card": "Adsterra Blogger"
-    },
-    {
-      "level": "info",
-      "message": "card 'Adsterra Blogger': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-11-29T01:50:13.616320+00:00",
-      "card": "Adsterra Blogger"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-11-29T01:50:13.615006+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Adsterra Blogger': settings type=bluesky_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 10/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-11-29T01:50:12.316799+00:00",
-      "card": "Adsterra Blogger"
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-11-29T01:50:12.315464+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-11-29T01:50:11.965552+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-11-29T01:50:08.271268+00:00",
-      "card": ""
-    },
-    {
-      "level": "error",
-      "message": "[health] Blogger refresh token missing - cannot publish",
-      "created_at": "2026-11-29T01:50:08.270439+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #242 started (--only bluesky)",
-      "created_at": "2026-11-29T01:50:08.269126+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-11-29T01:03:48.038255+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Victoria holds state election', 'Earthquake off Manhattan Beach', 'Iran Starlink use allegations', \"Macy's Thanksgiving Day Parade\", 'Alanis Morissette uses ChatGPT for parenting']",
-      "created_at": "2026-11-29T01:03:48.034239+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-11-29T01:03:47.863554+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-11-29T01:03:47.862114+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-11-29T01:03:47.597774+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-11-29T01:03:43.128925+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "created_at": "2026-11-29T01:03:43.127794+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] No Bluesky accounts - posts and replies are skipped",
-      "created_at": "2026-11-29T01:03:43.126586+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #241 started (--only blogger)",
-      "created_at": "2026-11-29T01:03:43.125263+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-11-29T00:24:44.676935+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Iran Starlink use allegations', 'Earthquake off Manhattan Beach', 'Victoria holds state election', 'Alanis Morissette uses ChatGPT for parenting', 'Thanksgiving Day celebrations']",
-      "created_at": "2026-11-29T00:24:44.672057+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
-      "created_at": "2026-11-29T00:24:44.552960+00:00",
+      "created_at": "2026-11-29T02:45:55.974534+00:00",
       "card": "mastodon.social"
     },
     {
       "level": "info",
-      "message": "card 'mastodon.social': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-11-29T00:24:44.551848+00:00",
+      "message": "card 'mastodon.social': run failed (1/2 retries) - next retry at 09:15 Dhaka",
+      "created_at": "2026-11-29T02:45:55.973310+00:00",
       "card": "mastodon.social"
     },
     {
       "level": "warning",
       "message": "card 'mastodon.social': mastodon submit failed",
-      "created_at": "2026-11-29T00:24:44.549989+00:00",
+      "created_at": "2026-11-29T02:45:55.971426+00:00",
       "card": "mastodon.social"
     },
     {
       "level": "warning",
       "message": "mastodon status post failed (HTTP 403)",
-      "created_at": "2026-11-29T00:24:34.547565+00:00",
+      "created_at": "2026-11-29T02:45:45.968849+00:00",
       "card": ""
     },
     {
       "level": "info",
       "message": "mastodon: media upload failed - posting text-only",
-      "created_at": "2026-11-29T00:24:34.213882+00:00",
+      "created_at": "2026-11-29T02:45:45.475120+00:00",
       "card": ""
     },
     {
       "level": "warning",
       "message": "mastodon media upload failed (HTTP 403)",
-      "created_at": "2026-11-29T00:24:34.211538+00:00",
+      "created_at": "2026-11-29T02:45:45.472697+00:00",
       "card": ""
     },
     {
       "level": "warning",
       "message": "mastodon submit: empty result, retry 1/2 in 5s",
-      "created_at": "2026-11-29T00:24:28.745260+00:00",
+      "created_at": "2026-11-29T02:45:40.042819+00:00",
       "card": ""
     },
     {
       "level": "warning",
       "message": "mastodon status post failed (HTTP 403)",
-      "created_at": "2026-11-29T00:24:28.743101+00:00",
+      "created_at": "2026-11-29T02:45:40.040264+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "mastodon: media upload failed - posting text-only",
+      "created_at": "2026-11-29T02:45:39.794423+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "mastodon media upload failed (HTTP 403)",
+      "created_at": "2026-11-29T02:45:39.791732+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo candidate: 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia' - ACCEPTED real photo (from bing-images)",
+      "created_at": "2026-11-29T02:45:37.991380+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "promo category: war news",
+      "created_at": "2026-11-29T02:45:37.990187+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: ACCEPTED relevant photo for 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia': https://static.ukrinform.com/photos/2026_04/1777370938-308.png (from bing-images, query 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times', page: https://www.nytimes.com/2023/07/31/world/europe/ukraine-russia-drone-strikes.html | Drones have rang - matches 4 key entities (deep, russia, strike, ukraine))",
+      "created_at": "2026-11-29T02:45:37.988671+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "vision: YES - photo matches 'Ukraine’s Deep Strikes Grow in Scale and Scope Acr' (. The image is a map showing the expanded range of long-range strikes inside Russia over time, directly illustrating the concept of Ukraine's deep str)",
+      "created_at": "2026-11-29T02:45:37.986823+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: rejected (vision NO): https://static.wixstatic.com/media/d085b3_edf06cee7a3f4aa2afb26227886579d3~mv2.png/v1/fill/w_980,h_1",
+      "created_at": "2026-11-29T02:45:34.901271+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "vision: NO - photo rejected for 'Ukraine’s Deep Strikes Grow in Scale and Scope Acr' (\n\nReason: The image is an informational map/infographic illustrating deep-strike operations, not a photograph depicting the actual event or place in t)",
+      "created_at": "2026-11-29T02:45:34.899481+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "bing-images: 4 candidate(s) for 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia'",
+      "created_at": "2026-11-29T02:44:47.207694+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "google-images: 0 candidate(s) for 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia'",
+      "created_at": "2026-11-29T02:44:46.359403+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "wikimedia: search HTTP 429 for 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia'",
+      "created_at": "2026-11-29T02:44:46.209989+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "openverse: 0 result(s) for 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia'",
+      "created_at": "2026-11-29T02:44:46.163565+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "pixabay: API key not configured - skipping",
+      "created_at": "2026-11-29T02:44:45.714030+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "pexels: API key not configured - skipping",
+      "created_at": "2026-11-29T02:44:45.633171+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo candidate: 'Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia' - rejected (no og:image)",
+      "created_at": "2026-11-29T02:44:45.586209+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8) - skipping, og:image would be the logo",
+      "created_at": "2026-11-29T02:44:45.430514+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo candidate: 'Iran War Updates: Saudi and Houthi forces continue to trade ' - skipped (already prepared in the ready queue)",
+      "created_at": "2026-11-29T02:44:44.960719+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "card 'mastodon.social': settings type=mastodon_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=False others=False 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0 instance=mastodon.social",
+      "created_at": "2026-11-29T02:44:44.816652+00:00",
+      "card": "mastodon.social"
+    },
+    {
+      "level": "info",
+      "message": "card 'mastodon.social': settings type=mastodon_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=False others=False 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0 instance=mastodon.social",
+      "created_at": "2026-11-29T02:44:44.815364+00:00",
+      "card": "mastodon.social"
+    },
+    {
+      "level": "info",
+      "message": "card 'Adsterra Blogger' ran (skipped: post failed or skipped)",
+      "created_at": "2026-11-29T02:44:44.814148+00:00",
+      "card": "Adsterra Blogger"
+    },
+    {
+      "level": "info",
+      "message": "card 'Adsterra Blogger': retries exhausted (2) - waiting for the normal interval",
+      "created_at": "2026-11-29T02:44:44.813063+00:00",
+      "card": "Adsterra Blogger"
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-11-29T02:44:44.811411+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "prepare_bsky_image: published 1309x1696 (ratio 0.77) - unchanged",
+      "created_at": "2026-11-29T02:44:44.614822+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "prepare_bsky_image: original 1309x1696 (ratio 0.77) - kept, no crop",
+      "created_at": "2026-11-29T02:44:44.613723+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "card 'Adsterra Blogger': posted from ready queue - 'Zelensky tells BBC US too focused on Middle East and not pus'",
+      "created_at": "2026-11-29T02:44:44.611846+00:00",
+      "card": "Adsterra Blogger"
+    },
+    {
+      "level": "info",
+      "message": "card 'Adsterra Blogger': settings type=bluesky_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 10/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+      "created_at": "2026-11-29T02:44:44.462225+00:00",
+      "card": "Adsterra Blogger"
+    },
+    {
+      "level": "info",
+      "message": "card 'Adsterra Blogger': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
+      "created_at": "2026-11-29T02:44:44.460887+00:00",
+      "card": "Adsterra Blogger"
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-11-29T02:44:44.459316+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "card 'Adsterra Blogger': settings type=bluesky_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 10/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+      "created_at": "2026-11-29T02:44:43.077814+00:00",
+      "card": "Adsterra Blogger"
+    },
+    {
+      "level": "info",
+      "message": "prepared ready post: 'Iran War Updates: Saudi and Houthi forces continue to trade ' for card 'Adsterra Blogger' (queue now 2)",
+      "created_at": "2026-11-29T02:44:43.075386+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo candidate: 'Iran War Updates: Saudi and Houthi forces continue to trade ' - ACCEPTED real photo (from bing-images)",
+      "created_at": "2026-11-29T02:44:23.063515+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "promo category: war news",
+      "created_at": "2026-11-29T02:44:23.062391+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: ACCEPTED relevant photo for 'Iran War Updates: Saudi and Houthi forces continue to trade ': https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/02/1200/675/GettyImages- (from bing-images, query 'Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News', page: https://www.bbc.com/news/world-middle-east-68017051?at_ptr_name=twitter&at_link_origin=BBCWorld&at_l - matches 4 key entities (houthi, iran, news, strike))",
+      "created_at": "2026-11-29T02:44:23.061284+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "vision: YES - photo matches 'Iran War Updates: Saudi and Houthi forces continue' (The photo shows Houthi forces with technical vehicles and anti-aircraft weaponry, which directly relates to the Houthi forces mentioned in the headlin)",
+      "created_at": "2026-11-29T02:44:23.059639+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "bing-images: 4 candidate(s) for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
+      "created_at": "2026-11-29T02:44:18.892956+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "google-images: 0 candidate(s) for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
+      "created_at": "2026-11-29T02:44:18.471112+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "wikimedia: search HTTP 429 for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
+      "created_at": "2026-11-29T02:44:18.295564+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "openverse: 0 result(s) for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
+      "created_at": "2026-11-29T02:44:18.210011+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "pixabay: API key not configured - skipping",
+      "created_at": "2026-11-29T02:44:17.781338+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "pexels: API key not configured - skipping",
+      "created_at": "2026-11-29T02:44:17.780325+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo candidate: 'Iran War Updates: Saudi and Houthi forces continue to trade ' - rejected (no og:image)",
+      "created_at": "2026-11-29T02:44:17.777674+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2h) - skipping, og:image would be the logo",
+      "created_at": "2026-11-29T02:44:17.771988+00:00",
       "card": ""
     }
   ]
