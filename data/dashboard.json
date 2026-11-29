@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T01:50:43.221381+00:00",
-  "last_run": "2026-11-29T01:50:08.269097+00:00",
-  "runs": 242,
+  "generated_at": "2026-11-29T02:17:48.176480+00:00",
+  "last_run": "2026-11-29T02:16:33.135807+00:00",
+  "runs": 243,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T08:05:13.760977+06:00",
         "2026-11-29T08:20:13.760977+06:00",
         "2026-11-29T08:35:13.760977+06:00",
         "2026-11-29T08:50:13.760977+06:00",
-        "2026-11-29T09:05:13.760977+06:00"
+        "2026-11-29T09:05:13.760977+06:00",
+        "2026-11-29T09:20:13.760977+06:00"
       ],
       "next_post_times": [
-        "2026-11-29T07:51:00+06:00",
         "2026-11-29T08:56:00+06:00",
         "2026-11-29T09:51:00+06:00",
         "2026-11-29T11:07:00+06:00",
-        "2026-11-29T12:01:00+06:00"
+        "2026-11-29T12:01:00+06:00",
+        "2026-11-29T12:56:00+06:00"
       ],
       "success": 72,
       "fail": 49,
@@ -158,18 +158,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T08:05:43.202848+06:00",
         "2026-11-29T08:20:43.202848+06:00",
         "2026-11-29T08:35:43.202848+06:00",
         "2026-11-29T08:50:43.202848+06:00",
-        "2026-11-29T09:05:43.202848+06:00"
+        "2026-11-29T09:05:43.202848+06:00",
+        "2026-11-29T09:20:43.202848+06:00"
       ],
       "next_post_times": [
-        "2026-11-29T07:51:00+06:00",
         "2026-11-29T08:56:00+06:00",
         "2026-11-29T10:10:00+06:00",
         "2026-11-29T11:05:00+06:00",
-        "2026-11-29T11:59:00+06:00"
+        "2026-11-29T11:59:00+06:00",
+        "2026-11-29T12:54:00+06:00"
       ],
       "success": 20,
       "fail": 61,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-29T01:50:08.270428+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-29T02:16:33.137516+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-29T02:16:33.138852+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Victoria holds state election",
-    "Iran Starlink use allegations",
-    "Thanksgiving Day celebrations",
+    "Alleged abuse in ICE detention",
+    "Trump's agenda after midterm elections",
     "Earthquake off Manhattan Beach",
     "Macy's Thanksgiving Day Parade",
-    "Ohio State vs. Michigan",
-    "Nvidia reinstates Jensen Huang",
-    "Alanis Morissette uses ChatGPT for parenting",
     "GTA VI's Jason and Lucia",
-    "American Airlines jets clip wings"
+    "Alanis Morissette uses ChatGPT for parenting",
+    "World tops 2C for six straight days",
+    "Nvidia reinstates Jensen Huang",
+    "Day to end violence against women",
+    "Thanksgiving Day celebrations"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-29T02:17:48.014295+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-29T02:17:48.012501+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-11-29T02:17:47.814410+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-29T02:16:33.140168+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-29T02:16:33.138859+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-29T02:16:33.137525+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #243 started (--only blogger)",
+      "created_at": "2026-11-29T02:16:33.135830+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-29T01:50:43.223277+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Victoria holds state election', 'Iran Starlink use allegations', 'Thanksgiving Day celebrations', 'Earthquake off Manhattan Beach', \"Macy's Thanksgiving Day Parade\"]",
+      "created_at": "2026-11-29T01:50:43.219159+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: no fresh news)",
@@ -563,60 +605,6 @@
       "level": "warning",
       "message": "mastodon status post failed (HTTP 403)",
       "created_at": "2026-11-29T00:24:28.743101+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "mastodon: media upload failed - posting text-only",
-      "created_at": "2026-11-29T00:24:28.478581+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "mastodon media upload failed (HTTP 403)",
-      "created_at": "2026-11-29T00:24:28.325617+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war latest: Trump calls on Putin to pull back all mi' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-11-29T00:24:24.392186+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-11-29T00:24:24.390190+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Ukraine war latest: Trump calls on Putin to pull back all mi': https://e3.365dm.com/26/11/1600x900/skynews-ukraine-russia-war-invaion_7415034.jpg?20261124073417 (from bing-images, query 'Ukraine war latest: Trump calls on Putin to pull back all military aggression in Europe - Sky News', page: https://tripnoa.com/visa/pakistan-to-ukraine/ | Ukraine war latest: NATO chief responds to report Ru - matches 3 key entities (latest, ukraine, war))",
-      "created_at": "2026-11-29T00:24:24.388890+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Ukraine war latest: Trump calls on Putin to pull b' (. The photo shows a damaged apartment building in Ukraine, which is a direct visual representation of the consequences of the military aggression ment)",
-      "created_at": "2026-11-29T00:24:24.385883+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war latest: Trump calls on Putin to pull back all mi'",
-      "created_at": "2026-11-29T00:24:20.550929+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war latest: Trump calls on Putin to pull back all mi'",
-      "created_at": "2026-11-29T00:24:20.322679+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Ukraine war latest: Trump calls on Putin to pull back all mi'",
-      "created_at": "2026-11-29T00:24:20.146106+00:00",
       "card": ""
     }
   ]
