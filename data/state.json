@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 250,
-  "last_run": "2026-11-29T05:58:07.233718+00:00",
+  "runs": 251,
+  "last_run": "2026-11-29T07:04:00.966791+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 72,
-      "fail": 53,
+      "fail": 54,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T05:56:33.132286+00:00"
+      "last_run": "2026-11-29T07:04:30.889927+00:00"
     },
     "mastodon.social": {
       "success": 20,
-      "fail": 65,
+      "fail": 66,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T05:57:07.155194+00:00"
+      "last_run": "2026-11-29T07:05:20.935183+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-29T05:56:33.132288+00:00",
-    "mastodon.social": "2026-11-29T05:57:07.155197+00:00"
+    "Adsterra Blogger": "2026-11-29T07:04:30.889929+00:00",
+    "mastodon.social": "2026-11-29T07:05:20.935186+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-29",
-      "count": 6
+      "count": 7
     },
     "mastodon.social": {
       "date": "2026-11-29",
-      "count": 6
+      "count": 7
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-29T05:58:07.235085+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-29T05:58:07.236171+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-29T07:04:00.968225+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -627,16 +621,6 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-        "photo_url": "https://live.staticflickr.com/65535/51939489510_3dfd4a1fba_b.jpg",
-        "photo_source": "openverse",
-        "photo_alt": "Responsibility for war crimes of the Russian military is inevitable - address by the President of Ukraine.",
-        "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-        "hook": "Ukraine’s deep strikes just hit a massive new level. The scope of these attacks across Russia is expanding faster than anyone predicted. This changes EVERYTHING.",
-        "prepared_at": "2026-11-29T03:44:01.650227+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
         "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
         "photo_source": "bing-images",
@@ -644,15 +628,25 @@
         "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
         "hook": "Wait, are we watching the frontlines shift in real time?! Saudi and Houthi forces just traded a massive wave of new strikes. This is escalating fast.",
         "prepared_at": "2026-11-29T05:56:31.881330+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "LIVE: Iran says US drone struck boat as fighting rages in Yemen - Al Jazeera",
+        "photo_url": "https://cebudailynews.inquirer.net/files/2026/11/Iran-map-stock-04192024.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?oc=5",
+        "hook": "Wait, did a US drone just hit a boat in Yemen?! 🚨 Major escalation happening LIVE right now. This is moving fast—read what’s unfolding:",
+        "prepared_at": "2026-11-29T07:04:29.248894+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-25": {
-      "mastodon.social": 9
-    },
     "2026-11-26": {
       "mastodon.social": 6
+    },
+    "2026-11-25": {
+      "mastodon.social": 9
     }
   },
   "last_mastodon_post_at": {
