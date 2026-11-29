@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T03:45:38.994500+00:00",
-  "last_run": "2026-11-29T03:43:39.677925+00:00",
-  "runs": 246,
+  "generated_at": "2026-11-29T04:38:26.244890+00:00",
+  "last_run": "2026-11-29T04:38:21.705413+00:00",
+  "runs": 247,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T09:59:03.653937+06:00",
-        "2026-11-29T10:14:03.653937+06:00",
-        "2026-11-29T10:29:03.653937+06:00",
         "2026-11-29T10:44:03.653937+06:00",
-        "2026-11-29T10:59:03.653937+06:00"
+        "2026-11-29T10:59:03.653937+06:00",
+        "2026-11-29T11:14:03.653937+06:00",
+        "2026-11-29T11:29:03.653937+06:00",
+        "2026-11-29T11:44:03.653937+06:00"
       ],
       "next_post_times": [
-        "2026-11-29T09:51:00+06:00",
         "2026-11-29T11:07:00+06:00",
         "2026-11-29T12:01:00+06:00",
         "2026-11-29T12:56:00+06:00",
-        "2026-11-29T13:50:00+06:00"
+        "2026-11-29T13:50:00+06:00",
+        "2026-11-29T15:06:00+06:00"
       ],
       "success": 72,
       "fail": 51,
@@ -158,18 +158,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T10:00:38.886324+06:00",
-        "2026-11-29T10:15:38.886324+06:00",
-        "2026-11-29T10:30:38.886324+06:00",
         "2026-11-29T10:45:38.886324+06:00",
-        "2026-11-29T11:00:38.886324+06:00"
+        "2026-11-29T11:00:38.886324+06:00",
+        "2026-11-29T11:15:38.886324+06:00",
+        "2026-11-29T11:30:38.886324+06:00",
+        "2026-11-29T11:45:38.886324+06:00"
       ],
       "next_post_times": [
-        "2026-11-29T10:10:00+06:00",
         "2026-11-29T11:05:00+06:00",
         "2026-11-29T11:59:00+06:00",
         "2026-11-29T12:54:00+06:00",
-        "2026-11-29T13:50:00+06:00"
+        "2026-11-29T13:50:00+06:00",
+        "2026-11-29T15:06:00+06:00"
       ],
       "success": 20,
       "fail": 63,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-29T03:43:39.679688+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-29T04:38:21.706806+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-29T04:38:21.707877+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Trump family crypto token crash",
-    "Iran Starlink use allegations",
+    "Alabama vs. Auburn",
+    "Hobbies women find attractive",
+    "Victoria holds state election",
     "Earthquake off Manhattan Beach",
-    "Macy's Thanksgiving Day Parade",
-    "GTA VI's Jason and Lucia",
-    "Alanis Morissette uses ChatGPT for parenting",
-    "Thanksgiving Day celebrations",
+    "Trump's agenda after midterm elections",
+    "Anthropic's Claude AI outage and use",
     "Wolqotd royal lineage prompt",
-    "Holiday food bank donations",
-    "Banned Nvidia chips reported in Shanghai"
+    "Disney's Hexed hits theaters",
+    "Blade Runner 2099 series premiere",
+    "American Airlines jets clip wings"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-29T04:38:26.040387+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-29T04:38:26.039022+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-29T04:38:25.671423+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-29T04:38:21.708926+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-29T04:38:21.707883+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-29T04:38:21.706813+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #247 started (--only blogger)",
+      "created_at": "2026-11-29T04:38:21.705457+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-29T03:45:38.998029+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump family crypto token crash', 'Iran Starlink use allegations', 'Earthquake off Manhattan Beach', \"Macy's Thanksgiving Day Parade\", \"GTA VI's Jason and Lucia\"]",
+      "created_at": "2026-11-29T03:45:38.991386+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Zelenskyy rejects Trump’s deal that ‘makes Ukraine'): https://www.monstersandcritics.com/wp-content/uploads/2019/05/Faith-Carter.jpg (page: https://parade.com/tv/when-calls-the-heart-season-12 | Is Faith leaving When Calls the Heart? - only 0 of 9 key entities in the source page)",
       "created_at": "2026-11-29T03:45:16.899759+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Zelenskyy rejects Trump’s deal that ‘makes Ukraine'): https://hips.hearstapps.com/hmg-prod/images/when-calls0the-heart-cast-andrea-brooks-as-faith-carter- (page: https://www.monstersandcritics.com/tv/is-faith-leaving-when-calls-the-heart/ | When Calls the Heart  - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-11-29T03:45:16.898480+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for w'",
-      "created_at": "2026-11-29T03:45:16.895783+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for w'",
-      "created_at": "2026-11-29T03:45:16.761136+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for w'",
-      "created_at": "2026-11-29T03:45:16.620977+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for w'",
-      "created_at": "2026-11-29T03:45:16.483829+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-29T03:45:16.029046+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-29T03:45:16.027546+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for w' - rejected (no og:image)",
-      "created_at": "2026-11-29T03:45:16.024377+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDV) - skipping, og:image would be the logo",
-      "created_at": "2026-11-29T03:45:16.021496+00:00",
       "card": ""
     }
   ]
