@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T17:05:27.911865+00:00",
-  "last_run": "2026-11-29T17:01:54.014222+00:00",
-  "runs": 270,
+  "generated_at": "2026-11-29T17:45:56.028920+00:00",
+  "last_run": "2026-11-29T17:45:37.306111+00:00",
+  "runs": 271,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,11 +86,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T23:18:38.420833+06:00",
-        "2026-11-29T23:33:38.420833+06:00",
         "2026-11-29T23:48:38.420833+06:00",
         "2026-11-30T00:03:38.420833+06:00",
-        "2026-11-30T00:18:38.420833+06:00"
+        "2026-11-30T00:18:38.420833+06:00",
+        "2026-11-30T00:33:38.420833+06:00",
+        "2026-11-30T00:48:38.420833+06:00"
       ],
       "next_post_times": [
         "2026-11-29T23:59:00+06:00",
@@ -158,11 +158,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-29T23:20:27.673811+06:00",
-        "2026-11-29T23:35:27.673811+06:00",
         "2026-11-29T23:50:27.673811+06:00",
         "2026-11-30T00:05:27.673811+06:00",
-        "2026-11-30T00:20:27.673811+06:00"
+        "2026-11-30T00:20:27.673811+06:00",
+        "2026-11-30T00:35:27.673811+06:00",
+        "2026-11-30T00:50:27.673811+06:00"
       ],
       "next_post_times": [
         "2026-11-29T23:59:00+06:00",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-29T17:01:54.015808+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-29T17:45:37.307097+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-29T17:45:37.307829+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Disney's Hexed hits theaters",
-    "Hobbies women find attractive",
-    "Mike Love dies at 85",
-    "Trump's agenda after midterm elections",
-    "Trump family crypto token crash",
-    "Aaron Rodgers splits with Steelers",
     "Man secretly records dates for AI",
+    "Trump family crypto token crash",
+    "Spain heads to snap election",
+    "Mike Love dies at 85",
+    "Hobbies women find attractive",
     "Nvidia reinstates Jensen Huang",
-    "New Umineko anime announced",
-    "Bird photography"
+    "GTA VI's Jason and Lucia",
+    "Thanksgiving Day celebrations",
+    "Blade Runner 2099 series premiere",
+    "Aaron Rodgers splits with Steelers"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-29T17:45:55.870943+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-29T17:45:55.869656+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-29T17:45:55.634883+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-29T17:45:37.308508+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-29T17:45:37.307835+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-29T17:45:37.307103+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #271 started (--only blogger)",
+      "created_at": "2026-11-29T17:45:37.306133+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-29T17:05:27.915338+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Disney's Hexed hits theaters\", 'Hobbies women find attractive', 'Mike Love dies at 85', \"Trump's agenda after midterm elections\", 'Trump family crypto token crash']",
+      "created_at": "2026-11-29T17:05:27.908438+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "wikimedia: search HTTP 429 for 'Yemen war end tomorrow if'",
       "created_at": "2026-11-29T17:04:03.921328+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Yemen war end tomorrow if'",
-      "created_at": "2026-11-29T17:04:03.891567+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-29T17:04:03.773262+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-29T17:04:03.771957+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): https://www.mapsland.com/maps/asia/yemen/large-regions-map-of-yemen.jpg (page: https://www.bestcitymaps.com/digital-maps/yemen-political-map/ | Large regions map of Yemen | Yemen  - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-29T17:04:03.770668+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): http://www.vidiani.com/maps/maps_of_asia/maps_of_yemen/detailed_political_map_of_yemen.jpg (page: https://www.mapsland.com/asia/yemen/large-regions-map-of-yemen | Detailed political map of Yemen. Ye - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-29T17:04:03.769311+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): https://www.rjtravelagency.com/wp-content/uploads/2024/06/Sif-Yemen-1024x683.jpg (page: http://www.vidiani.com/detailed-political-map-of-yemen/ | 6-Day Yemen Group Tours 2025 » Shibam + Wa - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-29T17:04:03.767995+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): http://3.bp.blogspot.com/-pq8Z5HyOoko/UpVkmnd_oxI/AAAAAAAAZqo/vS6rwwwmasg/s1600/panorama-of-sanaa-at (page: https://www.rjtravelagency.com/product/yemen-group-tour/ | Pergelator: Sana'a, Capital of Yemen - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-29T17:04:03.766235+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Yemen war can end 'tomorrow' if Houthis come to the table, S'",
-      "created_at": "2026-11-29T17:04:03.763855+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Yemen war can end 'tomorrow' if Houthis come to the table, S'",
-      "created_at": "2026-11-29T17:04:03.512229+00:00",
       "card": ""
     }
   ]
