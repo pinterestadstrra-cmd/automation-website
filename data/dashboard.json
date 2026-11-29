@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T09:24:40.914195+00:00",
-  "last_run": "2026-11-29T09:23:30.776898+00:00",
-  "runs": 255,
+  "generated_at": "2026-11-29T09:26:03.558316+00:00",
+  "last_run": "2026-11-29T09:25:59.659836+00:00",
+  "runs": 256,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-29T09:23:30.778238+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-29T09:25:59.661243+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-29T09:25:59.662266+00:00"
     }
   ],
   "dry_run": false,
@@ -319,6 +307,60 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-29T09:26:03.371263+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-29T09:26:03.337174+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-29T09:26:02.983993+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-29T09:25:59.663257+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-29T09:25:59.662272+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-29T09:25:59.661250+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #256 started (--only blogger)",
+      "created_at": "2026-11-29T09:25:59.659858+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-29T09:24:40.916900+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Spain heads to snap election', 'Mike Love dies at 85', 'Hobbies women find attractive', 'Victoria holds state election', 'Bird photography']",
+      "created_at": "2026-11-29T09:24:40.901358+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -564,60 +606,6 @@
       "message": "card 'Adsterra Blogger': settings type=bluesky_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 10/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-11-29T09:23:57.960031+00:00",
       "card": "Adsterra Blogger"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Iran War Updates: Saudi and Houthi forces continue to trade ' for card 'Adsterra Blogger' (queue now 2)",
-      "created_at": "2026-11-29T09:23:57.958488+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran War Updates: Saudi and Houthi forces continue to trade ' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-11-29T09:23:50.196247+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-11-29T09:23:50.195307+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Iran War Updates: Saudi and Houthi forces continue to trade ': https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/02/1200/675/GettyImages- (from bing-images, query 'Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News', page: https://www.bbc.com/news/world-middle-east-68017051?at_ptr_name=twitter&at_link_origin=BBCWorld&at_l - matches 4 key entities (houthi, iran, news, strike))",
-      "created_at": "2026-11-29T09:23:50.194320+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Iran War Updates: Saudi and Houthi forces continue' (, the image depicts Houthi forces with technical vehicles and anti-aircraft weaponry in Yemen, directly corresponding to the headline about Saudi and )",
-      "created_at": "2026-11-29T09:23:50.192839+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
-      "created_at": "2026-11-29T09:23:41.822707+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
-      "created_at": "2026-11-29T09:23:41.581960+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
-      "created_at": "2026-11-29T09:23:41.405045+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran War Updates: Saudi and Houthi forces continue to trade '",
-      "created_at": "2026-11-29T09:23:41.338161+00:00",
-      "card": ""
     }
   ]
 }
