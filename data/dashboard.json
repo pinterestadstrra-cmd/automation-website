@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T11:23:51.949178+00:00",
-  "last_run": "2026-11-29T11:22:38.120653+00:00",
-  "runs": 258,
+  "generated_at": "2026-11-29T11:24:54.292506+00:00",
+  "last_run": "2026-11-29T11:24:49.132324+00:00",
+  "runs": 259,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-29T11:22:38.122034+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-29T11:24:49.133798+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-29T11:24:49.135083+00:00"
     }
   ],
   "dry_run": false,
@@ -319,6 +307,60 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-29T11:24:54.168920+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-29T11:24:54.167318+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-29T11:24:53.839630+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-29T11:24:49.136264+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-29T11:24:49.135092+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-29T11:24:49.133807+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #259 started (--only blogger)",
+      "created_at": "2026-11-29T11:24:49.132343+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-29T11:23:51.951916+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['UK may extend TV license to streamers', 'Mike Love dies at 85', 'Victoria holds state election', 'Hobbies women find attractive', 'Thanksgiving Day celebrations']",
+      "created_at": "2026-11-29T11:23:51.946246+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "openverse: 0 result(s) for 'Iran reels from ‘silent war’ as Trump’s blockade hits hard'",
       "created_at": "2026-11-29T11:22:56.273880+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-29T11:22:55.810280+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-29T11:22:55.809318+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran reels from ‘silent war’ as Trump’s blockade h'): https://thumbs.dreamstime.com/z/hannaolekseichuk-271715598.jpg (page: https://www.dreamstime.com/circle-segmented-sections-pie-pizza-shape-cut-nine-equal-parts-outline-st - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-11-29T11:22:55.808347+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran reels from ‘silent war’ as Trump’s blockade h'): https://c8.alamy.com/comp/2C9C696/circle-shape-having-dividing-into-9-parts-equally-vintage-line-dra (page: https://www.dreamstime.com/hannaolekseichuk-image271715598 | À circle shape having dividing into 9 p - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-11-29T11:22:55.807198+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran reels from ‘silent war’ as Trump’s blockade h'): https://c8.alamy.com/comp/2HWW9CB/circle-divided-in-9-segments-pie-or-pizza-round-shape-cut-in-nine- (page: https://www.pinterest.com/pin/561542647294785693/ | Circle divided into 9 hi-res stock photography a - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-11-29T11:22:55.805989+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran reels from ‘silent war’ as Trump’s blockade h'): https://as1.ftcdn.net/jpg/03/57/61/14/1000_F_357611455_L1wg8KgdkJ79oiwKbBcGAb4lmHe96QmI.jpg (page: https://www.alamy.com/stock-photo/circle-divided-into-9.html | Vector de Stock circle divided into 9 - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-11-29T11:22:55.776254+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran reels from ‘silent war’ as Trump’s blockade hits hard -'",
-      "created_at": "2026-11-29T11:22:55.773798+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran reels from ‘silent war’ as Trump’s blockade hits hard -'",
-      "created_at": "2026-11-29T11:22:55.624390+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran reels from ‘silent war’ as Trump’s blockade hits hard -'",
-      "created_at": "2026-11-29T11:22:55.498908+00:00",
       "card": ""
     }
   ]
