@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 269,
-  "last_run": "2026-11-29T16:46:51.766921+00:00",
+  "runs": 270,
+  "last_run": "2026-11-29T17:01:54.014222+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 72,
-      "fail": 63,
+      "fail": 64,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T16:09:56.466135+00:00"
+      "last_run": "2026-11-29T17:03:38.420827+00:00"
     },
     "mastodon.social": {
       "success": 20,
-      "fail": 75,
+      "fail": 76,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T16:10:33.487049+00:00"
+      "last_run": "2026-11-29T17:05:27.673808+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-29T16:09:56.466138+00:00",
-    "mastodon.social": "2026-11-29T16:10:33.487052+00:00"
+    "Adsterra Blogger": "2026-11-29T17:03:38.420833+00:00",
+    "mastodon.social": "2026-11-29T17:05:27.673811+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-29",
-      "count": 15
+      "count": 16
     },
     "mastodon.social": {
       "date": "2026-11-29",
-      "count": 15
+      "count": 16
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-29T16:46:51.768294+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-29T16:46:51.769389+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-29T17:01:54.015808+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 22,
+      "fails": 23,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 14,
+      "fails": 15,
       "next_retry": ""
     }
   },
@@ -628,22 +622,22 @@
       {
         "topic": "war news",
         "headline": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/02/1200/675/GettyImages-1985894829.jpg?ve=1&tl=1",
+        "photo_url": "https://cebudailynews.inquirer.net/files/2026/11/Iran-map-stock-04192024.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
         "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-        "hook": "Wait, are we watching the brink of something massive right now?! Saudi Arabia and Houthi forces are actively trading strikes—this is escalating fast. 😳",
-        "prepared_at": "2026-11-29T13:38:41.036365+00:00"
+        "hook": "Wait, is this actually escalating?! Saudi forces and Houthi rebels are trading fresh strikes right now. This is getting intense.",
+        "prepared_at": "2026-11-29T17:02:39.513897+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-        "photo_url": "https://static01.nyt.com/images/2023/07/31/multimedia/31Ukraine-ledeall-01-zlkb/31Ukraine-ledeall-01-zlkb-videoSixteenByNine3000.jpg?year=2023&h=1688&w=3000&s=a2e94b644bd4e68caa33658787352bbf10c8edb36095b84bba0b59e8c0976d74&k=ZQJBKqZ0VN&tw=1",
+        "headline": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes - The Guardian",
+        "photo_url": "https://as2.ftcdn.net/v2/jpg/05/93/72/17/1000_F_593721780_ri6Po927Jyni46FX8b2hScsw4s1SZl0a.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-        "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-        "hook": "Ukraine’s deep strikes just entered a whole new era. The scale and reach inside Russia are staggering right now. This changes everything.",
-        "prepared_at": "2026-11-29T13:39:01.996986+00:00"
+        "photo_alt": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes - The Guardian",
+        "article_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTi0xSXdTODFvVE5QNm80b0NGN2Juc0Fnc2twOXVOYlNjZlF0SjVtaE9WWUtHemJlemVHRmxWTEhic2ZwYTJpTWp4VzQtSEVhQ2VRWjZaSzZUbVhvbl9KaVFjSlYwZE1zZHlMNC1WamYxY0tpSG1JTDEyNnRkblJ5OHo5QldWZWtITkdBdXIwUkVMX19tR24tUHIwSndiYWJpdG1aTE9Xd3pIQVFkS2VCZUNmRHlFZ1BxRHFfWWd2eG43YmxjLVRIcEZXei1Nc1JKTGx0VUlsUXpMazYyZ3J1cjFHa0Y?oc=5",
+        "hook": "Kyiv just pulled the plug. New strict blackout rules on reporting Russian strike damage to key infrastructure. \n\nThings are shifting fast.",
+        "prepared_at": "2026-11-29T17:03:35.681751+00:00"
       }
     ]
   },
