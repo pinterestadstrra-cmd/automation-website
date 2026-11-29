@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 276,
-  "last_run": "2026-11-29T19:54:14.311464+00:00",
+  "runs": 277,
+  "last_run": "2026-11-29T20:32:32.905441+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 73,
-      "fail": 66,
+      "fail": 67,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T19:41:29.569512+00:00"
+      "last_run": "2026-11-29T20:34:14.233470+00:00"
     },
     "mastodon.social": {
       "success": 21,
-      "fail": 78,
+      "fail": 79,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T19:43:04.539330+00:00"
+      "last_run": "2026-11-29T20:35:18.482751+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-29T19:41:29.569515+00:00",
-    "mastodon.social": "2026-11-29T19:43:04.539333+00:00"
+    "Adsterra Blogger": "2026-11-29T20:34:14.233472+00:00",
+    "mastodon.social": "2026-11-29T20:35:18.482753+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-29",
-      "count": 19
+      "count": 20
     },
     "mastodon.social": {
       "date": "2026-11-29",
-      "count": 19
+      "count": 20
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-29T19:54:14.312947+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-29T19:54:14.314010+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-29T20:32:32.906436+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,12 +534,12 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 1,
-      "next_retry": "2026-11-29T20:11:29.564820+00:00"
+      "fails": 2,
+      "next_retry": "2026-11-29T21:04:14.232827+00:00"
     },
     "mastodon.social": {
-      "fails": 1,
-      "next_retry": "2026-11-29T20:13:04.538041+00:00"
+      "fails": 2,
+      "next_retry": "2026-11-29T21:05:18.482024+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -628,31 +622,31 @@
       {
         "topic": "war news",
         "headline": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
-        "photo_url": "https://cebudailynews.inquirer.net/files/2026/11/Iran-map-stock-04192024.jpg",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/04/iran.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
         "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-        "hook": "Wait, is this actually escalating?! Saudi forces and Houthi rebels are trading fresh strikes right now. This is getting intense.",
-        "prepared_at": "2026-11-29T17:02:39.513897+00:00"
+        "hook": "Wait, are we watching the start of a much wider regional war right now?! Saudi and Houthi forces just traded a brutal new wave of strikes. This is escalating fast.",
+        "prepared_at": "2026-11-29T20:33:31.260972+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes - The Guardian",
+        "headline": "Ukraine war latest: Why I don't shake hands with Russians - Ukraine's youngest chess grandmaster - Sky News",
         "photo_url": "https://as2.ftcdn.net/v2/jpg/05/93/72/17/1000_F_593721780_ri6Po927Jyni46FX8b2hScsw4s1SZl0a.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes - The Guardian",
-        "article_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTi0xSXdTODFvVE5QNm80b0NGN2Juc0Fnc2twOXVOYlNjZlF0SjVtaE9WWUtHemJlemVHRmxWTEhic2ZwYTJpTWp4VzQtSEVhQ2VRWjZaSzZUbVhvbl9KaVFjSlYwZE1zZHlMNC1WamYxY0tpSG1JTDEyNnRkblJ5OHo5QldWZWtITkdBdXIwUkVMX19tR24tUHIwSndiYWJpdG1aTE9Xd3pIQVFkS2VCZUNmRHlFZ1BxRHFfWWd2eG43YmxjLVRIcEZXei1Nc1JKTGx0VUlsUXpMazYyZ3J1cjFHa0Y?oc=5",
-        "hook": "Kyiv just pulled the plug. New strict blackout rules on reporting Russian strike damage to key infrastructure. \n\nThings are shifting fast.",
-        "prepared_at": "2026-11-29T17:03:35.681751+00:00"
+        "photo_alt": "Ukraine war latest: Why I don't shake hands with Russians - Ukraine's youngest chess grandmaster - Sky News",
+        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3l3U1BDMmhQaVMyZFFHOC1xZmVMQVpuU3FWSjVOZy1ZRzE4UTJVSExHcXpkYzBkYk40S01zZGhwRFJvVnphU2VSd0VpZlo5d3RkN3B5bFZaWUJUeGJYc3hpMkc2ZlVDaG44WWw5eC1rX25mallNT1NrMnYySVNWTklHVlE3UkJ1cWlyTkRJNXRKUQ?oc=5",
+        "hook": "Ukraine’s youngest chess grandmaster refuses to shake hands with Russians. His reason? You need to hear this. ♟️🇺🇦",
+        "prepared_at": "2026-11-29T20:34:12.785728+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-26": {
-      "mastodon.social": 6
-    },
     "2026-11-25": {
       "mastodon.social": 9
+    },
+    "2026-11-26": {
+      "mastodon.social": 6
     }
   },
   "last_mastodon_post_at": {
