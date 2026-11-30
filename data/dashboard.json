@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T20:22:46.114465+00:00",
-  "last_run": "2026-11-30T20:21:10.563502+00:00",
-  "runs": 314,
+  "generated_at": "2026-11-30T20:48:04.520161+00:00",
+  "last_run": "2026-11-30T20:48:01.094639+00:00",
+  "runs": 315,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,11 +86,11 @@
       "runs_today": 17,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T02:36:26.587272+06:00",
         "2026-12-01T02:51:26.587272+06:00",
         "2026-12-01T03:06:26.587272+06:00",
         "2026-12-01T03:21:26.587272+06:00",
-        "2026-12-01T03:36:26.587272+06:00"
+        "2026-12-01T03:36:26.587272+06:00",
+        "2026-12-01T03:51:26.587272+06:00"
       ],
       "next_post_times": [
         "2026-12-01T02:59:00+06:00",
@@ -158,11 +158,11 @@
       "runs_today": 17,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T02:37:46.040296+06:00",
         "2026-12-01T02:52:46.040296+06:00",
         "2026-12-01T03:07:46.040296+06:00",
         "2026-12-01T03:22:46.040296+06:00",
-        "2026-12-01T03:37:46.040296+06:00"
+        "2026-12-01T03:37:46.040296+06:00",
+        "2026-12-01T03:52:46.040296+06:00"
       ],
       "next_post_times": [
         "2026-12-01T03:01:00+06:00",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-30T20:21:10.564943+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-30T20:48:01.096205+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-30T20:48:01.097453+00:00"
     }
   ],
   "dry_run": false,
@@ -307,18 +295,72 @@
   },
   "trending": [
     "Melania Trump unveils White House Christmas decor",
-    "Trump's agenda after midterm elections",
-    "Flash flood risk for Southern California",
-    "Ryan Gosling's Star Wars movie",
     "Rebel canners and botulism risks",
+    "Flash flood risk for Southern California",
+    "Van Hollen challenges Schumer",
     "Jensen Huang heads to Capitol Hill",
     "Knicks skip White House visit",
+    "Ryan Gosling's Star Wars movie",
+    "GTA VI's Jason and Lucia",
     "Deshaun Watson suffers significant injury",
-    "Avengers: Doomsday fan theories",
-    "Mike Love dies at 85"
+    "Cryptographers probe AI encryption rumor"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-30T20:48:04.372011+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-30T20:48:04.370472+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-30T20:48:04.007985+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-30T20:48:01.098973+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-30T20:48:01.097461+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-30T20:48:01.096214+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #315 started (--only blogger)",
+      "created_at": "2026-11-30T20:48:01.094657+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-30T20:22:46.117164+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Melania Trump unveils White House Christmas decor', \"Trump's agenda after midterm elections\", 'Flash flood risk for Southern California', \"Ryan Gosling's Star Wars movie\", 'Rebel canners and botulism risks']",
+      "created_at": "2026-11-30T20:22:46.111922+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'Germany, Italy caution Ukraine on widening war after Libya, '",
       "created_at": "2026-11-30T20:21:29.569950+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Germany, Italy caution Ukraine on widening war after Libya, '",
-      "created_at": "2026-11-30T20:21:29.343252+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Germany, Italy caution Ukraine on widening war after Libya, '",
-      "created_at": "2026-11-30T20:21:29.210508+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Germany, Italy caution Ukraine on widening war after Libya, '",
-      "created_at": "2026-11-30T20:21:29.147583+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-30T20:21:28.715457+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-30T20:21:28.714480+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Germany, Italy caution Ukraine on widening war aft'): https://www.publicdomainpictures.net/pictures/120000/velka/flag-of-germany-1434477103mVT.jpg (page: https://journeyz.co/10-best-cities-to-visit-in-germany-for-young-adults/ | Flag Of Germany Free Stoc - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-11-30T20:21:28.713214+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Germany, Italy caution Ukraine on widening war aft'): https://lp-cms-production.imgix.net/2021-01/shutterstockRF_150264563.jpg?auto=format&fit=crop&sharp= (page: https://www.publicdomainpictures.net/view-image.php?image=119666&picture=&jazyk=FR | 16 stunning pla - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-11-30T20:21:28.711272+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Germany, Italy caution Ukraine on widening war aft'): http://wallpapercave.com/wp/soKObwj.png (page: https://www.lonelyplanet.com/articles/best-places-to-visit-in-germany | Germany Flag Wallpapers 2015 - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-11-30T20:21:28.710134+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Germany, Italy caution Ukraine on widening war aft'): http://www.mapsland.com/maps/europe/germany/large-detailed-political-and-administrative-map-of-germa (page: http://wallpapercave.com/germany-flag-wallpaper-2015 | Large detailed political and administrative m - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-11-30T20:21:28.708970+00:00",
       "card": ""
     }
   ]
