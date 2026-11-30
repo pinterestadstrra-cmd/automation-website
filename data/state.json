@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 284,
-  "last_run": "2026-11-29T23:45:53.616219+00:00",
+  "runs": 285,
+  "last_run": "2026-11-30T00:07:44.994454+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 73,
-      "fail": 70,
+      "fail": 71,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T23:17:19.947806+00:00"
+      "last_run": "2026-11-30T00:09:06.264457+00:00"
     },
     "mastodon.social": {
       "success": 21,
-      "fail": 82,
+      "fail": 83,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-29T23:17:56.452771+00:00"
+      "last_run": "2026-11-30T00:11:12.130558+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-29T23:17:19.947810+00:00",
-    "mastodon.social": "2026-11-29T23:17:56.452777+00:00"
+    "Adsterra Blogger": "2026-11-30T00:09:06.264461+00:00",
+    "mastodon.social": "2026-11-30T00:11:12.130564+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -410,27 +410,21 @@
       "count": 1
     },
     "Adsterra Blogger": {
-      "date": "2026-11-29",
-      "count": 23
+      "date": "2026-11-30",
+      "count": 1
     },
     "mastodon.social": {
-      "date": "2026-11-29",
-      "count": 23
+      "date": "2026-11-30",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-29T23:45:53.618093+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-29T23:45:53.619647+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-30T00:07:44.996161+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -627,23 +621,23 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/04/iran.jpg",
+        "headline": "Iran war live: IRGC claims third ‘violating’ tanker hit mine near Hormuz - Al Jazeera",
+        "photo_url": "https://worthynews-1fe3e.kxcdn.com/wordpressimages/2026/02/iran-magnifying-glass-640x360.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran War Updates: Saudi and Houthi forces continue to trade strikes - CBS News",
-        "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-        "hook": "Wait, are we watching the start of a much wider regional war right now?! Saudi and Houthi forces just traded a brutal new wave of strikes. This is escalating fast.",
-        "prepared_at": "2026-11-29T20:33:31.260972+00:00"
+        "photo_alt": "Iran war live: IRGC claims third ‘violating’ tanker hit mine near Hormuz - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?oc=5",
+        "hook": "Wait, what?! The IRGC just claimed a THIRD tanker hit a mine near Hormuz. This is escalating fast.",
+        "prepared_at": "2026-11-30T00:08:57.132631+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war latest: Why I don't shake hands with Russians - Ukraine's youngest chess grandmaster - Sky News",
-        "photo_url": "https://as2.ftcdn.net/v2/jpg/05/93/72/17/1000_F_593721780_ri6Po927Jyni46FX8b2hScsw4s1SZl0a.jpg",
+        "headline": "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Ukraine war latest: Why I don't shake hands with Russians - Ukraine's youngest chess grandmaster - Sky News",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3l3U1BDMmhQaVMyZFFHOC1xZmVMQVpuU3FWSjVOZy1ZRzE4UTJVSExHcXpkYzBkYk40S01zZGhwRFJvVnphU2VSd0VpZlo5d3RkN3B5bFZaWUJUeGJYc3hpMkc2ZlVDaG44WWw5eC1rX25mallNT1NrMnYySVNWTklHVlE3UkJ1cWlyTkRJNXRKUQ?oc=5",
-        "hook": "Ukraine’s youngest chess grandmaster refuses to shake hands with Russians. His reason? You need to hear this. ♟️🇺🇦",
-        "prepared_at": "2026-11-29T20:34:12.785728+00:00"
+        "photo_alt": "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
+        "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
+        "hook": "Wait, is this actually true?! SpaceX is stepping up to deny wild reports that Iran used Starlink during attacks on U.S. forces. This plot twist is wild. 🤯",
+        "prepared_at": "2026-11-30T00:09:04.933718+00:00"
       }
     ]
   },
