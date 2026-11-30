@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T03:52:36.630585+00:00",
-  "last_run": "2026-11-30T03:50:59.738201+00:00",
-  "runs": 290,
+  "generated_at": "2026-11-30T04:11:57.800050+00:00",
+  "last_run": "2026-11-30T04:10:56.436899+00:00",
+  "runs": 291,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T10:07:11.318730+06:00",
         "2026-11-30T10:22:11.318730+06:00",
         "2026-11-30T10:37:11.318730+06:00",
         "2026-11-30T10:52:11.318730+06:00",
-        "2026-11-30T11:07:11.318730+06:00"
+        "2026-11-30T11:07:11.318730+06:00",
+        "2026-11-30T11:22:11.318730+06:00"
       ],
       "next_post_times": [
-        "2026-11-30T09:58:00+06:00",
         "2026-11-30T10:53:00+06:00",
         "2026-11-30T12:09:00+06:00",
         "2026-11-30T13:04:00+06:00",
-        "2026-11-30T13:57:00+06:00"
+        "2026-11-30T13:57:00+06:00",
+        "2026-11-30T14:52:00+06:00"
       ],
       "success": 73,
       "fail": 74,
@@ -158,18 +158,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T10:07:36.409341+06:00",
         "2026-11-30T10:22:36.409341+06:00",
         "2026-11-30T10:37:36.409341+06:00",
         "2026-11-30T10:52:36.409341+06:00",
-        "2026-11-30T11:07:36.409341+06:00"
+        "2026-11-30T11:07:36.409341+06:00",
+        "2026-11-30T11:22:36.409341+06:00"
       ],
       "next_post_times": [
-        "2026-11-30T10:03:00+06:00",
         "2026-11-30T10:58:00+06:00",
         "2026-11-30T11:53:00+06:00",
         "2026-11-30T13:09:00+06:00",
-        "2026-11-30T14:04:00+06:00"
+        "2026-11-30T14:04:00+06:00",
+        "2026-11-30T14:59:00+06:00"
       ],
       "success": 21,
       "fail": 86,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-30T03:50:59.740442+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-30T04:10:56.438379+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-30T04:10:56.439739+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Earthquake off Manhattan Beach",
+    "Victoria holds state election",
     "Spain heads to snap election",
-    "Van Hollen challenges Schumer",
-    "AI may threaten encryption",
+    "Earthquake off Manhattan Beach",
+    "Mike Love dies at 85",
+    "Thanksgiving storm knocks out power",
+    "Avengers: Doomsday fan theories",
+    "NFL Week 12 Sunday games",
     "Thanksgiving Day celebrations",
     "Flash flood risk for Southern California",
-    "Hobbies women find attractive",
-    "Hexed underperforms at box office",
-    "Jensen Huang heads to Capitol Hill",
-    "First Sunday of Advent"
+    "World tops 2C for nine straight days"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-30T04:11:57.664539+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-30T04:11:57.663058+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-11-30T04:11:57.291984+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-30T04:10:56.440957+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-30T04:10:56.439747+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-30T04:10:56.438388+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #291 started (--only blogger)",
+      "created_at": "2026-11-30T04:10:56.436917+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-30T03:52:36.632983+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Earthquake off Manhattan Beach', 'Spain heads to snap election', 'Van Hollen challenges Schumer', 'AI may threaten encryption', 'Thanksgiving Day celebrations']",
+      "created_at": "2026-11-30T03:52:36.626758+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: ACCEPTED relevant photo for 'Iran war updates: IRGC claims third ‘violating’ tanker hit m': https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg (from bing-images, query 'Iran war updates: IRGC claims third ‘violating’ tanker hit mine near Hormuz - Al Jazeera', page: https://www.deccanchronicle.com/west-asia/iran-rules-out-us-talks-until-conditions-met-says-3-tanker - matches 4 key entities (hit, iran, mine, tanker))",
       "created_at": "2026-11-30T03:52:02.513881+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Iran war updates: IRGC claims third ‘violating’ ta' (, the photo shows the national flag of Iran, which relates to the subject of the news headline concerning Iran and the IRGC.)",
-      "created_at": "2026-11-30T03:52:02.511080+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war updates: IRGC claims third ‘violating’ tanker hit m'",
-      "created_at": "2026-11-30T03:51:51.835883+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war updates: IRGC claims third ‘violating’ tanker hit m'",
-      "created_at": "2026-11-30T03:51:51.582051+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran war updates: IRGC claims third ‘violating’ tanker hit m'",
-      "created_at": "2026-11-30T03:51:51.394765+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran war updates: IRGC claims third ‘violating’ tanker hit m'",
-      "created_at": "2026-11-30T03:51:51.330895+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-30T03:51:50.889536+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-30T03:51:50.888021+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war updates: IRGC claims third ‘violating’ tanker hit m' - rejected (no og:image)",
-      "created_at": "2026-11-30T03:51:50.886129+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzd) - skipping, og:image would be the logo",
-      "created_at": "2026-11-30T03:51:50.883101+00:00",
       "card": ""
     }
   ]
