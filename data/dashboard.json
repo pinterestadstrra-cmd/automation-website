@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T05:14:35.977839+00:00",
-  "last_run": "2026-11-30T05:13:49.789142+00:00",
-  "runs": 292,
+  "generated_at": "2026-11-30T05:48:15.876607+00:00",
+  "last_run": "2026-11-30T05:48:14.516715+00:00",
+  "runs": 293,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,11 +86,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T11:28:54.723486+06:00",
-        "2026-11-30T11:43:54.723486+06:00",
         "2026-11-30T11:58:54.723486+06:00",
         "2026-11-30T12:13:54.723486+06:00",
-        "2026-11-30T12:28:54.723486+06:00"
+        "2026-11-30T12:28:54.723486+06:00",
+        "2026-11-30T12:43:54.723486+06:00",
+        "2026-11-30T12:58:54.723486+06:00"
       ],
       "next_post_times": [
         "2026-11-30T12:09:00+06:00",
@@ -158,11 +158,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T11:29:35.911443+06:00",
-        "2026-11-30T11:44:35.911443+06:00",
         "2026-11-30T11:59:35.911443+06:00",
         "2026-11-30T12:14:35.911443+06:00",
-        "2026-11-30T12:29:35.911443+06:00"
+        "2026-11-30T12:29:35.911443+06:00",
+        "2026-11-30T12:44:35.911443+06:00",
+        "2026-11-30T12:59:35.911443+06:00"
       ],
       "next_post_times": [
         "2026-11-30T11:53:00+06:00",
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-30T05:13:49.791037+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-30T05:48:14.518099+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-30T05:48:14.526633+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Earthquake off Manhattan Beach",
     "Spain heads to snap election",
-    "Victoria holds state election",
-    "Jensen Huang heads to Capitol Hill",
+    "Trump family crypto token crash",
+    "Alanis Morissette uses ChatGPT for parenting",
+    "Boreen daily trivia scores",
     "Thanksgiving Day celebrations",
-    "Man secretly records dates for AI",
-    "Zelda: Ocarina of Time remake",
-    "CBS reveals China-owned Nvidia buyers",
     "Mike Love dies at 85",
-    "\"Define cinema with a photo\" trend"
+    "Jensen Huang heads to Capitol Hill",
+    "OCASK end-of-world sacrifice prompt",
+    "Bird photography",
+    "Flash flood risk for Southern California"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-30T05:48:15.706554+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-30T05:48:15.704943+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-11-30T05:48:15.454747+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-30T05:48:14.527692+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-30T05:48:14.526640+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-30T05:48:14.518107+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #293 started (--only blogger)",
+      "created_at": "2026-11-30T05:48:14.516736+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-30T05:14:35.981297+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Earthquake off Manhattan Beach', 'Spain heads to snap election', 'Victoria holds state election', 'Jensen Huang heads to Capitol Hill', 'Thanksgiving Day celebrations']",
+      "created_at": "2026-11-30T05:14:35.975164+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'US says it destroyed an Iranian mine-laying vessel'): https://i.dailymail.co.uk/i/pix/2017/11/05/09/4608BA0E00000578-0-image-a-23_1509873387980.jpg (page: https://www.cbsnews.com/news/kevin-spacey-anthony-rapp-trial-witness-claims-sexual-abuse-by-actor/ | - page does not name the entity (destroyed))",
       "created_at": "2026-11-30T05:14:00.980927+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US says it destroyed an Iranian mine-laying vessel'): https://www.nzherald.co.nz/resizer/v2/F3MOU4A6OYMQEN7EAXOYYDSZWE.jpg?auth=da7a1d8bd102e6ed1b5947ebcc (page: https://www.news.com.au/entertainment/celebrity-life/kevin-spaceys-father-was-a-nazi-child-rapist-br - page does not name the entity (destroyed))",
-      "created_at": "2026-11-30T05:14:00.979237+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/200/472552606_43d7efb4af.jpg",
-      "created_at": "2026-11-30T05:14:00.977559+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/5089/5333104910_a22d3748da_b.jpg",
-      "created_at": "2026-11-30T05:14:00.889249+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/3531/3946578949_ec9aa2fe8c_b.jpg",
-      "created_at": "2026-11-30T05:14:00.798484+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/3634/3388715274_61599691e6_b.jpg",
-      "created_at": "2026-11-30T05:14:00.715346+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/2727/4477532430_43da5e6789.jpg",
-      "created_at": "2026-11-30T05:14:00.630280+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'destroyed'",
-      "created_at": "2026-11-30T05:14:00.527173+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'destroyed'",
-      "created_at": "2026-11-30T05:14:00.429380+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'destroyed'",
-      "created_at": "2026-11-30T05:14:00.278685+00:00",
       "card": ""
     }
   ]
