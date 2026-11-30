@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 301,
-  "last_run": "2026-11-30T12:00:24.432544+00:00",
+  "runs": 302,
+  "last_run": "2026-11-30T12:16:42.931439+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 73,
-      "fail": 79,
+      "fail": 80,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-30T11:08:35.970878+00:00"
+      "last_run": "2026-11-30T12:18:12.412694+00:00"
     },
     "mastodon.social": {
       "success": 21,
-      "fail": 91,
+      "fail": 92,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-30T11:09:15.888034+00:00"
+      "last_run": "2026-11-30T12:18:42.193655+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-30T11:08:35.970882+00:00",
-    "mastodon.social": "2026-11-30T11:09:15.888038+00:00"
+    "Adsterra Blogger": "2026-11-30T12:18:12.412700+00:00",
+    "mastodon.social": "2026-11-30T12:18:42.193661+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-30",
-      "count": 9
+      "count": 10
     },
     "mastodon.social": {
       "date": "2026-11-30",
-      "count": 9
+      "count": 10
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-30T12:00:24.433994+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-30T12:00:24.435118+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-30T12:16:42.933110+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 14,
+      "fails": 15,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 14,
+      "fails": 15,
       "next_retry": ""
     }
   },
@@ -627,32 +621,32 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "LIVE: Houthis say proposal for peace sent to Oman for mediation with Saudis | US-Israel war on Iran News - Al Jazeera",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/08/1200/675/Yemen-Houthis-Crackdown.jpg?ve=1&tl=1",
+        "headline": "Iran war live: Houthis say proposal sent to Oman for mediation with Saudis - Al Jazeera",
+        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/11/1200/675/houthi-2.jpg?ve=1&tl=1",
         "photo_source": "bing-images",
-        "photo_alt": "Houthis",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn?oc=5",
-        "hook": "🚨 Wait, is this actually happening?! Real peace talks just dropped for Yemen, and the details are wild. \n\nGet in here right now 👇",
-        "prepared_at": "2026-11-30T08:27:42.950103+00:00"
+        "photo_alt": "Iran war live: Houthis say proposal sent to Oman for mediation with Saudis - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn0gHAAUFVX3lxTFA1bGxkYUFYZGFpSGlPOGw2bzVkVlN5TWRNeDhqWktaa3pnYlBoaVROU29iQ0EtTTZqVjNSSmc2TkY4WUY0d0VJYm15bFhYSk1vQUJJVFE5TGhiQnJTZmozbXpZUWZnTGxDQU1lNHl2RVl0QUxDU2wwRGJkVXBVVTg2dXV4RlI1cVBCMmF2cGF5RGJVS1V2dEJ1eU1rUUR1ZE14SmVFTFFNZ3owWFRlRHZIbWRrdGNZODl6MVdQWVROOQ?oc=5",
+        "hook": "Wait, are the Houthis actually ready to talk?! 🚨 Major breaking news out of Oman tonight. This could completely change everything.",
+        "prepared_at": "2026-11-30T12:17:58.184200+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Saudi Warplanes and Cardamom Tea - The New York Times",
-        "photo_url": "https://cdn.pixabay.com/photo/2022/08/09/19/35/saudi-arabia-7375729_1280.jpg",
+        "headline": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis - The New York Times",
+        "photo_url": "https://i.ytimg.com/vi/Tcn7r863Htw/maxresdefault.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Saudi",
-        "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1lEaUNzLXhEUjZQZjZ4aTN1TWdjSVV6S1I2YU9hUzZUVGJmYjA5X0pnRG1Ec0hNRXBTZ1ItWXRZdjk1M29ZX21FZjR3UnZBUHVFSGN3TjNOcEtKQldpWTJKaTdTTFpwbWljdEVma21CbmE1V0FLMGdrNUxJSXpXeQ?oc=5",
-        "hook": "Fighter jets roaring overhead... while locals calmly sip cardamom tea below? You need to read this wild NYT dispatch.",
-        "prepared_at": "2026-11-30T08:28:23.675233+00:00"
+        "photo_alt": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis - The New York Times",
+        "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5",
+        "hook": "Wait, Pakistan is sending troops straight into the Saudi-Houthi conflict?! This is a massive escalation that could completely redraw the map of the Middle East. You need to read this right now.",
+        "prepared_at": "2026-11-30T12:18:10.605142+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-25": {
-      "mastodon.social": 9
-    },
     "2026-11-26": {
       "mastodon.social": 6
+    },
+    "2026-11-25": {
+      "mastodon.social": 9
     }
   },
   "last_mastodon_post_at": {
