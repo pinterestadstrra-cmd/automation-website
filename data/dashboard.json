@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T08:30:02.970300+00:00",
-  "last_run": "2026-11-30T08:27:00.300685+00:00",
-  "runs": 296,
+  "generated_at": "2026-11-30T09:09:05.454841+00:00",
+  "last_run": "2026-11-30T09:09:02.837136+00:00",
+  "runs": 297,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T14:43:25.951404+06:00",
-        "2026-11-30T14:58:25.951404+06:00",
         "2026-11-30T15:13:25.951404+06:00",
         "2026-11-30T15:28:25.951404+06:00",
-        "2026-11-30T15:43:25.951404+06:00"
+        "2026-11-30T15:43:25.951404+06:00",
+        "2026-11-30T15:58:25.951404+06:00",
+        "2026-11-30T16:13:25.951404+06:00"
       ],
       "next_post_times": [
-        "2026-11-30T14:52:00+06:00",
         "2026-11-30T16:08:00+06:00",
         "2026-11-30T17:03:00+06:00",
         "2026-11-30T17:56:00+06:00",
-        "2026-11-30T18:51:00+06:00"
+        "2026-11-30T18:51:00+06:00",
+        "2026-11-30T19:57:00+06:00"
       ],
       "success": 73,
       "fail": 77,
@@ -158,18 +158,18 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T14:45:02.592999+06:00",
-        "2026-11-30T15:00:02.592999+06:00",
         "2026-11-30T15:15:02.592999+06:00",
         "2026-11-30T15:30:02.592999+06:00",
-        "2026-11-30T15:45:02.592999+06:00"
+        "2026-11-30T15:45:02.592999+06:00",
+        "2026-11-30T16:00:02.592999+06:00",
+        "2026-11-30T16:15:02.592999+06:00"
       ],
       "next_post_times": [
-        "2026-11-30T14:59:00+06:00",
         "2026-11-30T15:54:00+06:00",
         "2026-11-30T17:10:00+06:00",
         "2026-11-30T18:05:00+06:00",
-        "2026-11-30T19:00:00+06:00"
+        "2026-11-30T19:00:00+06:00",
+        "2026-11-30T19:59:00+06:00"
       ],
       "success": 21,
       "fail": 89,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-30T08:27:00.302383+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-30T09:09:02.838496+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-30T09:09:02.839529+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Boreen daily trivia scores",
-    "Spain heads to snap election",
+    "Trump family crypto token crash",
     "Victoria holds state election",
-    "AI may threaten encryption",
-    "Jensen Huang heads to Capitol Hill",
     "Bird photography",
-    "Day to end violence against women",
-    "Forbes publishes \"Dirty 30\" list",
+    "Rick Rubin's AI creativity comments",
+    "AI may threaten encryption",
     "Mike Love dies at 85",
-    "Zelda: Ocarina of Time remake"
+    "Jensen Huang heads to Capitol Hill",
+    "Avengers: Doomsday fan theories",
+    "Earthquake off Manhattan Beach",
+    "Flash flood risk for Southern California"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-30T09:09:05.253608+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-30T09:09:05.252126+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-30T09:09:05.013844+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-30T09:09:02.840521+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-30T09:09:02.839535+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-30T09:09:02.838504+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #297 started (--only blogger)",
+      "created_at": "2026-11-30T09:09:02.837159+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-30T08:30:02.972311+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Boreen daily trivia scores', 'Spain heads to snap election', 'Victoria holds state election', 'AI may threaten encryption', 'Jensen Huang heads to Capitol Hill']",
+      "created_at": "2026-11-30T08:30:02.967226+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): https://s3.amazonaws.com/iexplore_web/images/assets/000/006/333/original/yemen.jpg?1443186104 (page: https://cso-yemen.org/yemen-tourist-attractions/ | Yemen Travel Guide - only 1 of 12 key entities in the source page)",
       "created_at": "2026-11-30T08:28:28.195167+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): https://www.maciejdakowicz.com/wp-content/uploads/ngg_featured/arabia_middle_east_yemen_Sanaa_old_ci (page: https://www.iexplore.com/destinations/yemen/travel-guides/middle-east/yemen/overview | Yemen - Macie - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-30T08:28:28.194073+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Yemen war can end 'tomorrow' if Houthis come to the table, S'",
-      "created_at": "2026-11-30T08:28:28.191687+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Yemen war can end 'tomorrow' if Houthis come to the table, S'",
-      "created_at": "2026-11-30T08:28:28.047486+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Yemen war can end 'tomorrow' if Houthis come to the table, S'",
-      "created_at": "2026-11-30T08:28:27.877858+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Yemen war can end 'tomorrow' if Houthis come to the table, S'",
-      "created_at": "2026-11-30T08:28:27.813590+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-30T08:28:27.519240+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-30T08:28:27.518253+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): https://www.worldatlas.com/upload/19/2f/ee/artboard-4.png (page: http://www.vidiani.com/detailed-political-map-of-yemen/ | Yemen Maps & Facts - World Atlas - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-30T08:28:27.517301+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Yemen war can end 'tomorrow' if Houthis come to th'): https://cso-yemen.org/wp-content/uploads/2024/07/cultural_and_natural_landmarks.jpg (page: https://www.worldatlas.com/maps/yemen | Yemen Tourist Attractions: UNESCO Sites to Natural Wonders - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-11-30T08:28:27.516195+00:00",
       "card": ""
     }
   ]
