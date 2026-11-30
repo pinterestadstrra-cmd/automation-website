@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 291,
-  "last_run": "2026-11-30T04:10:56.436899+00:00",
+  "runs": 292,
+  "last_run": "2026-11-30T05:13:49.789142+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 73,
-      "fail": 74,
+      "fail": 75,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-30T03:52:11.318726+00:00"
+      "last_run": "2026-11-30T05:13:54.723482+00:00"
     },
     "mastodon.social": {
       "success": 21,
-      "fail": 86,
+      "fail": 87,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-11-30T03:52:36.409338+00:00"
+      "last_run": "2026-11-30T05:14:35.911440+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-30T03:52:11.318730+00:00",
-    "mastodon.social": "2026-11-30T03:52:36.409341+00:00"
+    "Adsterra Blogger": "2026-11-30T05:13:54.723486+00:00",
+    "mastodon.social": "2026-11-30T05:14:35.911443+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-30",
-      "count": 4
+      "count": 5
     },
     "mastodon.social": {
       "date": "2026-11-30",
-      "count": 4
+      "count": 5
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-30T04:10:56.438379+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-30T04:10:56.439739+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-30T05:13:49.791037+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
