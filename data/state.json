@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 311,
-  "last_run": "2026-11-30T18:30:41.338576+00:00",
+  "runs": 312,
+  "last_run": "2026-11-30T19:30:23.867222+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 74,
-      "fail": 84,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-11-30T18:11:42.302654+00:00"
+      "fail": 85,
+      "last_ok": false,
+      "last_error": "post failed or skipped",
+      "last_run": "2026-11-30T19:32:04.509933+00:00"
     },
     "mastodon.social": {
       "success": 22,
-      "fail": 96,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-11-30T18:11:42.307869+00:00"
+      "fail": 97,
+      "last_ok": false,
+      "last_error": "post failed or skipped",
+      "last_run": "2026-11-30T19:33:34.084903+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-11-30T18:11:42.302657+00:00",
-    "mastodon.social": "2026-11-30T18:11:42.307873+00:00"
+    "Adsterra Blogger": "2026-11-30T19:32:04.509936+00:00",
+    "mastodon.social": "2026-11-30T19:33:34.084906+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-11-30",
-      "count": 15
+      "count": 16
     },
     "mastodon.social": {
       "date": "2026-11-30",
-      "count": 15
+      "count": 16
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-11-30T18:30:41.340204+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-11-30T18:30:41.341714+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-11-30T19:30:23.868246+00:00"
     }
   ],
   "posted_urls": [],
@@ -538,6 +532,14 @@
     "BlueSky Trend": {
       "fails": 1,
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
+    },
+    "Adsterra Blogger": {
+      "fails": 1,
+      "next_retry": "2026-11-30T20:02:04.509263+00:00"
+    },
+    "mastodon.social": {
+      "fails": 1,
+      "next_retry": "2026-11-30T20:03:34.084014+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -619,23 +621,23 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
-        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
+        "headline": "Iran war live: US troop levels ‘lowest yet’ after ‘decisive attacks’ – IRGC - Al Jazeera",
+        "photo_url": "https://i.abcnewsfe.com/a/616d953a-3815-45aa-8881-5f5b43957e7d/Tehran-DB-261125-_1795593271459_hpMain_16x9.jpg?w=1600",
         "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
-        "hook": "Iran is just threatening the US with the \"greatest economic crisis of the century\" if a new war starts. This is escalating fast.",
-        "prepared_at": "2026-11-30T16:00:35.975993+00:00"
+        "photo_alt": "Iran war live: US troop levels ‘lowest yet’ after ‘decisive attacks’ – IRGC - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn0gHAAUFVX3lxTFA1bGxkYUFYZGFpSGlPOGw2bzVkVlN5TWRNeDhqWktaa3pnYlBoaVROU29iQ0EtTTZqVjNSSmc2TkY4WUY0d0VJYm15bFhYSk1vQUJJVFE5TGhiQnJTZmozbXpZUWZnTGxDQU1lNHl2RVl0QUxDU2wwRGJkVXBVVTg2dXV4RlI1cVBCMmF2cGF5RGJVS1V2dEJ1eU1rUUR1ZE14SmVFTFFNZ3owWFRlRHZIbWRrdGNZODl6MVdQWVROOQ?oc=5",
+        "hook": "US troop levels just hit their lowest point yet after what the IRGC is calling \"decisive attacks.\" This is escalating fast.",
+        "prepared_at": "2026-11-30T19:30:55.628689+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Iran war live: Houthis say proposal sent to Oman for mediation with Saudis - Al Jazeera",
+        "headline": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "photo_url": "https://i.abcnewsfe.com/a/616d953a-3815-45aa-8881-5f5b43957e7d/Tehran-DB-261125-_1795593271459_hpMain_16x9.jpg?w=1600",
         "photo_source": "bing-images",
         "photo_alt": "Iran",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn0gHAAUFVX3lxTFA1bGxkYUFYZGFpSGlPOGw2bzVkVlN5TWRNeDhqWktaa3pnYlBoaVROU29iQ0EtTTZqVjNSSmc2TkY4WUY0d0VJYm15bFhYSk1vQUJJVFE5TGhiQnJTZmozbXpZUWZnTGxDQU1lNHl2RVl0QUxDU2wwRGJkVXBVVTg2dXV4RlI1cVBCMmF2cGF5RGJVS1V2dEJ1eU1rUUR1ZE14SmVFTFFNZ3owWFRlRHZIbWRrdGNZODl6MVdQWVROOQ?oc=5",
-        "hook": "Wait, is this actually happening?! 🤯 The Houthis just sent a mediation proposal to Oman to talk with the Saudis. Major shift unfolding right now!",
-        "prepared_at": "2026-11-30T16:01:06.298460+00:00"
+        "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
+        "hook": "Iran just dropped a massive warning to the US. They are threatening the \"greatest economic crisis of the century\" if a new war starts. This is escalating fast.",
+        "prepared_at": "2026-11-30T19:32:03.230328+00:00"
       }
     ]
   },
