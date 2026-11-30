@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T22:43:29.133887+00:00",
-  "last_run": "2026-11-30T22:38:33.004476+00:00",
-  "runs": 318,
+  "generated_at": "2026-11-30T23:10:36.910811+00:00",
+  "last_run": "2026-11-30T23:10:32.838542+00:00",
+  "runs": 319,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 19,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T04:57:54.540901+06:00",
         "2026-12-01T05:12:54.540901+06:00",
         "2026-12-01T05:27:54.540901+06:00",
         "2026-12-01T05:42:54.540901+06:00",
-        "2026-12-01T05:57:54.540901+06:00"
+        "2026-12-01T05:57:54.540901+06:00",
+        "2026-12-01T06:12:54.540901+06:00"
       ],
       "next_post_times": [
-        "2026-12-01T05:09:00+06:00",
         "2026-12-01T06:03:00+06:00",
         "2026-12-01T06:58:00+06:00",
         "2026-12-01T07:52:00+06:00",
-        "2026-12-01T09:08:00+06:00"
+        "2026-12-01T09:08:00+06:00",
+        "2026-12-01T10:01:00+06:00"
       ],
       "success": 74,
       "fail": 88,
@@ -158,18 +158,18 @@
       "runs_today": 19,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T04:58:29.054754+06:00",
         "2026-12-01T05:13:29.054754+06:00",
         "2026-12-01T05:28:29.054754+06:00",
         "2026-12-01T05:43:29.054754+06:00",
-        "2026-12-01T05:58:29.054754+06:00"
+        "2026-12-01T05:58:29.054754+06:00",
+        "2026-12-01T06:13:29.054754+06:00"
       ],
       "next_post_times": [
-        "2026-12-01T04:52:00+06:00",
         "2026-12-01T06:07:00+06:00",
         "2026-12-01T07:02:00+06:00",
         "2026-12-01T07:54:00+06:00",
-        "2026-12-01T09:10:00+06:00"
+        "2026-12-01T09:10:00+06:00",
+        "2026-12-01T10:10:00+06:00"
       ],
       "success": 22,
       "fail": 100,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-30T22:38:33.006316+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-30T23:10:32.839694+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-30T23:10:32.840634+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Trump nominates Louie Gohmert",
-    "Things missed from the 2000s",
     "Melania Trump unveils White House Christmas decor",
+    "Cryptographers probe AI encryption rumor",
+    "Hegseth revives military firing squads",
+    "Ryan Gosling's Star Wars movie",
     "Steam cancels February Next Fest",
+    "Things missed from the 2000s",
     "Jensen Huang heads to Capitol Hill",
     "Rebel canners and botulism risks",
-    "Cryptographers probe AI encryption rumor",
-    "Ryan Gosling's Star Wars movie",
     "Flash flood risk for Southern California",
-    "Knicks skip White House visit"
+    "Mike Love dies at 85"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-30T23:10:36.732256+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-30T23:10:36.730635+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-11-30T23:10:36.441225+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-30T23:10:32.841548+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-30T23:10:32.840638+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-30T23:10:32.839700+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #319 started (--only blogger)",
+      "created_at": "2026-11-30T23:10:32.838561+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-30T22:43:29.137335+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump nominates Louie Gohmert', 'Things missed from the 2000s', 'Melania Trump unveils White House Christmas decor', 'Steam cancels February Next Fest', 'Jensen Huang heads to Capitol Hill']",
+      "created_at": "2026-11-30T22:43:29.130942+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: topical search found nothing for 'Are We Closer Than We Think to World War III? - Th' - trying entity search 'Closer'",
       "created_at": "2026-11-30T22:42:57.185175+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://i.pinimg.com/originals/ec/84/00/ec8400668d859d088541e4fb99dcaa4d.jpg (page: Whoville People Printables - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-11-30T22:42:57.183891+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/4114/4799496342_56b6d77495_b.jpg (page: https://www.flickr.com/photos/24662369@N07/4799496342 | NASA Finds Super-Hot Planet with Unique Come - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-11-30T22:42:57.182699+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/65535/52517481568_ace0e80930_b.jpg (page: https://www.flickr.com/photos/50785054@N03/52517481568 | Exoplanet WASP-39 b (Transmission Spectra) - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-11-30T22:42:57.181550+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/8618/15956910541_92e03ea41d_b.jpg (page: https://www.flickr.com/photos/51942038@N04/15956910541 | Peyto Lake from Bow Summit Lookout - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-11-30T22:42:57.180349+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/5003/5350319312_67d2d3720e_b.jpg (page: https://www.flickr.com/photos/94852245@N00/5350319312 | the smithsons, peter and alison smithson, ar - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-11-30T22:42:57.179062+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/4133/5182279122_521c531ec9_b.jpg (page: https://www.flickr.com/photos/94852245@N00/5182279122 | the smithsons, garden building, st. hilda's  - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-11-30T22:42:57.177931+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'We Closer Than We Think'",
-      "created_at": "2026-11-30T22:42:57.176000+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'We Closer Than We Think'",
-      "created_at": "2026-11-30T22:42:57.076736+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'We Closer Than We Think'",
-      "created_at": "2026-11-30T22:42:56.932769+00:00",
       "card": ""
     }
   ]
