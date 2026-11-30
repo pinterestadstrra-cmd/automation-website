@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T12:18:42.351061+00:00",
-  "last_run": "2026-11-30T12:16:42.931439+00:00",
-  "runs": 302,
+  "generated_at": "2026-11-30T13:16:36.578859+00:00",
+  "last_run": "2026-11-30T13:16:22.844367+00:00",
+  "runs": 303,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T18:33:12.412700+06:00",
-        "2026-11-30T18:48:12.412700+06:00",
-        "2026-11-30T19:03:12.412700+06:00",
         "2026-11-30T19:18:12.412700+06:00",
-        "2026-11-30T19:33:12.412700+06:00"
+        "2026-11-30T19:33:12.412700+06:00",
+        "2026-11-30T19:48:12.412700+06:00",
+        "2026-11-30T20:03:12.412700+06:00",
+        "2026-11-30T20:18:12.412700+06:00"
       ],
       "next_post_times": [
-        "2026-11-30T18:51:00+06:00",
         "2026-11-30T19:57:00+06:00",
         "2026-11-30T21:02:00+06:00",
         "2026-11-30T22:08:00+06:00",
-        "2026-11-30T22:52:00+06:00"
+        "2026-11-30T22:52:00+06:00",
+        "2026-11-30T23:54:00+06:00"
       ],
       "success": 73,
       "fail": 80,
@@ -158,18 +158,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-11-30T18:33:42.193661+06:00",
-        "2026-11-30T18:48:42.193661+06:00",
-        "2026-11-30T19:03:42.193661+06:00",
         "2026-11-30T19:18:42.193661+06:00",
-        "2026-11-30T19:33:42.193661+06:00"
+        "2026-11-30T19:33:42.193661+06:00",
+        "2026-11-30T19:48:42.193661+06:00",
+        "2026-11-30T20:03:42.193661+06:00",
+        "2026-11-30T20:18:42.193661+06:00"
       ],
       "next_post_times": [
-        "2026-11-30T19:00:00+06:00",
         "2026-11-30T19:59:00+06:00",
         "2026-11-30T21:04:00+06:00",
         "2026-11-30T22:10:00+06:00",
-        "2026-11-30T22:54:00+06:00"
+        "2026-11-30T22:54:00+06:00",
+        "2026-11-30T23:56:00+06:00"
       ],
       "success": 21,
       "fail": 92,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-11-30T12:16:42.933110+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-11-30T13:16:22.845659+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-11-30T13:16:22.846756+00:00"
     }
   ],
   "dry_run": false,
@@ -307,18 +295,72 @@
   },
   "trending": [
     "Spain votes in general election",
-    "Trump family crypto token crash",
-    "Man secretly records dates for AI",
+    "Rebel canners and botulism risks",
+    "Van Hollen challenges Schumer",
+    "Jensen Huang heads to Capitol Hill",
+    "Deshaun Watson suffers significant injury",
+    "Thanksgiving Day celebrations",
+    "NFL Week 12 Sunday games",
     "Bird photography",
-    "AI may threaten encryption",
-    "CBS reveals China-owned Nvidia buyers",
     "Mike Love dies at 85",
-    "GTA VI's Jason and Lucia",
-    "New Umineko anime announced",
-    "Jensen Huang heads to Capitol Hill"
+    "Macy's Thanksgiving Day Parade"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-11-30T13:16:36.393013+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-11-30T13:16:36.391626+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-11-30T13:16:36.029289+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-11-30T13:16:22.847787+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-11-30T13:16:22.846760+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-11-30T13:16:22.845664+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #303 started (--only blogger)",
+      "created_at": "2026-11-30T13:16:22.844388+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-11-30T12:18:42.354701+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Spain votes in general election', 'Trump family crypto token crash', 'Man secretly records dates for AI', 'Bird photography', 'AI may threaten encryption']",
+      "created_at": "2026-11-30T12:18:42.347639+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: ACCEPTED relevant photo for 'Pakistan Sends Troops to Saudi Arabia for Defense Amid War W': https://i.ytimg.com/vi/Tcn7r863Htw/maxresdefault.jpg (from bing-images, query 'Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis - The New York Times', page: https://www.aol.com/articles/pakistan-deploys-8-000-troops-212156000.html | Pakistan sends military  - matches 5 key entities (arabia, pakistan, saudi, send))",
       "created_at": "2026-11-30T12:18:08.248465+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Pakistan Sends Troops to Saudi Arabia for Defense ' (The photo shows political and military figures from Pakistan and Saudi Arabia, which corresponds to the subject of defense pacts and troop deployments)",
-      "created_at": "2026-11-30T12:18:08.246603+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://hermes.media.static.aol.com/media/2026/05/19/3b609f4c-a097-3b87-a3dd-319054d751f4/29c253d7-3",
-      "created_at": "2026-11-30T12:18:02.953099+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Pakistan Sends Troops to Saudi Arabia for Defense ' (The photo shows Pakistani soldiers, but there is no visual indication that they are in Saudi Arabia (the architecture and environment appear to be in )",
-      "created_at": "2026-11-30T12:18:02.951582+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Pakistan Sends Troops to Saudi Arabia for Defense Amid War W'",
-      "created_at": "2026-11-30T12:17:59.856289+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Pakistan Sends Troops to Saudi Arabia for Defense Amid War W'",
-      "created_at": "2026-11-30T12:17:59.504348+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Pakistan Sends Troops to Saudi Arabia for Defense Amid War W'",
-      "created_at": "2026-11-30T12:17:59.370132+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Pakistan Sends Troops to Saudi Arabia for Defense Amid War W'",
-      "created_at": "2026-11-30T12:17:59.341419+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-11-30T12:17:58.597750+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-11-30T12:17:58.596465+00:00",
       "card": ""
     }
   ]
