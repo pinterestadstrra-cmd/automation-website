@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 327,
-  "last_run": "2026-12-01T07:19:57.447701+00:00",
+  "runs": 328,
+  "last_run": "2026-12-01T07:25:38.732026+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 74,
-      "fail": 92,
+      "fail": 93,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-01T05:03:55.820257+00:00"
+      "last_run": "2026-12-01T07:27:31.100389+00:00"
     },
     "mastodon.social": {
       "success": 22,
-      "fail": 104,
+      "fail": 105,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-01T05:04:46.953906+00:00"
+      "last_run": "2026-12-01T07:29:22.262650+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-12-01T05:03:55.820259+00:00",
-    "mastodon.social": "2026-12-01T05:04:46.953909+00:00"
+    "Adsterra Blogger": "2026-12-01T07:27:31.100392+00:00",
+    "mastodon.social": "2026-12-01T07:29:22.262652+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-12-01",
-      "count": 3
+      "count": 4
     },
     "mastodon.social": {
       "date": "2026-12-01",
-      "count": 3
+      "count": 4
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-01T07:19:57.449253+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-12-01T07:19:57.450558+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-01T07:25:38.733011+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     }
   },
@@ -627,23 +621,23 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
+        "headline": "Iran war live: Tehran says new steps to counter US naval blockade ‘soon’ - Al Jazeera",
+        "photo_url": "https://i.abcnewsfe.com/a/616d953a-3815-45aa-8881-5f5b43957e7d/Tehran-DB-261125-_1795593271459_hpMain_16x9.jpg?w=1600",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Tehran says new steps to counter US naval blockade ‘soon’ - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5",
+        "hook": "Tehran just dropped a major warning! 🚨 They're promising \"new steps\" to break the US naval blockade very soon. This is escalating fast.",
+        "prepared_at": "2026-12-01T07:25:50.995186+00:00"
+      },
+      {
+        "topic": "war news",
         "headline": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war - CBS News",
         "photo_url": "https://i.abcnewsfe.com/a/616d953a-3815-45aa-8881-5f5b43957e7d/Tehran-DB-261125-_1795593271459_hpMain_16x9.jpg?w=1600",
         "photo_source": "bing-images",
         "photo_alt": "Iran",
         "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
-        "hook": "Iran just dropped a massive warning to the US. They are threatening the \"greatest economic crisis of the century\" if war restarts. This is escalating fast.",
-        "prepared_at": "2026-12-01T02:59:52.804983+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Blasts reported in southern Iran, cause unknown - Al Jazeera",
-        "photo_url": "https://i.abcnewsfe.com/a/616d953a-3815-45aa-8881-5f5b43957e7d/Tehran-DB-261125-_1795593271459_hpMain_16x9.jpg?w=1600",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war updates: Blasts reported in southern Iran, cause unknown",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn0gHAAUFVX3lxTFA1bGxkYUFYZGFpSGlPOGw2bzVkVlN5TWRNeDhqWktaa3pnYlBoaVROU29iQ0EtTTZqVjNSSmc2TkY4WUY0d0VJYm15bFhYSk1vQUJJVFE5TGhiQnJTZmozbXpZUWZnTGxDQU1lNHl2RVl0QUxDU2wwRGJkVXBVVTg2dXV4RlI1cVBCMmF2cGF5RGJVS1V2dEJ1eU1rUUR1ZE14SmVFTFFNZ3owWFRlRHZIbWRrdGNZODl6MVdQWVROOQ?oc=5",
-        "hook": "🚨 Developing right now: Massive blasts just rocked southern Iran, and nobody knows why yet. This is moving fast.",
-        "prepared_at": "2026-12-01T03:05:02.860491+00:00"
+        "hook": "Iran is threatening the \"greatest economic crisis of the century\" if the U.S. restarts war. This is moving fast.",
+        "prepared_at": "2026-12-01T07:27:29.969669+00:00"
       }
     ]
   },
