@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T20:56:24.612711+00:00",
-  "last_run": "2026-12-01T20:53:56.909362+00:00",
-  "runs": 339,
+  "generated_at": "2026-12-01T21:32:56.082144+00:00",
+  "last_run": "2026-12-01T21:32:46.611441+00:00",
+  "runs": 340,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T03:09:32.388646+06:00",
-        "2026-12-02T03:24:32.388646+06:00",
         "2026-12-02T03:39:32.388646+06:00",
         "2026-12-02T03:54:32.388646+06:00",
-        "2026-12-02T04:09:32.388646+06:00"
+        "2026-12-02T04:09:32.388646+06:00",
+        "2026-12-02T04:24:32.388646+06:00",
+        "2026-12-02T04:39:32.388646+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T03:01:00+06:00",
         "2026-12-02T04:05:00+06:00",
         "2026-12-02T05:10:00+06:00",
         "2026-12-02T05:55:00+06:00",
-        "2026-12-02T07:00:00+06:00"
+        "2026-12-02T07:00:00+06:00",
+        "2026-12-02T08:04:00+06:00"
       ],
       "success": 74,
       "fail": 99,
@@ -158,18 +158,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T03:11:24.578529+06:00",
-        "2026-12-02T03:26:24.578529+06:00",
         "2026-12-02T03:41:24.578529+06:00",
         "2026-12-02T03:56:24.578529+06:00",
-        "2026-12-02T04:11:24.578529+06:00"
+        "2026-12-02T04:11:24.578529+06:00",
+        "2026-12-02T04:26:24.578529+06:00",
+        "2026-12-02T04:41:24.578529+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T03:03:00+06:00",
         "2026-12-02T04:09:00+06:00",
         "2026-12-02T04:53:00+06:00",
         "2026-12-02T05:59:00+06:00",
-        "2026-12-02T07:04:00+06:00"
+        "2026-12-02T07:04:00+06:00",
+        "2026-12-02T08:06:00+06:00"
       ],
       "success": 22,
       "fail": 111,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-01T20:53:56.910869+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-01T21:32:46.612775+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-01T21:32:46.613863+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
+    "Possible Uncrustables shortage",
     "Powerful storm hits Los Angeles",
-    "Arson at West Bank churches",
+    "Alice Huang-linked Nvidia chips",
+    "Caine and Curry's Muppet roles",
+    "Mamdani unveils NYC Streets Plan",
+    "Michael Caine dies",
     "Congressional support for Israel",
     "First day of December",
     "Giving Tuesday donation appeals",
-    "Michael Caine dies",
-    "Favorite YouTube wormholes",
-    "New Kirby game uses key card",
-    "Channel 4 Huw Edwards documentary",
-    "Kraken sign Simon Edvinsson to offer sheet"
+    "Anthropic details AI cryptography attack"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-01T21:32:55.923636+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-01T21:32:55.921162+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-01T21:32:55.579398+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-01T21:32:46.614946+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-01T21:32:46.613869+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-01T21:32:46.612783+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #340 started (--only blogger)",
+      "created_at": "2026-12-01T21:32:46.611466+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-01T20:56:24.615810+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Powerful storm hits Los Angeles', 'Arson at West Bank churches', 'Congressional support for Israel', 'First day of December', 'Giving Tuesday donation appeals']",
+      "created_at": "2026-12-01T20:56:24.610021+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'Ukraine war briefing Russia seizing'",
       "created_at": "2026-12-01T20:55:42.799450+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Ukraine war briefing Russia seizing'",
-      "created_at": "2026-12-01T20:55:42.664700+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Ukraine war briefing Russia seizing'",
-      "created_at": "2026-12-01T20:55:42.647277+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-12-01T20:55:42.594952+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-12-01T20:55:42.593888+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision down, strict check): https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg - source page title names only 1 of 12 key entities - not a news article about the story",
-      "created_at": "2026-12-01T20:55:42.592807+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: budget used (3 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-01T20:55:42.591363+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Russia seizing displaced Ukr'): https://as2.ftcdn.net/v2/jpg/05/93/72/17/1000_F_593721780_ri6Po927Jyni46FX8b2hScsw4s1SZl0a.jpg (page: https://www.wine-searcher.com/regions-ukraine | Russian invasion of Ukraine map. Vector map with occ - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-01T20:55:42.516780+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Russia seizing displaced Ukr'): https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg (page: https://stock.adobe.com/images/russian-invasion-of-ukraine-map-vector-map-with-occupied-territory-ci - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-01T20:55:42.515496+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Russia seizing displaced Ukr'): https://media.istockphoto.com/id/1428668967/vector/map-of-ukraine.jpg?s=1024x1024&w=is&k=20&c=iX1Wib (page: https://uesukraine.com/about-ukraine/ | Map Of Ukraine Stock Illustration - Download Image Now - Rus - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-01T20:55:42.514266+00:00",
       "card": ""
     }
   ]
