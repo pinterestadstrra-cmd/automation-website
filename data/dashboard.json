@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T03:05:29.300031+00:00",
-  "last_run": "2026-12-01T02:59:00.654076+00:00",
-  "runs": 324,
+  "generated_at": "2026-12-01T05:03:08.656281+00:00",
+  "last_run": "2026-12-01T05:02:33.572258+00:00",
+  "runs": 325,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T09:20:04.436986+06:00",
-        "2026-12-01T09:35:04.436986+06:00",
-        "2026-12-01T09:50:04.436986+06:00",
-        "2026-12-01T10:05:04.436986+06:00",
-        "2026-12-01T10:20:04.436986+06:00"
+        "2026-12-01T11:05:04.436986+06:00",
+        "2026-12-01T11:20:04.436986+06:00",
+        "2026-12-01T11:35:04.436986+06:00",
+        "2026-12-01T11:50:04.436986+06:00",
+        "2026-12-01T12:05:04.436986+06:00"
       ],
       "next_post_times": [
-        "2026-12-01T09:08:00+06:00",
-        "2026-12-01T10:01:00+06:00",
         "2026-12-01T11:06:00+06:00",
         "2026-12-01T11:50:00+06:00",
-        "2026-12-01T12:55:00+06:00"
+        "2026-12-01T12:55:00+06:00",
+        "2026-12-01T14:00:00+06:00",
+        "2026-12-01T15:05:00+06:00"
       ],
       "success": 74,
       "fail": 91,
@@ -158,18 +158,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T09:20:29.232217+06:00",
-        "2026-12-01T09:35:29.232217+06:00",
-        "2026-12-01T09:50:29.232217+06:00",
-        "2026-12-01T10:05:29.232217+06:00",
-        "2026-12-01T10:20:29.232217+06:00"
+        "2026-12-01T11:05:29.232217+06:00",
+        "2026-12-01T11:20:29.232217+06:00",
+        "2026-12-01T11:35:29.232217+06:00",
+        "2026-12-01T11:50:29.232217+06:00",
+        "2026-12-01T12:05:29.232217+06:00"
       ],
       "next_post_times": [
-        "2026-12-01T09:10:00+06:00",
-        "2026-12-01T10:10:00+06:00",
-        "2026-12-01T10:54:00+06:00",
         "2026-12-01T11:59:00+06:00",
-        "2026-12-01T13:04:00+06:00"
+        "2026-12-01T13:04:00+06:00",
+        "2026-12-01T13:50:00+06:00",
+        "2026-12-01T14:55:00+06:00",
+        "2026-12-01T16:00:00+06:00"
       ],
       "success": 22,
       "fail": 103,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-01T02:59:00.655079+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-01T05:02:33.573675+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-01T05:02:33.574846+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Cryptographers probe AI encryption rumor",
-    "Melania Trump unveils White House Christmas decor",
-    "Haloti Ngata dies at 42",
     "Van Hollen challenges Schumer",
-    "Ryan Gosling's Star Wars movie",
+    "This year's personal accomplishments",
+    "Jensen Huang heads to Capitol Hill",
+    "Trump family crypto token crash",
+    "Flash flood risk for Southern California",
+    "Cryptographers probe AI encryption rumor",
     "Things missed from the 2000s",
-    "Steam cancels February Next Fest",
-    "Earthquake off Manhattan Beach",
+    "GTA VI's Jason and Lucia",
     "Viral dry-canned burgers post",
-    "Rebel canners and botulism risks"
+    "Steam cancels February Next Fest"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-01T05:03:08.387713+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-01T05:03:08.385794+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-01T05:03:07.925214+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-01T05:02:33.575963+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-01T05:02:33.574852+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-01T05:02:33.573682+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #325 started (--only blogger)",
+      "created_at": "2026-12-01T05:02:33.572279+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-01T03:05:29.301982+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Cryptographers probe AI encryption rumor', 'Melania Trump unveils White House Christmas decor', 'Haloti Ngata dies at 42', 'Van Hollen challenges Schumer', \"Ryan Gosling's Star Wars movie\"]",
+      "created_at": "2026-12-01T03:05:29.297451+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo candidate: 'Iran war updates: Blasts reported in southern Iran, cause un' - ACCEPTED real photo (from bing-images)",
       "created_at": "2026-12-01T03:04:16.946256+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-01T03:04:16.945657+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Iran war updates: Blasts reported in southern Iran, cause un': https://i.abcnewsfe.com/a/616d953a-3815-45aa-8881-5f5b43957e7d/Tehran-DB-261125-_1795593271459_hpMai (from bing-images, query 'Iran war updates: Blasts reported in southern Iran, cause unknown', page: https://en.tempo.co/read/2124217/iran-files-war-crime-lawsuits-over-us-israel-attacks | Iran live up - matches 3 key entities (iran, update, war))",
-      "created_at": "2026-12-01T03:04:16.944621+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Iran war updates: Blasts reported in southern Iran' (. The photo shows the Alborz mountain range overlooking Tehran, Iran, which provides the geographic context for the news event.)",
-      "created_at": "2026-12-01T03:04:16.943382+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war updates: Blasts reported in southern Iran'): https://d39raawggeifpx.cloudfront.net/styles/16_9_desktop/s3/articleimages/bneGeneric_Iran_-_offical (page: https://palsawa.com/en/international/2026/11/26/iran-denies-targeting-kuwait-with-drone-proposes-joi - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-01T03:02:44.504121+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war updates: Blasts reported in southern Iran'): https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg (page: https://www.intellinews.com/iran-collapse-forecasts-repeatedly-narrowed-us-diplomacy-quincy-institut - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-01T03:02:44.503387+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war updates: Blasts reported in southern Iran, cause un'",
-      "created_at": "2026-12-01T03:02:44.501759+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war updates: Blasts reported in southern Iran, cause un'",
-      "created_at": "2026-12-01T03:02:44.348440+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran war updates: Blasts reported in southern Iran, cause un'",
-      "created_at": "2026-12-01T03:02:44.175622+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran war updates: Blasts reported in southern Iran, cause un'",
-      "created_at": "2026-12-01T03:02:44.101347+00:00",
       "card": ""
     }
   ]
