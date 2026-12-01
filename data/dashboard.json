@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T16:45:40.315958+00:00",
-  "last_run": "2026-12-01T16:39:45.345213+00:00",
-  "runs": 335,
+  "generated_at": "2026-12-01T17:20:53.861589+00:00",
+  "last_run": "2026-12-01T17:20:40.376584+00:00",
+  "runs": 336,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T22:57:23.466380+06:00",
-        "2026-12-01T23:12:23.466380+06:00",
         "2026-12-01T23:27:23.466380+06:00",
         "2026-12-01T23:42:23.466380+06:00",
-        "2026-12-01T23:57:23.466380+06:00"
+        "2026-12-01T23:57:23.466380+06:00",
+        "2026-12-02T00:12:23.466380+06:00",
+        "2026-12-02T00:27:23.466380+06:00"
       ],
       "next_post_times": [
-        "2026-12-01T22:52:00+06:00",
         "2026-12-02T00:06:00+06:00",
         "2026-12-02T00:50:00+06:00",
         "2026-12-02T01:56:00+06:00",
-        "2026-12-02T03:01:00+06:00"
+        "2026-12-02T03:01:00+06:00",
+        "2026-12-02T04:05:00+06:00"
       ],
       "success": 74,
       "fail": 97,
@@ -158,18 +158,18 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-01T23:00:40.299305+06:00",
-        "2026-12-01T23:15:40.299305+06:00",
         "2026-12-01T23:30:40.299305+06:00",
         "2026-12-01T23:45:40.299305+06:00",
-        "2026-12-02T00:00:40.299305+06:00"
+        "2026-12-02T00:00:40.299305+06:00",
+        "2026-12-02T00:15:40.299305+06:00",
+        "2026-12-02T00:30:40.299305+06:00"
       ],
       "next_post_times": [
-        "2026-12-01T23:09:00+06:00",
         "2026-12-02T00:08:00+06:00",
         "2026-12-02T00:52:00+06:00",
         "2026-12-02T01:58:00+06:00",
-        "2026-12-02T03:03:00+06:00"
+        "2026-12-02T03:03:00+06:00",
+        "2026-12-02T04:09:00+06:00"
       ],
       "success": 22,
       "fail": 109,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-01T16:39:45.346156+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-01T17:20:40.377978+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-01T17:20:40.379084+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,61 @@
     "open": false
   },
   "trending": [
-    "Senate Democrats leadership vote",
-    "Trump's agenda after midterm elections",
-    "New Kirby game uses key card",
+    "Giving Tuesday donation appeals",
+    "Primary challenges to Schumer supporters",
     "This year's personal accomplishments",
-    "World AIDS Day",
     "Flash flood risk for Southern California",
-    "Anthropic details AI cryptography attack",
-    "Canada detects AI-enabled cyber intrusion",
     "Favorite YouTube wormholes",
-    "Live-action Voltron movie poster"
+    "Arson at West Bank churches",
+    "Michael Caine dies at 93",
+    "New Kirby game uses key card",
+    "Channel 4 Huw Edwards documentary",
+    "Knicks skip White House visit"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-01T17:20:53.780415+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-01T17:20:53.778440+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-01T17:20:53.570834+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-01T17:20:40.380074+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-01T17:20:40.379091+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-01T17:20:40.377987+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #336 started (--only blogger)",
+      "created_at": "2026-12-01T17:20:40.376612+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -575,48 +605,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to '8 takeaways on Ukraine's stolen children as war wi'): https://www.clipartmax.com/png/middle/80-805713_number-8-png-number-8-in-black-and-white-clip-art.pn (page: https://www.iconfinder.com/icons/1553070/blue_number_eight_numbers_study_icon | 8 Number Images - only 0 of 11 key entities in the source page)",
       "created_at": "2026-12-01T16:44:31.818306+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '8 takeaways on Ukraine's stolen children as war wi'): https://www.pngplay.com/wp-content/uploads/5/Number-8-Transparent-File.png (page: https://storage.googleapis.com/zjsswneburmrephblog/8-number-images.html | Number 8, Clear, Visual PN - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-01T16:44:31.817471+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '8 takeaways on Ukraine's stolen children as war wi'): https://static.vecteezy.com/system/resources/previews/022/581/762/original/red-3d-number-eight-isola (page: https://www.pngplay.com/image/78795 | Number Eight 3D Render Gold and White Text. 8506460 PNG - klam - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-01T16:44:31.816552+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '8 takeaways on Ukraine's stolen children as war wi'): https://static.vecteezy.com/system/resources/previews/008/880/293/original/number-8-gold-png.png (page: https://klameeplus.shop/8-ball-photography/ | Number 8 gold 8880293 PNG - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-01T16:44:31.815674+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for '8 takeaways on Ukraine's stolen children as war with Russia '",
-      "created_at": "2026-12-01T16:44:31.813821+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google images: search HTTP 429 for '8 takeaways on Ukraine's stolen children as war with Russia '",
-      "created_at": "2026-12-01T16:44:31.674332+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for '8 takeaways on Ukraine's stolen children as war with Russia '",
-      "created_at": "2026-12-01T16:44:31.384934+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for '8 takeaways on Ukraine's stolen children as war with Russia '",
-      "created_at": "2026-12-01T16:44:31.372504+00:00",
       "card": ""
     }
   ]
