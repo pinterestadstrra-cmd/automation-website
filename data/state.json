@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 340,
-  "last_run": "2026-12-01T21:32:46.611441+00:00",
+  "runs": 341,
+  "last_run": "2026-12-01T22:39:20.889400+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 74,
-      "fail": 99,
+      "fail": 100,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-01T20:54:32.388641+00:00"
+      "last_run": "2026-12-01T22:41:07.952291+00:00"
     },
     "mastodon.social": {
       "success": 22,
-      "fail": 111,
+      "fail": 112,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-01T20:56:24.578526+00:00"
+      "last_run": "2026-12-01T22:42:19.455228+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-12-01T20:54:32.388646+00:00",
-    "mastodon.social": "2026-12-01T20:56:24.578529+00:00"
+    "Adsterra Blogger": "2026-12-01T22:41:07.952294+00:00",
+    "mastodon.social": "2026-12-01T22:42:19.455232+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-12-01",
-      "count": 10
+      "count": 11
     },
     "mastodon.social": {
       "date": "2026-12-01",
-      "count": 10
+      "count": 11
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-01T21:32:46.612775+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-12-01T21:32:46.613863+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-01T22:39:20.890767+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 15,
+      "fails": 16,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 15,
+      "fails": 16,
       "next_retry": ""
     }
   },
@@ -627,16 +621,6 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
-        "photo_url": "https://i.abcnewsfe.com/a/616d953a-3815-45aa-8881-5f5b43957e7d/Tehran-DB-261125-_1795593271459_hpMain_16x9.jpg?w=1600",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5",
-        "hook": "Trump just dropped a massive bombshell on Iran. No deal. Zero negotiations. Things are escalating FAST.",
-        "prepared_at": "2026-12-01T18:42:03.031076+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Gas prices fall below $3.50 for the first time since early days of Iran war - NBC News",
         "photo_url": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/12/naturalgasdreamstime-scaled.jpg",
         "photo_source": "bing-images",
@@ -644,15 +628,25 @@
         "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalY3dWlqbGlnOWlidzlUSy02Ym1BaV81VmNJVERCTnJxVmMySVhIQllGMDd3RS1TbDc4TTJ3di1zeGdLcV9Jb09uazJLWmc5OEVwQzVZMHZncTZIaHVaaTJ1MmNUNjR1R2tpY3lfMWtLblR0THcxUVlVWnl4X2R5UUh4c2ctTVh6WldvQzZfWQ?oc=5",
         "hook": "Finally some actual relief at the pump! Gas just dropped under $3.50 for the first time since the Iran war started.",
         "prepared_at": "2026-12-01T20:54:30.907997+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
+        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5",
+        "hook": "🚨 Trump just dropped a massive bombshell on Iran. No deal. Zero negotiations. This is escalating fast.",
+        "prepared_at": "2026-12-01T22:41:04.683373+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-25": {
-      "mastodon.social": 9
-    },
     "2026-11-26": {
       "mastodon.social": 6
+    },
+    "2026-11-25": {
+      "mastodon.social": 9
     }
   },
   "last_mastodon_post_at": {
