@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T18:30:35.697030+00:00",
-  "last_run": "2026-12-02T18:29:25.150349+00:00",
-  "runs": 359,
+  "generated_at": "2026-12-02T19:55:58.740514+00:00",
+  "last_run": "2026-12-02T19:55:31.160905+00:00",
+  "runs": 360,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-03T00:45:35.472294+06:00",
-        "2026-12-03T01:00:35.472294+06:00",
-        "2026-12-03T01:15:35.472294+06:00",
-        "2026-12-03T01:30:35.472294+06:00",
-        "2026-12-03T01:45:35.472294+06:00"
+        "2026-12-03T02:00:35.472294+06:00",
+        "2026-12-03T02:15:35.472294+06:00",
+        "2026-12-03T02:30:35.472294+06:00",
+        "2026-12-03T02:45:35.472294+06:00",
+        "2026-12-03T03:00:35.472294+06:00"
       ],
       "next_post_times": [
-        "2026-12-03T01:07:00+06:00",
         "2026-12-03T02:02:00+06:00",
         "2026-12-03T02:57:00+06:00",
         "2026-12-03T03:50:00+06:00",
-        "2026-12-03T05:06:00+06:00"
+        "2026-12-03T05:06:00+06:00",
+        "2026-12-03T06:01:00+06:00"
       ],
       "success": 75,
       "fail": 108,
@@ -158,18 +158,18 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-03T00:45:35.475488+06:00",
-        "2026-12-03T01:00:35.475488+06:00",
-        "2026-12-03T01:15:35.475488+06:00",
-        "2026-12-03T01:30:35.475488+06:00",
-        "2026-12-03T01:45:35.475488+06:00"
+        "2026-12-03T02:00:35.475488+06:00",
+        "2026-12-03T02:15:35.475488+06:00",
+        "2026-12-03T02:30:35.475488+06:00",
+        "2026-12-03T02:45:35.475488+06:00",
+        "2026-12-03T03:00:35.475488+06:00"
       ],
       "next_post_times": [
-        "2026-12-03T01:09:00+06:00",
         "2026-12-03T02:04:00+06:00",
         "2026-12-03T02:59:00+06:00",
         "2026-12-03T03:54:00+06:00",
-        "2026-12-03T05:10:00+06:00"
+        "2026-12-03T05:10:00+06:00",
+        "2026-12-03T06:05:00+06:00"
       ],
       "success": 23,
       "fail": 120,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-02T18:29:25.151737+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-02T19:55:31.162517+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-02T19:55:31.164005+00:00"
     }
   ],
   "dry_run": false,
@@ -307,18 +295,72 @@
   },
   "trending": [
     "This year's personal accomplishments",
-    "Alice Huang-linked Nvidia chips",
-    "Israel's war in Gaza",
-    "Dan Clancy resigns as Twitch CEO",
-    "Senate Democrats leadership vote",
-    "Spotify Wrapped audio twins",
+    "Alito questions AR-15 harm in school shootings",
+    "ICE plans social media monitoring",
+    "Michael Caine dies",
     "John Wayne's racist interview comments",
-    "AEW Revolution heads to SoFi Stadium",
+    "First day of December",
+    "Dan Clancy resigns as Twitch CEO",
+    "Apple Watch AI listens to conversations",
     "Maceo Parker dies at 83",
-    "Apple Watch AI listens to conversations"
+    "AEW Revolution heads to SoFi Stadium"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-02T19:55:58.641453+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-02T19:55:58.638843+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-02T19:55:58.337040+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-02T19:55:31.165324+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-02T19:55:31.164013+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-02T19:55:31.162527+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #360 started (--only blogger)",
+      "created_at": "2026-12-02T19:55:31.160929+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-02T18:30:35.699686+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"This year's personal accomplishments\", 'Alice Huang-linked Nvidia chips', \"Israel's war in Gaza\", 'Dan Clancy resigns as Twitch CEO', 'Senate Democrats leadership vote']",
+      "created_at": "2026-12-02T18:30:35.635049+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: not a posting time)",
@@ -563,60 +605,6 @@
       "level": "warning",
       "message": "mastodon status post failed (HTTP 403)",
       "created_at": "2026-12-02T16:33:52.756481+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "mastodon: media upload failed - posting text-only",
-      "created_at": "2026-12-02T16:33:52.141308+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "mastodon media upload failed (HTTP 403)",
-      "created_at": "2026-12-02T16:33:52.138657+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war latest: UK summons Russian diplomat after ambass' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-02T16:33:46.672901+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-02T16:33:46.671700+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Ukraine war latest: UK summons Russian diplomat after ambass': https://media.istockphoto.com/id/1428668967/vector/map-of-ukraine.jpg?s=1024x1024&w=is&k=20&c=iX1Wib (from bing-images, query 'Ukraine war latest: UK summons Russian diplomat after ambassador's Kyiv residence hit in 'reckless' attack - Sky News', page: https://uesukraine.com/about-ukraine/ | Map Of Ukraine Stock Illustration - Download Image Now - Rus - matches 2 key entities (russian, ukraine))",
-      "created_at": "2026-12-02T16:33:46.670579+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: budget used (3 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-02T16:33:46.669108+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war latest: UK summons Russian diplomat after ambass'",
-      "created_at": "2026-12-02T16:33:46.519725+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war latest: UK summons Russian diplomat after ambass'",
-      "created_at": "2026-12-02T16:33:46.306566+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Ukraine war latest: UK summons Russian diplomat after ambass'",
-      "created_at": "2026-12-02T16:33:46.075512+00:00",
       "card": ""
     }
   ]
