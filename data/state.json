@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 344,
-  "last_run": "2026-12-02T01:12:27.775538+00:00",
+  "runs": 345,
+  "last_run": "2026-12-02T02:46:08.022200+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 74,
-      "fail": 101,
+      "fail": 102,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T00:21:35.907462+00:00"
+      "last_run": "2026-12-02T02:46:29.687467+00:00"
     },
     "mastodon.social": {
       "success": 22,
-      "fail": 113,
+      "fail": 114,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T00:22:16.077058+00:00"
+      "last_run": "2026-12-02T02:48:00.348327+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-12-02T00:21:35.907466+00:00",
-    "mastodon.social": "2026-12-02T00:22:16.077061+00:00"
+    "Adsterra Blogger": "2026-12-02T02:46:29.687471+00:00",
+    "mastodon.social": "2026-12-02T02:48:00.348331+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-12-02",
-      "count": 1
+      "count": 2
     },
     "mastodon.social": {
       "date": "2026-12-02",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-02T01:12:27.777196+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-12-02T01:12:27.778553+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-02T02:46:08.023559+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
     }
   },
@@ -627,16 +621,6 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
-        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5",
-        "hook": "🚨 Trump just dropped a massive bombshell on Iran. No deal. Zero negotiations. This is escalating fast.",
-        "prepared_at": "2026-12-01T22:41:04.683373+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
         "photo_url": "https://www.al-monitor.com/sites/default/files/styles/article_header/public/2026-11/GettyImages-2304010876.jpg?h=660f2855&itok=QhXpQ0Ql",
         "photo_source": "bing-images",
@@ -644,15 +628,25 @@
         "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
         "hook": "UN just accused Israel of war crimes in Lebanon as dozens of Yemeni soldiers are killed by Houthis. This is escalating fast.",
         "prepared_at": "2026-12-02T00:21:31.331684+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
+        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war updates: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5",
+        "hook": "WHOA. Trump just dropped a massive bombshell on Iran. No deal? Everything is shifting right now. 🚨",
+        "prepared_at": "2026-12-02T02:46:27.325322+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-26": {
-      "mastodon.social": 6
-    },
     "2026-11-25": {
       "mastodon.social": 9
+    },
+    "2026-11-26": {
+      "mastodon.social": 6
     }
   },
   "last_mastodon_post_at": {
