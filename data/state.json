@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 348,
-  "last_run": "2026-12-02T06:06:51.047884+00:00",
+  "runs": 349,
+  "last_run": "2026-12-02T07:02:00.070394+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 74,
-      "fail": 103,
+      "fail": 104,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T04:51:04.806983+00:00"
+      "last_run": "2026-12-02T07:05:15.989658+00:00"
     },
     "mastodon.social": {
       "success": 22,
-      "fail": 115,
+      "fail": 116,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T04:52:15.271560+00:00"
+      "last_run": "2026-12-02T07:06:15.936522+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-12-02T04:51:04.806986+00:00",
-    "mastodon.social": "2026-12-02T04:52:15.271564+00:00"
+    "Adsterra Blogger": "2026-12-02T07:05:15.989662+00:00",
+    "mastodon.social": "2026-12-02T07:06:15.936526+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-12-02",
-      "count": 3
+      "count": 4
     },
     "mastodon.social": {
       "date": "2026-12-02",
-      "count": 3
+      "count": 4
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-02T06:06:51.049384+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-12-02T06:06:51.050615+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-02T07:02:00.071863+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     }
   },
@@ -627,16 +621,6 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Iran war updates: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
-        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war updates: Trump says US ‘not looking’ for a deal with Tehran - Al Jazeera",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5",
-        "hook": "WHOA. Trump just dropped a massive bombshell on Iran. No deal? Everything is shifting right now. 🚨",
-        "prepared_at": "2026-12-02T02:46:27.325322+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination - Al Jazeera",
         "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
         "photo_source": "bing-images",
@@ -644,15 +628,25 @@
         "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcE45dDJfOVhEV2dsTG5PdXdfci1GbWo0Z1JwUEx4cW1nejNCMmMxTzYyc1VMX09rbE9sRkY4N1ZLNUVYSW90NjRfZ3dYbFJJeFNDdUNiSGpra1JIZlVOc3NvYnYySl9iTHVmTGd3WmF2RV9KaW9INVhIWUhXMWwtTEJPVlE0TUdFM3BFdnlVSURFckR4eTBzeVlXMWVzT0tiRldHNDNpZmdiZkhjQ1ZQOXBHcEtCNGpqcHdzMVFnZ2HSAcYBQVVfeXFMTW50MUdfalRTNTNTdzdfY1RGRkY0dHlEYlJobVVOOG5MUUFra252enRjdXdiZUNyX1BnbEM2cFZQVS1WWWtIeFM5MU9QUjV2bFRfa3dIbFdUay1DMWU1QlBTVFRMN3UwOW9pNmtIMGdla2txUGM1SUlJcEcwWGgzRFhRYy1IZS1DNFhndjBSZWtvZjB5dEhEMjdhRjBTTEdmS0NJazFYUFNDZmU0Ti1kN0xVLXdvd0xEeXlsa3IybUZlLVUtbjFR?oc=5",
         "hook": "Wait, what?! Saudi Arabia and Qatar just signed a major defence pact?! 🤯 This changes EVERYTHING on the ground right now.",
         "prepared_at": "2026-12-02T04:51:00.939955+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
+        "photo_url": "https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
+        "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
+        "hook": "UN accuses Israel of war crimes in Lebanon as the conflict spirals and Houthis strike Yemen. This is escalating fast.",
+        "prepared_at": "2026-12-02T07:05:12.622100+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-26": {
-      "mastodon.social": 6
-    },
     "2026-11-25": {
       "mastodon.social": 9
+    },
+    "2026-11-26": {
+      "mastodon.social": 6
     }
   },
   "last_mastodon_post_at": {
