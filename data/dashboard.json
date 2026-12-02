@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T02:48:00.618510+00:00",
-  "last_run": "2026-12-02T02:46:08.022200+00:00",
-  "runs": 345,
+  "generated_at": "2026-12-02T03:53:09.746039+00:00",
+  "last_run": "2026-12-02T03:52:39.639298+00:00",
+  "runs": 346,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T09:01:29.687471+06:00",
-        "2026-12-02T09:16:29.687471+06:00",
-        "2026-12-02T09:31:29.687471+06:00",
-        "2026-12-02T09:46:29.687471+06:00",
-        "2026-12-02T10:01:29.687471+06:00"
+        "2026-12-02T10:01:29.687471+06:00",
+        "2026-12-02T10:16:29.687471+06:00",
+        "2026-12-02T10:31:29.687471+06:00",
+        "2026-12-02T10:46:29.687471+06:00",
+        "2026-12-02T11:01:29.687471+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T09:09:00+06:00",
-        "2026-12-02T09:50:00+06:00",
         "2026-12-02T11:06:00+06:00",
         "2026-12-02T12:00:00+06:00",
-        "2026-12-02T12:55:00+06:00"
+        "2026-12-02T12:55:00+06:00",
+        "2026-12-02T14:10:00+06:00",
+        "2026-12-02T15:05:00+06:00"
       ],
       "success": 74,
       "fail": 102,
@@ -158,18 +158,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T09:03:00.348331+06:00",
-        "2026-12-02T09:18:00.348331+06:00",
-        "2026-12-02T09:33:00.348331+06:00",
-        "2026-12-02T09:48:00.348331+06:00",
-        "2026-12-02T10:03:00.348331+06:00"
+        "2026-12-02T10:03:00.348331+06:00",
+        "2026-12-02T10:18:00.348331+06:00",
+        "2026-12-02T10:33:00.348331+06:00",
+        "2026-12-02T10:48:00.348331+06:00",
+        "2026-12-02T11:03:00.348331+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T08:50:00+06:00",
         "2026-12-02T10:03:00+06:00",
         "2026-12-02T10:58:00+06:00",
         "2026-12-02T11:52:00+06:00",
-        "2026-12-02T13:08:00+06:00"
+        "2026-12-02T13:08:00+06:00",
+        "2026-12-02T14:04:00+06:00"
       ],
       "success": 22,
       "fail": 114,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-02T02:46:08.023559+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-02T03:52:39.641468+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-02T03:52:39.642714+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Michael Caine dies",
-    "ICE plans social media monitoring",
-    "John Wayne's racist interview comments",
     "Alice Huang-linked Nvidia chips",
+    "Avengers: Doomsday surprise characters reported",
+    "USWNT vs. Jamaica semifinal",
+    "John Wayne's racist interview comments",
+    "Congressional support for Israel",
+    "Congress energy permitting overhaul vote",
     "First day of December",
     "Possible MLB lockout",
-    "Avengers: Doomsday surprise characters reported",
-    "Giving Tuesday donation appeals",
-    "\"There were six of us\" Avengers meme",
+    "Rat-boosting nut spreading in Chicago",
     "Powerful storm hits Los Angeles"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-02T03:53:09.596450+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-02T03:53:09.542773+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-02T03:53:09.242993+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-02T03:52:39.645303+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-02T03:52:39.642721+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-02T03:52:39.641477+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #346 started (--only blogger)",
+      "created_at": "2026-12-02T03:52:39.639324+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-02T02:48:00.622005+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Michael Caine dies', 'ICE plans social media monitoring', \"John Wayne's racist interview comments\", 'Alice Huang-linked Nvidia chips', 'First day of December']",
+      "created_at": "2026-12-02T02:48:00.614997+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'UN says it believes Israel may have committed crim'): https://c8.alamy.com/comp/C39ANP/united-nations-logo-in-un-headquarters-in-manhattan-new-york-city-C (page: https://www.sutori.com/en/story/united-nations--uZARoDXaxyZstSbvsXDcvooL | United nations logo hi-re - only 0 of 9 key entities in the source page)",
       "created_at": "2026-12-02T02:46:32.682002+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UN says it believes Israel may have committed crim'): https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/UN_emblem_blue.svg/250px-UN_emblem_blue.sv (page: https://search.archives.un.org/s-1097-0013-01-00002 | United Nations peacekeeping - Wikipedia - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-02T02:46:32.681096+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UN says it believes Israel may have committed crim'): https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/250px-Flag_ (page: https://www.ohchr.org/es/press-releases/2026/02/mexico-un-torture-prevention-experts-recognise-progr - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-02T02:46:32.679973+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'UN says believes Israel may'",
-      "created_at": "2026-12-02T02:46:32.677209+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'UN says believes Israel may'",
-      "created_at": "2026-12-02T02:46:32.449972+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'UN says believes Israel may'",
-      "created_at": "2026-12-02T02:46:32.261687+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'UN says believes Israel may'",
-      "created_at": "2026-12-02T02:46:32.202263+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-12-02T02:46:32.159982+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-12-02T02:46:32.158668+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UN says it believes Israel may have committed crim'): https://assets.sutori.com/user-uploads/image/65955673-e420-4736-bd47-0043753e7bfe/5-United-Nations-e (page: https://www.clipartkey.com/view/bmhwhx_united-nations-logo-png-white/ | The United Nations logo has  - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-02T02:46:32.157436+00:00",
       "card": ""
     }
   ]
