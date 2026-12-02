@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T20:41:42.072254+00:00",
-  "last_run": "2026-12-02T20:38:53.068911+00:00",
-  "runs": 361,
+  "generated_at": "2026-12-02T21:57:49.210525+00:00",
+  "last_run": "2026-12-02T21:57:44.795093+00:00",
+  "runs": 362,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-03T02:55:56.912696+06:00",
-        "2026-12-03T03:10:56.912696+06:00",
-        "2026-12-03T03:25:56.912696+06:00",
-        "2026-12-03T03:40:56.912696+06:00",
-        "2026-12-03T03:55:56.912696+06:00"
+        "2026-12-03T04:10:56.912696+06:00",
+        "2026-12-03T04:25:56.912696+06:00",
+        "2026-12-03T04:40:56.912696+06:00",
+        "2026-12-03T04:55:56.912696+06:00",
+        "2026-12-03T05:10:56.912696+06:00"
       ],
       "next_post_times": [
-        "2026-12-03T02:57:00+06:00",
-        "2026-12-03T03:50:00+06:00",
         "2026-12-03T05:06:00+06:00",
         "2026-12-03T06:01:00+06:00",
-        "2026-12-03T06:56:00+06:00"
+        "2026-12-03T06:56:00+06:00",
+        "2026-12-03T08:10:00+06:00",
+        "2026-12-03T09:05:00+06:00"
       ],
       "success": 75,
       "fail": 109,
@@ -158,18 +158,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-03T02:56:41.842841+06:00",
-        "2026-12-03T03:11:41.842841+06:00",
-        "2026-12-03T03:26:41.842841+06:00",
-        "2026-12-03T03:41:41.842841+06:00",
-        "2026-12-03T03:56:41.842841+06:00"
+        "2026-12-03T04:11:41.842841+06:00",
+        "2026-12-03T04:26:41.842841+06:00",
+        "2026-12-03T04:41:41.842841+06:00",
+        "2026-12-03T04:56:41.842841+06:00",
+        "2026-12-03T05:11:41.842841+06:00"
       ],
       "next_post_times": [
-        "2026-12-03T02:59:00+06:00",
-        "2026-12-03T03:54:00+06:00",
         "2026-12-03T05:10:00+06:00",
         "2026-12-03T06:05:00+06:00",
-        "2026-12-03T07:00:00+06:00"
+        "2026-12-03T07:00:00+06:00",
+        "2026-12-03T07:51:00+06:00",
+        "2026-12-03T09:07:00+06:00"
       ],
       "success": 23,
       "fail": 121,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-02T20:38:53.070351+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-02T21:57:44.796698+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-02T21:57:44.797887+00:00"
     }
   ],
   "dry_run": false,
@@ -309,16 +297,70 @@
     "Jensen Huang's congressional testimony",
     "This year's personal accomplishments",
     "Alito questions AR-15 harm in school shootings",
-    "Viral post on Southern cuisine",
-    "John Wayne's racist interview comments",
-    "Maceo Parker dies at 83",
+    "Renaming John Wayne Airport",
+    "November becomes first month above 2C",
     "Spotify Wrapped audio twins",
-    "AEW Revolution heads to SoFi Stadium",
-    "Dan Clancy resigns as Twitch CEO",
+    "Apple Watch AI listens to conversations",
+    "Pantone names Aqua Splash color of the year",
+    "Michael Caine dies",
     "Avengers: Doomsday surprise characters reported"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-02T21:57:49.117163+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-02T21:57:49.115342+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-02T21:57:48.703355+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-02T21:57:44.799108+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-02T21:57:44.797895+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-02T21:57:44.796705+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #362 started (--only blogger)",
+      "created_at": "2026-12-02T21:57:44.795108+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-02T20:41:42.074969+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Jensen Huang's congressional testimony\", \"This year's personal accomplishments\", 'Alito questions AR-15 harm in school shootings', 'Viral post on Southern cuisine', \"John Wayne's racist interview comments\"]",
+      "created_at": "2026-12-02T20:41:42.069403+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "warning",
       "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-02T20:40:55.273580+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-02T20:40:54.985355+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-02T20:40:54.522602+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-02T20:40:54.173504+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-02T20:40:53.731136+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for primonewstoday.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-02T20:40:53.309547+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Adsterra Blogger': settings type=bluesky_post posts/day=24 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 10/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-02T20:40:52.465012+00:00",
-      "card": "Adsterra Blogger"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Senate Democrats move to curb Iran war funds as oil slips pa' for card 'Adsterra Blogger' (queue now 2)",
-      "created_at": "2026-12-02T20:40:52.463481+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Senate Democrats move to curb Iran war funds as oil slips pa' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-02T20:40:39.983918+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-02T20:40:39.982876+00:00",
       "card": ""
     }
   ]
