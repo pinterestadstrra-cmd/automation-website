@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T00:22:16.306117+00:00",
-  "last_run": "2026-12-02T00:18:49.367032+00:00",
-  "runs": 343,
+  "generated_at": "2026-12-02T01:12:44.469077+00:00",
+  "last_run": "2026-12-02T01:12:27.775538+00:00",
+  "runs": 344,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T06:36:35.907466+06:00",
-        "2026-12-02T06:51:35.907466+06:00",
-        "2026-12-02T07:06:35.907466+06:00",
         "2026-12-02T07:21:35.907466+06:00",
-        "2026-12-02T07:36:35.907466+06:00"
+        "2026-12-02T07:36:35.907466+06:00",
+        "2026-12-02T07:51:35.907466+06:00",
+        "2026-12-02T08:06:35.907466+06:00",
+        "2026-12-02T08:21:35.907466+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T07:00:00+06:00",
         "2026-12-02T08:04:00+06:00",
         "2026-12-02T09:09:00+06:00",
         "2026-12-02T09:50:00+06:00",
-        "2026-12-02T11:06:00+06:00"
+        "2026-12-02T11:06:00+06:00",
+        "2026-12-02T12:00:00+06:00"
       ],
       "success": 74,
       "fail": 101,
@@ -158,18 +158,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T06:37:16.077061+06:00",
-        "2026-12-02T06:52:16.077061+06:00",
-        "2026-12-02T07:07:16.077061+06:00",
         "2026-12-02T07:22:16.077061+06:00",
-        "2026-12-02T07:37:16.077061+06:00"
+        "2026-12-02T07:37:16.077061+06:00",
+        "2026-12-02T07:52:16.077061+06:00",
+        "2026-12-02T08:07:16.077061+06:00",
+        "2026-12-02T08:22:16.077061+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T07:04:00+06:00",
         "2026-12-02T08:06:00+06:00",
         "2026-12-02T08:50:00+06:00",
         "2026-12-02T10:03:00+06:00",
-        "2026-12-02T10:58:00+06:00"
+        "2026-12-02T10:58:00+06:00",
+        "2026-12-02T11:52:00+06:00"
       ],
       "success": 22,
       "fail": 113,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-02T00:18:49.368622+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-02T01:12:27.777196+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-02T01:12:27.778553+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "House permitting reform vote",
+    "Epstein Files Transparency Act vote",
+    "Calls to revive the Buffett Rule",
+    "John Wayne's resurfaced racist remarks",
+    "Giving Tuesday donation appeals",
     "First day of December",
-    "Congressional support for Israel",
-    "This year's personal accomplishments",
-    "Alice Huang-linked Nvidia chips",
-    "SpaceX and Nvidia reveal orbital chips",
-    "Caine and Curry's Muppet roles",
+    "MLB signings before owners' lockout",
     "Powerful storm hits Los Angeles",
-    "Michael Caine dies",
-    "Possible Uncrustables shortage"
+    "Possible Uncrustables shortage",
+    "Alice Huang-linked Nvidia chips",
+    "Zelda: Ocarina of Time remake"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-02T01:12:44.240501+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-02T01:12:44.238855+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-02T01:12:43.945207+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-02T01:12:27.779772+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-02T01:12:27.778562+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-02T01:12:27.777206+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #344 started (--only blogger)",
+      "created_at": "2026-12-02T01:12:27.775559+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-02T00:22:16.308832+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['House permitting reform vote', 'First day of December', 'Congressional support for Israel', \"This year's personal accomplishments\", 'Alice Huang-linked Nvidia chips']",
+      "created_at": "2026-12-02T00:22:16.239287+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://ecdn.teacherspayteachers.com/thumbitem/Teach-Pronouns-WE-Adapted-Book-Fall-Autumn-Theme-Clip (page: https://www.baamboozle.com/game/2807348 | Teach Pronouns-'WE' Adapted Book - Fall/Autumn Theme - Cli - only 0 of 8 key entities in the source page)",
       "created_at": "2026-12-02T00:21:38.004530+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://i.pinimg.com/originals/56/d9/1b/56d91be7c2df204e390fb7e3d42baa38.jpg (page: https://www.baamboozle.com/game/180708 | Personal Pronouns | Pronoun cards, Pronouns flashcards, Pro - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-02T00:21:38.003521+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://i.pinimg.com/originals/38/31/ce/3831ce9020d9f752f6e916d2edc57b01.png (page: https://www.pinterest.com/pin/1006273110487423897/ | pronoun, we | Clip art, Pronoun, English langua - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-02T00:21:38.002485+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/4114/4799496342_56b6d77495_b.jpg (page: https://www.flickr.com/photos/24662369@N07/4799496342 | NASA Finds Super-Hot Planet with Unique Come - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-02T00:21:38.001507+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/65535/52517481568_ace0e80930_b.jpg (page: https://www.flickr.com/photos/50785054@N03/52517481568 | Exoplanet WASP-39 b (Transmission Spectra) - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-02T00:21:38.000323+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/8618/15956910541_92e03ea41d_b.jpg (page: https://www.flickr.com/photos/51942038@N04/15956910541 | Peyto Lake from Bow Summit Lookout - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-02T00:21:37.999247+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/5003/5350319312_67d2d3720e_b.jpg (page: https://www.flickr.com/photos/94852245@N00/5350319312 | the smithsons, peter and alison smithson, ar - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-02T00:21:37.998228+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are We Closer Than We Think to World War III? - Th'): https://live.staticflickr.com/4133/5182279122_521c531ec9_b.jpg (page: https://www.flickr.com/photos/94852245@N00/5182279122 | the smithsons, garden building, st. hilda's  - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-02T00:21:37.997106+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'We Closer Than We Think'",
-      "created_at": "2026-12-02T00:21:37.994620+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'We Closer Than We Think'",
-      "created_at": "2026-12-02T00:21:37.867552+00:00",
       "card": ""
     }
   ]
