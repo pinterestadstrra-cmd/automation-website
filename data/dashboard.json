@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T04:52:15.431774+00:00",
-  "last_run": "2026-12-02T04:50:15.319301+00:00",
-  "runs": 347,
+  "generated_at": "2026-12-02T06:07:54.410341+00:00",
+  "last_run": "2026-12-02T06:06:51.047884+00:00",
+  "runs": 348,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T11:06:04.806986+06:00",
-        "2026-12-02T11:21:04.806986+06:00",
-        "2026-12-02T11:36:04.806986+06:00",
-        "2026-12-02T11:51:04.806986+06:00",
-        "2026-12-02T12:06:04.806986+06:00"
+        "2026-12-02T12:21:04.806986+06:00",
+        "2026-12-02T12:36:04.806986+06:00",
+        "2026-12-02T12:51:04.806986+06:00",
+        "2026-12-02T13:06:04.806986+06:00",
+        "2026-12-02T13:21:04.806986+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T11:06:00+06:00",
-        "2026-12-02T12:00:00+06:00",
         "2026-12-02T12:55:00+06:00",
         "2026-12-02T14:10:00+06:00",
-        "2026-12-02T15:05:00+06:00"
+        "2026-12-02T15:05:00+06:00",
+        "2026-12-02T15:59:00+06:00",
+        "2026-12-02T16:54:00+06:00"
       ],
       "success": 74,
       "fail": 103,
@@ -158,18 +158,18 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T11:07:15.271564+06:00",
-        "2026-12-02T11:22:15.271564+06:00",
-        "2026-12-02T11:37:15.271564+06:00",
-        "2026-12-02T11:52:15.271564+06:00",
-        "2026-12-02T12:07:15.271564+06:00"
+        "2026-12-02T12:22:15.271564+06:00",
+        "2026-12-02T12:37:15.271564+06:00",
+        "2026-12-02T12:52:15.271564+06:00",
+        "2026-12-02T13:07:15.271564+06:00",
+        "2026-12-02T13:22:15.271564+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T10:58:00+06:00",
-        "2026-12-02T11:52:00+06:00",
         "2026-12-02T13:08:00+06:00",
         "2026-12-02T14:04:00+06:00",
-        "2026-12-02T14:59:00+06:00"
+        "2026-12-02T14:59:00+06:00",
+        "2026-12-02T15:53:00+06:00",
+        "2026-12-02T17:09:00+06:00"
       ],
       "success": 22,
       "fail": 115,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-02T04:50:15.320962+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-02T06:06:51.049384+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-02T06:06:51.050615+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Alice Huang-linked Nvidia chips",
-    "Calls to revive the Buffett Rule",
-    "Michael Caine dies",
-    "Rat-boosting nut spreading in Chicago",
+    "ICE plans social media monitoring",
+    "Congressional support for Israel",
     "Avengers: Doomsday surprise characters reported",
-    "John Wayne's racist interview comments",
-    "Possible MLB lockout",
+    "Alice Huang-linked Nvidia chips",
     "First day of December",
-    "USWNT vs. Jamaica semifinal",
-    "Boreen daily trivia scores"
+    "Possible MLB lockout",
+    "Powerful storm hits Los Angeles",
+    "John Wayne's racist interview comments",
+    "Rat-boosting nut spreading in Chicago",
+    "\"There were six of us\" Avengers meme"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-02T06:07:54.227410+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-02T06:07:54.225684+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-02T06:07:53.738035+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-02T06:06:51.051761+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-02T06:06:51.050625+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-02T06:06:51.049394+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #348 started (--only blogger)",
+      "created_at": "2026-12-02T06:06:51.047906+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-02T04:52:15.435221+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Alice Huang-linked Nvidia chips', 'Calls to revive the Buffett Rule', 'Michael Caine dies', 'Rat-boosting nut spreading in Chicago', 'Avengers: Doomsday surprise characters reported']",
+      "created_at": "2026-12-02T04:52:15.428688+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/3937/15333510560_0fd6d4057e_b.jpg",
       "created_at": "2026-12-02T04:51:12.734905+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Senate Democrats to brief caucus on Iran war fundi'): https://live.staticflickr.com/243/446607873_201f57a728_b.jpg (page: https://www.flickr.com/photos/7633598@N05/446607873 | Senator Obama in Keene - page does not name the entity (Senate))",
-      "created_at": "2026-12-02T04:51:12.689579+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Senate Democrats to brief caucus on Iran war fundi'): https://live.staticflickr.com/32/100304503_ebed714cda.jpg (page: https://www.flickr.com/photos/31181425@N00/100304503 | Senator Pia Cayetano - page does not name the entity (Senate))",
-      "created_at": "2026-12-02T04:51:12.688442+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Senate Democrats to brief caucus on Iran war fundi'): https://live.staticflickr.com/3282/2923659934_dbee235d5d_b.jpg (page: https://www.flickr.com/photos/11304375@N07/2923659934 | U.S. Senator Barack Obama (Il) - page does not name the entity (Senate))",
-      "created_at": "2026-12-02T04:51:12.687140+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Senate'",
-      "created_at": "2026-12-02T04:51:12.684740+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Senate'",
-      "created_at": "2026-12-02T04:51:12.505759+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Senate'",
-      "created_at": "2026-12-02T04:51:12.383479+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Senate'",
-      "created_at": "2026-12-02T04:51:12.322552+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-12-02T04:51:11.739325+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-12-02T04:51:11.738221+00:00",
       "card": ""
     }
   ]
