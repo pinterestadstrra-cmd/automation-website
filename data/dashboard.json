@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T11:59:50.683569+00:00",
-  "last_run": "2026-12-02T11:57:44.478379+00:00",
-  "runs": 353,
+  "generated_at": "2026-12-02T13:31:25.385564+00:00",
+  "last_run": "2026-12-02T13:31:16.115954+00:00",
+  "runs": 354,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -86,18 +86,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T18:14:07.846221+06:00",
-        "2026-12-02T18:29:07.846221+06:00",
-        "2026-12-02T18:44:07.846221+06:00",
-        "2026-12-02T18:59:07.846221+06:00",
-        "2026-12-02T19:14:07.846221+06:00"
+        "2026-12-02T19:44:07.846221+06:00",
+        "2026-12-02T19:59:07.846221+06:00",
+        "2026-12-02T20:14:07.846221+06:00",
+        "2026-12-02T20:29:07.846221+06:00",
+        "2026-12-02T20:44:07.846221+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T19:08:00+06:00",
         "2026-12-02T20:04:00+06:00",
         "2026-12-02T21:09:00+06:00",
         "2026-12-02T21:53:00+06:00",
-        "2026-12-02T22:58:00+06:00"
+        "2026-12-02T22:58:00+06:00",
+        "2026-12-02T23:51:00+06:00"
       ],
       "success": 74,
       "fail": 106,
@@ -158,18 +158,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-02T18:14:50.464003+06:00",
-        "2026-12-02T18:29:50.464003+06:00",
-        "2026-12-02T18:44:50.464003+06:00",
-        "2026-12-02T18:59:50.464003+06:00",
-        "2026-12-02T19:14:50.464003+06:00"
+        "2026-12-02T19:44:50.464003+06:00",
+        "2026-12-02T19:59:50.464003+06:00",
+        "2026-12-02T20:14:50.464003+06:00",
+        "2026-12-02T20:29:50.464003+06:00",
+        "2026-12-02T20:44:50.464003+06:00"
       ],
       "next_post_times": [
-        "2026-12-02T18:01:00+06:00",
-        "2026-12-02T18:56:00+06:00",
         "2026-12-02T19:52:00+06:00",
         "2026-12-02T20:57:00+06:00",
-        "2026-12-02T22:02:00+06:00"
+        "2026-12-02T22:02:00+06:00",
+        "2026-12-02T23:07:00+06:00",
+        "2026-12-02T23:53:00+06:00"
       ],
       "success": 22,
       "fail": 118,
@@ -214,30 +214,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "primonewstoday.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "primonewstoday.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -252,12 +234,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -272,8 +254,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -294,10 +276,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-02T11:57:44.480697+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-02T13:31:16.178375+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-02T13:31:16.240095+00:00"
     }
   ],
   "dry_run": false,
@@ -306,19 +294,73 @@
     "open": false
   },
   "trending": [
-    "Congressional support for Israel",
-    "Possible MLB lockout",
-    "First day of December",
+    "Senate Democratic leadership vote",
     "Alice Huang-linked Nvidia chips",
-    "UK Christmas Day TV schedule",
-    "John Wayne's racist interview comments",
-    "Calls to revive the Buffett Rule",
+    "Supreme Court reviews assault weapon bans",
     "\"There were six of us\" Avengers meme",
-    "Michael Caine dies",
-    "Bird photography"
+    "Rat-boosting nut spreading in Chicago",
+    "First day of December",
+    "Possible MLB lockout",
+    "UK Christmas Day TV schedule",
+    "November becomes first month above 2C",
+    "Avengers: Doomsday surprise characters reported"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-02T13:31:25.104741+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-02T13:31:24.987551+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-02T13:31:24.669053+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-02T13:31:16.302029+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-02T13:31:16.240104+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-02T13:31:16.178384+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #354 started (--only blogger)",
+      "created_at": "2026-12-02T13:31:16.115979+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-02T11:59:50.686325+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Congressional support for Israel', 'Possible MLB lockout', 'First day of December', 'Alice Huang-linked Nvidia chips', 'UK Christmas Day TV schedule']",
+      "created_at": "2026-12-02T11:59:50.679822+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -563,60 +605,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Live Updates: Iran vows to break stalemate in 9-mo'): https://www.newstorymedia.com/wp-content/uploads/2020/06/Live-Stream-header.jpg (page: https://storage.googleapis.com/dhftqmgozrmfee/what-s-the-point-of-a-live-photo.html | Erf Web Tv Liv - only 1 of 14 key entities in the source page)",
       "created_at": "2026-12-02T11:59:09.632262+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Live Updates: Iran vows to break stalemate in 9-mo'): https://cdn.prod.website-files.com/68d6cf38c4361fb91adfacf7/69c2ab4f9cd8d89c43730182_cef99717cfcf87c (page: https://seg-holstein.de/erf-web-tv-live-stream-tv-garden-stream-live-global-tv-channels-for-free/ |  - only 1 of 14 key entities in the source page)",
-      "created_at": "2026-12-02T11:59:09.629925+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Live Updates: Iran vows to break stalemate in 9-month war as'",
-      "created_at": "2026-12-02T11:59:09.626755+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Live Updates: Iran vows to break stalemate in 9-month war as'",
-      "created_at": "2026-12-02T11:59:09.430267+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Live Updates: Iran vows to break stalemate in 9-month war as'",
-      "created_at": "2026-12-02T11:59:09.244643+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Live Updates: Iran vows to break stalemate in 9-month war as'",
-      "created_at": "2026-12-02T11:59:09.181838+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-12-02T11:59:08.976957+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-12-02T11:59:08.975354+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Live Updates: Iran vows to break stalemate in 9-mo'): https://www.alfaforni.com/wp-content/uploads/2020/05/live.jpg (page: https://www.pinterest.com/pin/download-live-png-icon-for-free--896216394582708257/ | LIVE - Streamin - only 1 of 14 key entities in the source page)",
-      "created_at": "2026-12-02T11:59:08.973756+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Live Updates: Iran vows to break stalemate in 9-mo'): https://static.vecteezy.com/system/resources/previews/010/159/991/non_2x/live-streaming-online-sign- (page: https://www.alfaforni.com/es/live/ | What's The Point Of A Live Photo at Steve Stults blog - only 1 of 14 key entities in the source page)",
-      "created_at": "2026-12-02T11:59:08.971886+00:00",
       "card": ""
     }
   ]
