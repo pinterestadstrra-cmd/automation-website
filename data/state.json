@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 356,
-  "last_run": "2026-12-02T15:47:15.460129+00:00",
+  "runs": 357,
+  "last_run": "2026-12-02T16:30:17.667762+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 74,
-      "fail": 107,
+      "fail": 108,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T14:09:15.878872+00:00"
+      "last_run": "2026-12-02T16:32:38.087255+00:00"
     },
     "mastodon.social": {
       "success": 22,
-      "fail": 119,
+      "fail": 120,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T14:10:49.413866+00:00"
+      "last_run": "2026-12-02T16:34:08.585081+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-12-02T14:09:15.878876+00:00",
-    "mastodon.social": "2026-12-02T14:10:49.413869+00:00"
+    "Adsterra Blogger": "2026-12-02T16:32:38.087259+00:00",
+    "mastodon.social": "2026-12-02T16:34:08.585085+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-12-02",
-      "count": 7
+      "count": 8
     },
     "mastodon.social": {
       "date": "2026-12-02",
-      "count": 7
+      "count": 8
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-02T15:47:15.461552+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-12-02T15:47:15.462746+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-02T16:30:17.669238+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,11 +534,11 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     }
   },
@@ -627,16 +621,6 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders - CNBC",
-        "photo_url": "https://live.staticflickr.com/633/22602609344_5e92e36601_b.jpg",
-        "photo_source": "openverse",
-        "photo_alt": "Marco Rubio",
-        "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3RNdVc1akNtbWM5SkYzb0ZIMTlwTGZ3VEJmRWRhUWpIWUNCVmtDR1Nhb09FbTI2WWVrSmM0dlYySWlMVzM1RE1BdzREZjAyTWJIRThScjZlMWZlc2oybkdFZzlvVDVEUEFPZzQ0MjNFc2N2U3N5SHhMZVIwYmVsYtIBhgFBVV95cUxPYjRRYTdxNXBSXzRSdEdGWW01d2RSdE9iMjItYWlOa1dXLXJ1aVExZkxiTVQ3dWpjYk9RTy1xX0lpQWRCVmRDQWkyZjg5MV94bHZ0czVnclRWT0NlX0xLblNaeF9aeFdvNGtnMzRaeWlsbG9LYVBVZy13SXhjZUtFenp2WHJiQQ?oc=5",
-        "hook": "Rubio just dropped a massive warning: the Ukraine war is officially metastasizing across Europe as panicked neighbors lock down their borders. Things are escalating fast.",
-        "prepared_at": "2026-12-02T11:59:05.618235+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran war live: Tanker attacked in Hormuz Strait as energy threats continue - Al Jazeera",
         "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
         "photo_source": "bing-images",
@@ -644,6 +628,16 @@
         "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcE45dDJfOVhEV2dsTG5PdXdfci1GbWo0Z1JwUEx4cW1nejNCMmMxTzYyc1VMX09rbE9sRkY4N1ZLNUVYSW90NjRfZ3dYbFJJeFNDdUNiSGpra1JIZlVOc3NvYnYySl9iTHVmTGd3WmF2RV9KaW9INVhIWUhXMWwtTEJPVlE0TUdFM3BFdnlVSURFckR4eTBzeVlXMWVzT0tiRldHNDNpZmdiZkhjQ1ZQOXBHcEtCNGpqcHdzMVFnZ2HSAcYBQVVfeXFMTW50MUdfalRTNTNTdzdfY1RGRkY0dHlEYlJobVVOOG5MUUFra252enRjdXdiZUNyX1BnbEM2cFZQVS1WWWtIeFM5MU9QUjV2bFRfa3dIbFdUay1DMWU1QlBTVFRMN3UwOW9pNmtIMGdla2txUGM1SUlJcEcwWGgzRFhRYy1IZS1DNFhndjBSZWtvZjB5dEhEMjdhRjBTTEdmS0NJazFYUFNDZmU0Ti1kN0xVLXdvd0xEeXlsa3IybUZlLVUtbjFR?oc=5",
         "hook": "A tanker just got hit in the Hormuz Strait! 🚨 The Iran conflict is escalating fast and energy markets are about to feel this. Developing now:",
         "prepared_at": "2026-12-02T14:09:13.254471+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
+        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
+        "hook": "Wait, is the stalemate finally breaking?! Iran just made a massive vow after 9 months of war, and Trump's explosive response changes EVERYTHING. This is moving fast.",
+        "prepared_at": "2026-12-02T16:32:34.918726+00:00"
       }
     ]
   },
