@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 360,
-  "last_run": "2026-12-02T19:55:31.160905+00:00",
+  "runs": 361,
+  "last_run": "2026-12-02T20:38:53.068911+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 75,
-      "fail": 108,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-02T18:30:35.472291+00:00"
+      "fail": 109,
+      "last_ok": false,
+      "last_error": "post failed or skipped",
+      "last_run": "2026-12-02T20:40:56.912693+00:00"
     },
     "mastodon.social": {
       "success": 23,
-      "fail": 120,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-02T18:30:35.475486+00:00"
+      "fail": 121,
+      "last_ok": false,
+      "last_error": "post failed or skipped",
+      "last_run": "2026-12-02T20:41:41.842838+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-12-02T18:30:35.472294+00:00",
-    "mastodon.social": "2026-12-02T18:30:35.475488+00:00"
+    "Adsterra Blogger": "2026-12-02T20:40:56.912696+00:00",
+    "mastodon.social": "2026-12-02T20:41:41.842841+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -411,26 +411,20 @@
     },
     "Adsterra Blogger": {
       "date": "2026-12-02",
-      "count": 9
+      "count": 10
     },
     "mastodon.social": {
       "date": "2026-12-02",
-      "count": 9
+      "count": 10
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-02T19:55:31.162517+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-12-02T19:55:31.164005+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-02T20:38:53.070351+00:00"
     }
   ],
   "posted_urls": [],
@@ -538,6 +532,14 @@
     "BlueSky Trend": {
       "fails": 1,
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
+    },
+    "Adsterra Blogger": {
+      "fails": 1,
+      "next_retry": "2026-12-02T21:10:56.911600+00:00"
+    },
+    "mastodon.social": {
+      "fails": 1,
+      "next_retry": "2026-12-02T21:11:41.807138+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -620,21 +622,31 @@
       {
         "topic": "war news",
         "headline": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-        "photo_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
+        "photo_url": "https://statik.tempo.co/data/2026/01/01/id_1450927/1450927_720.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Iran",
         "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
-        "hook": "Wait, is the stalemate finally breaking?! Iran just made a massive vow after 9 months of war, and Trump's explosive response changes EVERYTHING. This is moving fast.",
-        "prepared_at": "2026-12-02T16:32:34.918726+00:00"
+        "hook": "Things just took a massive turn. Iran is vowing to break the stalemate in the 9-month war—right as Trump drops a bombshell that the U.S. doesn't need a deal.",
+        "prepared_at": "2026-12-02T20:40:07.861922+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC",
+        "photo_url": "https://cdn.britannica.com/97/149697-050-05A96268/Chamber-US-Senate-Washington-DC.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Senate",
+        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zN3liQzBTVHRPdUNpWkllWFZfVDJMcTNaQ29JUnh4RnMyNXg2eUR4RU1sdTNSaWp6VlJ1NGFzbFBkNmc5T2d4ekw1T0ZhX0ttUGZ2ZWFkQUJ2dTYyUkEyY2VmYTlsR0pEbmU40gFwQVVfeXFMTUhYM0p2VjFRb2JmZUlyeEJIUnRENVA0cENXdmhrRXhKQzNpdmNUOVl4bjVxQzd5UEdZRXJQUXpJX1dkMWlTS0RJV0dGOEI0c2YyYkRVWG12d0Q0WFlQS3dWQ0RkVkk2d1h6YUtvU1RtcA?oc=5",
+        "hook": "Senate Dems just pulled the emergency brake on Iran war funds as oil punches right through the US blockade. This is escalating FAST.",
+        "prepared_at": "2026-12-02T20:40:52.463465+00:00"
       }
     ]
   },
   "mastodon_post_counts": {
-    "2026-11-25": {
-      "mastodon.social": 9
-    },
     "2026-11-26": {
       "mastodon.social": 6
+    },
+    "2026-11-25": {
+      "mastodon.social": 9
     }
   },
   "last_mastodon_post_at": {
