@@ -72,7 +72,7 @@ import threading
 import html as html_lib
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
-from urllib.parse import quote_plus, urlparse, urljoin
+from urllib.parse import quote_plus, urlparse, urljoin, parse_qsl, urlencode, urlunparse
 
 import requests
 from requests.auth import HTTPBasicAuth
@@ -546,6 +546,8 @@ def save_state(state):
     try:
         backup_state()
         state["posted_urls"] = state.get("posted_urls", [])[-500:]
+        # Rebuild #7.16: the duplicate-photo guard's store, bounded.
+        state["posted_photo_urls"] = state.get("posted_photo_urls", [])[-POSTED_PHOTO_URLS_MAX:]
         state["posted_topics"] = state.get("posted_topics", [])[-500:]
         state["replied_comments"] = state.get("replied_comments", [])[-2000:]
         state["issues"] = state.get("issues", [])[-50:]
@@ -616,7 +618,8 @@ def merge_worker_state(remote, local):
     if _th:
         merged["threads_post_counts"] = _th
     for k, cap in (("posted_urls", 500), ("posted_topics", 500),
-                   ("replied_comments", 2000), ("recent_articles", 50)):
+                   ("replied_comments", 2000), ("recent_articles", 50),
+                   ("posted_photo_urls", POSTED_PHOTO_URLS_MAX)):
         seen = {}
         for e in (remote.get(k) or []) + (local.get(k) or []):
             key = e.get("url") if isinstance(e, dict) else e
@@ -1271,6 +1274,7 @@ def _pexels_photo(topic, state=None):
                 # description are the relevance evidence (Pexels has
                 # no keyword slug in its page URL).
                 return {"url": url, "source": "pexels", "alt": meta["alt"],
+                        "creator": p.get("photographer") or "",
                         "page_url": p.get("url") or "",
                         "page_title": p.get("alt") or ""}
             if url:
@@ -1310,6 +1314,7 @@ def _pixabay_photo(topic, state=None):
                 # descriptive slug (relevance evidence) and the tags
                 # describe the photo.
                 return {"url": url, "source": "pixabay", "alt": meta["alt"],
+                        "creator": h.get("user") or "",
                         "page_url": h.get("pageURL") or "",
                         "page_title": h.get("tags") or ""}
             if url:
@@ -1375,6 +1380,7 @@ def _unsplash_photo(topic, state=None):
                 except Exception:
                     pass
                 return {"url": url, "source": "unsplash", "alt": alt,
+                        "creator": user,
                         "page_url": ((res.get("links") or {}).get("html") or ""),
                         "page_title": desc}
             if url:
@@ -1722,8 +1728,15 @@ def _openverse_photos_raw(topic, limit=5, state=None):
                 # Rebuild #7.6: the foreign landing page (the page
                 # hosting the image) + the item title are the
                 # relevance evidence.
+                # Rebuild #7.16: carry the creator / provider - the
+                # metadata layer of the strict stock rule needs them
+                # (_stock_brand_reason rejects a candidate whose
+                # creator or source names a stock agency).
                 out.append({"url": url, "source": "openverse",
                             "alt": meta["alt"],
+                            "creator": item.get("creator") or "",
+                            "provider": (item.get("source")
+                                         or item.get("provider") or ""),
                             "page_url": item.get("foreign_landing_url") or "",
                             "page_title": item.get("title") or ""})
             elif url:
@@ -2097,8 +2110,9 @@ def fetch_og_image(url, _depth=0, topic=None, state=None):
     page first (its og:image is the Google News logo otherwise), and
     any og:image that is a BARE logo / icon / generic graphic is
     rejected - a bare logo is never a 'real photo' (rebuild #7.10: a
-    real photograph that carries a logo/text/watermark overlay is
-    FINE and is accepted). Rebuild #7.6: when the caller
+    real photograph carrying its OWN outlet's small corner logo is
+    FINE and is accepted - a STOCK AGENCY credit anywhere is
+    REJECTED, rebuild #7.16). Rebuild #7.6: when the caller
     knows the story (topic), the page itself must be about that
     story - its <title>/og:title must contain the story's key
     entities (_photo_relevant) - or the og:image is not the
@@ -2173,6 +2187,15 @@ def fetch_og_image(url, _depth=0, topic=None, state=None):
         if _is_logo_image_url(img):
             log("info", f"og:image rejected (logo/icon, not a real photo): {img[:120]}")
             return None
+        # Rebuild #7.16: a stock-branded og:image never reaches the
+        # vision gate - reject it here (host / filename), reason
+        # "watermarked_stock_preview". The next candidate is tried.
+        _brand = _stock_brand_reason(img)
+        if _brand:
+            log("info", f"og:image rejected (stock-branded - {_brand}): {img[:120]}")
+            _log_photo_pick("og_image", img, False,
+                            "watermarked_stock_preview")
+            return None
         if verify_photo_url(img):
             _record_source_success(state, "og_image")
             return img
@@ -2224,27 +2247,67 @@ VISION_DOWN_JUNK_TITLE_PHRASES = ("cartoon", "clipart", "clip-art",
                                   "coloring", "colouring", "moral kids",
                                   "kids stories", "moral stories")
 
-# Rebuild #7.15 - STOCK-WATERMARK RULE (user order 2026-12-03: photos
-# must have NO stock logos/watermarks). Read this before changing
-# anything here - two DIFFERENT rules that must not be confused:
-#   (1) An incidental logo / text / watermark in the CORNER of a
-#       REAL news photograph is FINE (standing user rule since
-#       rebuild #7.10) - news photos carry outlet logos and captions,
-#       and they are accepted.
-#   (2) REJECTED is only an image that IS an unlicensed stock
-#       preview: a diagonal / repeated stock watermark (Getty Images,
-#       iStock, Shutterstock, Dreamstime, 123RF, Alamy) ACROSS the
-#       whole image, marking it as a preview nobody licensed. The
-#       vision gate flags it (WATERMARK in its answer - see
-#       _vision_prompt / _vision_gate) and the vision-down strict
-#       check rejects it by stock-preview host. The rejection reason
-#       logged everywhere is "watermarked_stock_preview".
-# A licensed stock photo used by a real news outlet (no visible
-# watermark) is FINE - vision accepts it. Only the vision-down host
-# fallback is conservative: it rejects a stock-hosted image it
-# cannot see, and the next candidate is tried - never a skip.
-STOCK_PREVIEW_HOSTS = ("gettyimages", "istockphoto", "shutterstock",
-                       "dreamstime", "123rf", "alamy")
+# Rebuild #7.16 - STRICT STOCK RULE (user order 2026-12-03, "কঠোর আদেশ":
+# "Stock লোগো ছাড়া" - NO stock logo at all). This SUPERSEDES the #7.15
+# wording. Live failure 2026-12-03 13:05 Dhaka: a vinyl-record photo
+# carrying a visible "gettyimages Credit: PLAINVIEW" credit bar in the
+# bottom-right corner (image ID 134119615 bottom-left) was POSTED to
+# Bluesky (@bbk177944.bsky.social) for a story about Americans agreeing
+# ("89% ... absolute record"). #7.15 only rejected a DIAGONAL / REPEATED
+# watermark ACROSS the image and told the vision model a corner logo
+# was NOT a watermark - so the corner credit bar passed every gate.
+# The corrected rule, in three layers (a rejection discards the
+# candidate and forces the next pick - never a warning):
+#   (1) VISION: ANY visible stock-agency branding ANYWHERE on the
+#       image - diagonal/repeated watermark, corner credit bar, bottom
+#       strip, image-ID tag - is REJECTED. The vision prompt asks for
+#       it explicitly and the model writes STOCK (see _vision_prompt /
+#       _vision_gate; WATERMARK still counts).
+#   (2) HOST / FILENAME: an image URL on a stock host, or whose path /
+#       filename names a stock agency, is rejected WITHOUT vision
+#       (_stock_brand_reason). A Getty preview mirrored on Flickr
+#       (live.staticflickr.com) has no stock host - that is why layers
+#       (1) and (3) exist too.
+#   (3) METADATA: when the source API names the creator / provider
+#       (Openverse creator/source, Pixabay/Pexels/Unsplash photographer
+#       name, page title/alt), a stock-agency name there rejects the
+#       candidate. Candidate dicts MUST carry "creator"/"provider"
+#       (see _openverse_photos_raw and the keyed-source helpers).
+# What is STILL fine: a news outlet's OWN small logo in a corner of
+# its OWN real news photo (that - and only that - is what the old
+# "#7.10 corner logo is FINE" wording now means). A licensed stock
+# photo used by a real news outlet with NO visible stock branding is
+# still fine. The rejection reason logged everywhere stays
+# "watermarked_stock_preview" (one reason token for every stock
+# rejection, diagonal or corner). A rejected candidate is never a
+# skip: the next candidate / next story is tried (rebuild #7.13).
+# The same rebuild also fixes the TOPIC mismatch in that post: the
+# stock search matched the word "record" in its non-news sense (a
+# vinyl record for "a record high") and vision let it through. See
+# AMBIGUOUS_PHOTO_WORDS (search keywords) and the pun rule in
+# _vision_prompt / _photo_strict_when_vision_down.
+STOCK_PREVIEW_HOSTS = ("gettyimages", "getty", "istockphoto", "istock",
+                       "shutterstock", "dreamstime", "123rf", "alamy",
+                       "depositphotos")
+# Stock agencies whose branding is rejected ANYWHERE on an image.
+STOCK_AGENCY_WORDS = ("getty", "gettyimages", "istock", "shutterstock",
+                      "dreamstime", "123rf", "alamy", "depositphotos")
+# Rebuild #7.16 - AMBIGUOUS SEARCH WORDS (live failure 2026-12-03: the
+# word "record" in a headline about a record high matched a VINYL
+# RECORD photo). These words have a common NON-NEWS sense that a
+# stock search will happily return (record -> vinyl record, bank ->
+# river bank, crash -> car crash, star -> celebrity / a star in the
+# sky, court -> sports court, bond/share/stock -> finance jargon).
+# They are dropped from the SHORTENED keyword queries in
+# _photo_search_queries and never used as a fallback entity in
+# _photo_fallback_entities. The FULL headline query is never filtered
+# (it carries the other words too), and the vision prompt carries the
+# same rule as an explicit pun rejection. Stems, matching
+# _event_words / _stem_word output ("crashes" stems to "crashe").
+AMBIGUOUS_PHOTO_WORDS = frozenset(
+    ("record", "bank", "crash", "crashe", "star", "court", "bond",
+     "share", "stock", "stake", "bill", "case", "charge", "interest",
+     "capital"))
 
 
 def _is_stock_preview_host(url):
@@ -2260,12 +2323,259 @@ def _is_stock_preview_host(url):
     return any(h in netloc for h in STOCK_PREVIEW_HOSTS)
 
 
+def _stock_agency_in_text(text):
+    """True when TEXT names a stock agency (word-boundary match, so
+    "getty" never fires inside an unrelated word; "gettyimages"
+    matches via the "getty" prefix). Never raises."""
+    try:
+        hay = str(text or "").lower()
+        if not hay:
+            return False
+        return any(re.search(r"\b" + re.escape(w) + r"\w*", hay)
+                   for w in STOCK_AGENCY_WORDS)
+    except Exception:
+        return False
+
+
+def _stock_brand_reason(url, page_url="", creator="", provider="",
+                        title="", alt=""):
+    """Rebuild #7.16 layers (2)+(3): the cheap, no-vision stock-brand
+    gate. Returns a short detail string when the candidate is
+    stock-branded (reject it, reason "watermarked_stock_preview"),
+    else "". Checks: the image URL's host, the image URL's path /
+    filename, the source page's host, and the creator / provider /
+    title / alt metadata for a stock-agency name. Never raises."""
+    try:
+        for u, what in ((url, "stock host"),
+                        (page_url, "stock page host")):
+            if u and _is_stock_preview_host(u):
+                return (f"{what} "
+                        f"({(urlparse(str(u)).netloc or '')[:60]})")
+        if _stock_agency_in_text(url):
+            return "stock agency in image URL/filename"
+        for text, what in ((creator, "creator"), (provider, "provider"),
+                           (title, "title"), (alt, "alt")):
+            if _stock_agency_in_text(text):
+                return f"stock agency named in {what}"
+    except Exception:
+        pass
+    return ""
+
+
+# --- Rebuild #7.16 REVISED (user orders 2026-12-03 13:53) ---
+# (a) DUPLICATE-PHOTO GUARD: the SAME photo was posted twice live.
+# Every successfully posted photo URL is recorded (normalised) in
+# state["posted_photo_urls"] (bounded, last 200 - see save_state /
+# merge_worker_state) and every candidate is rejected with reason
+# "duplicate_photo" when its normalised URL is already there. A
+# duplicate never re-posts: the next candidate / next story is
+# tried, never text-only.
+# (b) CAPTION HARD CAP: hook + CTA + fixed link must fit within 300
+# GRAPHEMES (Bluesky's limit) and the hook itself must be SHORT
+# (<= BSKY_HOOK_MAX_GRAPHEMES). _enforce_bsky_caption shortens the
+# hook (CTA + link intact); an unfittable caption returns None and
+# the story is discarded. A final length check runs immediately
+# before submit in _card_bluesky_post - this is the fitting gate,
+# that one is the choke point.
+# (c) HARD-GATE ENFORCEMENT: every rule is a MANDATORY code gate.
+# A violating photo/caption is DISCARDED and the next candidate /
+# story is tried - no fallback posts the original candidate, no
+# ready-queue item skips re-validation, no vision-down path skips
+# the topic check. _post_bsky_card / _post_threads_card retry with
+# the next story (bounded, 3 discards) when a submit-time gate
+# discards a story; _DISCARDED_THIS_RUN stops the picker re-picking
+# the same story for the retry.
+# (d) NO DELETION: the bad @bbk177944 post is NOT deleted ("না মুছা
+# লাগবে না") - no deletion code exists anywhere in this rebuild.
+# (e) LINK UNCHANGED: the promo link stays the one fixed short link
+# https://shorturl.at/eZnco for all posts - untouched here.
+_PHOTO_URL_TRACKING_PARAMS = frozenset(
+    ("utm_source", "utm_medium", "utm_campaign", "utm_term",
+     "utm_content", "utm_id", "fbclid", "gclid", "gclsrc", "msclkid",
+     "mc_cid", "mc_eid", "_ga", "_gl", "igshid", "si", "spm"))
+# Query params that only change an image's RENDERING (size / format /
+# quality), never which photo it is - dropped from the dedup key so
+# the same photo at another size still matches.
+_PHOTO_URL_SIZE_PARAMS = frozenset(
+    ("w", "h", "width", "height", "q", "quality", "fit", "crop",
+     "auto", "ixlib", "ixid", "fm", "s", "dpr", "ar", "bg", "cs",
+     "dl", "sat", "sharp", "rot", "flip", "bri", "con", "exp",
+     "gam", "hue", "vib", "usm", "txt", "mark", "mask", "min-h",
+     "min-w", "max-h", "max-w"))
+POSTED_PHOTO_URLS_MAX = 200   # posted photo URLs kept in state
+BSKY_HOOK_MAX_GRAPHEMES = 180  # a hook is SHORT: at most 180 graphemes
+# Headlines discarded THIS run (a submit-time hard gate rejected
+# them) - norm event key -> monotonic timestamp (1h expiry, so a
+# stale entry can never block a story forever). Per-process: each
+# worker run is a fresh process, so this never leaks across runs.
+_DISCARDED_THIS_RUN = {}
+
+
+def _norm_photo_url(url):
+    """Normalised identity of a photo URL for the duplicate guard:
+    lowercase scheme/host, no fragment, tracking + size/rendering
+    query params dropped, remaining params sorted. The same image
+    under a slightly different URL (another size, a tracking param)
+    still matches. When nothing but the query identifies the image
+    (bare path "/"), the query is kept whole so distinct images are
+    never collapsed. Never raises."""
+    try:
+        u = (url or "").strip()
+        if not u:
+            return ""
+        p = urlparse(u)
+        scheme = (p.scheme or "https").lower()
+        host = (p.netloc or "").lower()
+        if scheme == "https" and host.endswith(":443"):
+            host = host[:-4]
+        if scheme == "http" and host.endswith(":80"):
+            host = host[:-3]
+        path = p.path or "/"
+        qs = parse_qsl(p.query, keep_blank_values=True)
+        drop = _PHOTO_URL_TRACKING_PARAMS | _PHOTO_URL_SIZE_PARAMS
+        kept = sorted((k, v) for k, v in qs if k.lower() not in drop)
+        if path in ("/", "") and not kept:
+            kept = sorted(qs)
+        q = urlencode(kept)
+        return urlunparse((scheme, host, path, "", q, ""))
+    except Exception:
+        return (url or "").strip().lower()
+
+
+def _photo_already_posted(state, url):
+    """True when this photo (normalised URL) was already posted.
+    state=None means "cannot know" - the guard is skipped, never a
+    false positive. Never raises."""
+    try:
+        if not isinstance(state, dict) or not url:
+            return False
+        norm = _norm_photo_url(url)
+        if not norm:
+            return False
+        return norm in (state.get("posted_photo_urls") or [])
+    except Exception:
+        return False
+
+
+def _record_photo_posted(state, url):
+    """Record a successfully posted photo URL (normalised), bounded
+    to the last POSTED_PHOTO_URLS_MAX. Call ONLY after a post
+    actually went out. Never raises."""
+    try:
+        if not isinstance(state, dict) or not url:
+            return
+        norm = _norm_photo_url(url)
+        if not norm:
+            return
+        store = state.get("posted_photo_urls")
+        if not isinstance(store, list):
+            store = []
+            state["posted_photo_urls"] = store
+        if norm not in store:
+            store.append(norm)
+        if len(store) > POSTED_PHOTO_URLS_MAX:
+            del store[:-POSTED_PHOTO_URLS_MAX]
+    except Exception:
+        pass
+
+
+def _discard_headline_this_run(headline):
+    """Remember that this story was discarded by a submit-time hard
+    gate, so the retry picks the NEXT story, not this one again.
+    Never raises."""
+    try:
+        key = _norm_news_key(headline or "")
+        if key:
+            _DISCARDED_THIS_RUN[key] = time.monotonic()
+    except Exception:
+        pass
+
+
+def _headline_discarded_this_run(headline):
+    """True when this story was discarded earlier this run (and the
+    entry is still fresh, <1h old). Never raises."""
+    try:
+        key = _norm_news_key(headline or "")
+        if not key:
+            return False
+        ts = _DISCARDED_THIS_RUN.get(key)
+        if ts is None:
+            return False
+        if time.monotonic() - ts > 3600:
+            _DISCARDED_THIS_RUN.pop(key, None)
+            return False
+        return True
+    except Exception:
+        return False
+
+
+def _enforce_bsky_caption(hook_text, link, cta):
+    """Rebuild #7.16 HARD caption gate (fitting): hook + CTA + link
+    must fit within 300 GRAPHEMES and the hook itself must be SHORT
+    (<= BSKY_HOOK_MAX_GRAPHEMES). A long Gemini hook is SHORTENED
+    (trimmed with an ellipsis, CTA + link always intact); a caption
+    that cannot be shortened to fit (the link alone is too long)
+    returns None and the caller discards the story. Never returns
+    an over-long caption. The final length check immediately before
+    submit in _card_bluesky_post is the choke point that catches
+    anything this gate missed. Never raises."""
+    try:
+        hook = (hook_text or "").strip()
+        # Rebuild #7.16 LINK GATE: strip any URL in the hook that is
+        # NOT the configured link (the AI may echo an article URL
+        # from its prompt, or a ready-queue hook prepared before
+        # #7.16 may carry a story URL). The posted caption must
+        # contain exactly one URL: the card's link.
+        _keep = (link or "").strip()
+        for _u in re.findall(r"https?://[^\s)\"']+", hook):
+            if _u.rstrip(".,)") != _keep:
+                hook = hook.replace(_u, "")
+        hook = re.sub(r"\s{2,}", " ", hook).strip()
+        if _bsky_grapheme_len(hook) > BSKY_HOOK_MAX_GRAPHEMES:
+            was = _bsky_grapheme_len(hook)
+            hook = _bsky_grapheme_slice(
+                hook, BSKY_HOOK_MAX_GRAPHEMES - 1).rstrip() + "\u2026"
+            log("info", f"caption: hook shortened to "
+                        f"{BSKY_HOOK_MAX_GRAPHEMES} graphemes (was {was})")
+        text = _fit_bsky_text(hook, link, cta)
+        if text is None:
+            return None
+        if _bsky_grapheme_len(text) > BSKY_MAX_CHARS:
+            # _fit_bsky_text must never return over-limit text - if
+            # it did, this caption is discarded, never posted long.
+            log("warning", "caption: fitter returned over-limit text - "
+                           "discarding the story")
+            return None
+        return text
+    except Exception as e:
+        log("warning", f"caption: enforce failed ({e}) - discarding")
+        return None
+
+
+def _log_photo_pick(source, url, accepted, reason):
+    """Rebuild #7.16 transparency log (user asked "why do they break
+    the rules"): ONE line per photo candidate, in the dashboard log
+    (log() -> data/logs.json -> Logs tab; type "photo_pick" in the
+    log search box to see only these lines):
+    photo_pick: source=<source> url=<url> ACCEPTED|REJECTED <reason>.
+    Callers keep their existing logs too - this line is the canonical
+    per-candidate record. Never raises."""
+    try:
+        verdict = "ACCEPTED" if accepted else "REJECTED"
+        log("info", f"photo_pick: source={source or '?'} "
+                    f"url={(url or '')[:150]} {verdict} {reason}")
+    except Exception:
+        pass
+
+
 def _is_logo_image_url(url):
     """True if an image URL is a BARE logo / icon / generic graphic,
     not a real news photograph. Rebuild #7.10 (user order, strict):
-    a REAL news photograph that carries a logo, text or watermark
-    OVERLAY is FINE and must NOT be rejected - only an image that
+    a REAL news photograph carrying its OWN outlet's small corner
+    logo is FINE and must NOT be rejected - only an image that
     IS a logo (a bare logo file, not a photo at all) is rejected.
+    (Rebuild #7.16: a STOCK AGENCY credit anywhere on the photo
+    IS rejected - that is a different rule from the bare-logo rule.)
     So the check is filename-based: the FILE itself must be a
     logo/icon (its name is logo/favicon/sprite/...), or the host
     must be Google's (the Google News logo). A photo whose URL
@@ -2548,6 +2858,23 @@ def _article_body_images(article_url, headline, vision, state=None,
                 time.time() - _FAILED_PHOTO_HOSTS[host] < _FAILED_PHOTO_HOST_TTL_SECONDS:
             log("info", f"article images: skipped (host {host} failed recently): {url[:100]}")
             continue
+        # Rebuild #7.16: stock-brand gate BEFORE the download (host /
+        # filename / page title / alt) - a branded body image must
+        # not burn the 3-try budget either.
+        _brand = _stock_brand_reason(url, final_url, "", "", title, alt)
+        if _brand:
+            _log_photo_pick("article_images", url, False,
+                            "watermarked_stock_preview")
+            log("info", f"article images: rejected "
+                        f"(watermarked_stock_preview - {_brand}): {url[:100]}")
+            continue
+        # Rebuild #7.16: DUPLICATE-PHOTO guard (see _try_photo_query).
+        if state is not None and _photo_already_posted(state, url):
+            _log_photo_pick("article_images", url, False,
+                            "duplicate_photo")
+            log("info", f"article images: rejected (duplicate_photo - "
+                        f"already posted): {url[:100]}")
+            continue
         tried += 1
         budget["used"] = budget.get("used", 0) + 1
         local = download_image(url, headline)
@@ -2558,19 +2885,25 @@ def _article_body_images(article_url, headline, vision, state=None,
             continue
         gate = _vision_gate(local, headline, vision)
         if (vision or {}).get("watermark"):
+            _log_photo_pick("article_images", url, False,
+                            "watermarked_stock_preview")
             log("info", f"article images: rejected "
                         f"(watermarked_stock_preview): {url[:100]}")
             continue
         if gate is False:
+            _log_photo_pick("article_images", url, False,
+                            "topic_mismatch")
             log("info", f"article images: rejected (vision NO): {url[:100]}")
             continue
         if gate is None:
             ok, why = _photo_strict_when_vision_down(
                 url, final_url, title, alt, headline, require_title=False)
             if not ok:
+                _log_photo_pick("article_images", url, False, why)
                 log("info", f"article images: rejected (vision down, "
                             f"strict check): {url[:100]} - {why}")
                 continue
+        _log_photo_pick("article_images", url, True, "vision_ok")
         log("info", f"article images: ACCEPTED photo for "
                     f"'{headline[:60]}': {url[:100]}")
         return {"url": url, "source": "article_images",
@@ -2582,9 +2915,9 @@ def _article_body_images(article_url, headline, vision, state=None,
 def _news_photo(topic, state=None):
     """A REAL image from online news for a topic (rebuild #7).
     Uses Google News RSS (verify_news) and takes the first article
-    whose og:image downloads and verifies as a real image. Text, logo
-    or watermark on the image is FINE (news photos carry them) - the
-    image is never rejected for that. Never Pollinations. Rebuild
+    whose og:image downloads and verifies as a real image. A news
+    outlet's OWN small corner logo on the image is FINE (rebuild
+    #7.16: a STOCK AGENCY credit anywhere on the image is REJECTED). Never Pollinations. Rebuild
     #7.4: a Google News article link IS fetched for its og:image -
     IF it redirects (HTTP 302) to the publisher, fetch_og_image
     follows it to the PUBLISHER's og:image (a meta-refresh redirect
@@ -2625,6 +2958,22 @@ def _news_photo(topic, state=None):
                         f"'{(item.get('title') or '')[:50]}' - rejected "
                         "(no usable og:image)")
             continue
+        if _stock_brand_reason(img):
+            # Rebuild #7.16: stock-branded og:image (host /
+            # filename) - rejected before any download.
+            _log_photo_pick("og_image", img, False,
+                            "watermarked_stock_preview")
+            log("info", f"photo candidate for '{topic}': "
+                        f"'{(item.get('title') or '')[:50]}' - rejected "
+                        "(watermarked_stock_preview)")
+            continue
+        # Rebuild #7.16: DUPLICATE-PHOTO guard (see _try_photo_query).
+        if state is not None and _photo_already_posted(state, img):
+            _log_photo_pick("og_image", img, False, "duplicate_photo")
+            log("info", f"photo candidate for '{topic}': "
+                        f"'{(item.get('title') or '')[:50]}' - rejected "
+                        "(duplicate_photo - already posted)")
+            continue
         local = download_image(img, topic)
         if local:
             # Rebuild #7.8: vision is the FINAL gate on the article's
@@ -2635,15 +2984,20 @@ def _news_photo(topic, state=None):
             # fetch_og_image already passed.
             gate = _vision_gate(local, topic, vision)
             if (vision or {}).get("watermark"):
-                # Rebuild #7.15: a visibly watermarked stock preview
-                # is rejected even when vision would otherwise accept
+                # Rebuild #7.15/#7.16: a stock-branded image (ANY
+                # branding anywhere, corner credit bar included) is
+                # rejected even when vision would otherwise accept
                 # it - reason "watermarked_stock_preview". The next
                 # candidate / real-photo fallback is tried.
+                _log_photo_pick("og_image", img, False,
+                                "watermarked_stock_preview")
                 log("info", f"photo candidate for '{topic}': "
                             f"'{(item.get('title') or '')[:50]}' - rejected "
                             "(watermarked_stock_preview)")
                 continue
             if gate is False:
+                _log_photo_pick("og_image", img, False,
+                                "topic_mismatch")
                 log("info", f"photo candidate for '{topic}': "
                             f"'{(item.get('title') or '')[:50]}' - rejected "
                             "(vision: does not show the person/subject)")
@@ -2661,6 +3015,7 @@ def _news_photo(topic, state=None):
                                 f"rejected (vision down, strict check): "
                                 f"{why}")
                     continue
+            _log_photo_pick("og_image", img, True, "vision_ok")
             log("info", f"photo: real news image for '{topic}' "
                         f"(from {item.get('source') or 'news'})")
             return {"url": img, "source": "news",
@@ -2714,8 +3069,13 @@ def _photo_search_queries(topic):
     head = raw.split(" - ")[0].strip()
     if head and head != raw:
         queries.append(head)
+    # Rebuild #7.16: drop AMBIGUOUS words from the shortened keyword
+    # queries - a bare "record" / "bank" / "crash" sends the stock
+    # search to the word's non-news sense (vinyl record, river bank,
+    # car crash). The full-headline queries above are never filtered.
     keys = [w for w in re.split(r"[^A-Za-z0-9]+", head)
-            if w and w.lower() not in _PHOTO_QUERY_STOPWORDS]
+            if w and w.lower() not in _PHOTO_QUERY_STOPWORDS
+            and _stem_word(w.lower()) not in AMBIGUOUS_PHOTO_WORDS]
     if len(keys) > 5:
         queries.append(" ".join(keys[:5]))
     if len(keys) > 3:
@@ -2912,40 +3272,61 @@ def _vision_prompt(headline, person_names):
     headline's subject in general. The answer must start with YES
     or NO, then one short reason."""
     headline = (headline or "").strip()[:200]
-    # Rebuild #7.10 (user order, strict): a logo, text, caption or
-    # watermark OVERLAID on the photo is FINE - judge the photo
-    # itself, not the overlay. Only a photo that does not show the
-    # story/person is a NO.
-    overlay_ok = ("A logo, text, caption or watermark overlaid on "
-                  "the photo is fine - judge the photo itself, not "
-                  "the overlay. ")
-    # Rebuild #7.15: STOCK-WATERMARK rule - the model must flag a
-    # diagonal / repeated stock watermark (Getty Images, iStock,
-    # Shutterstock, Dreamstime, 123RF, Alamy text ACROSS the photo)
-    # by writing WATERMARK right after YES or NO, so the caller can
-    # reject the unlicensed preview. A small logo or text in a
-    # corner is NOT a stock watermark - it must NOT be flagged
-    # (that rule is unchanged: a corner logo on a real photo is FINE).
-    watermark_note = ("If the photo carries a repeated or diagonal "
-                      "stock watermark across the image (Getty Images, "
-                      "iStock, Shutterstock, Dreamstime, 123RF or Alamy "
-                      "text over the photo itself), write WATERMARK "
-                      "right after YES or NO. A small logo or text in "
-                      "a corner is NOT a stock watermark - do not "
-                      "flag it. ")
+    # Rebuild #7.16 (user order 2026-12-03, strict - SUPERSEDES the
+    # #7.15 corner wording): a NEWS OUTLET's own small logo in a
+    # corner is fine - judge the photo itself, not that overlay. But
+    # ANY branding of a STOCK-PHOTO agency is NOT fine, anywhere on
+    # the image: a diagonal / repeated watermark across the photo, a
+    # credit bar or strip along any edge or in any corner
+    # ("gettyimages", "Credit: ...", an image-ID tag like
+    # "134119615"), or the agency name written on the photo. Live
+    # failure 2026-12-03: a "gettyimages Credit: PLAINVIEW" bar in
+    # the bottom-right corner passed because #7.15 said a corner
+    # logo was not a watermark.
+    overlay_ok = ("A small logo of the news outlet itself in a "
+                  "corner is fine - judge the photo itself, not "
+                  "that overlay. ")
+    watermark_note = ("STOCK BRANDING CHECK - look at every corner "
+                      "and edge of the photo: if ANY stock-agency "
+                      "branding appears anywhere on the image - a "
+                      "repeated or diagonal watermark, a credit bar "
+                      "or strip, a small credit line or image-ID tag "
+                      "in a corner (Getty Images, iStock, "
+                      "Shutterstock, Dreamstime, 123RF, Alamy or "
+                      "Depositphotos, including text like "
+                      "'gettyimages' or 'Credit: ...') - write STOCK "
+                      "right after YES or NO. A corner credit bar "
+                      "COUNTS - do not ignore it. ")
+    # Rebuild #7.16: NO WORDPLAY. The photo must show the headline's
+    # subject in the headline's OWN sense of its words - never the
+    # other meaning of a word. Live failure 2026-12-03: a VINYL
+    # RECORD photo for a story about a "record" high. Examples:
+    # "record" (a new high) must NOT be a vinyl record; "bank" (a
+    # financial bank) must NOT be a river bank; "crash" (a market
+    # crash) must NOT be a car crash; "star" must NOT be the other
+    # sense (a celebrity for a star in the sky, or the reverse);
+    # "court" (a law court) must NOT be a tennis or basketball court.
+    pun_note = ("NO WORDPLAY: judge the words in the headline's own "
+                "sense. A photo that only matches a DIFFERENT meaning "
+                "of a headline word is a NO - for example a vinyl "
+                "record for 'record' (a new high), a river bank for "
+                "'bank' (a financial bank), a car crash for 'crash' "
+                "(a market crash), or a sports court for 'court' (a "
+                "law court). ")
     if person_names:
         names = " and ".join(person_names[:2])
         return (f"News headline: \"{headline}\"\n"
                 f"Does this photo clearly show {names}? "
                 "Answer YES only if the named person is clearly visible "
-                "in the photo. " + overlay_ok + watermark_note +
+                "in the photo. " + overlay_ok + watermark_note + pun_note +
                 "Answer NO if the photo shows someone else, "
                 "a product, a cartoon, a chart, a poster, or anything "
                 "unrelated. Reply with YES or NO first, then one short reason.")
     return (f"News headline: \"{headline}\"\n"
             "Does this photo show the people, place or event in this "
-            "headline? Answer YES only if the photo clearly matches the "
-            "headline. " + overlay_ok + watermark_note +
+            "headline, in the headline's own sense of its words? "
+            "Answer YES only if the photo clearly matches the "
+            "headline. " + overlay_ok + watermark_note + pun_note +
             "Answer NO if it shows a product, a cartoon, a "
             "chart, a poster, a different person, or anything unrelated. "
             "Reply with YES or NO first, then one short reason.")
@@ -3048,10 +3429,10 @@ def _vision_gate(local_path, headline, vision_state):
     VISION_MAX_CHECKS_PER_POST vision calls per post (vision_state
     is a shared {"used": n} dict); when the budget is used up, later
     candidates are decided by the keyword check alone. Rebuild
-    #7.15: the gate also sets vision_state["watermark"] = True when
-    Gemini flags a stock watermark (WATERMARK right after YES/NO -
-    see _vision_prompt); the CALLER must check that flag and reject
-    the image as a watermarked stock preview (reason
+    #7.15/#7.16: the gate also sets vision_state["watermark"] = True
+    when Gemini flags stock branding (STOCK - or WATERMARK - right
+    after YES/NO, see _vision_prompt); the CALLER must check that
+    flag and reject the image as a watermarked stock preview (reason
     "watermarked_stock_preview") even when the gate returns True.
     The flag is reset to False on every gate call. Never raises."""
     if vision_state is None:
@@ -3076,15 +3457,18 @@ def _vision_gate(local_path, headline, vision_state):
     vision_state["used"] = vision_state.get("used", 0) + 1
     names = _headline_person_names(headline)
     ok, reason = _gemini_vision_check(b64, mime, headline, names)
-    # Rebuild #7.15: the model writes WATERMARK as the first word of
-    # its reason when the image is a stock preview (see
-    # _vision_prompt). "WATERMARKED" counts too. A reason that merely
-    # mentions "no watermark" later in the sentence does NOT count -
-    # only the first word is read.
+    # Rebuild #7.16: the model writes STOCK as the first word of its
+    # reason when ANY stock-agency branding appears anywhere on the
+    # image (corner credit bar included - see _vision_prompt).
+    # WATERMARK (the #7.15 token) still counts, and so does
+    # "WATERMARKED". A reason that merely mentions "no watermark"
+    # later in the sentence does NOT count - only the first word is
+    # read.
     _wm_first = re.split(r"[^A-Za-z]+", (reason or "").strip(), maxsplit=1)
-    if _wm_first and _wm_first[0].upper().startswith("WATERMARK"):
+    if _wm_first and (_wm_first[0].upper().startswith("WATERMARK")
+                      or _wm_first[0].upper() == "STOCK"):
         vision_state["watermark"] = True
-        log("info", f"vision: WATERMARK - stock preview flagged for "
+        log("info", f"vision: STOCK - stock branding flagged for "
                     f"'{headline[:50]}' ({reason})")
     if ok is True:
         log("info", f"vision: YES - photo matches '{headline[:50]}' "
@@ -3173,15 +3557,18 @@ def _photo_strict_when_vision_down(url, page_url, page_title, alt,
         netloc = urlparse(u).netloc
         if any(h in netloc for h in VISION_DOWN_JUNK_HOSTS):
             return False, "image from a clipart/vector host"
-        # Rebuild #7.15: STOCK-WATERMARK rule, vision-down fallback
-        # (see the STOCK-WATERMARK RULE comment above
-        # STOCK_PREVIEW_HOSTS): when vision cannot run, an image
-        # hosted on - or linked from - a stock-preview site is
-        # rejected as an unlicensed stock preview (reason
-        # "watermarked_stock_preview"). Host check ONLY: a real news
-        # outlet's domain never matches, and a real news photo with a
-        # corner logo is never rejected here.
-        if _is_stock_preview_host(u) or _is_stock_preview_host(page_url):
+        # Rebuild #7.16: STRICT STOCK rule, vision-down fallback
+        # (see the STRICT STOCK RULE comment above
+        # STOCK_PREVIEW_HOSTS): when vision cannot run, the image is
+        # judged WITHOUT seeing it - host, filename and metadata.
+        # A stock host, a stock-agency name in the image URL /
+        # filename, or a stock agency named in the creator / title /
+        # alt rejects it as a stock-branded image (reason
+        # "watermarked_stock_preview"). A real news outlet's domain
+        # never matches, and a real news photo with its own outlet's
+        # small corner logo is never rejected here - only STOCK
+        # AGENCY branding is.
+        if _stock_brand_reason(url, page_url, "", "", page_title, alt):
             return False, "watermarked_stock_preview"
         parsed = urlparse(u)
         stem = parsed.path.rsplit("/", 1)[-1]
@@ -3196,6 +3583,28 @@ def _photo_strict_when_vision_down(url, page_url, page_title, alt,
         hay = ((page_title or "") + " " + (alt or "")).lower()
         if any(p in hay for p in VISION_DOWN_JUNK_TITLE_PHRASES):
             return False, "source page/alt describes a cartoon/clipart"
+    except Exception:
+        pass
+    # Rebuild #7.16: PUN GUARD (vision down - the model cannot judge
+    # the picture, so a wordplay match is caught from the candidate's
+    # own title/alt). When the headline uses an ambiguous word
+    # (record/bank/crash/...) and the candidate's title/alt names
+    # that word but NONE of the headline's other key entities, the
+    # photo is the wrong sense of the word (a "Vinyl record" title
+    # for a record-high story) - reject as topic_mismatch_pun.
+    try:
+        _pw = _event_words(headline)
+        _amb = [w for w in _pw if w in AMBIGUOUS_PHOTO_WORDS]
+        if _amb:
+            _hay = ((page_title or "") + " " + (alt or "")).lower()
+            _hay_tokens = {_stem_word(w) for w in
+                           re.findall(r"[a-z0-9]+", _hay)}
+            if any(a in _hay_tokens for a in _amb):
+                _others = [w for w in _pw
+                           if w not in AMBIGUOUS_PHOTO_WORDS]
+                if _others and not any(o in _hay_tokens for o in _others) \
+                        and len(_hay_tokens) <= 8:
+                    return False, "topic_mismatch_pun"
     except Exception:
         pass
     if not require_title:
@@ -3227,8 +3636,9 @@ def _real_photo_for_topic(topic, vision=None, state=None):
     """A REAL photo for a topic from real-photo sources only
     (Pexels / Pixabay / Openverse / Wikimedia Commons / Google Images
     / Bing Images). Never AI-generated, never a BARE logo, never a
-    generic icon (rebuild #7.10: a real photo that carries a logo /
-    text / watermark overlay is FINE). Tries progressively shorter search queries and several
+    generic icon (rebuild #7.10/#7.16: a real photo carrying its own
+    outlet's small corner logo is FINE - a STOCK AGENCY credit
+    anywhere is REJECTED). Tries progressively shorter search queries and several
     candidates per query, because a single file may 429 or fail
     verification - the caller must not give up on the first failure.
     Every candidate still passes the real-photo check (valid JPEG/PNG,
@@ -4119,6 +4529,13 @@ def _prepare_ready_item(card, state):
     (no photo) returns False - the caller must not retry at once (the
     news pool has not changed). Never raises."""
     name = card.get("name", "")
+    # Rebuild #7.16 HARD LINK GATE: a card with NO configured link
+    # gets NO ready item prepared (it could never be posted - the
+    # post-time gate would discard it). Saves the pick + AI call.
+    if not (card.get("link") or "").strip():
+        log("info", f"ready queue: card '{name}' has no configured "
+                    "link - not preparing (no_configured_link)")
+        return False
     try:
         topic, headline, photo = _pick_fresh_promo_news(card, state)
     except Exception as e:
@@ -4127,7 +4544,9 @@ def _prepare_ready_item(card, state):
     if not photo:
         return False
     link = (card.get("link") or "").strip()
-    effective_link = link or (photo.get("article_url") or "")
+    # Rebuild #7.16: the hook is written about the card's configured
+    # link, verbatim - the story URL is NEVER substituted.
+    effective_link = link
     hook = ""
     try:
         hook = (ai_write(BSKY_PROMO_NEWS_PROMPT.format(
@@ -4149,8 +4568,14 @@ def _prepare_ready_item(card, state):
         "photo_url": photo.get("url", ""),
         "photo_source": photo.get("source") or "news",
         "photo_alt": photo.get("alt") or headline,
+        "photo_creator": photo.get("creator") or "",
         "article_url": photo.get("article_url") or "",
         "hook": hook,
+        # Rebuild #7.16: this item was verified under the STRICT
+        # stock rule (any stock branding anywhere rejected, no
+        # wordplay) - _take_ready_item re-checks items WITHOUT
+        # this flag at post time.
+        "strict_photo": True,
         "prepared_at": now_iso(),
     })
     q[name] = items[-READY_QUEUE_SIZE:]
@@ -4232,7 +4657,10 @@ def _take_ready_item(card, state):
         for item in items:
             headline = (item.get("headline") or "").strip()
             link = (card.get("link") or "").strip()
-            effective_link = link or (item.get("article_url") or "")
+            # Rebuild #7.16: the article URL is NEVER a link
+            # substitute - this is cooldown identity only, and the
+            # post-time gate guarantees link is set here anyway.
+            effective_link = link
             if not headline:
                 _drop(headline, "no headline stored")
                 continue
@@ -4260,6 +4688,50 @@ def _take_ready_item(card, state):
             if not local:
                 _drop(headline, "stored photo URL no longer downloads/verifies - trying the next ready item")
                 continue
+            # Rebuild #7.16: re-validate at post time. The cheap
+            # stock-brand URL check runs on EVERY item (zero extra
+            # cost). Items prepared BEFORE #7.16 (no "strict_photo"
+            # flag) were checked under the old rule that let a corner
+            # stock credit through - re-run the vision gate on them
+            # now (one call, fresh budget); a watermark / NO / strict
+            # vision-down failure discards the item and the next
+            # ready item is tried.
+            _brand = _stock_brand_reason(photo_url)
+            if _brand:
+                _log_photo_pick(item.get("photo_source") or "news",
+                                photo_url, False,
+                                "watermarked_stock_preview")
+                _drop(headline, f"stored photo is stock-branded ({_brand})")
+                continue
+            # Rebuild #7.16: DUPLICATE-PHOTO guard at post time - the
+            # stored photo may have been posted by another path since
+            # it was prepared. Discard the item, try the next one.
+            if _photo_already_posted(state, photo_url):
+                _log_photo_pick(item.get("photo_source") or "news",
+                                photo_url, False, "duplicate_photo")
+                _drop(headline, "stored photo was already posted "
+                                "(duplicate_photo)")
+                continue
+            if not item.get("strict_photo"):
+                _vg = {"used": 0}
+                _gate = _vision_gate(local, headline, _vg)
+                if _vg.get("watermark") or _gate is False:
+                    _log_photo_pick(
+                        item.get("photo_source") or "news", photo_url,
+                        False, "watermarked_stock_preview"
+                        if _vg.get("watermark") else "topic_mismatch")
+                    _drop(headline, "stored photo fails the strict #7.16 "
+                                    "re-check at post time")
+                    continue
+                if _gate is None:
+                    _ok, _why = _photo_strict_when_vision_down(
+                        photo_url, item.get("article_url"), "",
+                        item.get("photo_alt"), headline,
+                        require_title=False)
+                    if not _ok:
+                        _drop(headline, "stored photo fails the strict "
+                                        f"vision-down check ({_why})")
+                        continue
             out = dict(item)
             out["local_path"] = local
             return out
@@ -4345,6 +4817,10 @@ def _photo_fallback_entities(topic):
         if low in _PHOTO_QUERY_STOPWORDS:
             continue
         if low in _ENTITY_JUNK_WORDS:
+            continue
+        # Rebuild #7.16: an ambiguous word is never a photo entity -
+        # searching "record" as an entity finds vinyl records.
+        if _stem_word(low) in AMBIGUOUS_PHOTO_WORDS:
             continue
         if _is_headline_verb(w):
             continue
@@ -4440,6 +4916,27 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=Non
         if _is_logo_image_url(url):
             log("info", f"photo: rejected (logo/icon URL): {url[:100]}")
             continue
+        # Rebuild #7.16: stock-brand gate BEFORE the download - host,
+        # filename, creator / provider / title / alt metadata. A
+        # branded candidate is discarded here, never downloaded.
+        _brand = _stock_brand_reason(
+            url, cand.get("page_url"), cand.get("creator"),
+            cand.get("provider"), cand.get("page_title"), cand.get("alt"))
+        if _brand:
+            _log_photo_pick(cand.get("source") or "stock", url, False,
+                            "watermarked_stock_preview")
+            log("info", f"photo: rejected (watermarked_stock_preview - "
+                        f"{_brand}): {url[:100]}")
+            continue
+        # Rebuild #7.16: DUPLICATE-PHOTO guard - this photo was
+        # already posted (normalised URL). Discard it, try the next
+        # candidate - never repost the same photo.
+        if state is not None and _photo_already_posted(state, url):
+            _log_photo_pick(cand.get("source") or "stock", url, False,
+                            "duplicate_photo")
+            log("info", f"photo: rejected (duplicate_photo - already "
+                        f"posted): {url[:100]}")
+            continue
         page = ((cand.get("page_url") or "") + " | " +
                 (cand.get("page_title") or "")).strip(" |")
         try:
@@ -4469,13 +4966,18 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=Non
         if local:
             gate = _vision_gate(local, topic, vision)
             if (vision or {}).get("watermark"):
-                # Rebuild #7.15: a visibly watermarked stock preview
-                # is rejected even when vision would otherwise accept
+                # Rebuild #7.15/#7.16: a stock-branded image (ANY
+                # branding anywhere, corner credit bar included) is
+                # rejected even when vision would otherwise accept
                 # it - reason "watermarked_stock_preview".
+                _log_photo_pick(cand.get("source") or "stock", url, False,
+                                "watermarked_stock_preview")
                 log("info", f"photo: rejected "
                             f"(watermarked_stock_preview): {url[:100]}")
                 continue
             if gate is False:
+                _log_photo_pick(cand.get("source") or "stock", url, False,
+                                "topic_mismatch")
                 log("info", f"photo: rejected (vision NO): {url[:100]}")
                 continue
             if gate is None:
@@ -4492,9 +4994,13 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=Non
                     url, cand.get("page_url"), cand.get("page_title"),
                     cand.get("alt"), topic, require_title=False)
                 if not ok:
+                    _log_photo_pick(cand.get("source") or "stock", url,
+                                    False, why)
                     log("info", f"photo: rejected (vision down, strict "
                                 f"check): {url[:100]} - {why}")
                     continue
+            _log_photo_pick(cand.get("source") or "stock", url, True,
+                            "vision_ok")
             log("info", f"photo: ACCEPTED relevant photo for "
                         f"'{topic[:60]}': {url[:100]} "
                         f"(from {cand.get('source') or 'stock'}, "
@@ -4506,6 +5012,8 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=Non
                     "page_title": cand.get("page_title") or ""}, tried_downloads
         if host:
             _FAILED_PHOTO_HOSTS[host] = time.time()
+        _log_photo_pick(cand.get("source") or "stock", url, False,
+                        "download_failed")
         log("info", f"photo: candidate rejected (download/verify failed): {url[:100]}")
     return None, tried_downloads
 
@@ -4526,13 +5034,16 @@ def _pick_fresh_promo_news(card, state):
     exactly what was tried) - never text-only, never another
     category. Big-outlet stories are tried first, and a
     big outlet's own article page is fetched for its og:image. A
-    real photo that carries a logo/text/watermark overlay is FINE.
+    real photo carrying its OWN outlet's small corner logo is FINE
+    (rebuild #7.16: a STOCK AGENCY credit anywhere is REJECTED).
     A story is fresh only
     if its headline was NOT used for a promo post in the last 24h
     (per-topic cooldown, GLOBAL across accounts). The photo is the
     story's REAL online image (the news article's og:image, downloaded
-    and verified); text/logo/watermark on it is FINE. Pollinations
-    (AI) images are never used. Rebuild #7.4: a Google News article
+    and verified); a news outlet's OWN small corner logo on it is
+    FINE (rebuild #7.16: a STOCK AGENCY credit anywhere is
+    REJECTED). Pollinations (AI) images are never used. Rebuild #7.4:
+    a Google News article
     link IS fetched for its og:image - IF it redirects (HTTP 302) to
     the publisher, fetch_og_image follows it (meta-refresh resolved
     too); live check 2026-11-23: plain requests gets NO redirect
@@ -4662,6 +5173,14 @@ def _pick_fresh_promo_news(card, state):
                             "skipped (same link + same event within 24h, "
                             f"event key '{_norm_news_key(headline)[:60]}')")
                 continue
+            # Rebuild #7.16: a story discarded earlier THIS run (it
+            # failed a hard gate at submit time - duplicate photo /
+            # over-long caption) is not re-picked for the retry.
+            if _headline_discarded_this_run(headline):
+                log("info", f"photo candidate: '{headline[:60]}' - "
+                            "skipped (discarded earlier this run - "
+                            "failed a hard gate)")
+                continue
             # Rebuild #7.11: a story already prepared in the ready
             # queue is RESERVED - the picker must not steal it for
             # another post (it is waiting for its own slot).
@@ -4724,6 +5243,23 @@ def _pick_fresh_promo_news(card, state):
                 seen_imgs.add(img)
                 log("info", f"photo candidate: '{headline[:60]}' - "
                             f"rejected (logo og:image): {img[:100]}")
+            elif _stock_brand_reason(img):
+                # Rebuild #7.16: stock-branded og:image (host /
+                # filename) - rejected before any download.
+                seen_imgs.add(img)
+                _log_photo_pick("og_image", img, False,
+                                "watermarked_stock_preview")
+                log("info", f"photo candidate: '{headline[:60]}' - "
+                            "rejected (watermarked_stock_preview)")
+            elif state is not None and _photo_already_posted(state, img):
+                # Rebuild #7.16: DUPLICATE-PHOTO guard - this photo
+                # was already posted. The real-photo fallback below
+                # runs for the same story.
+                seen_imgs.add(img)
+                _log_photo_pick("og_image", img, False,
+                                "duplicate_photo")
+                log("info", f"photo candidate: '{headline[:60]}' - "
+                            "rejected (duplicate_photo - already posted)")
             else:
                 local = download_image(img, topic)
                 if local:
@@ -4737,16 +5273,21 @@ def _pick_fresh_promo_news(card, state):
                     # fetch_og_image, which already passed.
                     gate = _vision_gate(local, headline, vision)
                     if (vision or {}).get("watermark"):
-                        # Rebuild #7.15: a visibly watermarked stock
-                        # preview is rejected even when vision would
-                        # otherwise accept it - reason
+                        # Rebuild #7.15/#7.16: a stock-branded image
+                        # (ANY branding anywhere, corner credit bar
+                        # included) is rejected even when vision
+                        # would otherwise accept it - reason
                         # "watermarked_stock_preview". The real-photo
                         # fallback below runs for the same story.
                         seen_imgs.add(img)
+                        _log_photo_pick("og_image", img, False,
+                                        "watermarked_stock_preview")
                         log("info", f"photo candidate: '{headline[:60]}' - "
                                     "rejected (watermarked_stock_preview)")
                     elif gate is False:
                         seen_imgs.add(img)
+                        _log_photo_pick("og_image", img, False,
+                                        "topic_mismatch")
                         log("info", f"photo candidate: '{headline[:60]}' - "
                                     "rejected (vision NO - photo does not "
                                     "match the story)")
@@ -4769,6 +5310,7 @@ def _pick_fresh_promo_news(card, state):
                             cat = category_of.get(_norm_news_key(topic))
                             if cat:
                                 log("info", f"promo category: {cat}")
+                            _log_photo_pick("og_image", img, True, "vision_ok")
                             log("info", f"photo candidate: '{headline[:60]}' - "
                                         f"ACCEPTED og:image (from {src})")
                             return topic, headline, {
@@ -4779,6 +5321,7 @@ def _pick_fresh_promo_news(card, state):
                         cat = category_of.get(_norm_news_key(topic))
                         if cat:
                             log("info", f"promo category: {cat}")
+                        _log_photo_pick("og_image", img, True, "vision_ok")
                         log("info", f"photo candidate: '{headline[:60]}' - "
                                     f"ACCEPTED og:image (from {src})")
                         return topic, headline, {
@@ -4931,6 +5474,23 @@ def fetch_photo(topic, state=None):
         except Exception:
             found = None
         if found:
+            # Rebuild #7.16: a stock-branded candidate is skipped
+            # here - the next source function is tried instead.
+            if _stock_brand_reason(
+                    found.get("url") or "", found.get("page_url"),
+                    found.get("creator"), found.get("provider"),
+                    found.get("page_title"), found.get("alt")):
+                _log_photo_pick(found.get("source") or "stock",
+                                found.get("url") or "", False,
+                                "watermarked_stock_preview")
+                continue
+            # Rebuild #7.16: DUPLICATE-PHOTO guard (see _try_photo_query).
+            if state is not None and _photo_already_posted(
+                    state, found.get("url") or ""):
+                _log_photo_pick(found.get("source") or "stock",
+                                found.get("url") or "", False,
+                                "duplicate_photo")
+                continue
             local = download_image(found["url"], topic)
             if local:
                 found["local_path"] = local
@@ -5830,6 +6390,17 @@ def _card_threads_post(card, state):
         log("warning", f"card '{name}': no usable Threads account - post skipped")
         return False
     link = (card.get("link") or "").strip()
+    # Rebuild #7.16 HARD LINK GATE (see _card_bluesky_post L1): the
+    # posted URL must be EXACTLY the card's configured link,
+    # verbatim. A card with NO configured link posts NOTHING
+    # (no_configured_link). Runs BEFORE the pick, so a link-less
+    # card wastes no photo work.
+    if not link:
+        log("warning", f"card '{name}': no configured link - skipping "
+                       "(no_configured_link: only the card's own link "
+                       "may ever be posted)")
+        LAST_THREADS_SKIP = "no_configured_link"
+        return False
     topic, headline, photo = _pick_fresh_promo_news(card, state)
     image_url = (photo or {}).get("url", "") if photo else ""
     article_url = (photo or {}).get("article_url", "") if photo else ""
@@ -5846,7 +6417,10 @@ def _card_threads_post(card, state):
         LAST_THREADS_SKIP = LAST_BSKY_SKIP or "no_photo"
         return False
     headline = headline or topic
-    effective_link = link or article_url
+    # Rebuild #7.16: the link is the card's configured link,
+    # verbatim - the story's own URL (article_url) is NEVER
+    # substituted.
+    effective_link = link
     if _promo_topic_cooldown_left(state, headline) is not None:
         log("info", f"card '{name}': news story already used within "
                     f"24h - cooldown, skipping")
@@ -5885,6 +6459,16 @@ def _card_threads_post(card, state):
             log("info", f"card '{name}': Threads user {uid} daily limit "
                         "reached - skipping")
             continue
+        # Rebuild #7.16 HARD GATE (final choke point, like Bluesky):
+        # never submit a photo that was already posted.
+        if _photo_already_posted(state, image_url):
+            _log_photo_pick("threads", image_url, False,
+                            "duplicate_photo")
+            log("warning", f"card '{name}': photo already posted - "
+                           "discarding this story")
+            _discard_headline_this_run(headline)
+            LAST_THREADS_SKIP = "duplicate_photo"
+            return False
         res = retry_with_backoff(
             lambda: threads_submit(acc, uid, post_text,
                                    image_url or None),
@@ -5894,6 +6478,8 @@ def _card_threads_post(card, state):
             _record_promo_link_topic_posted(state, effective_link, headline)
             _record_promo_account_posted(state, headline, uid)
             record_threads_post(state, uid)
+            # Rebuild #7.16: record the POSTED photo URL (normalised).
+            _record_photo_posted(state, image_url)
             _record_threads_post_at(state, uid)
             if uid in _THREADS_ROTATED:
                 # Timestamp only (never a token value): the dashboard
@@ -5920,6 +6506,9 @@ def _post_threads_card(card, state, due_slots):
     made = 0
     cooldown_hit = False
     cap_hit = False
+    # Rebuild #7.16: hard-gate discards retried with the next story
+    # (bounded, 3 - see _post_bsky_card).
+    _tdiscards = 0
     gap_key = _threads_gap_key(card)
     if not dry and _threads_gap_left(state, gap_key) is not None:
         log("info", f"card '{name}': posted less than "
@@ -5951,6 +6540,14 @@ def _post_threads_card(card, state, due_slots):
         else:
             if LAST_THREADS_SKIP == "cooldown":
                 cooldown_hit = True
+            # Rebuild #7.16: a story discarded by the duplicate-photo
+            # gate is retried with the NEXT story (bounded to 3).
+            if LAST_THREADS_SKIP == "duplicate_photo" and _tdiscards < 3:
+                _tdiscards += 1
+                log("info", f"card '{name}': discarded story "
+                            "(duplicate_photo) - trying the next story "
+                            f"({_tdiscards}/3)")
+                continue
             break
     if made and not dry and due_slots:
         mark_slots_used(state, name, due_slots[:made])
@@ -5960,6 +6557,8 @@ def _post_threads_card(card, state, due_slots):
         return 0, "post cap reached"
     if made == 0 and LAST_THREADS_SKIP == "no_news":
         return 0, "no fresh news"
+    if made == 0 and LAST_THREADS_SKIP == "no_configured_link":
+        return 0, "no configured link - skipping (only the card's own link may be posted)"
     if made == 0 and LAST_THREADS_SKIP == "no_photo":
         # Rebuild #7.13: specific reason, never the generic message.
         return 0, "no photo after exhaustive search - never text-only"
@@ -7316,8 +7915,10 @@ def _card_bluesky_post(card, state, article, promo=False):
     - Promo (or a post card with a link): a FRESH news story is picked
       (rebuild #7.8 - ONLY USA political news and war news, rotating;
       NO fallback to other categories) and the photo is that story's
-      REAL online image (the news article's og:image; text/logo/
-      watermark is FINE; never Pollinations or stock). No verified
+      REAL online image (the news article's og:image; a news
+      outlet's OWN small corner logo is FINE - a STOCK AGENCY credit
+      anywhere is REJECTED, rebuild #7.16; never Pollinations or
+      stock-branded images). No verified
       real photo for that news = the attempt ends without a post,
       never link-only, never text-only (rebuild #7.13). The caption
       is written about THAT news story, so the same link gets a
@@ -7339,7 +7940,10 @@ def _card_bluesky_post(card, state, article, promo=False):
     failure keeps it for the next run.
     The photo is verified BEFORE logging in or writing any text, so a
     failed photo never wastes an AI call. The post text uses the
-    card's tone."""
+    card's tone.
+    Rebuild #7.16 LINK GATE: the posted URL is ALWAYS the card's
+    configured link, verbatim - a card with no link posts nothing
+    (no_configured_link)."""
     global LAST_BSKY_SKIP
     LAST_BSKY_SKIP = None
     name = card.get("name", "")
@@ -7352,11 +7956,23 @@ def _card_bluesky_post(card, state, article, promo=False):
         return False
     link = (card.get("link") or "").strip()
     use_link = promo or bool(link)
-    # Rebuild #7.8: the link that goes in the caption. The card's own
-    # link when it has one; otherwise (link-less card, fresh news)
-    # the picked story's own URL (set after the picker, from
-    # photo["article_url"]) - so a card with NO link still posts
-    # fresh news with a real link in the caption.
+    # Rebuild #7.16 HARD LINK GATE (user order 2026-12-03: "url যে আমি
+    # দিব সেটাই সব পোস্টে দিবে" - the URL the user gives is what goes
+    # in ALL posts). The posted URL must be EXACTLY the card's
+    # configured link, VERBATIM - never the article URL, never a
+    # different short link, never a homepage link. A card with NO
+    # configured link posts NOTHING: log reason no_configured_link
+    # and skip the item. This is the ONE case where skipping beats
+    # posting (posting the wrong link). The gate runs BEFORE any
+    # photo pick, so a link-less card wastes no photo/AI work and
+    # consumes no ready-queue item. SUPERSEDES the #7.8 behaviour
+    # (a link-less card posting the story's own URL).
+    if not link:
+        log("warning", f"card '{name}': no configured link - skipping "
+                       "(no_configured_link: only the card's own link "
+                       "may ever be posted)")
+        LAST_BSKY_SKIP = "no_configured_link"
+        return False
     effective_link = link
     if not use_link and not article:
         log("warning", f"card '{name}': no photo, skipped - nothing to post")
@@ -7404,9 +8020,10 @@ def _card_bluesky_post(card, state, article, promo=False):
                 _discard_ready_item(card, state, news_headline)
             LAST_BSKY_SKIP = "no_photo"
             return False
-        # Rebuild #7.8: a link-less card posts the story with the
-        # story's own URL (the picker carries it as article_url).
-        effective_link = link or (photo.get("article_url") or "")
+        # Rebuild #7.16: the link is the card's configured link,
+        # verbatim (L1 gate) - the story's own URL (article_url) is
+        # NEVER substituted, even for a link-less card.
+        effective_link = link
         # Defense in depth: the picker already skips used stories,
         # but never post a story that was used within 24h even if
         # the pick came from somewhere else.
@@ -7442,6 +8059,15 @@ def _card_bluesky_post(card, state, article, promo=False):
         # a real-photo search for the title; if that fails, skip.
         need_replacement = (_is_pollinations_url(image_url)
                             or _is_logo_image_url(image_url))
+        # Rebuild #7.16: a stock-branded article image never reaches
+        # the vision gate - swap it for a real-photo search instead.
+        if not need_replacement and _stock_brand_reason(image_url):
+            _log_photo_pick("article", image_url, False,
+                            "watermarked_stock_preview")
+            log("info", f"card '{name}': article image rejected "
+                        "(watermarked_stock_preview) - searching for "
+                        "a real photo")
+            need_replacement = True
         local = None
         if not need_replacement:
             local = download_image(image_url, title)
@@ -7458,10 +8084,13 @@ def _card_bluesky_post(card, state, article, promo=False):
                 need_replacement = True
                 local = None
             elif _vg.get("watermark"):
-                # Rebuild #7.15: a visibly watermarked stock preview
-                # is rejected even when vision would otherwise accept
+                # Rebuild #7.15/#7.16: a stock-branded image (ANY
+                # branding anywhere, corner credit bar included) is
+                # rejected even when vision would otherwise accept
                 # it - reason "watermarked_stock_preview". Falls back
                 # to a real-photo search, like a vision NO.
+                _log_photo_pick("article", image_url, False,
+                                "watermarked_stock_preview")
                 log("info", f"card '{name}': article image rejected "
                             "(watermarked_stock_preview) - searching for "
                             "a real photo")
@@ -7549,7 +8178,10 @@ def _card_bluesky_post(card, state, article, promo=False):
                         return False
                     text = hook
             hook_text = text
-            text = _fit_bsky_text(text, effective_link, _next_bsky_cta(state))
+            # Rebuild #7.16: caption HARD gate (fitting) - shorten
+            # the hook, keep CTA + link, never over 300 graphemes.
+            text = _enforce_bsky_caption(text, effective_link,
+                                         _next_bsky_cta(state))
             if text is None:
                 # Rebuild #7.9: the story link itself is too long for
                 # a Bluesky post (a Google News URL can be 570+
@@ -7580,12 +8212,20 @@ def _card_bluesky_post(card, state, article, promo=False):
             text = (card.get("text") or "").strip()
             if not text:
                 text = (ai_write(
+                    # Rebuild #7.16 LINK GATE: the AI is told the
+                    # CARD's configured link, never the article URL
+                    # (it could otherwise echo the article URL into
+                    # the hook - see _enforce_bsky_caption's strip).
                     BSKY_POST_PROMPT.format(headline=article["title"],
-                                            link=article["url"], tone=tone_text),
+                                            link=link, tone=tone_text),
                     max_tokens=400) or "").strip()
             if not text:
                 text = article["title"]
-            text = _fit_bsky_text(text, article["url"], _next_bsky_cta(state))
+            # Rebuild #7.16: caption HARD gate (fitting) - and the
+            # LINK GATE: the caption carries the card's configured
+            # link, never the article URL.
+            text = _enforce_bsky_caption(text, link,
+                                         _next_bsky_cta(state))
             if text is None:
                 # Rebuild #7.9: the article link itself is too long
                 # for a Bluesky post - skip cleanly, never send it.
@@ -7594,11 +8234,55 @@ def _card_bluesky_post(card, state, article, promo=False):
                 LAST_BSKY_SKIP = "link_too_long"
                 return False
             label = f"card post ({acc['handle']})"
+        # Rebuild #7.16 HARD GATES - the final choke point before
+        # submit. NO path may send a rejected photo or an over-long
+        # caption: a violation here DISCARDS the story (never a
+        # silent truncation, never a post) and the caller retries
+        # with the next story (see _post_bsky_card). The stock and
+        # duplicate checks re-run here because the photo was picked
+        # earlier - a ready-queue item, or a photo posted by another
+        # path since the pick, must not slip through.
+        _final_photo_url = ((photo.get("url") if use_link else image_url)
+                            or "")
+        if _final_photo_url and _stock_brand_reason(_final_photo_url):
+            _log_photo_pick("final", _final_photo_url, False,
+                            "watermarked_stock_preview")
+            log("warning", f"card '{name}': photo failed the final "
+                           "stock-brand gate - discarding this story")
+            if from_queue:
+                _discard_ready_item(card, state, news_headline)
+            _discard_headline_this_run(news_headline)
+            LAST_BSKY_SKIP = "photo_rejected"
+            return False
+        if _final_photo_url and _photo_already_posted(state,
+                                                      _final_photo_url):
+            _log_photo_pick("final", _final_photo_url, False,
+                            "duplicate_photo")
+            log("warning", f"card '{name}': photo already posted - "
+                           "discarding this story")
+            if from_queue:
+                _discard_ready_item(card, state, news_headline)
+            _discard_headline_this_run(news_headline)
+            LAST_BSKY_SKIP = "duplicate_photo"
+            return False
+        if _bsky_grapheme_len(text) > BSKY_MAX_CHARS:
+            log("warning", f"card '{name}': caption "
+                           f"{_bsky_grapheme_len(text)} graphemes - over "
+                           "the 300 limit, discarding this story (never "
+                           "posted long)")
+            if from_queue:
+                _discard_ready_item(card, state, news_headline)
+            _discard_headline_this_run(news_headline)
+            LAST_BSKY_SKIP = "caption_too_long"
+            return False
         if retry_with_backoff(
                 lambda: bluesky_post(client, text, image_path=image_path,
                                      image_alt=image_alt or (article["title"] if article else "")),
                 attempts=3, base_delay=5, label=label):
             record_bsky_post(state, acc["handle"])
+            # Rebuild #7.16: record the POSTED photo URL (normalised)
+            # so the duplicate-photo guard rejects it next time.
+            _record_photo_posted(state, _final_photo_url)
             if use_link:
                 # Rebuild #7.1: record the news story AND the exact
                 # caption as used, so neither is reused within 24h.
@@ -7667,6 +8351,9 @@ def _post_bsky_card(card, state, due_slots):
     # neither check nor record the gap. Rebuild #7.8: the gap is keyed
     # by ACCOUNT handle (not card name), so two cards sharing one
     # account cannot burst-post to it.
+    # Rebuild #7.16: hard-gate discards retried with the next story
+    # (bounded - a story discarded 3 times ends the slot, never a loop).
+    _discards = 0
     gap_key = _bsky_gap_key(card)
     if not dry and _bsky_gap_left(state, gap_key) is not None:
         log("info", f"card '{name}': posted less than "
@@ -7736,6 +8423,17 @@ def _post_bsky_card(card, state, due_slots):
         else:
             if LAST_BSKY_SKIP == "cooldown":
                 cooldown_hit = True
+            # Rebuild #7.16: a story discarded by a submit-time hard
+            # gate (duplicate photo / rejected photo / over-long
+            # caption) is retried with the NEXT story - the picker
+            # skips the discarded headline this run. Bounded to 3.
+            if LAST_BSKY_SKIP in ("duplicate_photo", "photo_rejected",
+                                  "caption_too_long") and _discards < 3:
+                _discards += 1
+                log("info", f"card '{name}': discarded story "
+                            f"({LAST_BSKY_SKIP}) - trying the next story "
+                            f"({_discards}/3)")
+                continue
             break
     if made and not dry and due_slots:
         mark_slots_used(state, name, due_slots[:made])
@@ -7765,6 +8463,10 @@ def _post_bsky_card(card, state, due_slots):
         # Rebuild #7.13: login worked and the photo was ready, but
         # the SEND failed after retries (rate limit / network / API).
         return 0, "Bluesky post submit failed after retries"
+    if made == 0 and LAST_BSKY_SKIP == "no_configured_link":
+        # Rebuild #7.16: the card has no link of its own - skipping
+        # is CORRECT here (never post a substitute URL).
+        return 0, "no configured link - skipping (only the card's own link may be posted)"
     if made == 0 and LAST_BSKY_SKIP == "no_news":
         # Rebuild #7.8: no fresh Political/War news with a verified
         # people's photo - a clean skip, NOT a failure, no retry.
