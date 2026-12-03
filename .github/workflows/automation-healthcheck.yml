@@ -1,0 +1,128 @@
+# Automation Website - daily source health check (rebuild #7.14)
+# Probes every photo source + Bluesky login + Blogger reachability
+# and writes the report into data/state.json + data/dashboard.json +
+# data/logs.json, so the dashboard shows live source health and a RED
+# banner only when ALL photo sources are down.
+#
+# Runs once a day at 02:00 UTC (08:00 Dhaka) - NOT every 10 minutes
+# like the worker, so probes never add traffic to posting runs.
+# The check never posts anything and uses no AI quota.
+# Secrets needed (Settings -> Secrets and variables -> Actions):
+#   BLUESKY_ACCOUNTS      JSON list: [{"handle":"...","app_password":"..."}]
+#   BLOG_ID               Blogger blog id
+#   PEXELS_API_KEY        (optional) Pexels free key for photos
+#                         (new-key issuance is PAUSED since Oct 2026 -
+#                         without a key Pexels reports not_configured)
+#   PIXABAY_API_KEY       (optional) Pixabay free key for photos
+name: Automation Health Check
+
+concurrency:
+  group: automation-healthcheck
+  cancel-in-progress: false
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run source health check
+        run: python app.py --health-check
+        env:
+          BLUESKY_ACCOUNTS: ${{ secrets.BLUESKY_ACCOUNTS }}
+          BLOG_ID: ${{ secrets.BLOG_ID }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+
+      - name: Commit health report back
+        if: always()
+        # Same merge as the Bluesky workflow (rebuild #7.5): the
+        # health report lives in data/state.json + data/dashboard.json
+        # + data/logs.json, and the push MUST land or the dashboard
+        # never shows it. Always runs, even if the check itself
+        # reported all sources down (the check exits 0 by design).
+        run: |
+          git config user.name "automation-bot"
+          git config user.email "automation-bot@users.noreply.github.com"
+          mkdir -p /tmp/worker-state
+          cp data/state.json data/logs.json data/dashboard.json /tmp/worker-state/ 2>/dev/null || true
+          cat > /tmp/merge_state.py <<'PYEOF'
+          """Merge the health check's just-saved state into the remote
+          state.json (fresh from origin/main). Uses
+          app.merge_worker_state (tested) - it knows how to merge
+          photo_sources and source_health."""
+          import json, os, shutil, sys
+          sys.path.insert(0, ".")
+          from app import merge_worker_state
+          def load_dict(p):
+              try:
+                  with open(p, encoding="utf-8") as f:
+                      d = json.load(f)
+                  return d if isinstance(d, dict) else {}
+              except Exception:
+                  return {}
+          def load_list(p):
+              try:
+                  with open(p, encoding="utf-8") as f:
+                      d = json.load(f)
+                  return d if isinstance(d, list) else []
+              except Exception:
+                  return []
+          remote = load_dict("data/state.json")
+          local = load_dict("/tmp/worker-state/state.json")
+          merged = merge_worker_state(remote, local)
+          with open("data/state.json", "w", encoding="utf-8") as f:
+              json.dump(merged, f, ensure_ascii=False, indent=2)
+          seen = {}
+          for e in load_list("data/logs.json") + load_list("/tmp/worker-state/logs.json"):
+              if isinstance(e, dict):
+                  seen[(e.get("created_at"), e.get("level"), e.get("message"))] = e
+          merged_logs = sorted(seen.values(),
+                               key=lambda e: str(e.get("created_at") or ""),
+                               reverse=True)[:500]
+          with open("data/logs.json", "w", encoding="utf-8") as f:
+              json.dump(merged_logs, f, ensure_ascii=False, indent=2)
+          if os.path.exists("/tmp/worker-state/dashboard.json"):
+              shutil.copyfile("/tmp/worker-state/dashboard.json",
+                              "data/dashboard.json")
+          print("health state merged: "
+                f"{len(merged.get('photo_sources') or {})} photo sources, "
+                f"{len(merged_logs)} log entries")
+          PYEOF
+          pushed=""
+          for i in 1 2 3; do
+            git fetch origin main || true
+            git checkout -B main origin/main || git checkout main || true
+            python3 /tmp/merge_state.py
+            git add data/state.json data/logs.json data/dashboard.json
+            if git diff --cached --quiet; then
+              echo "no health changes to commit - state already current"
+              pushed="done"
+              break
+            fi
+            git commit -m "automation health check update" || true
+            if git push origin main; then
+              echo "health state pushed (attempt $i)"
+              pushed="done"
+              break
+            fi
+            echo "push attempt $i failed - retrying"
+            sleep 5
+          done
+          [ -n "$pushed" ] || echo "WARNING: health state push failed - report NOT persisted this run (check the next run)"
