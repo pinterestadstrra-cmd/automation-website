@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T05:27:02.051019+00:00",
-  "last_run": "2026-12-03T05:24:48.767493+00:00",
-  "runs": 370,
+  "generated_at": "2026-12-03T05:29:38.473766+00:00",
+  "last_run": "2026-12-03T05:28:18.146321+00:00",
+  "runs": 371,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
@@ -44,7 +44,7 @@
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
     "mastodon.social": "2026-12-03T05:25:50.100108+00:00",
-    "Marko XD": "2026-12-03T05:27:01.903641+00:00"
+    "Marko XD": "2026-12-03T05:28:28.992995+00:00"
   },
   "file_card_stats": {
     "BlueSky Trend": {
@@ -63,17 +63,17 @@
     },
     "mastodon.social": {
       "success": 23,
-      "fail": 126,
+      "fail": 127,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-03T05:25:50.100105+00:00"
+      "last_run": "2026-12-03T05:29:38.299241+00:00"
     },
     "Marko XD": {
       "success": 0,
-      "fail": 2,
+      "fail": 3,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-03T05:27:01.903638+00:00"
+      "last_run": "2026-12-03T05:28:28.992992+00:00"
     }
   },
   "file_cards": [
@@ -91,7 +91,7 @@
       "posts_per_day": 24,
       "schedule_times": [],
       "last_run": "2026-12-03T05:25:50.100108+00:00",
-      "runs_today": 4,
+      "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
         "2026-12-03T11:40:50.100108+06:00",
@@ -108,7 +108,7 @@
         "2026-12-03T16:00:00+06:00"
       ],
       "success": 23,
-      "fail": 126,
+      "fail": 127,
       "last_error": "post failed or skipped",
       "color": "",
       "notes": "",
@@ -162,15 +162,15 @@
       "interval_minutes": 15,
       "posts_per_day": 10,
       "schedule_times": [],
-      "last_run": "2026-12-03T05:27:01.903641+00:00",
-      "runs_today": 2,
+      "last_run": "2026-12-03T05:28:28.992995+00:00",
+      "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-03T11:42:01.903641+06:00",
-        "2026-12-03T11:57:01.903641+06:00",
-        "2026-12-03T12:12:01.903641+06:00",
-        "2026-12-03T12:27:01.903641+06:00",
-        "2026-12-03T12:42:01.903641+06:00"
+        "2026-12-03T11:43:28.992995+06:00",
+        "2026-12-03T11:58:28.992995+06:00",
+        "2026-12-03T12:13:28.992995+06:00",
+        "2026-12-03T12:28:28.992995+06:00",
+        "2026-12-03T12:43:28.992995+06:00"
       ],
       "next_post_times": [
         "2026-12-03T12:00:00+06:00",
@@ -180,7 +180,7 @@
         "2026-12-03T21:39:00+06:00"
       ],
       "success": 0,
-      "fail": 2,
+      "fail": 3,
       "last_error": "post failed or skipped",
       "color": "",
       "notes": "",
@@ -305,7 +305,7 @@
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-03T05:24:48.769043+00:00"
+      "time": "2026-12-03T05:28:18.147812+00:00"
     }
   ],
   "dry_run": false,
@@ -329,302 +329,302 @@
   "logs": [
     {
       "level": "info",
-      "message": "card 'Marko XD' ran (skipped: post failed or skipped)",
-      "created_at": "2026-12-03T05:27:01.903661+00:00",
-      "card": "Marko XD"
+      "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
+      "created_at": "2026-12-03T05:29:38.299276+00:00",
+      "card": "mastodon.social"
     },
     {
       "level": "info",
-      "message": "card 'Marko XD': run failed (2/2 retries) - next retry at 11:57 Dhaka",
-      "created_at": "2026-12-03T05:27:01.902488+00:00",
-      "card": "Marko XD"
+      "message": "card 'mastodon.social': retries exhausted (2) - waiting for the normal interval",
+      "created_at": "2026-12-03T05:29:38.298188+00:00",
+      "card": "mastodon.social"
     },
     {
       "level": "warning",
-      "message": "bluesky login failed for @markoxd.bsky.social: 400 InvalidEmail: Invalid email address: Address local part cannot be empty",
-      "created_at": "2026-12-03T05:27:01.900809+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 1024x768 (ratio 1.33) - unchanged",
-      "created_at": "2026-12-03T05:27:01.796991+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 1024x768 (ratio 1.33) - kept, no crop",
-      "created_at": "2026-12-03T05:27:01.795895+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'Live Updates: Iran vows to break stalemate in 9-month war as'",
-      "created_at": "2026-12-03T05:27:01.794135+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=10 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-03T05:27:01.771826+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-03T05:27:01.770542+00:00",
-      "card": "Marko XD"
+      "message": "card 'mastodon.social': mastodon submit failed",
+      "created_at": "2026-12-03T05:29:38.296517+00:00",
+      "card": "mastodon.social"
     },
     {
       "level": "warning",
-      "message": "bluesky login failed for @markoxd.bsky.social: 400 InvalidEmail: Invalid email address: Address local part cannot be empty",
-      "created_at": "2026-12-03T05:27:01.769072+00:00",
+      "message": "mastodon status post failed (HTTP 403)",
+      "created_at": "2026-12-03T05:29:28.293745+00:00",
       "card": ""
     },
     {
       "level": "warning",
-      "message": "bluesky login failed for @markoxd.bsky.social: 400 InvalidEmail: Invalid email address: Address local part cannot be empty",
-      "created_at": "2026-12-03T05:27:01.438520+00:00",
+      "message": "mastodon submit: empty result, retry 1/2 in 5s",
+      "created_at": "2026-12-03T05:29:22.921261+00:00",
       "card": ""
     },
     {
       "level": "warning",
-      "message": "bluesky login failed for @markoxd.bsky.social: 400 InvalidEmail: Invalid email address: Address local part cannot be empty",
-      "created_at": "2026-12-03T05:27:01.369923+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for @markoxd.bsky.social: 400 InvalidEmail: Invalid email address: Address local part cannot be empty",
-      "created_at": "2026-12-03T05:27:00.790886+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for @markoxd.bsky.social: 400 InvalidEmail: Invalid email address: Address local part cannot be empty",
-      "created_at": "2026-12-03T05:27:00.410907+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for @markoxd.bsky.social: 400 InvalidEmail: Invalid email address: Address local part cannot be empty",
-      "created_at": "2026-12-03T05:27:00.085178+00:00",
+      "message": "mastodon status post failed (HTTP 403)",
+      "created_at": "2026-12-03T05:29:22.918942+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=10 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-03T05:26:58.848939+00:00",
-      "card": "Marko XD"
+      "message": "card 'mastodon.social': no verified photo - posting text-only to Mastodon",
+      "created_at": "2026-12-03T05:29:02.813055+00:00",
+      "card": "mastodon.social"
     },
     {
       "level": "info",
-      "message": "card 'Marko XD': retry 1/2 after failure - due now",
-      "created_at": "2026-12-03T05:26:58.847717+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Iran war updates: Tanker attacked in Hormuz as energy threat' for card 'Marko XD' (queue now 2)",
-      "created_at": "2026-12-03T05:26:58.846101+00:00",
+      "message": "promo: fresh news exists but no real image could be fetched - skipping",
+      "created_at": "2026-12-03T05:29:02.741922+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo candidate: 'Iran war updates: Tanker attacked in Hormuz as energy threat' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-03T05:26:54.891864+00:00",
+      "message": "promo: photo search done - 7 candidate(s) tried, 6 fresh stories with a photo attempt, 6 real-photo search(es), no usable photo",
+      "created_at": "2026-12-03T05:29:02.740966+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-03T05:26:54.890765+00:00",
+      "message": "promo: story budget reached (6 fresh stories) - stopping the search",
+      "created_at": "2026-12-03T05:29:02.739984+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Iran war updates: Tanker attacked in Hormuz as energy threat': https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg (from bing-images, query 'Iran war updates: Tanker attacked in Hormuz as energy threats continue - Al Jazeera', page: https://www.eurasiareview.com/02122026-influenza-crisis-in-iran-with-11-deaths-reported-since-late-o - matches 2 key entities (iran, tanker))",
-      "created_at": "2026-12-03T05:26:54.889619+00:00",
+      "message": "promo: story 6/6 tried: 'Momentum grows for Iran war funding guardrails ahead of shut' - no usable photo, trying the next story",
+      "created_at": "2026-12-03T05:29:02.738983+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo candidate: 'Momentum grows for Iran war funding guardrails ahead of shut' - rejected (no real photo found for this story)",
+      "created_at": "2026-12-03T05:29:02.737944+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: no real photo found for 'Momentum grows for Iran war funding guardrails ahead of shutdown deadline - Politico' (9 download(s) tried)",
+      "created_at": "2026-12-03T05:29:02.736746+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: candidate rejected (download/verify failed): https://d1avenlh0i1xmr.cloudfront.net/large/3aefeefd-2377-40d6-87da-776985f9cda2/momemntum.jpg",
+      "created_at": "2026-12-03T05:29:02.735386+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: rejected (vision down, strict check): https://i.ytimg.com/vi/NIVNfI0RN2k/maxresdefault.jpg - source page title names only 1 of 10 key entities - not a news article about the story",
+      "created_at": "2026-12-03T05:29:01.776184+00:00",
       "card": ""
     },
     {
       "level": "info",
       "message": "vision: budget used (3 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-03T05:26:54.888067+00:00",
+      "created_at": "2026-12-03T05:29:01.757763+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war updates: Tanker attacked in Hormuz as energy threat'",
-      "created_at": "2026-12-03T05:26:54.135286+00:00",
+      "message": "photo: rejected (vision down, strict check): https://image.slideserve.com/1464153/slide2-l.jpg - source page title names only 1 of 10 key entities - not a news article about the story",
+      "created_at": "2026-12-03T05:29:01.577825+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war updates: Tanker attacked in Hormuz as energy threat'",
-      "created_at": "2026-12-03T05:26:53.846409+00:00",
+      "message": "vision: budget used (3 checks) - keyword check decides this candidate",
+      "created_at": "2026-12-03T05:29:01.521437+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran war updates: Tanker attacked in Hormuz as energy threat'",
-      "created_at": "2026-12-03T05:26:53.705065+00:00",
+      "message": "photo: rejected (vision down, strict check): https://www.wikihow.com/images/3/38/Calculate-Momentum-Step-1.jpg - source page title names only 0 of 10 key entities - not a news article about the story",
+      "created_at": "2026-12-03T05:29:01.426224+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran war updates: Tanker attacked in Hormuz as energy threat'",
-      "created_at": "2026-12-03T05:26:53.633051+00:00",
+      "message": "vision: budget used (3 checks) - keyword check decides this candidate",
+      "created_at": "2026-12-03T05:29:01.424933+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/656/23031669743_0f54dbf6c7_b.jpg",
+      "created_at": "2026-12-03T05:29:01.314305+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/8478/8272186398_4e02544096_b.jpg",
+      "created_at": "2026-12-03T05:29:01.278901+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/8077/8272186542_e004cae6e2_b.jpg",
+      "created_at": "2026-12-03T05:29:01.242104+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/8480/8272186894_47e6d814d4_b.jpg",
+      "created_at": "2026-12-03T05:29:01.200556+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/5310/5793588696_b68d50398f_b.jpg",
+      "created_at": "2026-12-03T05:29:01.165518+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "bing-images: 4 candidate(s) for 'Momentum'",
+      "created_at": "2026-12-03T05:29:01.127312+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "google-images: 0 candidate(s) for 'Momentum'",
+      "created_at": "2026-12-03T05:29:00.987455+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "wikimedia: search HTTP 429 for 'Momentum'",
+      "created_at": "2026-12-03T05:29:00.855956+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "openverse: 5 result(s) for 'Momentum'",
+      "created_at": "2026-12-03T05:29:00.738874+00:00",
       "card": ""
     },
     {
       "level": "info",
       "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-12-03T05:26:53.277305+00:00",
+      "created_at": "2026-12-03T05:29:00.524739+00:00",
       "card": ""
     },
     {
       "level": "info",
       "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-12-03T05:26:53.276125+00:00",
+      "created_at": "2026-12-03T05:29:00.523832+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo candidate: 'Iran war updates: Tanker attacked in Hormuz as energy threat' - rejected (no og:image)",
-      "created_at": "2026-12-03T05:26:53.274958+00:00",
+      "message": "photo: topical search found nothing for 'Momentum grows for Iran war funding guardrails ahe' - trying entity search 'Momentum'",
+      "created_at": "2026-12-03T05:29:00.522963+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcE45dDJfOVhEV2dsTG5PdXdfci1GbWo0Z1JwUEx4cW1nejNCMmMxTzYyc1VMX09rbE9) - skipping, og:image would be the logo",
-      "created_at": "2026-12-03T05:26:53.272576+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://d1avenlh0i1xmr.cloudfront.net/large/3aefeefd-2377-40d6-87da-776985f9cda2/momemntum.jpg (page: https://www.slideserve.com/lynch/momentum-and-momentum-conservation-powerpoint-ppt-presentation | Mo - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.521988+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo candidate: 'Live Updates: Iran vows to break stalemate in 9-month war as' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-03T05:26:52.742822+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://i.ytimg.com/vi/NIVNfI0RN2k/maxresdefault.jpg (page: https://www.teachoo.com/10177/3050/What-is-Momentum/category/Concepts/ | Introduction to Momentum, F - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.521025+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "promo: story 1/6 tried: 'Inside Iran’s front line in the battle for the Strait of Hor' - no usable photo, trying the next story",
-      "created_at": "2026-12-03T05:26:52.741269+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://image.slideserve.com/1464153/slide2-l.jpg (page: https://www.youtube.com/watch?v=NIVNfI0RN2k | PPT - Momentum PowerPoint Presentation, free download  - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.520041+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo candidate: 'Inside Iran’s front line in the battle for the Strait of Hor' - rejected (no real photo found for this story)",
-      "created_at": "2026-12-03T05:26:52.738877+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://www.wikihow.com/images/3/38/Calculate-Momentum-Step-1.jpg (page: https://www.slideserve.com/gitano/momentum | Cómo calcular el moméntum: 5 Pasos (con imágenes) - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.519027+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: no real photo found for 'Inside Iran’s front line in the battle for the Strait of Hormuz - CNN' (9 download(s) tried)",
-      "created_at": "2026-12-03T05:26:52.737817+00:00",
+      "message": "bing-images: 4 candidate(s) for 'Momentum grows Iran war funding'",
+      "created_at": "2026-12-03T05:29:00.516725+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://images.fanart.tv/fanart/inside-642dab7068023.jpg",
-      "created_at": "2026-12-03T05:26:52.736434+00:00",
+      "message": "google-images: 0 candidate(s) for 'Momentum grows Iran war funding'",
+      "created_at": "2026-12-03T05:29:00.323129+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: rejected (vision down, strict check): https://static.metacritic.com/images/products/movies/1/dfea420816398804676fb047989a270f.jpg - source page title names only 1 of 8 key entities - not a news article about the story",
-      "created_at": "2026-12-03T05:26:52.675550+00:00",
+      "message": "wikimedia: search HTTP 429 for 'Momentum grows Iran war funding'",
+      "created_at": "2026-12-03T05:29:00.206075+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "vision: budget used (3 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-03T05:26:52.674178+00:00",
+      "message": "openverse: 0 result(s) for 'Momentum grows Iran war funding'",
+      "created_at": "2026-12-03T05:29:00.179782+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: rejected (vision NO): https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/09/inside.jpg",
-      "created_at": "2026-12-03T05:26:52.623372+00:00",
+      "message": "pixabay: API key not configured - skipping",
+      "created_at": "2026-12-03T05:29:00.083204+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "vision: NO - photo rejected for 'Inside Iran’s front line in the battle for the Str' (. The photo is a screenshot from the video game \"Inside,\" featuring a fictional animated character in a dystopian setting, unrelated to the Strait of )",
-      "created_at": "2026-12-03T05:26:52.621851+00:00",
+      "message": "pexels: API key not configured - skipping",
+      "created_at": "2026-12-03T05:29:00.082254+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: rejected (vision NO): https://images7.alphacoders.com/714/thumb-1920-714362.jpg",
-      "created_at": "2026-12-03T05:26:49.987692+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://d1avenlh0i1xmr.cloudfront.net/large/3aefeefd-2377-40d6-87da-776985f9cda2/momemntum.jpg (page: https://www.slideserve.com/lynch/momentum-and-momentum-conservation-powerpoint-ppt-presentation | Mo - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.081363+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "vision: NO - photo rejected for 'Inside Iran’s front line in the battle for the Str' (\nThe image is a screenshot from the video game *Inside*, not a real photograph related to Iran or the Strait of Hormuz.)",
-      "created_at": "2026-12-03T05:26:49.986160+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://i.ytimg.com/vi/NIVNfI0RN2k/maxresdefault.jpg (page: https://www.teachoo.com/10177/3050/What-is-Momentum/category/Concepts/ | Introduction to Momentum, F - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.080410+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/2483/3962411384_cb77277b24_b.jpg",
-      "created_at": "2026-12-03T05:26:46.720771+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://image.slideserve.com/1464153/slide2-l.jpg (page: https://www.youtube.com/watch?v=NIVNfI0RN2k | PPT - Momentum PowerPoint Presentation, free download  - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.079250+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/2475/3833482800_ac54b003f2_b.jpg",
-      "created_at": "2026-12-03T05:26:46.678058+00:00",
+      "message": "photo: rejected (irrelevant to 'Momentum grows for Iran war funding guardrails ahe'): https://www.wikihow.com/images/3/38/Calculate-Momentum-Step-1.jpg (page: https://www.slideserve.com/gitano/momentum | Cómo calcular el moméntum: 5 Pasos (con imágenes) - only 1 of 10 key entities in the source page)",
+      "created_at": "2026-12-03T05:29:00.078062+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/7416/11047491385_7fbefb4e9e_b.jpg",
-      "created_at": "2026-12-03T05:26:46.633845+00:00",
+      "message": "bing-images: 4 candidate(s) for 'Momentum grows for Iran war funding guardrails ahead of shut'",
+      "created_at": "2026-12-03T05:29:00.054333+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: rejected (vision NO): https://live.staticflickr.com/3562/3665477944_4a5f4af931_b.jpg",
-      "created_at": "2026-12-03T05:26:46.591079+00:00",
+      "message": "google-images: 0 candidate(s) for 'Momentum grows for Iran war funding guardrails ahead of shut'",
+      "created_at": "2026-12-03T05:28:59.899408+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "vision: NO - photo rejected for 'Inside Iran’s front line in the battle for the Str' (. The photo shows the ceiling of the United States Capitol dome, which is unrelated to Iran's front line in the Strait of Hormuz.)",
-      "created_at": "2026-12-03T05:26:46.588759+00:00",
+      "message": "wikimedia: search HTTP 429 for 'Momentum grows for Iran war funding guardrails ahead of shut'",
+      "created_at": "2026-12-03T05:28:59.783516+00:00",
       "card": ""
     },
     {
       "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/5301/5613332104_cc1c86c53e_b.jpg",
-      "created_at": "2026-12-03T05:26:41.288723+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Inside'",
-      "created_at": "2026-12-03T05:26:41.243065+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Inside'",
-      "created_at": "2026-12-03T05:26:41.066057+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Inside'",
-      "created_at": "2026-12-03T05:26:40.943666+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Inside'",
-      "created_at": "2026-12-03T05:26:40.883608+00:00",
+      "message": "openverse: 0 result(s) for 'Momentum grows for Iran war funding guardrails ahead of shut'",
+      "created_at": "2026-12-03T05:28:59.757191+00:00",
       "card": ""
     }
   ]
