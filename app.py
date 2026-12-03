@@ -657,6 +657,35 @@ def merge_worker_state(remote, local):
             merged[k] = remote[k]
         elif local.get(k):
             merged[k] = local[k]
+    # Rebuild #7.14: photo source health is owned by whoever ran
+    # last - per source the NEWER last_check wins (so a re-enable is
+    # never overwritten by a stale disable), counters take the max
+    # (they only grow). Without this the commit-back would DROP the
+    # worker's health data (merged starts from remote).
+    _ps_remote = remote.get("photo_sources") or {}
+    _ps_local = local.get("photo_sources") or {}
+    _ps = {}
+    for _name in set(_ps_remote) | set(_ps_local):
+        _r = _ps_remote.get(_name) if isinstance(_ps_remote.get(_name), dict) else {}
+        _l = _ps_local.get(_name) if isinstance(_ps_local.get(_name), dict) else {}
+        _newer = _l if str(_l.get("last_check") or "") >= str(_r.get("last_check") or "") else _r
+        _m = dict(_newer)
+        for _ck in ("success", "failures"):
+            try:
+                _m[_ck] = max(int(_r.get(_ck) or 0), int(_l.get(_ck) or 0))
+            except Exception:
+                pass
+        if _m:
+            _ps[_name] = _m
+    if _ps:
+        merged["photo_sources"] = _ps
+    _sh_remote = remote.get("source_health") or {}
+    _sh_local = local.get("source_health") or {}
+    if str(_sh_local.get("checked_at") or "") >= str(_sh_remote.get("checked_at") or ""):
+        if _sh_local:
+            merged["source_health"] = _sh_local
+    elif _sh_remote:
+        merged["source_health"] = _sh_remote
     return merged
 
 
@@ -815,6 +844,7 @@ def write_dashboard_json(state):
                 "reply_skip_words": c.get("reply_skip_words", ""),
                 "bsky_image_ratio": card_bsky_image_ratio(c),
             })
+        _src_report = _photo_sources_report(state)
         data = {
             "generated_at": now_iso(),
             "last_run": state.get("last_run", ""),
@@ -854,6 +884,9 @@ def write_dashboard_json(state):
             "accounts_detail": accounts_detail,
             "threads_accounts_detail": threads_accounts_detail,
             "health": health_check(state),
+            "photo_sources": _src_report["sources"],
+            "photo_sources_all_down": _src_report["all_down"],
+            "photo_sources_checked_at": _src_report["checked_at"],
             "issues": get_issues(state),
             "dry_run": is_dry_run(),
             "circuit_breaker": {
@@ -1204,21 +1237,25 @@ def _photo_ok(meta):
     return not any(w in title for w in BAD_PHOTO_WORDS)
 
 
-def _pexels_photo(topic):
+def _pexels_photo(topic, state=None):
     """First real photo from Pexels (needs PEXELS_API_KEY). Rebuild
     #7.4: logs WHY nothing is found (no key / HTTP status / result
     count / rejection reason) instead of silently returning None -
     the workflow log must show which source failed and why."""
     if not PEXELS_API_KEY:
-        log("info", "pexels: API key not configured - skipping")
+        # Rebuild #7.14: a missing key is 'not configured', never a
+        # failure - and never log-spam on every photo query.
+        _mark_source_not_configured(state, "pexels")
         return None
     try:
         r = requests.get("https://api.pexels.com/v1/search",
                          params={"query": topic, "per_page": 5, "orientation": "landscape"},
                          headers={"Authorization": PEXELS_API_KEY}, timeout=20)
         if r.status_code != 200:
+            _record_source_failure(state, "pexels", f"HTTP {r.status_code}")
             log("info", f"pexels: search HTTP {r.status_code} for '{topic[:60]}'")
             return None
+        _record_source_success(state, "pexels")
         photos = r.json().get("photos", [])
         log("info", f"pexels: {len(photos)} result(s) for '{topic[:60]}'")
         for p in photos:
@@ -1235,15 +1272,18 @@ def _pexels_photo(topic):
             if url:
                 log("info", f"pexels: rejected candidate (bad title): {url[:100]}")
     except Exception as e:
+        _record_source_failure(state, "pexels", str(e))
         log("warning", f"pexels error: {e}")
     return None
 
 
-def _pixabay_photo(topic):
+def _pixabay_photo(topic, state=None):
     """First real photo from Pixabay (needs PIXABAY_API_KEY). Rebuild
     #7.4: logs WHY nothing is found, like _pexels_photo."""
     if not PIXABAY_API_KEY:
-        log("info", "pixabay: API key not configured - skipping")
+        # Rebuild #7.14: see _pexels_photo (not configured, never a
+        # failure, never log-spam).
+        _mark_source_not_configured(state, "pixabay")
         return None
     try:
         r = requests.get("https://pixabay.com/api/",
@@ -1252,8 +1292,10 @@ def _pixabay_photo(topic):
                                  "orientation": "horizontal", "safesearch": "true"},
                          timeout=20)
         if r.status_code != 200:
+            _record_source_failure(state, "pixabay", f"HTTP {r.status_code}")
             log("info", f"pixabay: search HTTP {r.status_code} for '{topic[:60]}'")
             return None
+        _record_source_success(state, "pixabay")
         hits = r.json().get("hits", [])
         log("info", f"pixabay: {len(hits)} result(s) for '{topic[:60]}'")
         for h in hits:
@@ -1269,6 +1311,7 @@ def _pixabay_photo(topic):
             if url:
                 log("info", f"pixabay: rejected candidate (bad title): {url[:100]}")
     except Exception as e:
+        _record_source_failure(state, "pixabay", str(e))
         log("warning", f"pixabay error: {e}")
     return None
 
@@ -1287,6 +1330,244 @@ _PHOTO_SEARCH_TTL_SECONDS = 600
 # on every candidate in the same pick.
 _FAILED_PHOTO_HOSTS = {}
 _FAILED_PHOTO_HOST_TTL_SECONDS = 600
+
+# ---------------------------------------------------------------- rebuild #7.14
+# PHOTO SOURCE HEALTH (permanent resilience, user order 2026-12-03:
+# "build it so no problems arise in the future"). Rebuild #7.13 fixed
+# the skip with exhaustive search, but a dead photo source was only
+# discovered by FAILING: every pick re-tried the same dead API, and
+# the dashboard never showed WHICH source was dead. Now every photo
+# source has a persistent health record in state.json
+# (state["photo_sources"][name]): success/failure counts, consecutive
+# failures, last error, last success, disabled_until. A source that
+# fails 3 times in a row is AUTO-DISABLED for 24h (skipped without a
+# network call and never counted as a failed attempt) and auto-retried
+# when the cooldown expires. Health is recorded on EVERY worker run
+# (live traffic is the probe) and by the daily --health-check run.
+# The dashboard shows live UP / DOWN / DISABLED / NOT CONFIGURED per
+# source, and a RED banner only when ALL configured sources are down.
+# "Failure" means the SERVICE failed (HTTP error / exception), never
+# "no results for this query" - an obscure topic with zero matches
+# must never disable a healthy source.
+PHOTO_SOURCE_NAMES = ("og_image", "pixabay", "pexels", "wikimedia",
+                      "openverse", "bing", "google_images")
+PHOTO_SOURCE_LABELS = {
+    "og_image": "Article og:image",
+    "pixabay": "Pixabay",
+    "pexels": "Pexels",
+    "wikimedia": "Wikimedia Commons",
+    "openverse": "Openverse",
+    "bing": "Bing Images",
+    "google_images": "Google Images",
+}
+SOURCE_HEALTH_MAX_FAILURES = 3        # consecutive failures -> auto-disable
+SOURCE_HEALTH_COOLDOWN_HOURS = 24     # auto-disable duration
+SOURCE_HEALTH_COOLDOWN_SECONDS = 24 * 3600
+
+
+def _parse_iso(s):
+    """Parse an ISO timestamp to an aware datetime, or None."""
+    try:
+        dt = datetime.fromisoformat(str(s or ""))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt
+    except Exception:
+        return None
+
+
+def _source_health_entry(state, name):
+    """Get-or-create the health record for one photo source."""
+    if not isinstance(state, dict):
+        return {}
+    store = state.get("photo_sources")
+    if not isinstance(store, dict):
+        store = {}
+        state["photo_sources"] = store
+    entry = store.get(name)
+    if not isinstance(entry, dict):
+        entry = {"success": 0, "failures": 0, "consecutive": 0,
+                 "last_error": "", "last_success": "", "last_check": "",
+                 "disabled_until": "", "status": "unknown"}
+        store[name] = entry
+    return entry
+
+
+def _source_configured(name):
+    """False for keyed sources with no key configured (Pexels new-key
+    issuance is PAUSED since Oct 2026 - a missing Pexels key is 'not
+    configured', never a failure)."""
+    if name == "pexels":
+        return bool(PEXELS_API_KEY)
+    if name == "pixabay":
+        return bool(PIXABAY_API_KEY)
+    return True
+
+
+def _source_disabled(state, name):
+    """True while the auto-disable cooldown is still running. When
+    the cooldown has EXPIRED, the source is re-enabled at once (the
+    consecutive counter is cleared so one fresh failure does not
+    instantly re-disable it) and the re-enable is logged loudly."""
+    entry = _source_health_entry(state, name)
+    until = _parse_iso(entry.get("disabled_until") or "")
+    if not until:
+        return False
+    if now_utc() < until:
+        return True
+    entry["disabled_until"] = ""
+    entry["consecutive"] = 0
+    entry["status"] = "up"
+    log("warning", f"PHOTO SOURCE RE-ENABLED: {name} - 24h cooldown "
+                   f"over, retrying")
+    return False
+
+
+def _source_status(state, name):
+    """Current status: up / down / disabled / not_configured / unknown."""
+    if not _source_configured(name):
+        return "not_configured"
+    if _source_disabled(state, name):
+        return "disabled"
+    entry = _source_health_entry(state, name)
+    return entry.get("status") or "unknown"
+
+
+def _source_available(state, name):
+    """True when the source may be tried: configured and not
+    auto-disabled. A disabled / unconfigured source is skipped
+    WITHOUT a network call and WITHOUT counting as a failed attempt."""
+    if not _source_configured(name):
+        return False
+    return not _source_disabled(state, name)
+
+
+def _record_source_success(state, name):
+    """A live call to the source answered (HTTP 200). Never raises."""
+    if not isinstance(state, dict):
+        return
+    try:
+        entry = _source_health_entry(state, name)
+        was_disabled = bool(entry.get("disabled_until"))
+        entry["success"] = int(entry.get("success") or 0) + 1
+        entry["consecutive"] = 0
+        entry["last_success"] = now_iso()
+        entry["last_check"] = now_iso()
+        entry["disabled_until"] = ""
+        entry["status"] = "up"
+        if was_disabled:
+            log("warning", f"PHOTO SOURCE RE-ENABLED: {name} - "
+                           f"answering again")
+    except Exception:
+        pass
+
+
+def _record_source_failure(state, name, error):
+    """A live call to the source FAILED (HTTP error / exception).
+    Never raises. After SOURCE_HEALTH_MAX_FAILURES consecutive
+    failures the source is auto-disabled for 24h and the disable is
+    logged loudly - the next picks skip it instead of hammering it."""
+    if not isinstance(state, dict):
+        return
+    try:
+        entry = _source_health_entry(state, name)
+        entry["failures"] = int(entry.get("failures") or 0) + 1
+        entry["consecutive"] = int(entry.get("consecutive") or 0) + 1
+        entry["last_error"] = str(error or "unknown error")[:200]
+        entry["last_check"] = now_iso()
+        if entry["consecutive"] >= SOURCE_HEALTH_MAX_FAILURES \
+                and not entry.get("disabled_until"):
+            until = now_utc() + timedelta(hours=SOURCE_HEALTH_COOLDOWN_HOURS)
+            entry["disabled_until"] = until.isoformat()
+            entry["status"] = "disabled"
+            log("warning", f"PHOTO SOURCE DISABLED: {name} - "
+                           f"{entry['consecutive']} consecutive failures "
+                           f"({entry['last_error']}) - auto-retry after "
+                           f"{until.isoformat()}")
+        else:
+            entry["status"] = "down"
+    except Exception:
+        pass
+
+
+def _mark_source_not_configured(state, name):
+    """Record a keyed source with no key (Pexels paused / Pixabay key
+    missing) as not_configured - silently. It is never a failure and
+    never spams the log on every photo query."""
+    if not isinstance(state, dict):
+        return
+    try:
+        entry = _source_health_entry(state, name)
+        if entry.get("status") != "not_configured":
+            entry["status"] = "not_configured"
+            entry["last_check"] = now_iso()
+    except Exception:
+        pass
+
+
+def _photo_sources_report(state):
+    """Dashboard-ready health report: one row per photo source plus
+    all_down (True only when NO configured source can serve - a
+    single dead source never raises the alarm). 'unknown' counts as
+    able to serve: a source never tried yet has not proven dead."""
+    sources = []
+    any_can_serve = False
+    st = state if isinstance(state, dict) else {}
+    for name in PHOTO_SOURCE_NAMES:
+        status = _source_status(st, name)
+        entry = _source_health_entry(st, name)
+        if status in ("up", "unknown"):
+            any_can_serve = True
+        sources.append({
+            "name": name,
+            "label": PHOTO_SOURCE_LABELS.get(name, name),
+            "status": status,
+            "success": int(entry.get("success") or 0),
+            "failures": int(entry.get("failures") or 0),
+            "last_error": entry.get("last_error") or "",
+            "last_success": entry.get("last_success") or "",
+            "disabled_until": entry.get("disabled_until") or "",
+        })
+    health = st.get("source_health") if isinstance(st, dict) else {}
+    checked_at = (health or {}).get("checked_at", "") \
+        if isinstance(health, dict) else ""
+    return {"sources": sources, "all_down": not any_can_serve,
+            "checked_at": checked_at}
+
+
+def _source_health_sweep(state):
+    """Worker startup: re-enable any source whose 24h cooldown has
+    expired (so the dashboard shows it UP again even before the next
+    pick tries it). Never raises."""
+    if not isinstance(state, dict):
+        return
+    for name in PHOTO_SOURCE_NAMES:
+        try:
+            _source_disabled(state, name)
+        except Exception:
+            pass
+
+
+def _report_all_photo_sources_down(state):
+    """Log + record an issue when NO photo source can serve. Returns
+    True when the alarm fired. Never raises."""
+    try:
+        report = _photo_sources_report(state)
+        if not report.get("all_down"):
+            return False
+        details = "; ".join(
+            f"{s['name']}: {s['last_error'] or s['status']}"
+            for s in report["sources"]
+            if s["status"] in ("down", "disabled"))
+        log("error", "HEALTH ALERT: ALL photo sources down - posts "
+                     "will fail until a source recovers "
+                     f"({details or 'no source configured'})")
+        record_issue("error", "photo_sources_down",
+                     "All photo sources down - posts will fail "
+                     f"({details or 'no source configured'})")
+        return True
+    except Exception:
+        return False
 
 
 def _photo_search_cached(source, query, limit, fetch):
@@ -1309,35 +1590,35 @@ def _photo_search_cached(source, query, limit, fetch):
     return list(res or [])
 
 
-def _openverse_photos(topic, limit=5):
+def _openverse_photos(topic, limit=5, state=None):
     """Cached wrapper for _openverse_photos_raw (rebuild #7.13)."""
     return _photo_search_cached(
         "openverse", topic, limit,
-        lambda: _openverse_photos_raw(topic, limit))
+        lambda: _openverse_photos_raw(topic, limit, state))
 
 
-def _wikimedia_photos(topic, limit=5):
+def _wikimedia_photos(topic, limit=5, state=None):
     """Cached wrapper for _wikimedia_photos_raw (rebuild #7.13)."""
     return _photo_search_cached(
         "wikimedia", topic, limit,
-        lambda: _wikimedia_photos_raw(topic, limit))
+        lambda: _wikimedia_photos_raw(topic, limit, state))
 
 
-def _google_images_photos(topic, limit=5):
+def _google_images_photos(topic, limit=5, state=None):
     """Cached wrapper for _google_images_photos_raw (rebuild #7.13)."""
     return _photo_search_cached(
         "google-images", topic, limit,
-        lambda: _google_images_photos_raw(topic, limit))
+        lambda: _google_images_photos_raw(topic, limit, state))
 
 
-def _bing_images_photos(topic, limit=5):
+def _bing_images_photos(topic, limit=5, state=None):
     """Cached wrapper for _bing_images_photos_raw (rebuild #7.13)."""
     return _photo_search_cached(
         "bing-images", topic, limit,
-        lambda: _bing_images_photos_raw(topic, limit))
+        lambda: _bing_images_photos_raw(topic, limit, state))
 
 
-def _openverse_photos_raw(topic, limit=5):
+def _openverse_photos_raw(topic, limit=5, state=None):
     """Up to `limit` real-photo candidates from Openverse (free, no
     key). Returns a list of {url, source, alt} dicts (may be empty).
     Several candidates are needed because a single file may 429 or
@@ -1350,8 +1631,10 @@ def _openverse_photos_raw(topic, limit=5):
                                  "license_type": "commercial"},
                          timeout=20)
         if r.status_code != 200:
+            _record_source_failure(state, "openverse", f"HTTP {r.status_code}")
             log("info", f"openverse: search HTTP {r.status_code} for '{topic[:60]}'")
             return []
+        _record_source_success(state, "openverse")
         results = r.json().get("results", [])
         log("info", f"openverse: {len(results)} result(s) for '{topic[:60]}'")
         out = []
@@ -1370,12 +1653,13 @@ def _openverse_photos_raw(topic, limit=5):
                 log("info", f"openverse: rejected candidate (bad title): {url[:100]}")
         return out
     except Exception as e:
+        _record_source_failure(state, "openverse", str(e))
         log("warning", f"openverse error: {e}")
         return []
 
 
-def _openverse_photo(topic):
-    found = _openverse_photos(topic, limit=1)
+def _openverse_photo(topic, state=None):
+    found = _openverse_photos(topic, limit=1, state=state)
     return found[0] if found else None
 
 
@@ -1386,7 +1670,7 @@ _IMAGE_SEARCH_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                     "Chrome/120.0.0.0 Safari/537.36")
 
 
-def _wikimedia_photos_raw(topic, limit=5):
+def _wikimedia_photos_raw(topic, limit=5, state=None):
     """Real-photo candidates from Wikimedia Commons (free, no key).
     Returns a list of {url, source, alt} dicts (may be empty).
     Rebuild #7.4: a keyless source so a photo can be found even when
@@ -1418,8 +1702,10 @@ def _wikimedia_photos_raw(topic, limit=5):
                              headers={"User-Agent": _IMAGE_SEARCH_UA},
                              timeout=20)
         if r.status_code != 200:
+            _record_source_failure(state, "wikimedia", f"HTTP {r.status_code}")
             log("info", f"wikimedia: search HTTP {r.status_code} for '{topic[:60]}'")
             return []
+        _record_source_success(state, "wikimedia")
         pages = (r.json().get("query") or {}).get("pages", {})
         log("info", f"wikimedia: {len(pages)} result(s) for '{topic[:60]}'")
         out = []
@@ -1449,6 +1735,7 @@ def _wikimedia_photos_raw(topic, limit=5):
                 log("info", f"wikimedia: rejected candidate (bad title): {url[:100]}")
         return out[:limit]
     except Exception as e:
+        _record_source_failure(state, "wikimedia", str(e))
         log("warning", f"wikimedia error: {e}")
         return []
 
@@ -1540,7 +1827,7 @@ def _extract_image_search_urls(html, source, topic, limit=5):
     return found[:limit]
 
 
-def _google_images_photos_raw(topic, limit=5):
+def _google_images_photos_raw(topic, limit=5, state=None):
     """Real-photo candidates from a Google Images search (keyless).
     Fetches the image-search page with a browser User-Agent and
     extracts direct image URLs. Candidates still pass the logo/AI
@@ -1559,15 +1846,18 @@ def _google_images_photos_raw(topic, limit=5):
                          headers={"User-Agent": _IMAGE_SEARCH_UA},
                          timeout=20)
         if r.status_code != 200:
+            _record_source_failure(state, "google_images", f"HTTP {r.status_code}")
             log("info", f"google images: search HTTP {r.status_code} for '{topic[:60]}'")
             return []
+        _record_source_success(state, "google_images")
         return _extract_image_search_urls(r.text, "google-images", topic, limit)
     except Exception as e:
+        _record_source_failure(state, "google_images", str(e))
         log("warning", f"google images error: {e}")
         return []
 
 
-def _bing_images_photos_raw(topic, limit=5):
+def _bing_images_photos_raw(topic, limit=5, state=None):
     """Real-photo candidates from a Bing Images search (keyless) -
     same idea as _google_images_photos, second fallback when Google
     blocks or returns nothing."""
@@ -1577,10 +1867,13 @@ def _bing_images_photos_raw(topic, limit=5):
                          headers={"User-Agent": _IMAGE_SEARCH_UA},
                          timeout=20)
         if r.status_code != 200:
+            _record_source_failure(state, "bing", f"HTTP {r.status_code}")
             log("info", f"bing images: search HTTP {r.status_code} for '{topic[:60]}'")
             return []
+        _record_source_success(state, "bing")
         return _extract_image_search_urls(r.text, "bing-images", topic, limit)
     except Exception as e:
+        _record_source_failure(state, "bing", str(e))
         log("warning", f"bing images error: {e}")
         return []
 
@@ -1704,12 +1997,12 @@ def verify_photo_url(url):
     return False
 
 
-def fetch_verified_photo(topic):
+def fetch_verified_photo(topic, state=None):
     """PHOTO-FIRST gate: fetch a photo AND verify its URL really loads
     as an image. Returns the photo dict or None. The article is only
     written after this succeeds - never waste an AI call on a topic
     with no usable photo."""
-    photo = fetch_photo(topic)
+    photo = fetch_photo(topic, state)
     if not photo:
         return None
     url = photo.get("url", "")
@@ -1719,7 +2012,7 @@ def fetch_verified_photo(topic):
     return None
 
 
-def fetch_og_image(url, _depth=0, topic=None):
+def fetch_og_image(url, _depth=0, topic=None, state=None):
     """The og:image (or twitter:image) of a link, verified as a real
     image. Used so a link-promo post still has a photo (no photo =
     no post). Returns the image URL or None.
@@ -1740,6 +2033,7 @@ def fetch_og_image(url, _depth=0, topic=None):
         r = requests.get(url, timeout=20, allow_redirects=True,
                          headers={"User-Agent": "Mozilla/5.0"})
         if r.status_code != 200:
+            _record_source_failure(state, "og_image", f"HTTP {r.status_code}")
             return None
         html = r.text
         # Still on a Google News page? The redirect to the publisher
@@ -1751,7 +2045,7 @@ def fetch_og_image(url, _depth=0, topic=None):
                     (urlparse(target).netloc or "").lower():
                 log("info", f"og:image: following Google News link to "
                            f"publisher {urlparse(target).netloc}")
-                return fetch_og_image(target, _depth=1, topic=topic)
+                return fetch_og_image(target, _depth=1, topic=topic, state=state)
         if "news.google.com" in final_host:
             # Rebuild #7.4: the page did NOT redirect to a publisher
             # (no HTTP 302, no meta-refresh, canonical points to
@@ -1803,8 +2097,10 @@ def fetch_og_image(url, _depth=0, topic=None):
             log("info", f"og:image rejected (logo/icon, not a real photo): {img[:120]}")
             return None
         if verify_photo_url(img):
+            _record_source_success(state, "og_image")
             return img
     except Exception as e:
+        _record_source_failure(state, "og_image", str(e))
         log("warning", f"og:image fetch error for {url}: {e}")
     return None
 
@@ -1990,7 +2286,8 @@ def _news_photo(topic, state=None):
         # Rebuild #7.8: pass topic= so the publisher page's title is
         # checked against the story (relevance) - a bare fetch_og_image
         # never verified the image belonged to the story.
-        img = fetch_og_image(link, topic=topic)
+        # Rebuild #7.14: pass state= so og:image health is recorded.
+        img = fetch_og_image(link, topic=topic, state=state)
         if not img or _is_pollinations_url(img) or _is_logo_image_url(img):
             log("info", f"photo candidate for '{topic}': "
                         f"'{(item.get('title') or '')[:50]}' - rejected "
@@ -2032,7 +2329,7 @@ def _news_photo(topic, state=None):
                     "(og:image download failed)")
     # Rebuild #7.3: no article image worked - search real-photo
     # sources for this topic instead of giving up.
-    photo = _real_photo_for_topic(topic, vision)
+    photo = _real_photo_for_topic(topic, vision, state)
     if photo and photo.get("local_path"):
         return photo
     log("info", f"photo: no real news image found for '{topic}'")
@@ -2521,7 +2818,7 @@ def _photo_strict_when_vision_down(url, page_url, page_title, alt,
     return True, "vision down but photo passes the strict check"
 
 
-def _real_photo_for_topic(topic, vision=None):
+def _real_photo_for_topic(topic, vision=None, state=None):
     """A REAL photo for a topic from real-photo sources only
     (Pexels / Pixabay / Openverse / Wikimedia Commons / Google Images
     / Bing Images). Never AI-generated, never a BARE logo, never a
@@ -2561,7 +2858,7 @@ def _real_photo_for_topic(topic, vision=None):
             break
         photo, tried_downloads = _try_photo_query(
             q, topic, vision, tried_downloads,
-            lambda pu, pt: _photo_relevant(pu, pt, topic))
+            lambda pu, pt: _photo_relevant(pu, pt, topic), state)
         if photo:
             return photo
     # Phase 2 (rebuild #7.11): entity-based fallback - the named
@@ -2575,7 +2872,7 @@ def _real_photo_for_topic(topic, vision=None):
                         f"'{entity}'")
             photo, tried_downloads = _try_photo_query(
                 entity, topic, vision, tried_downloads,
-                lambda pu, pt, e=entity: _page_names_entity(pu, pt, e))
+                lambda pu, pt, e=entity: _page_names_entity(pu, pt, e), state)
             if photo:
                 return photo
     log("info", f"photo: no real photo found for '{topic}' "
@@ -3659,7 +3956,7 @@ def _photo_fallback_entities(topic):
 
 
 
-def _try_photo_query(query, topic, vision, tried_downloads, relevance):
+def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=None):
     """One photo-search query across all real-photo sources
     (Pexels / Pixabay / Openverse / Wikimedia / Google Images / Bing
     Images). relevance(page_url, page_title) -> (bool, reason) decides
@@ -3668,30 +3965,48 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance):
     >=400px wide, not a bare logo) in download_image, and the Gemini
     vision gate. Returns (photo_dict_or_None, tried_downloads). Never
     raises."""
+    # Rebuild #7.14: TRUE FAILOVER CHAIN - every configured source
+    # is tried in order (keyed sources first, then keyless), and a
+    # source that is auto-disabled or unconfigured is skipped WITHOUT
+    # a network call and WITHOUT counting as a failed attempt. A dead
+    # source no longer burns the pick's time or budget.
     cands = []
-    for fn in (_pexels_photo, _pixabay_photo):
+    if _source_available(state, "pexels"):
         try:
-            found = fn(query)
+            found = _pexels_photo(query, state)
         except Exception:
             found = None
         if found:
             cands.append(found)
-    try:
-        cands.extend(_openverse_photos(query, limit=PICK_MAX_PHOTO_CANDIDATES))
-    except Exception:
-        pass
-    try:
-        cands.extend(_wikimedia_photos(query, limit=PICK_MAX_PHOTO_CANDIDATES))
-    except Exception:
-        pass
-    try:
-        cands.extend(_google_images_photos(query, limit=4))
-    except Exception:
-        pass
-    try:
-        cands.extend(_bing_images_photos(query, limit=4))
-    except Exception:
-        pass
+    if _source_available(state, "pixabay"):
+        try:
+            found = _pixabay_photo(query, state)
+        except Exception:
+            found = None
+        if found:
+            cands.append(found)
+    if _source_available(state, "openverse"):
+        try:
+            cands.extend(_openverse_photos(
+                query, limit=PICK_MAX_PHOTO_CANDIDATES, state=state))
+        except Exception:
+            pass
+    if _source_available(state, "wikimedia"):
+        try:
+            cands.extend(_wikimedia_photos(
+                query, limit=PICK_MAX_PHOTO_CANDIDATES, state=state))
+        except Exception:
+            pass
+    if _source_available(state, "google_images"):
+        try:
+            cands.extend(_google_images_photos(query, limit=4, state=state))
+        except Exception:
+            pass
+    if _source_available(state, "bing"):
+        try:
+            cands.extend(_bing_images_photos(query, limit=4, state=state))
+        except Exception:
+            pass
     # Rebuild #7.13: dedupe candidates by URL (the same image can
     # come back from several sources) - never download the same URL
     # twice in one query.
@@ -3963,7 +4278,7 @@ def _pick_fresh_promo_news(card, state):
             if article_url != link:
                 log("info", f"photo candidate: '{headline[:60]}' - "
                             f"resolved to {urlparse(article_url).netloc}")
-            img = fetch_og_image(article_url, topic=headline)
+            img = fetch_og_image(article_url, topic=headline, state=state)
             if img and img in seen_imgs:
                 log("info", f"photo candidate: '{headline[:60]}' - "
                             "rejected (same image already tried)")
@@ -4049,7 +4364,7 @@ def _pick_fresh_promo_news(card, state):
                     fallback_tries < PICK_MAX_FALLBACK_SEARCHES:
                 tried_fallback.add(key)
                 fallback_tries += 1
-                photo = _real_photo_for_topic(headline, vision)
+                photo = _real_photo_for_topic(headline, vision, state)
                 if photo and photo.get("local_path"):
                     cat = category_of.get(_norm_news_key(topic))
                     if cat:
@@ -4096,6 +4411,10 @@ def _pick_fresh_promo_news(card, state):
                     f"be fetched after trying {stories_tried} stories "
                     f"and {fallback_tries} real-photo searches - no "
                     "post this attempt (never text-only)")
+        # Rebuild #7.14: when the pick ends with no photo AND every
+        # photo source is down, say so LOUDLY (per-source errors) -
+        # a silent skip must never hide a dead photo pipeline again.
+        _report_all_photo_sources_down(state)
     else:
         LAST_BSKY_SKIP = "cooldown"
         log("info", "promo: every fresh news story was already used "
@@ -4150,11 +4469,11 @@ def log_card_settings(card):
                 f"replies/day={card_replies_per_day(card)}{extra}")
 
 
-def fetch_photo(topic):
+def fetch_photo(topic, state=None):
     """Find a clean photo for a topic. Returns dict or None (strict)."""
     for fn in (_pexels_photo, _pixabay_photo, _openverse_photo):
         try:
-            found = fn(topic)
+            found = fn(topic, state)
         except Exception:
             found = None
         if found:
@@ -5969,7 +6288,7 @@ def run_card_blogger(state, card, max_posts=None):
         if published:
             time.sleep(5)
         # PHOTO FIRST: fetch + verify the photo BEFORE writing.
-        photo = fetch_verified_photo(topic)
+        photo = fetch_verified_photo(topic, state)
         if not photo:
             state.setdefault("posted_topics", []).append(topic.lower())
             record_issue("warning", "no_photo",
@@ -7681,6 +8000,218 @@ def health_check(state=None):
     return health
 
 
+
+
+# ---------------------------------------------------------------- rebuild #7.14
+# DAILY SELF-TEST: probe every photo source + Bluesky login + Blogger
+# reachability with small live calls and write the report into
+# state["source_health"] (dashboard + logs). Runs as
+# `python app.py --health-check` from the daily workflow - never
+# from the 10-minute worker (probes must not add traffic to every
+# run). Uses no AI quota, posts nothing, never raises.
+def _probe_og_image(state):
+    """og:image probe: fetch the BBC homepage (a stable page that
+    always carries an og:image) and verify the image loads. Returns
+    True when the og:image path works end to end."""
+    try:
+        r = requests.get("https://www.bbc.com/", timeout=15,
+                         headers={"User-Agent": "Mozilla/5.0"})
+        if r.status_code != 200:
+            _record_source_failure(state, "og_image", f"HTTP {r.status_code}")
+            return False
+        html = r.text or ""
+        m = (re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
+                       html, re.IGNORECASE)
+             or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+                          html, re.IGNORECASE))
+        if not m:
+            _record_source_failure(state, "og_image", "no og:image on probe page")
+            return False
+        if verify_photo_url(m.group(1).strip()):
+            _record_source_success(state, "og_image")
+            return True
+        _record_source_failure(state, "og_image", "og:image URL did not verify")
+        return False
+    except Exception as e:
+        _record_source_failure(state, "og_image", str(e))
+        return False
+
+
+def _probe_http_json(url, params, headers, name, state, timeout=15):
+    """One probe GET: True when HTTP 200 with parseable JSON. Records
+    the source health and returns (ok, detail). Never raises."""
+    try:
+        r = requests.get(url, params=params, headers=headers or {},
+                         timeout=timeout)
+        if r.status_code != 200:
+            _record_source_failure(state, name, f"HTTP {r.status_code}")
+            return False, f"HTTP {r.status_code}"
+        try:
+            r.json()
+        except Exception:
+            _record_source_failure(state, name, "bad JSON response")
+            return False, "bad JSON response"
+        _record_source_success(state, name)
+        return True, "ok"
+    except Exception as e:
+        _record_source_failure(state, name, str(e))
+        return False, str(e)[:100]
+
+
+def run_source_health_check(state):
+    """Probe every photo source + Bluesky login + Blogger
+    reachability and write the report into state["source_health"].
+    Never raises, never posts anything, uses no AI quota. Returns
+    the report dict."""
+    if not isinstance(state, dict):
+        state = {}
+    report = {"checked_at": now_iso(), "photo_sources": {},
+              "all_photo_sources_down": False, "bluesky": {},
+              "blogger": {}}
+    # --- photo sources (probes bypass the auto-disable skip: the
+    # daily check IS the recovery path - a disabled source that
+    # answers again is re-enabled by _record_source_success).
+    if PIXABAY_API_KEY:
+        ok, detail = _probe_http_json(
+            "https://pixabay.com/api/",
+            {"key": PIXABAY_API_KEY, "q": "news", "image_type": "photo",
+             "per_page": 1, "safesearch": "true"}, None, "pixabay", state)
+        report["photo_sources"]["pixabay"] = {
+            "status": "up" if ok else "down", "detail": detail}
+    else:
+        _mark_source_not_configured(state, "pixabay")
+        report["photo_sources"]["pixabay"] = {
+            "status": "not_configured", "detail": "no PIXABAY_API_KEY secret"}
+    if PEXELS_API_KEY:
+        ok, detail = _probe_http_json(
+            "https://api.pexels.com/v1/search",
+            {"query": "news", "per_page": 1},
+            {"Authorization": PEXELS_API_KEY}, "pexels", state)
+        report["photo_sources"]["pexels"] = {
+            "status": "up" if ok else "down", "detail": detail}
+    else:
+        _mark_source_not_configured(state, "pexels")
+        report["photo_sources"]["pexels"] = {
+            "status": "not_configured",
+            "detail": "no key - Pexels new-key issuance paused"}
+    ok, detail = _probe_http_json(
+        "https://commons.wikimedia.org/w/api.php",
+        {"action": "query", "list": "search", "srsearch": "news",
+         "srnamespace": 6, "format": "json", "srlimit": 1},
+        {"User-Agent": _IMAGE_SEARCH_UA}, "wikimedia", state)
+    report["photo_sources"]["wikimedia"] = {
+        "status": "up" if ok else "down", "detail": detail}
+    ok, detail = _probe_http_json(
+        "https://api.openverse.org/v1/images/",
+        {"q": "news", "page_size": 1, "license_type": "commercial"},
+        None, "openverse", state)
+    report["photo_sources"]["openverse"] = {
+        "status": "up" if ok else "down", "detail": detail}
+    for name, url in (("google_images", "https://www.google.com/search"),
+                      ("bing", "https://www.bing.com/images/search")):
+        try:
+            r = requests.get(url, params={"q": "news"} if name == "bing"
+                             else {"tbm": "isch", "q": "news", "hl": "en"},
+                             headers={"User-Agent": _IMAGE_SEARCH_UA},
+                             timeout=15)
+            if r.status_code == 200:
+                _record_source_success(state, name)
+                report["photo_sources"][name] = {"status": "up", "detail": "ok"}
+            else:
+                _record_source_failure(state, name, f"HTTP {r.status_code}")
+                report["photo_sources"][name] = {
+                    "status": "down", "detail": f"HTTP {r.status_code}"}
+        except Exception as e:
+            _record_source_failure(state, name, str(e))
+            report["photo_sources"][name] = {
+                "status": "down", "detail": str(e)[:100]}
+    report["photo_sources"]["og_image"] = {
+        "status": "up" if _probe_og_image(state) else "down",
+        "detail": "BBC og:image verified"
+        if _source_status(state, "og_image") == "up" else "probe failed"}
+    # --- Bluesky login (first configured account; only the status
+    # and the error text are ever logged - never a credential).
+    try:
+        accounts = list_accounts()
+    except Exception:
+        accounts = []
+    if not accounts:
+        report["bluesky"] = {"status": "not_configured",
+                             "detail": "no BLUESKY_ACCOUNTS secret"}
+    else:
+        first = accounts[0]
+        client = bsky_login(first.get("handle", ""),
+                            first.get("app_password", ""))
+        if client:
+            report["bluesky"] = {"status": "up",
+                                 "detail": f"login ok ({first.get('handle', '')})"}
+        else:
+            report["bluesky"] = {"status": "down",
+                                 "detail": (LAST_BSKY_LOGIN_ERROR or "login refused")[:150]}
+    # --- Blogger reachability (the API is KNOWN restricted for this
+    # account - a 401/403 from the endpoint still proves the API is
+    # UP; only a network failure counts as unreachable).
+    blog_live = False
+    try:
+        r = requests.get("https://primotodaynews.blogspot.com/",
+                         timeout=15, headers={"User-Agent": "Mozilla/5.0"})
+        blog_live = (r.status_code == 200)
+    except Exception:
+        blog_live = False
+    api_status = "unreachable"
+    try:
+        r = requests.get(
+            f"https://www.googleapis.com/blogger/v3/blogs/{BLOG_ID or 'x'}",
+            timeout=15)
+        if r.status_code in (200, 401, 403):
+            api_status = ("reachable (account restricted - appeal is the route)"
+                          if r.status_code in (401, 403) else "reachable")
+    except Exception:
+        api_status = "unreachable"
+    report["blogger"] = {
+        "status": "up" if blog_live else "down",
+        "blog": "live" if blog_live else "down",
+        "api": api_status}
+    # --- summary: one line per source + the all-down alarm.
+    src_report = _photo_sources_report(state)
+    report["all_photo_sources_down"] = bool(src_report.get("all_down"))
+    for name in PHOTO_SOURCE_NAMES:
+        entry = report["photo_sources"].get(name) or {}
+        log("info", f"health check: {name} "
+                    f"{entry.get('status', 'unknown')} "
+                    f"({entry.get('detail', '')})")
+    up = sum(1 for s in src_report["sources"] if s["status"] == "up")
+    log("info", f"health check done: {up}/{len(src_report['sources'])} "
+                f"photo sources up; "
+                f"all_photo_sources_down={report['all_photo_sources_down']}; "
+                f"bluesky={report['bluesky'].get('status')}; "
+                f"blogger blog={report['blogger'].get('blog')}, "
+                f"api={report['blogger'].get('api')}")
+    if report["all_photo_sources_down"]:
+        _report_all_photo_sources_down(state)
+    state["source_health"] = report
+    return report
+
+
+def run_health_check_cli():
+    """`python app.py --health-check`: daily self-test entry point.
+    Loads state, probes sources, saves state + logs + dashboard.
+    Always exits 0 (the report itself carries the status - a failing
+    exit would skip the commit-back step and the report would never
+    reach the dashboard)."""
+    init_db()
+    state = load_state()
+    report = run_source_health_check(state)
+    save_state(state)
+    append_logs_json()
+    write_dashboard_json(state)
+    down = [n for n, s in (report.get("photo_sources") or {}).items()
+            if s.get("status") in ("down", "disabled")]
+    print(f"health check done: all_photo_sources_down="
+          f"{report.get('all_photo_sources_down')}, "
+          f"down={down or 'none'}", flush=True)
+
+
 def _run_worker_once(only=None):
     """One worker run (inner). only: 'blogger' runs Blogger cards
     only, 'bluesky' runs Bluesky cards only, None runs all cards.
@@ -7704,6 +8235,10 @@ def _run_worker_once(only=None):
     # the log must show why Gemini/Groq fail even when the photo
     # step fails and AI is never attempted for a caption.
     _ai_health_check()
+    # Rebuild #7.14: re-enable photo sources whose 24h cooldown has
+    # expired, so the dashboard shows them UP again before the first
+    # pick of this run.
+    _source_health_sweep(state)
     if is_dry_run():
         log("warning", "DRY RUN mode - nothing will be posted (dry_run=true)")
     # --- circuit breaker: stop after N fully-failed runs in a row ---
@@ -8320,7 +8855,20 @@ def api_export():
 init_db()
 
 if __name__ == "__main__":
-    if "--worker" in sys.argv:
+    if "--health-check" in sys.argv:
+        # Rebuild #7.14: daily self-test - probe every photo source
+        # + Bluesky login + Blogger reachability, write the report
+        # into state/dashboard/logs. Exits 0 even when sources are
+        # down (the report carries the status - a failing exit would
+        # skip the commit-back and the report would never reach the
+        # dashboard).
+        try:
+            run_health_check_cli()
+        except Exception:
+            import traceback
+            print("health check FAILED:\n" + traceback.format_exc(), flush=True)
+            sys.exit(1)
+    elif "--worker" in sys.argv:
         only = None
         if "--only" in sys.argv:
             idx = sys.argv.index("--only")

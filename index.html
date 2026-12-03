@@ -186,6 +186,7 @@
     margin-right: 6px; }
   .dot-ok { background: #22c55e; }
   .dot-bad { background: #ef4444; }
+  .dot-idle { background: #94a3b8; }
   .check-row { padding: 6px 0; font-size: 14px; }
   .acc-ctl { display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
     padding: 10px 0; border-bottom: 1px solid #f1f5f9; }
@@ -270,6 +271,10 @@
       CIRCUIT BREAKER - several runs failed in a row, so automation stopped itself.
       Fix the problem in the Logs page, then the next run resumes.
     </div>
+    <div id="photoSourcesBanner" class="banner banner-breaker hidden">
+      ALL PHOTO SOURCES DOWN — posts will fail until a source recovers.
+      <span id="photoSourcesBannerDetail"></span>
+    </div>
 
     <div id="noData" class="hidden">
       <div class="note" style="margin-top:16px">
@@ -324,6 +329,11 @@
       <div class="panel panel-teal">
         <h2>Service health</h2>
         <div id="healthList"><span class="empty">Waiting for the first worker run…</span></div>
+      </div>
+
+      <div class="panel panel-teal">
+        <h2>Photo sources <span style="font-weight:400;font-size:13px;color:#475569">(a dead source is auto-disabled for 24h, then retried — one dead source never stops posts)</span></h2>
+        <div id="photoSourcesList"><span class="empty">Waiting for the first worker run…</span></div>
       </div>
 
       <div class="trending">
@@ -1063,6 +1073,20 @@ async function loadStatus() {
   const cb = data.circuit_breaker || {};
   const failures = cb.consecutive_failures ?? 0;
   $("breakerBanner").classList.toggle("hidden", !cb.open);
+  // Rebuild #7.14: RED banner only when ALL photo sources are down
+  // (one dead source never triggers it).
+  const psDown = data.photo_sources_all_down === true;
+  const psBanner = $("photoSourcesBanner");
+  if (psBanner) {
+    psBanner.classList.toggle("hidden", !psDown);
+    if (psDown) {
+      const bad = (data.photo_sources || []).filter((s) => s.status === "down" || s.status === "disabled");
+      $("photoSourcesBannerDetail").textContent = bad.length
+        ? bad.map((s) => (s.label || s.name) + ": " + (s.last_error || s.status)).join(" · ")
+        : "No photo source is responding.";
+    }
+  }
+  renderPhotoSources(data.photo_sources || null);
   $("statFailures").textContent = failures;
   $("statIssues").textContent = (data.issues || []).length;
   const activeCards = (data.file_cards || [])
@@ -1112,6 +1136,34 @@ function renderIssues(issues) {
       '<span class="lvl lvl-' + esc(lvl) + '">' + esc(lvl.toUpperCase()) + "</span>" +
       "<b>" + esc(it.code || "") + "</b> - " + esc(it.message || "") +
       '<span class="t">' + esc(fmtTime(it.time)) + "</span>";
+    el.appendChild(div);
+  });
+}
+function renderPhotoSources(sources) {
+  // Rebuild #7.14: live per-source health (UP / DOWN / DISABLED /
+  // NOT CONFIGURED) with the last error, so a dead source is visible
+  // at a glance, never silent.
+  const el = $("photoSourcesList");
+  if (!el) return;
+  el.innerHTML = "";
+  if (!sources || !sources.length) {
+    el.innerHTML = '<div class="empty">Waiting for the first worker run…</div>';
+    return;
+  }
+  sources.forEach((s) => {
+    const div = document.createElement("div");
+    div.className = "health-row";
+    const dot = s.status === "up" ? "dot-ok"
+      : (s.status === "down" || s.status === "disabled" ? "dot-bad" : "dot-idle");
+    let detail = (s.success ?? 0) + " ok · " + (s.failures ?? 0) + " fail";
+    if (s.status === "disabled" && s.disabled_until) {
+      detail += " · retry after " + fmtTime(s.disabled_until);
+    }
+    if (s.last_error) detail += " · " + s.last_error;
+    div.innerHTML =
+      '<span><span class="dot ' + dot + '"></span>' +
+      esc(s.label || s.name) + " · " + esc(s.status) + "</span>" +
+      "<span>" + esc(detail) + "</span>";
     el.appendChild(div);
   });
 }
