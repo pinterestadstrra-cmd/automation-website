@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T15:26:33.603944+00:00",
-  "last_run": "2026-12-03T15:21:59.592821+00:00",
-  "runs": 382,
+  "generated_at": "2026-12-03T15:27:30.986529+00:00",
+  "last_run": "2026-12-03T15:27:23.303818+00:00",
+  "runs": 383,
   "stats": {
     "blogger_today": 0,
-    "replies_today": 12,
+    "replies_today": 0,
     "total_posts": 0,
-    "total_replies": 12,
-    "accounts": 3
+    "total_replies": 0,
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 6
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 5
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 4
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-03T15:21:59.594413+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-03T15:27:23.304786+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,42 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-03T15:27:30.877828+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-03T15:27:30.876422+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-03T15:27:30.530114+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-03T15:27:23.305480+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-03T15:27:23.304796+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #383 started (--only blogger)",
+      "created_at": "2026-12-03T15:27:23.303839+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (ok - posted 1)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'WATCH: House returns to Washington after blowout e'): https://pixabay.com/get/gc894fc2db7ff8e043da5fd7324e60e73bc0d2b360114d91b2e5fee2f9ea873ca93f97518fe3 (page: https://pixabay.com/photos/woman-hair-drying-girl-female-586185/ | woman, hair drying, girl, female, - only 0 of 8 key entities in the source page)",
       "created_at": "2026-12-03T15:25:59.749433+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'WATCH House returns Washington blowout'",
-      "created_at": "2026-12-03T15:25:59.747038+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'WATCH House returns Washington blowout'",
-      "created_at": "2026-12-03T15:25:59.569482+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'WATCH House returns Washington blowout'",
-      "created_at": "2026-12-03T15:25:59.426412+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'WATCH House returns Washington blowout'",
-      "created_at": "2026-12-03T15:25:59.326029+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'WATCH: House returns to Washington after blowout e'): https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch- (page: https://www.xda-developers.com/apple-watch-ultra-2-699-deal/ | Introducing Apple Watch Series 10 - A - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-03T15:25:59.216412+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'WATCH: House returns to Washington after blowout e'): https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-Orange-Alpine-Loop-Wa (page: https://www.apple.com/za/newsroom/2024/09/introducing-apple-watch-series-10/ | Apple præsenterer det - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-03T15:25:59.214999+00:00",
       "card": ""
     }
   ]
