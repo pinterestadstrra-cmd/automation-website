@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 365,
-  "last_run": "2026-12-03T00:29:20.648957+00:00",
+  "runs": 366,
+  "last_run": "2026-12-03T02:16:39.961549+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -421,10 +421,16 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-03T00:29:20.650442+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-03T02:16:39.963212+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-03T02:16:39.964379+00:00"
     }
   ],
   "posted_urls": [],
