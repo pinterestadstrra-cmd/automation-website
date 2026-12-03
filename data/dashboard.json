@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T07:06:29.103735+00:00",
-  "last_run": "2026-12-03T07:03:50.737386+00:00",
-  "runs": 376,
+  "generated_at": "2026-12-03T07:25:51.440679+00:00",
+  "last_run": "2026-12-03T07:25:47.893612+00:00",
+  "runs": 377,
   "stats": {
     "blogger_today": 0,
-    "replies_today": 3,
+    "replies_today": 0,
     "total_posts": 0,
-    "total_replies": 3,
-    "accounts": 3
+    "total_replies": 0,
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 7,
       "posts_today": 3,
       "next_runs": [
-        "2026-12-03T13:13:15.405045+06:00",
         "2026-12-03T13:28:15.405045+06:00",
         "2026-12-03T13:43:15.405045+06:00",
         "2026-12-03T13:58:15.405045+06:00",
-        "2026-12-03T14:13:15.405045+06:00"
+        "2026-12-03T14:13:15.405045+06:00",
+        "2026-12-03T14:28:15.405045+06:00"
       ],
       "next_post_times": [
         "2026-12-03T13:50:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 2,
       "next_runs": [
-        "2026-12-03T13:12:58.241547+06:00",
         "2026-12-03T13:27:58.241547+06:00",
         "2026-12-03T13:42:58.241547+06:00",
         "2026-12-03T13:57:58.241547+06:00",
-        "2026-12-03T14:12:58.241547+06:00"
+        "2026-12-03T14:12:58.241547+06:00",
+        "2026-12-03T14:27:58.241547+06:00"
       ],
       "next_post_times": [
         "2026-12-03T14:10:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 1,
       "next_runs": [
-        "2026-12-03T13:19:47.739492+06:00",
         "2026-12-03T13:34:47.739492+06:00",
         "2026-12-03T13:49:47.739492+06:00",
         "2026-12-03T14:04:47.739492+06:00",
-        "2026-12-03T14:19:47.739492+06:00"
+        "2026-12-03T14:19:47.739492+06:00",
+        "2026-12-03T14:34:47.739492+06:00"
       ],
       "next_post_times": [
         "2026-12-03T13:39:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 3
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 2
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 1
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -353,6 +330,10 @@
     "pexels": {
       "ok": false,
       "detail": "no key (fallback: Pixabay / Openverse / Pollinations)"
+    },
+    "unsplash": {
+      "ok": false,
+      "detail": "no key (optional - Pixabay / Openverse cover photos)"
     }
   },
   "photo_sources": [
@@ -425,16 +406,36 @@
       "last_error": "",
       "last_success": "2026-12-03T07:05:18.660563+00:00",
       "disabled_until": ""
+    },
+    {
+      "name": "unsplash",
+      "label": "Unsplash",
+      "status": "not_configured",
+      "success": 0,
+      "failures": 0,
+      "last_error": "",
+      "last_success": "",
+      "disabled_until": ""
+    },
+    {
+      "name": "article_images",
+      "label": "Article body images",
+      "status": "unknown",
+      "success": 0,
+      "failures": 0,
+      "last_error": "",
+      "last_success": "",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
   "photo_sources_checked_at": "",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-03T07:03:50.738902+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-03T07:25:47.895387+00:00"
     }
   ],
   "dry_run": false,
@@ -444,18 +445,66 @@
   },
   "trending": [
     "Bluesky Wrapped 2026",
-    "Nvidia corruption allegations",
-    "NSA urges post-quantum encryption shift",
-    "Russian strikes hit Kharkiv and Kyiv",
     "Anthropic details AI cryptography attack",
-    "Most painful celebrity deaths this year",
-    "Michael Caine dies",
-    "Trump says no Iran deal needed",
-    "Spotify Wrapped audio twins",
-    "First day of December"
+    "Russian strikes hit Kharkiv and Kyiv",
+    "First day of December",
+    "Nvidia corruption allegations",
+    "Warren Buffett dies at 96",
+    "Labour plans wider BBC licence fee",
+    "Winter sunset photos",
+    "Bird photography",
+    "Spotify Wrapped audio twins"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-03T07:25:51.226157+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-03T07:25:51.224348+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-03T07:25:50.935716+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-03T07:25:47.896499+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-03T07:25:47.895397+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #377 started (--only blogger)",
+      "created_at": "2026-12-03T07:25:47.893633+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-03T07:06:29.106059+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Bluesky Wrapped 2026', 'Nvidia corruption allegations', 'NSA urges post-quantum encryption shift', 'Russian strikes hit Kharkiv and Kyiv', 'Anthropic details AI cryptography attack']",
+      "created_at": "2026-12-03T07:06:29.100429+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'Ethan Mendoza' ran (ok - posted 1)",
@@ -706,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Tracking Trump's Crackdown on Higher Education - U'): https://e-tracking.net/app/img/how-its-works.png (page: https://inspiration.salsaberlinweitlingstrasse.de/gps-fleet-tracking-gps-fleet-download/ | STARTRACK - only 1 of 8 key entities in the source page)",
       "created_at": "2026-12-03T07:05:17.397070+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Tracking Trump's Crackdown on Higher Education - U'): https://www.trackingmore.com/blog/wp-content/uploads/2024/02/A-tablet-displaying-a-shipment-tracking (page: https://e-tracking.net/tracking/package-tracking/startrack | Dropship Tracking 101 - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-03T07:05:17.395676+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Tracking Trump's Crackdown on Higher Education - U'): https://pixabay.com/get/gd3e3ff70002cc69e2776e7bbd38ce2b216402b993c1bb19036112e08d7b9e53a639a4c2c2b9 (page: https://pixabay.com/photos/trump-political-protest-resistance-4893750/ | trump, political, protest,  - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-03T07:05:17.394234+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Tracking Trump s Crackdown Higher'",
-      "created_at": "2026-12-03T07:05:17.391640+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Tracking Trump s Crackdown Higher'",
-      "created_at": "2026-12-03T07:05:17.262319+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Tracking Trump s Crackdown Higher'",
-      "created_at": "2026-12-03T07:05:17.106085+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: rejected candidate (bad title): https://pixabay.com/get/g87dd591625768f68e84abdddfc7b2a76acc39b79afd07265588f4f52f73d32759744366f90e",
-      "created_at": "2026-12-03T07:05:16.863673+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Tracking Trump s Crackdown Higher'",
-      "created_at": "2026-12-03T07:05:16.861787+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Tracking Trump's Crackdown on Higher Education - U'): https://i.pinimg.com/originals/de/a1/c4/dea1c412a4528d5e99dbdca41312e0fc.jpg (page: https://dribbble.com/shots/26268661-Logistics-Shipment-Tracking-Dashboard | Effortless Web Dashboard - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-03T07:05:16.710110+00:00",
       "card": ""
     }
   ]
