@@ -697,9 +697,10 @@
       <div class="log">
         <h2>Activity log <span class="pill pill-live" style="font-size:11px">Live (auto-refresh)</span></h2>
         <label for="logSearch">Search the log</label>
-        <input id="logSearch" placeholder="type to filter, e.g. blogger, error, reply…">
+        <input id="logSearch" placeholder="type to filter, e.g. blogger, error, photo_pick…">
         <div class="row-btns">
           <button class="btn-ghost" id="exportLogsBtn">Download log (.txt)</button>
+          <button class="btn-ghost" id="photoPickLogsBtn">Photo picks only</button>
         </div>
         <div class="log-list" id="logList" style="margin-top:10px"></div>
         <div class="live-note">Live (auto-refresh) - this page is static, so there is no live push from a server. The log refreshes itself every few seconds.</div>
@@ -1341,6 +1342,13 @@ function renderFullLog(logs) {
     : '<div class="empty">No log entries match.</div>';
 }
 $("logSearch").addEventListener("input", () => {
+  renderFullLog(lastLogs.length ? lastLogs : (lastData && lastData.logs) || []);
+});
+/* Rebuild #7.16: one tap shows only the per-candidate photo-pick
+   lines (photo_pick: source + URL + ACCEPTED/REJECTED + reason), so
+   the user can see why each photo was chosen or rejected. */
+$("photoPickLogsBtn").addEventListener("click", () => {
+  $("logSearch").value = "photo_pick";
   renderFullLog(lastLogs.length ? lastLogs : (lastData && lastData.logs) || []);
 });
 $("exportLogsBtn").addEventListener("click", () => {
