@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 364,
-  "last_run": "2026-12-02T23:55:34.154729+00:00",
+  "runs": 365,
+  "last_run": "2026-12-03T00:29:20.648957+00:00",
   "bsky_post_counts": {
     "2026-11-24": {
       "primonewstoday.bsky.social": 17
@@ -386,23 +386,23 @@
     },
     "Adsterra Blogger": {
       "success": 75,
-      "fail": 110,
+      "fail": 111,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T22:26:09.986583+00:00"
+      "last_run": "2026-12-03T00:30:50.400996+00:00"
     },
     "mastodon.social": {
       "success": 23,
-      "fail": 122,
+      "fail": 123,
       "last_ok": false,
       "last_error": "post failed or skipped",
-      "last_run": "2026-12-02T22:27:11.465468+00:00"
+      "last_run": "2026-12-03T00:31:45.879694+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
-    "Adsterra Blogger": "2026-12-02T22:26:09.986585+00:00",
-    "mastodon.social": "2026-12-02T22:27:11.465470+00:00"
+    "Adsterra Blogger": "2026-12-03T00:30:50.400999+00:00",
+    "mastodon.social": "2026-12-03T00:31:45.879696+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -410,27 +410,21 @@
       "count": 1
     },
     "Adsterra Blogger": {
-      "date": "2026-12-02",
-      "count": 11
+      "date": "2026-12-03",
+      "count": 1
     },
     "mastodon.social": {
-      "date": "2026-12-02",
-      "count": 11
+      "date": "2026-12-03",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-02T23:55:34.157532+00:00"
-    },
-    {
-      "level": "warning",
-      "code": "health",
-      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
-      "time": "2026-12-02T23:55:34.159301+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-03T00:29:20.650442+00:00"
     }
   ],
   "posted_urls": [],
@@ -540,12 +534,12 @@
       "next_retry": "2026-11-24T00:57:11.858989+00:00"
     },
     "Adsterra Blogger": {
-      "fails": 2,
-      "next_retry": "2026-12-02T22:56:09.985392+00:00"
+      "fails": 3,
+      "next_retry": ""
     },
     "mastodon.social": {
-      "fails": 2,
-      "next_retry": "2026-12-02T22:57:11.464327+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -627,23 +621,23 @@
     "Adsterra Blogger": [
       {
         "topic": "war news",
-        "headline": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-        "photo_url": "https://statik.tempo.co/data/2026/01/01/id_1450927/1450927_720.jpg",
+        "headline": "Iran war updates: Tanker attacked in Hormuz as energy threats continue - Al Jazeera",
+        "photo_url": "https://i.abcnewsfe.com/a/aeb373d1-a647-48b0-b607-327b5265b585/iran-1-ap-gmh-260312_1773321900813_hpMain.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
-        "hook": "Things just took a massive turn. Iran is vowing to break the stalemate in the 9-month war—right as Trump drops a bombshell that the U.S. doesn't need a deal.",
-        "prepared_at": "2026-12-02T20:40:07.861922+00:00"
+        "photo_alt": "Iran war updates: Tanker attacked in Hormuz as energy threats continue - Al Jazeera",
+        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcE45dDJfOVhEV2dsTG5PdXdfci1GbWo0Z1JwUEx4cW1nejNCMmMxTzYyc1VMX09rbE9sRkY4N1ZLNUVYSW90NjRfZ3dYbFJJeFNDdUNiSGpra1JIZlVOc3NvYnYySl9iTHVmTGd3WmF2RV9KaW9INVhIWUhXMWwtTEJPVlE0TUdFM3BFdnlVSURFckR4eTBzeVlXMWVzT0tiRldHNDNpZmdiZkhjQ1ZQOXBHcEtCNGpqcHdzMVFnZ2HSAcYBQVVfeXFMTW50MUdfalRTNTNTdzdfY1RGRkY0dHlEYlJobVVOOG5MUUFra252enRjdXdiZUNyX1BnbEM2cFZQVS1WWWtIeFM5MU9QUjV2bFRfa3dIbFdUay1DMWU1QlBTVFRMN3UwOW9pNmtIMGdla2txUGM1SUlJcEcwWGgzRFhRYy1IZS1DNFhndjBSZWtvZjB5dEhEMjdhRjBTTEdmS0NJazFYUFNDZmU0Ti1kN0xVLXdvd0xEeXlsa3IybUZlLVUtbjFR?oc=5",
+        "hook": "🚨 ANOTHER tanker just got hit in the Strait of Hormuz?! \n\nGlobal energy markets are shaking right now. This is escalating fast.",
+        "prepared_at": "2026-12-03T00:29:39.884259+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC",
-        "photo_url": "https://cdn.britannica.com/97/149697-050-05A96268/Chamber-US-Senate-Washington-DC.jpg",
+        "headline": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
+        "photo_url": "https://media.cnn.com/api/v1/images/stellar/prod/112731-trump-remarks-iran-strikes-fonted-thumbnail-vrtc0.jpg?c=9x16",
         "photo_source": "bing-images",
-        "photo_alt": "Senate",
-        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zN3liQzBTVHRPdUNpWkllWFZfVDJMcTNaQ29JUnh4RnMyNXg2eUR4RU1sdTNSaWp6VlJ1NGFzbFBkNmc5T2d4ekw1T0ZhX0ttUGZ2ZWFkQUJ2dTYyUkEyY2VmYTlsR0pEbmU40gFwQVVfeXFMTUhYM0p2VjFRb2JmZUlyeEJIUnRENVA0cENXdmhrRXhKQzNpdmNUOVl4bjVxQzd5UEdZRXJQUXpJX1dkMWlTS0RJV0dGOEI0c2YyYkRVWG12d0Q0WFlQS3dWQ0RkVkk2d1h6YUtvU1RtcA?oc=5",
-        "hook": "Senate Dems just pulled the emergency brake on Iran war funds as oil punches right through the US blockade. This is escalating FAST.",
-        "prepared_at": "2026-12-02T20:40:52.463465+00:00"
+        "photo_alt": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
+        "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
+        "hook": "Absolute chaos breaking out right now. Iran just made a massive threat to shatter the stalemate, and Trump says the U.S. is completely walking away. This changes everything.",
+        "prepared_at": "2026-12-03T00:30:46.334375+00:00"
       }
     ]
   },
