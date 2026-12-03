@@ -46,19 +46,6 @@ SECRETS (never in the repo - GitHub Secrets / environment only)
   BLOGGER_REFRESH_TOKEN  Blogger OAuth refresh token (offline access)
   BLOG_ID                Blogger blog id
   BLUESKY_ACCOUNTS       JSON list [{"handle": "...", "app_password": "..."}]
-  REDDIT_ACCOUNTS        JSON list [{"username": "...", "password": "...",
-                         "client_id": "...", "client_secret": "..."}]
-                         (or single-account env vars REDDIT_CLIENT_ID /
-                         REDDIT_CLIENT_SECRET / REDDIT_USERNAME /
-                         REDDIT_PASSWORD)
-  TUMBLR_ACCOUNTS        JSON list [{"blog": "...", "client_id": "...",
-                         "client_secret": "...", "access_token": "...",
-                         "refresh_token": "..."}] (OAuth2, scopes basic
-                         write offline_access; free, no review -
-                         register the app at tumblr.com/oauth/apps)
-                         (or single-account env vars TUMBLR_BLOG /
-                         TUMBLR_CLIENT_ID / TUMBLR_CLIENT_SECRET /
-                         TUMBLR_ACCESS_TOKEN / TUMBLR_REFRESH_TOKEN)
   PEXELS_API_KEY         (optional) free Pexels key for photos
   PIXABAY_API_KEY        (optional) free Pixabay key for photos
   ADMIN_PASSWORD         dashboard password (admin panel)
@@ -91,21 +78,6 @@ import requests
 from requests.auth import HTTPBasicAuth
 from flask import Flask, request, jsonify, session, send_from_directory
 
-# Nostr (platform 5 of 8): pynostr signs kind-1 text-note events
-# (BIP-340 Schnorr over secp256k1, via coincurve) and broadcasts
-# them to relays over wss. Guarded import: if the library is
-# missing, Nostr functions log a plain warning and skip instead of
-# crashing the worker (the worker installs it from requirements.txt).
-try:
-    from pynostr.event import Event as _NostrEvent
-    from pynostr.key import PrivateKey as _NostrPrivateKey
-    from pynostr.relay_manager import RelayManager as _NostrRelayManager
-    _PYNOSTR_AVAILABLE = True
-except Exception:
-    _NostrEvent = None
-    _NostrPrivateKey = None
-    _NostrRelayManager = None
-    _PYNOSTR_AVAILABLE = False
 
 # ---------------------------------------------------------------- optional deps
 try:
@@ -180,78 +152,9 @@ def _load_env_bluesky_accounts():
 
 ENV_BLUESKY_ACCOUNTS = _load_env_bluesky_accounts()
 
-# Reddit accounts can come from the env secret (GitHub Actions) or from
-# single-account env vars. Same sealed-box pattern as BLUESKY_ACCOUNTS:
-# the dashboard encrypts the list into the REDDIT_ACCOUNTS secret.
-def _load_env_reddit_accounts():
-    raw = (os.environ.get("REDDIT_ACCOUNTS", "") or "").strip()
-    accounts = []
-    if raw:
-        try:
-            data = json.loads(raw)
-            if isinstance(data, list):
-                accounts = [a for a in data
-                            if isinstance(a, dict) and a.get("username")
-                            and a.get("password") and a.get("client_id")
-                            and a.get("client_secret")]
-        except Exception:
-            accounts = []
-    if not accounts:
-        # Single account set directly as secrets (script-type app).
-        cid = (os.environ.get("REDDIT_CLIENT_ID", "") or "").strip()
-        csec = (os.environ.get("REDDIT_CLIENT_SECRET", "") or "").strip()
-        user = (os.environ.get("REDDIT_USERNAME", "") or "").strip()
-        pw = (os.environ.get("REDDIT_PASSWORD", "") or "").strip()
-        if cid and csec and user and pw:
-            accounts = [{"username": user, "password": pw,
-                         "client_id": cid, "client_secret": csec}]
-    return accounts
-
-ENV_REDDIT_ACCOUNTS = _load_env_reddit_accounts()
-
-# Tumblr accounts can come from the env secret (GitHub Actions) or
-# from single-account env vars. Same sealed-box pattern as
-# BLUESKY_ACCOUNTS / REDDIT_ACCOUNTS: the dashboard encrypts the
-# list into the TUMBLR_ACCOUNTS secret. Auth is OAuth2 (scopes basic
-# write offline_access): the access token lasts 42 minutes, the
-# refresh token 42 days. The worker refreshes ONLY on a 401 (never
-# speculatively) and keeps the refreshed tokens in memory for the
-# rest of the run - a rotated refresh token is NEVER written to a
-# repo file (state.json is committed back, so it must never hold a
-# secret); see _tumblr_refresh.
-def _load_env_tumblr_accounts():
-    raw = (os.environ.get("TUMBLR_ACCOUNTS", "") or "").strip()
-    accounts = []
-    if raw:
-        try:
-            data = json.loads(raw)
-            if isinstance(data, list):
-                accounts = [a for a in data
-                            if isinstance(a, dict) and a.get("blog")
-                            and a.get("client_id")
-                            and a.get("client_secret")
-                            and a.get("access_token")
-                            and a.get("refresh_token")]
-        except Exception:
-            accounts = []
-    if not accounts:
-        # Single account set directly as secrets.
-        blog = (os.environ.get("TUMBLR_BLOG", "") or "").strip()
-        cid = (os.environ.get("TUMBLR_CLIENT_ID", "") or "").strip()
-        csec = (os.environ.get("TUMBLR_CLIENT_SECRET", "") or "").strip()
-        atok = (os.environ.get("TUMBLR_ACCESS_TOKEN", "") or "").strip()
-        rtok = (os.environ.get("TUMBLR_REFRESH_TOKEN", "") or "").strip()
-        if blog and cid and csec and atok and rtok:
-            accounts = [{"blog": blog, "client_id": cid,
-                         "client_secret": csec, "access_token": atok,
-                         "refresh_token": rtok}]
-    return accounts
-
-ENV_TUMBLR_ACCOUNTS = _load_env_tumblr_accounts()
-
 # Threads accounts can come from the env secret (GitHub Actions) or
 # from single-account env vars. Same sealed-box pattern as
-# BLUESKY_ACCOUNTS / REDDIT_ACCOUNTS / TUMBLR_ACCOUNTS: the dashboard
+# BLUESKY_ACCOUNTS: the dashboard
 # encrypts the list into the THREADS_ACCOUNTS secret. Auth is OAuth2
 # (scopes threads_basic + threads_content_publish): the short-lived
 # token lasts 1 hour, exchanged for a long-lived token (60 days).
@@ -288,162 +191,6 @@ def _load_env_threads_accounts():
 
 ENV_THREADS_ACCOUNTS = _load_env_threads_accounts()
 
-# Mastodon accounts can come from the env secret (GitHub Actions) or
-# from single-account env vars. Same sealed-box pattern as
-# BLUESKY_ACCOUNTS / REDDIT_ACCOUNTS / TUMBLR_ACCOUNTS /
-# THREADS_ACCOUNTS: the dashboard encrypts the list into the
-# MASTODON_ACCOUNTS secret. Auth is a plain access token from the
-# instance web UI (Preferences -> Development -> New application,
-# scopes write:statuses + write:media) - the token does NOT expire,
-# so there is no refresh flow and a rotated token is never written
-# to a repo file (state.json is committed back, so it must never
-# hold a secret). "instance" is the instance host, e.g.
-# mastodon.social (a full URL is accepted too and normalised).
-def _load_env_mastodon_accounts():
-    raw = (os.environ.get("MASTODON_ACCOUNTS", "") or "").strip()
-    accounts = []
-    if raw:
-        try:
-            data = json.loads(raw)
-            if isinstance(data, list):
-                accounts = [a for a in data
-                            if isinstance(a, dict) and a.get("instance")
-                            and a.get("access_token")]
-        except Exception:
-            accounts = []
-    if not accounts:
-        # Single account set directly as secrets.
-        inst = (os.environ.get("MASTODON_INSTANCE", "") or "").strip()
-        atok = (os.environ.get("MASTODON_ACCESS_TOKEN", "") or "").strip()
-        user = (os.environ.get("MASTODON_USERNAME", "") or "").strip()
-        if inst and atok:
-            entry = {"instance": inst, "access_token": atok}
-            if user:
-                entry["username"] = user
-            accounts = [entry]
-    return accounts
-
-ENV_MASTODON_ACCOUNTS = _load_env_mastodon_accounts()
-
-# Telegram is a single bot token, not an account list: the user
-# creates a bot with @BotFather (/newbot) and pastes the token into
-# the TELEGRAM_BOT_TOKEN secret (the dashboard encrypts it with the
-# same sealed-box pattern as the other platforms). The token never
-# expires and there is no OAuth or refresh - a 401 means the stored
-# token is wrong or revoked. The bot is added as a channel admin
-# (Post Messages permission) and each card picks its own destination
-# channel (card field "channel", e.g. @primotodaynews). Auth is just
-# the token in the request URL: POST
-# https://api.telegram.org/bot<token>/sendMessage (chat_id, text
-# 1-4096 chars) and /sendPhoto (multipart photo upload, caption
-# 0-1024 chars). Free, no review, no approval queue (verified
-# 2026-11-25 against core.telegram.org/bots/api, Bot API 10.5).
-def _load_env_telegram_bot_token():
-    return (os.environ.get("TELEGRAM_BOT_TOKEN", "") or "").strip()
-
-ENV_TELEGRAM_BOT_TOKEN = _load_env_telegram_bot_token()
-
-# Nostr accounts can come from the env secret (GitHub Actions) or
-# from single-account env vars. Same sealed-box pattern as
-# BLUESKY_ACCOUNTS / REDDIT_ACCOUNTS / TUMBLR_ACCOUNTS /
-# THREADS_ACCOUNTS / MASTODON_ACCOUNTS: the dashboard encrypts the
-# list into the NOSTR_ACCOUNTS secret. There is NO account, NO
-# registration, NO approval and NO review on Nostr: the nsec private
-# key IS the account (secp256k1 keypair, NIP-01). Whoever holds the
-# nsec controls the identity, so it is stored ONLY in the env secret
-# - never logged, never written to a repo file, never in state.json.
-# The dashboard also saves the matching npub (public key) alongside
-# each nsec so it can label the key without doing crypto in the
-# browser; the WORKER never trusts the stored npub - it derives the
-# npub from the nsec and uses the derived value as the account key.
-def _load_env_nostr_accounts():
-    raw = (os.environ.get("NOSTR_ACCOUNTS", "") or "").strip()
-    accounts = []
-    if raw:
-        try:
-            data = json.loads(raw)
-            if isinstance(data, list):
-                accounts = [a for a in data
-                            if isinstance(a, dict) and a.get("nsec")]
-        except Exception:
-            accounts = []
-    if not accounts:
-        # Single account set directly as secrets.
-        nsec = (os.environ.get("NOSTR_NSEC", "") or "").strip()
-        name = (os.environ.get("NOSTR_NAME", "") or "").strip()
-        if nsec:
-            entry = {"nsec": nsec}
-            if name:
-                entry["name"] = name
-            accounts = [entry]
-    return accounts
-
-
-ENV_NOSTR_ACCOUNTS = _load_env_nostr_accounts()
-
-# Lemmy accounts can come from the env secret (GitHub Actions) or
-# from single-account env vars. Same sealed-box pattern as
-# BLUESKY_ACCOUNTS / REDDIT_ACCOUNTS: the dashboard encrypts the
-# list into the LEMMY_ACCOUNTS secret. No app registration exists
-# on Lemmy - the user just has an account on an instance (e.g.
-# lemmy.world) and the worker logs in with username + password.
-def _load_env_lemmy_accounts():
-    raw = (os.environ.get("LEMMY_ACCOUNTS", "") or "").strip()
-    accounts = []
-    if raw:
-        try:
-            data = json.loads(raw)
-            if isinstance(data, list):
-                accounts = [a for a in data
-                            if isinstance(a, dict) and a.get("instance")
-                            and a.get("username") and a.get("password")]
-        except Exception:
-            accounts = []
-    if not accounts:
-        # Single account set directly as secrets.
-        inst = (os.environ.get("LEMMY_INSTANCE", "") or "").strip()
-        user = (os.environ.get("LEMMY_USERNAME", "") or "").strip()
-        pw = (os.environ.get("LEMMY_PASSWORD", "") or "").strip()
-        if inst and user and pw:
-            accounts = [{"instance": inst, "username": user,
-                         "password": pw}]
-    return accounts
-
-
-ENV_LEMMY_ACCOUNTS = _load_env_lemmy_accounts()
-
-# dev.to (platform 7 of 8): ONE API key, not an account list - the
-# user creates a free dev.to account and generates the key at
-# dev.to Settings > Extensions (Settings > Extensions > "DEV
-# Community API Keys" > Generate API Key). The key is stored ONLY
-# in the DEVTO_API_KEY env secret (the dashboard encrypts it with
-# the same sealed-box pattern as the other platforms) - never
-# logged, never in state.json, never in a repo file. Auth is one
-# header: "api-key: <key>" (+ Accept:
-# application/vnd.forem.api-v1+json). Free, no app registration, no
-# review, no approval queue (verified 2026-11-25 against the
-# official Forem API v1 reference at developers.forem.com/api/v1 -
-# "Publish article" - and the dev.to API guides): POST
-# https://dev.to/api/articles with {"article": {title,
-# body_markdown, published, tags, main_image, canonical_url,
-# description}} creates an article (201). Tags are a
-# comma-separated string, max 4. canonical_url is OPTIONAL and is
-# omitted when unknown (see _devto_canonical_url). main_image is
-# the cover image URL. This is ARTICLE cross-posting, not a short
-# post: the worker writes the FULL article (the same Gemini
-# Markdown it writes for Blogger - see _devto_body_markdown) with
-# the verified photo as the cover image. Audience is developers -
-# this is an SEO/canonical play, not a news-feed play. dev.to v1
-# is POST-ONLY: article comments exist on dev.to (POST
-# /api/comments) but the comment-fetch loop was not built - see
-# execute_card. Rate limit on article creation is 10 requests per
-# 30 seconds - the worker's 5-minute gap per key is far inside it.
-def _load_env_devto_api_key():
-    return (os.environ.get("DEVTO_API_KEY", "") or "").strip()
-
-
-ENV_DEVTO_API_KEY = _load_env_devto_api_key()
-
 # Gemini models to try, in order.
 # Rebuild #7.12 (quota fix, user order 2026-11-25: use only 2-3
 # Gemini models): ONLY the models PROVEN to answer live. Health
@@ -475,14 +222,7 @@ DEFAULT_MAX_CONSECUTIVE_FAILURES = 5  # circuit breaker: pause after N failed ru
 # --- per-workflow On/Off toggles (safety switches only) ---
 DEFAULT_BLOGGER_ENABLED = "true"      # Blogger cards on/off
 DEFAULT_BSKY_ENABLED = "true"         # Bluesky cards on/off
-DEFAULT_REDDIT_ENABLED = "true"       # Reddit cards on/off
-DEFAULT_TUMBLR_ENABLED = "true"       # Tumblr cards on/off
 DEFAULT_THREADS_ENABLED = "true"      # Threads cards on/off
-DEFAULT_MASTODON_ENABLED = "true"     # Mastodon cards on/off
-DEFAULT_TELEGRAM_ENABLED = "true"     # Telegram cards on/off
-DEFAULT_NOSTR_ENABLED = "true"        # Nostr cards on/off
-DEFAULT_LEMMY_ENABLED = "true"        # Lemmy cards on/off
-DEFAULT_DEVTO_ENABLED = "true"        # dev.to cards on/off
 DEFAULT_REPLIES_ENABLED = "true"      # Bluesky replies on/off
 DEFAULT_CARDS_ENABLED = "true"        # cards cycle on/off
 # --- Blogger article formatting ---
@@ -651,14 +391,7 @@ def init_db():
         "max_consecutive_failures": str(DEFAULT_MAX_CONSECUTIVE_FAILURES),
         "blogger_enabled": str(DEFAULT_BLOGGER_ENABLED),
         "bsky_enabled": str(DEFAULT_BSKY_ENABLED),
-        "reddit_enabled": str(DEFAULT_REDDIT_ENABLED),
-        "tumblr_enabled": str(DEFAULT_TUMBLR_ENABLED),
         "threads_enabled": str(DEFAULT_THREADS_ENABLED),
-        "mastodon_enabled": str(DEFAULT_MASTODON_ENABLED),
-        "telegram_enabled": str(DEFAULT_TELEGRAM_ENABLED),
-        "nostr_enabled": str(DEFAULT_NOSTR_ENABLED),
-        "lemmy_enabled": str(DEFAULT_LEMMY_ENABLED),
-        "devto_enabled": str(DEFAULT_DEVTO_ENABLED),
         "replies_enabled": str(DEFAULT_REPLIES_ENABLED),
         "cards_enabled": str(DEFAULT_CARDS_ENABLED),
         "blogger_bold_format": str(DEFAULT_BLOGGER_BOLD_FORMAT),
@@ -739,7 +472,7 @@ def set_setting(key, value):
 # data/logs.json, mirrored from this list at the end of the run.
 _RUN_LOGS = []
 _RUN_LOGS_FLUSHED = 0
-LOGS_JSON_MAX = 200
+LOGS_JSON_MAX = 500  # rebuild #7.13: 200 -> 500 (one failed photo pick logs ~150 lines and wiped the card's own failure from the kept log, so the skip reason was invisible)
 
 
 def _log_card_from_message(message):
@@ -854,54 +587,14 @@ def merge_worker_state(remote, local):
             merged[k] = local[k]
     for k in ("posted_promo_topics", "posted_promo_captions",
               "posted_promo_link_topics", "posted_promo_accounts",
-              "last_bsky_post_at", "last_reddit_post_at",
-              "last_tumblr_post_at", "last_threads_post_at",
-              "last_mastodon_post_at", "last_telegram_post_at",
-              "last_nostr_post_at", "last_lemmy_post_at",
-              "last_devto_post_at"):
+              "last_bsky_post_at", "last_threads_post_at"):
         m = dict(remote.get(k) or {})
         for kk, vv in (local.get(k) or {}).items():
             if kk not in m or str(vv or "") >= str(m.get(kk) or ""):
                 m[kk] = vv
         if m:
             merged[k] = m
-    # Reddit per-account daily post counts: max per date+username wins
-    # (a count must never go backwards on merge, or the daily cap
-    # would silently reset and an account could over-post).
-    _rc_remote = remote.get("reddit_post_counts") or {}
-    _rc_local = local.get("reddit_post_counts") or {}
-    _rc = {}
-    for _d in set(_rc_remote) | set(_rc_local):
-        _day = {}
-        for _u in set((_rc_remote.get(_d) or {})) | set((_rc_local.get(_d) or {})):
-            try:
-                _day[_u] = max(int((_rc_remote.get(_d) or {}).get(_u) or 0),
-                               int((_rc_local.get(_d) or {}).get(_u) or 0))
-            except Exception:
-                _day[_u] = ((_rc_remote.get(_d) or {}).get(_u)
-                            or (_rc_local.get(_d) or {}).get(_u) or 0)
-        if _day:
-            _rc[_d] = _day
-    if _rc:
-        merged["reddit_post_counts"] = _rc
-    # Tumblr per-blog daily post counts: same max-wins rule as Reddit.
-    _tc_remote = remote.get("tumblr_post_counts") or {}
-    _tc_local = local.get("tumblr_post_counts") or {}
-    _tc = {}
-    for _d in set(_tc_remote) | set(_tc_local):
-        _day = {}
-        for _u in set((_tc_remote.get(_d) or {})) | set((_tc_local.get(_d) or {})):
-            try:
-                _day[_u] = max(int((_tc_remote.get(_d) or {}).get(_u) or 0),
-                               int((_tc_local.get(_d) or {}).get(_u) or 0))
-            except Exception:
-                _day[_u] = ((_tc_remote.get(_d) or {}).get(_u)
-                            or (_tc_local.get(_d) or {}).get(_u) or 0)
-        if _day:
-            _tc[_d] = _day
-    if _tc:
-        merged["tumblr_post_counts"] = _tc
-    # Threads per-user daily post counts: same max-wins rule as Reddit/Tumblr.
+    # Threads per-user daily post counts: max per date+user wins.
     _th_remote = remote.get("threads_post_counts") or {}
     _th_local = local.get("threads_post_counts") or {}
     _th = {}
@@ -918,100 +611,6 @@ def merge_worker_state(remote, local):
             _th[_d] = _day
     if _th:
         merged["threads_post_counts"] = _th
-    # Mastodon per-account daily post counts: same max-wins rule as Reddit/Tumblr/Threads.
-    _ma_remote = remote.get("mastodon_post_counts") or {}
-    _ma_local = local.get("mastodon_post_counts") or {}
-    _ma = {}
-    for _d in set(_ma_remote) | set(_ma_local):
-        _day = {}
-        for _u in set((_ma_remote.get(_d) or {})) | set((_ma_local.get(_d) or {})):
-            try:
-                _day[_u] = max(int((_ma_remote.get(_d) or {}).get(_u) or 0),
-                               int((_ma_local.get(_d) or {}).get(_u) or 0))
-            except Exception:
-                _day[_u] = ((_ma_remote.get(_d) or {}).get(_u)
-                            or (_ma_local.get(_d) or {}).get(_u) or 0)
-        if _day:
-            _ma[_d] = _day
-    if _ma:
-        merged["mastodon_post_counts"] = _ma
-    # Telegram per-channel daily post counts: same max-wins rule as
-    # Reddit/Tumblr/Threads/Mastodon (the key is the channel, e.g.
-    # @primotodaynews - one bot can post to several channels).
-    _tg_remote = remote.get("telegram_post_counts") or {}
-    _tg_local = local.get("telegram_post_counts") or {}
-    _tg = {}
-    for _d in set(_tg_remote) | set(_tg_local):
-        _day = {}
-        for _u in set((_tg_remote.get(_d) or {})) | set((_tg_local.get(_d) or {})):
-            try:
-                _day[_u] = max(int((_tg_remote.get(_d) or {}).get(_u) or 0),
-                               int((_tg_local.get(_d) or {}).get(_u) or 0))
-            except Exception:
-                _day[_u] = ((_tg_remote.get(_d) or {}).get(_u)
-                            or (_tg_local.get(_d) or {}).get(_u) or 0)
-        if _day:
-            _tg[_d] = _day
-    if _tg:
-        merged["telegram_post_counts"] = _tg
-    # Nostr per-key daily post counts: same max-wins rule as
-    # Reddit/Tumblr/Threads/Mastodon/Telegram (the key is the npub -
-    # the public key, never the nsec - so state.json stays secret-free).
-    _no_remote = remote.get("nostr_post_counts") or {}
-    _no_local = local.get("nostr_post_counts") or {}
-    _no = {}
-    for _d in set(_no_remote) | set(_no_local):
-        _day = {}
-        for _u in set((_no_remote.get(_d) or {})) | set((_no_local.get(_d) or {})):
-            try:
-                _day[_u] = max(int((_no_remote.get(_d) or {}).get(_u) or 0),
-                               int((_no_local.get(_d) or {}).get(_u) or 0))
-            except Exception:
-                _day[_u] = ((_no_remote.get(_d) or {}).get(_u)
-                            or (_no_local.get(_d) or {}).get(_u) or 0)
-        if _day:
-            _no[_d] = _day
-    if _no:
-        merged["nostr_post_counts"] = _no
-    # Lemmy per-account daily post counts: same max-wins rule as
-    # Reddit/Tumblr/Threads/Mastodon/Telegram/Nostr (the key is
-    # "instance|username" - public, never a password or JWT).
-    _le_remote = remote.get("lemmy_post_counts") or {}
-    _le_local = local.get("lemmy_post_counts") or {}
-    _le = {}
-    for _d in set(_le_remote) | set(_le_local):
-        _day = {}
-        for _u in set((_le_remote.get(_d) or {})) | set((_le_local.get(_d) or {})):
-            try:
-                _day[_u] = max(int((_le_remote.get(_d) or {}).get(_u) or 0),
-                               int((_le_local.get(_d) or {}).get(_u) or 0))
-            except Exception:
-                _day[_u] = ((_le_remote.get(_d) or {}).get(_u)
-                            or (_le_local.get(_d) or {}).get(_u) or 0)
-        if _day:
-            _le[_d] = _day
-    if _le:
-        merged["lemmy_post_counts"] = _le
-    # dev.to per-key daily post counts: same max-wins rule as
-    # Reddit/Tumblr/Threads/Mastodon/Telegram/Nostr/Lemmy (the key
-    # is "devto" - one API key, no account name, never the key
-    # itself).
-    _de_remote = remote.get("devto_post_counts") or {}
-    _de_local = local.get("devto_post_counts") or {}
-    _de = {}
-    for _d in set(_de_remote) | set(_de_local):
-        _day = {}
-        for _u in set((_de_remote.get(_d) or {})) | set((_de_local.get(_d) or {})):
-            try:
-                _day[_u] = max(int((_de_remote.get(_d) or {}).get(_u) or 0),
-                               int((_de_local.get(_d) or {}).get(_u) or 0))
-            except Exception:
-                _day[_u] = ((_de_remote.get(_d) or {}).get(_u)
-                            or (_de_local.get(_d) or {}).get(_u) or 0)
-        if _day:
-            _de[_d] = _day
-    if _de:
-        merged["devto_post_counts"] = _de
     for k, cap in (("posted_urls", 500), ("posted_topics", 500),
                    ("replied_comments", 2000), ("recent_articles", 50)):
         seen = {}
@@ -1139,24 +738,6 @@ def write_dashboard_json(state):
                 "posts_limit": account_posts_limit(h),
                 "posts_today": posts_today_for_account(state, h),
             })
-        reddit_accounts_detail = []
-        for a in list_reddit_accounts():
-            u = a["username"]
-            reddit_accounts_detail.append({
-                "username": u,
-                "enabled": reddit_account_enabled(u),
-                "posts_limit": reddit_account_posts_limit(u),
-                "posts_today": posts_today_for_reddit_account(state, u),
-            })
-        tumblr_accounts_detail = []
-        for a in list_tumblr_accounts():
-            b = a["blog"]
-            tumblr_accounts_detail.append({
-                "blog": b,
-                "enabled": tumblr_account_enabled(b),
-                "posts_limit": tumblr_account_posts_limit(b),
-                "posts_today": posts_today_for_tumblr_account(state, b),
-            })
         threads_accounts_detail = []
         for a in list_threads_accounts():
             u = a["user_id"]
@@ -1166,58 +747,6 @@ def write_dashboard_json(state):
                 "enabled": threads_account_enabled(u),
                 "posts_limit": threads_account_posts_limit(u),
                 "posts_today": posts_today_for_threads_account(state, u),
-            })
-        mastodon_accounts_detail = []
-        for a in list_mastodon_accounts():
-            k = _mastodon_account_key(a)
-            mastodon_accounts_detail.append({
-                "key": k,
-                "instance": _mastodon_instance_base(a),
-                "username": a.get("username", ""),
-                "enabled": mastodon_account_enabled(k),
-                "posts_limit": mastodon_account_posts_limit(k),
-                "posts_today": posts_today_for_mastodon_account(state, k),
-            })
-        telegram_accounts_detail = []
-        for a in list_telegram_accounts():
-            k = _telegram_account_key(a)
-            telegram_accounts_detail.append({
-                "key": k,
-                "enabled": telegram_account_enabled(k),
-                "posts_limit": telegram_account_posts_limit(k),
-                "posts_today": posts_today_for_telegram_bot(state),
-            })
-        nostr_accounts_detail = []
-        for a in list_nostr_accounts():
-            k = _nostr_account_key(a)
-            nostr_accounts_detail.append({
-                "key": k,
-                "npub": k,
-                "name": a.get("name", ""),
-                "enabled": nostr_account_enabled(k),
-                "posts_limit": nostr_account_posts_limit(k),
-                "posts_today": posts_today_for_nostr_account(state, k),
-            })
-        lemmy_accounts_detail = []
-        for a in list_lemmy_accounts():
-            k = _lemmy_account_key(a)
-            lemmy_accounts_detail.append({
-                "key": k,
-                "instance": _lemmy_instance_base(a),
-                "username": a.get("username", ""),
-                "enabled": lemmy_account_enabled(k),
-                "posts_limit": lemmy_account_posts_limit(k),
-                "posts_today": posts_today_for_lemmy_account(state, k),
-            })
-        devto_accounts_detail = []
-        for a in list_devto_accounts():
-            k = _devto_account_key(a)
-            devto_accounts_detail.append({
-                "key": k,
-                "name": a.get("name", "dev.to"),
-                "enabled": devto_account_enabled(k),
-                "posts_limit": devto_account_posts_limit(k),
-                "posts_today": posts_today_for_devto_account(state, k),
             })
         # Enriched file cards (data/cards.json) for the dashboard: status
         # badge, last run, next 5 runs (Dhaka), success/fail counters.
@@ -1300,10 +829,8 @@ def write_dashboard_json(state):
             "settings": {k: get_setting(k, "") for k in
                          ("paused", "dry_run",
                           "max_consecutive_failures", "blogger_enabled",
-                          "bsky_enabled", "reddit_enabled", "tumblr_enabled",
-                          "threads_enabled", "mastodon_enabled",
-                          "telegram_enabled", "nostr_enabled",
-                          "lemmy_enabled", "devto_enabled",
+                          "bsky_enabled",
+                          "threads_enabled",
                           "replies_enabled",
                           "cards_enabled",
                           "blogger_bold_format",
@@ -1325,14 +852,7 @@ def write_dashboard_json(state):
             "file_cards": file_cards_out,
             "account_handles": [a["handle"] for a in list_accounts()],
             "accounts_detail": accounts_detail,
-            "reddit_accounts_detail": reddit_accounts_detail,
-            "tumblr_accounts_detail": tumblr_accounts_detail,
             "threads_accounts_detail": threads_accounts_detail,
-            "mastodon_accounts_detail": mastodon_accounts_detail,
-            "telegram_accounts_detail": telegram_accounts_detail,
-            "nostr_accounts_detail": nostr_accounts_detail,
-            "lemmy_accounts_detail": lemmy_accounts_detail,
-            "devto_accounts_detail": devto_accounts_detail,
             "health": health_check(state),
             "issues": get_issues(state),
             "dry_run": is_dry_run(),
@@ -1753,7 +1273,71 @@ def _pixabay_photo(topic):
     return None
 
 
+# Rebuild #7.13: a 10-minute in-memory cache for KEYLESS photo
+# searches (Openverse / Wikimedia / Google Images / Bing Images).
+# One pick issues the same query many times (per story, per fallback
+# search) and each repeat was a fresh HTTP call that could 429 - the
+# cache kills the repeats. Keyed by (source, query, limit). Per-process
+# only (each workflow run is a fresh runner) - it bounds the calls
+# inside one run, which is where the repeats happen.
+_PHOTO_SEARCH_CACHE = {}
+_PHOTO_SEARCH_TTL_SECONDS = 600
+# Hosts whose image downloads failed recently (e.g. Flickr 403):
+# skip them for 10 minutes instead of re-trying the same dead host
+# on every candidate in the same pick.
+_FAILED_PHOTO_HOSTS = {}
+_FAILED_PHOTO_HOST_TTL_SECONDS = 600
+
+
+def _photo_search_cached(source, query, limit, fetch):
+    """Run fetch() once per (source, query, limit) per 10 minutes;
+    return the cached list on repeats. Never raises."""
+    key = (source, (query or "").strip().lower(), int(limit or 0))
+    try:
+        hit = _PHOTO_SEARCH_CACHE.get(key)
+        if hit and time.time() - hit[0] < _PHOTO_SEARCH_TTL_SECONDS:
+            log("info", f"photo search cache hit: {source} "
+                        f"'{(query or '')[:40]}' ({len(hit[1])} result(s))")
+            return list(hit[1])
+    except Exception:
+        pass
+    res = fetch()
+    try:
+        _PHOTO_SEARCH_CACHE[key] = (time.time(), list(res or []))
+    except Exception:
+        pass
+    return list(res or [])
+
+
 def _openverse_photos(topic, limit=5):
+    """Cached wrapper for _openverse_photos_raw (rebuild #7.13)."""
+    return _photo_search_cached(
+        "openverse", topic, limit,
+        lambda: _openverse_photos_raw(topic, limit))
+
+
+def _wikimedia_photos(topic, limit=5):
+    """Cached wrapper for _wikimedia_photos_raw (rebuild #7.13)."""
+    return _photo_search_cached(
+        "wikimedia", topic, limit,
+        lambda: _wikimedia_photos_raw(topic, limit))
+
+
+def _google_images_photos(topic, limit=5):
+    """Cached wrapper for _google_images_photos_raw (rebuild #7.13)."""
+    return _photo_search_cached(
+        "google-images", topic, limit,
+        lambda: _google_images_photos_raw(topic, limit))
+
+
+def _bing_images_photos(topic, limit=5):
+    """Cached wrapper for _bing_images_photos_raw (rebuild #7.13)."""
+    return _photo_search_cached(
+        "bing-images", topic, limit,
+        lambda: _bing_images_photos_raw(topic, limit))
+
+
+def _openverse_photos_raw(topic, limit=5):
     """Up to `limit` real-photo candidates from Openverse (free, no
     key). Returns a list of {url, source, alt} dicts (may be empty).
     Several candidates are needed because a single file may 429 or
@@ -1802,7 +1386,7 @@ _IMAGE_SEARCH_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                     "Chrome/120.0.0.0 Safari/537.36")
 
 
-def _wikimedia_photos(topic, limit=5):
+def _wikimedia_photos_raw(topic, limit=5):
     """Real-photo candidates from Wikimedia Commons (free, no key).
     Returns a list of {url, source, alt} dicts (may be empty).
     Rebuild #7.4: a keyless source so a photo can be found even when
@@ -1819,6 +1403,20 @@ def _wikimedia_photos(topic, limit=5):
                                  "format": "json"},
                          headers={"User-Agent": _IMAGE_SEARCH_UA},
                          timeout=20)
+        if r.status_code == 429:
+            # Rebuild #7.13: Wikimedia 429s every query from shared
+            # runner IPs - retry ONCE after 5s instead of dying.
+            log("info", f"wikimedia: search HTTP 429 for '{topic[:60]}' - retrying once after 5s")
+            time.sleep(5)
+            r = requests.get("https://commons.wikimedia.org/w/api.php",
+                             params={"action": "query", "generator": "search",
+                                     "gsrsearch": f"{topic} filetype:bitmap",
+                                     "gsrnamespace": 6, "gsrlimit": limit,
+                                     "prop": "imageinfo",
+                                     "iiprop": "url|size|mime", "iiurlwidth": 1280,
+                                     "format": "json"},
+                             headers={"User-Agent": _IMAGE_SEARCH_UA},
+                             timeout=20)
         if r.status_code != 200:
             log("info", f"wikimedia: search HTTP {r.status_code} for '{topic[:60]}'")
             return []
@@ -1942,7 +1540,7 @@ def _extract_image_search_urls(html, source, topic, limit=5):
     return found[:limit]
 
 
-def _google_images_photos(topic, limit=5):
+def _google_images_photos_raw(topic, limit=5):
     """Real-photo candidates from a Google Images search (keyless).
     Fetches the image-search page with a browser User-Agent and
     extracts direct image URLs. Candidates still pass the logo/AI
@@ -1969,7 +1567,7 @@ def _google_images_photos(topic, limit=5):
         return []
 
 
-def _bing_images_photos(topic, limit=5):
+def _bing_images_photos_raw(topic, limit=5):
     """Real-photo candidates from a Bing Images search (keyless) -
     same idea as _google_images_photos, second fallback when Google
     blocks or returns nothing."""
@@ -2039,31 +1637,47 @@ def _is_real_photo_bytes(data):
 
 
 def download_image(url, topic):
-    try:
-        r = requests.get(url, timeout=30,
-                         headers={"User-Agent": "Mozilla/5.0"})
-        if r.status_code != 200 or len(r.content) < 1000:
-            return None
-        if not (r.headers.get("Content-Type") or "").lower().startswith("image/"):
-            return None
-        # Rebuild #7.2: the bytes must be a VALID photograph (JPEG/PNG,
-        # >= 400px wide) - a logo, icon, or corrupt download is never
-        # a 'real photo', no matter what the content-type claims.
-        if not _is_real_photo_bytes(r.content):
-            log("info", f"download_image: rejected (not a valid photo "
-                        f">=400px): {url[:120]}")
-            return None
-        ext = ".jpg"
-        if "png" in (r.headers.get("Content-Type") or ""):
-            ext = ".png"
-        fname = f"{slugify(topic)}-{int(time.time())}{ext}"
-        path = os.path.join(IMAGES_DIR, fname)
-        with open(path, "wb") as f:
-            f.write(r.content)
-        return path
-    except Exception as e:
-        log("warning", f"download_image error: {e}")
-        return None
+    # Rebuild #7.13: retry ONCE on a transient failure (network error,
+    # 429, 5xx) - a single failed fetch used to kill the candidate
+    # outright. A 403/404 or a failed real-photo check is NOT retried
+    # (retrying a hotlink-blocked host immediately fails identically).
+    last_err = None
+    for attempt in range(2):
+        try:
+            r = requests.get(url, timeout=30,
+                             headers={"User-Agent": "Mozilla/5.0"})
+            if r.status_code in (429, 500, 502, 503, 504):
+                last_err = f"HTTP {r.status_code}"
+                if attempt == 0:
+                    time.sleep(3)
+                    continue
+                return None
+            if r.status_code != 200 or len(r.content) < 1000:
+                return None
+            if not (r.headers.get("Content-Type") or "").lower().startswith("image/"):
+                return None
+            # Rebuild #7.2: the bytes must be a VALID photograph (JPEG/PNG,
+            # >= 400px wide) - a logo, icon, or corrupt download is never
+            # a 'real photo', no matter what the content-type claims.
+            if not _is_real_photo_bytes(r.content):
+                log("info", f"download_image: rejected (not a valid photo "
+                            f">=400px): {url[:120]}")
+                return None
+            ext = ".jpg"
+            if "png" in (r.headers.get("Content-Type") or ""):
+                ext = ".png"
+            fname = f"{slugify(topic)}-{int(time.time())}{ext}"
+            path = os.path.join(IMAGES_DIR, fname)
+            with open(path, "wb") as f:
+                f.write(r.content)
+            return path
+        except Exception as e:
+            last_err = e
+            if attempt == 0:
+                time.sleep(3)
+    log("warning", f"download_image error: {last_err}")
+    return None
+
 
 
 def verify_photo_url(url):
@@ -2438,8 +2052,8 @@ def _photo_search_queries(topic):
     """Search queries for a real photo, longest first: the full
     headline, then the headline without its trailing ' - Source',
     then its first 5 keywords, then its first 3 keywords. Capped at
-    3 queries - a full-sentence query almost never matches, the short
-    keyword queries are the ones that find a photo."""
+    4 queries (rebuild #7.13: 3 -> 4 - every variant gets a try
+    before the pick gives up on the story)."""
     raw = (topic or "").strip()
     if not raw:
         return []
@@ -2461,7 +2075,7 @@ def _photo_search_queries(topic):
         if k and k not in seen:
             seen.add(k)
             out.append(q)
-    return out[:3]
+    return out[:4]
 
 
 # ---------------------------------------------------------------- rebuild #7.7
@@ -2475,7 +2089,7 @@ def _photo_search_queries(topic):
 # fails vision, the next best candidate is tried, up to that budget.
 # A vision API failure NEVER blocks a post by itself - the #7.6
 # keyword relevance check decides instead.
-VISION_MAX_CHECKS_PER_POST = 3  # max Gemini vision calls per promo post
+VISION_MAX_CHECKS_PER_POST = 6  # max Gemini vision calls per promo post (rebuild #7.13: 3 -> 6 - the vision budget ran out mid-pick and the strict-when-vision-down check then rejected everything)
 VISION_MAX_ATTEMPTS = 10        # max key/model attempts per vision check
                                 # (round-robin: all 10 keys, models
                                 # alternating - see _gemini_attempt_order)
@@ -2859,7 +2473,9 @@ def _photo_strict_when_vision_down(url, page_url, page_title, alt,
     no title, the URL alone must name 3 key entities. require_title
     is False for an article's own og:image (fetch_og_image already
     verified its page is about the story, so only the junk-image
-    signals apply there). Returns (ok, reason). Never raises."""
+    signals apply there) and for real-photo candidates that already
+    passed _photo_relevant (rebuild #7.13). Returns (ok, reason).
+    Never raises."""
     try:
         u = str(url or "").strip().lower()
         netloc = urlparse(u).netloc
@@ -3000,21 +2616,28 @@ BSKY_MIN_POST_GAP_MINUTES = 5
 # the Google News logo), so the picker must not grind through dozens
 # of doomed fetches - it tries different stories, then a real-photo
 # search, and stops after these budgets.
-PICK_MAX_ITEMS = 25            # max news items examined per promo pick
-PICK_MAX_FALLBACK_SEARCHES = 6  # max real-photo searches per promo pick
+PICK_MAX_ITEMS = 36            # max news items examined per promo pick
+PICK_MAX_FALLBACK_SEARCHES = 8  # max real-photo searches per promo pick
 PICK_MAX_PHOTO_CANDIDATES = 5  # max real-photo candidates tried per search
-MAX_REAL_PHOTO_DOWNLOADS = 12  # max image downloads per real-photo search (bounds the run)
-# Rebuild #7.10: the try-next-story loop. A post attempt tries up to
-# this many FRESH stories (each gets a full photo attempt: the
-# article's own og:image, then a real-photo search) before it skips
-# - a story with no photo never ends the run on its own. Only when
-# ALL tried stories lack a photo does the run skip cleanly.
-PICK_MAX_STORIES = 6           # max fresh stories tried per promo pick
+MAX_REAL_PHOTO_DOWNLOADS = 16  # max image downloads per real-photo search (bounds the run)
+# Rebuild #7.13 (user order 2026-12-03: never skip, post by any
+# means): budgets raised (25->36 items, 6->8 fallback searches,
+# 12->16 downloads) so the picker exhausts every option before
+# the attempt can end without a post.
+# Rebuild #7.10/#7.13: the try-next-story loop. A post attempt tries
+# up to this many FRESH stories (each gets a full photo attempt: the
+# article's own og:image, then a real-photo search) - a story with
+# no photo never ends the run on its own. Only when ALL tried
+# stories lack a photo does the attempt end without a post (a hard
+# failure, logged with exactly what was tried) - never text-only.
+# #7.13 raised the budget 6 -> 12 (user order 2026-12-03: the worker
+# must post by any means - try many stories, never skip).
+PICK_MAX_STORIES = 12          # max fresh stories tried per promo pick
 # Rebuild #7.11: a wider story pool (8 -> 12 items per category) so
 # the try-next-story loop has more visual stories to try - the old
 # pool was exhausted by non-visual survey/analysis pieces. verify_news
 # now returns up to 12 items per topic to match.
-PICK_MAX_ITEMS_PER_TOPIC = 12   # news items examined per category
+PICK_MAX_ITEMS_PER_TOPIC = 15   # news items examined per category (rebuild #7.13: 12 -> 15 - a wider pool so the try-next-story loop has more visual stories to try)
 
 # Rebuild #7.11: the READY QUEUE (user order 2026-11-24 - a post must
 # happen ON TIME, the photo WILL be collected). The worker prepares
@@ -3035,8 +2658,9 @@ READY_PREPARE_WINDOW_MINUTES = 15  # prepare when a post slot is due within this
 # from the rotation entirely - promo posts are Political News and War
 # News only, tried FIRST (rotating) before anything else. There is
 # NO fallback to trending / breaking news: if neither category yields
-# a fresh story with a verified people's photo, the run SKIPS posting
-# (a clean skip, logged) - a wrong-category post is worse than no post.
+# a fresh story with a verified people's photo, the attempt ends
+# without a post (a hard failure, logged with exactly what was
+# tried) - never text-only, never another category.
 PROMO_NEWS_CATEGORIES = ["USA political news", "war news"]
 
 
@@ -3882,61 +3506,68 @@ def _take_ready_item(card, state):
     link+topic cooldown, caption cooldown, and the photo re-downloads
     (the file from prepare time is gone - each workflow run is a fresh
     runner, so the photo URL is stored and re-downloaded here, fast
-    and re-verified). A failed validation DISCARDS the item and returns
-    None (the caller falls back to preparing on the spot). Returns a
-    dict with the ready item + local_path, or None. Does NOT remove
-    the item - the caller removes it only after a successful post
-    (_consume_ready_item), so a transient post failure keeps it for
-    the next run. Never raises."""
+    and re-verified). Rebuild #7.13 (user order 2026-12-03 - never
+    skip): a failed validation DISCARDS that item and tries the NEXT
+    ready item in order - the old code only ever tried items[0], so
+    one dead photo URL (e.g. a Flickr 403) discarded the whole queue
+    and the run skipped even though item #2 was fine. Returns a dict
+    with the ready item + local_path, or None when NO item validates.
+    Does NOT remove the item - the caller removes it only after a
+    successful post (_consume_ready_item), so a transient post failure
+    keeps it for the next run. Never raises."""
     name = card.get("name", "")
     try:
         _prune_ready_queue(state, name)
-        items = _ready_queue(state).get(name) or []
+        items = list(_ready_queue(state).get(name) or [])
         if not items:
             return None
-        item = items[0]
-        headline = (item.get("headline") or "").strip()
-        link = (card.get("link") or "").strip()
-        effective_link = link or (item.get("article_url") or "")
 
-        def _drop(reason):
-            log("info", f"ready queue: discarding '{headline[:60]}' for "
+        def _drop(item_headline, reason):
+            log("info", f"ready queue: discarding '{item_headline[:60]}' for "
                         f"card '{name}' - {reason}")
-            _discard_ready_item(card, state, headline)
+            _discard_ready_item(card, state, item_headline)
 
-        if not headline:
-            _drop("no headline stored")
-            return None
-        if _promo_topic_cooldown_left(state, headline) is not None:
-            _drop("story posted since it was prepared (topic cooldown)")
-            return None
-        if _promo_link_topic_cooldown_left(state, effective_link,
-                                           headline) is not None:
-            _drop("story posted since it was prepared (link+topic cooldown)")
-            return None
-        hook = (item.get("hook") or "").strip()
-        if hook:
-            caption_id = _fit_bsky_text(hook, effective_link, cta="")
-            if caption_id is None:
-                _drop("stored caption's link is too long for Bluesky")
-                return None
-            if _promo_caption_cooldown_left(state, caption_id) is not None:
-                _drop("caption posted since it was prepared (caption cooldown)")
-                return None
-        photo_url = (item.get("photo_url") or "").strip()
-        if not photo_url:
-            _drop("no photo URL stored")
-            return None
-        local = download_image(photo_url, headline)
-        if not local:
-            _drop("stored photo URL no longer downloads/verifies")
-            return None
-        out = dict(item)
-        out["local_path"] = local
-        return out
+        for item in items:
+            headline = (item.get("headline") or "").strip()
+            link = (card.get("link") or "").strip()
+            effective_link = link or (item.get("article_url") or "")
+            if not headline:
+                _drop(headline, "no headline stored")
+                continue
+            if _promo_topic_cooldown_left(state, headline) is not None:
+                _drop(headline, "story posted since it was prepared (topic cooldown)")
+                continue
+            if _promo_link_topic_cooldown_left(state, effective_link,
+                                               headline) is not None:
+                _drop(headline, "story posted since it was prepared (link+topic cooldown)")
+                continue
+            hook = (item.get("hook") or "").strip()
+            if hook:
+                caption_id = _fit_bsky_text(hook, effective_link, cta="")
+                if caption_id is None:
+                    _drop(headline, "stored caption's link is too long for Bluesky")
+                    continue
+                if _promo_caption_cooldown_left(state, caption_id) is not None:
+                    _drop(headline, "caption posted since it was prepared (caption cooldown)")
+                    continue
+            photo_url = (item.get("photo_url") or "").strip()
+            if not photo_url:
+                _drop(headline, "no photo URL stored")
+                continue
+            local = download_image(photo_url, headline)
+            if not local:
+                _drop(headline, "stored photo URL no longer downloads/verifies - trying the next ready item")
+                continue
+            out = dict(item)
+            out["local_path"] = local
+            return out
+        log("info", f"ready queue: no ready item validated for card '{name}' "
+                    f"({len(items)} tried) - preparing on the spot")
+        return None
     except Exception as e:
         log("warning", f"ready queue: take failed for card '{name}': {e}")
         return None
+
 
 
 # ---------------------------------------------------------------- rebuild #7.11
@@ -3969,7 +3600,8 @@ _ENTITY_JUNK_WORDS = frozenset(
     "incredible amazing huge major big new top first latest urgent "
     "things thing done way ways time times day days week weeks year "
     "years month months today yesterday tomorrow now still back "
-    "majority minority most many few several some all every each both".split())
+    "majority minority most many few several some all every each both "
+    "momentum grows grow grows build builds rising amid amidst".split())
 _HEADLINE_VERB_STEMS = frozenset(
     _stem_word(v) for v in _HEADLINE_VERBS)
 
@@ -3992,15 +3624,21 @@ def _photo_fallback_entities(topic):
     """Entities to search for a photo when the topical search fails:
     the named PERSON(s) in the headline first (a portrait of the
     person IS the right photo for a story about them), else the
-    leading key entity (the first headline keyword that is not a
-    junk word or a verb - usually a country, capital, institution
-    or leader's surname). Returns up to 2 entity strings."""
+    leading key entity. Rebuild #7.13 (live failure 2026-12-03):
+    the old code returned the FIRST non-junk word - for "Momentum
+    grows for Iran war funding guardrails..." that was "Momentum",
+    a generic opener no photo search can match. Now a capitalised
+    word AFTER the first word wins (a proper noun mid-headline - a
+    country, city, institution or surname, e.g. "Iran"); the first
+    word is used only when no mid-headline proper noun exists.
+    Returns up to 2 entity strings."""
     names = _headline_person_names(topic)
     if names:
         return names[:2]
-    for w in re.split(r"[^A-Za-z0-9]+", topic or ""):
-        if len(w) < 3:
-            continue
+    words = [w for w in re.split(r"[^A-Za-z0-9]+", topic or "")
+             if len(w) >= 3]
+    cands = []
+    for idx, w in enumerate(words):
         low = w.lower()
         if low in _PHOTO_QUERY_STOPWORDS:
             continue
@@ -4008,8 +3646,17 @@ def _photo_fallback_entities(topic):
             continue
         if _is_headline_verb(w):
             continue
-        return [w]
-    return []
+        cands.append((idx, w))
+    if not cands:
+        return []
+    # A capitalised word after the first word is a proper noun
+    # mid-headline - the real entity. The first word is usually a
+    # generic opener ("Momentum", "US", "New") and is only a fallback.
+    mid = [w for idx, w in cands if idx > 0 and w[0].isupper()]
+    if mid:
+        return mid[:2]
+    return [cands[0][1]]
+
 
 
 def _try_photo_query(query, topic, vision, tried_downloads, relevance):
@@ -4045,6 +3692,16 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance):
         cands.extend(_bing_images_photos(query, limit=4))
     except Exception:
         pass
+    # Rebuild #7.13: dedupe candidates by URL (the same image can
+    # come back from several sources) - never download the same URL
+    # twice in one query.
+    seen_urls, uniq = set(), []
+    for cand in cands:
+        u = (cand or {}).get("url", "")
+        if u and u not in seen_urls:
+            seen_urls.add(u)
+            uniq.append(cand)
+    cands = uniq
     for cand in cands:
         url = (cand or {}).get("url", "")
         if not url or _is_pollinations_url(url):
@@ -4068,6 +3725,14 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance):
             log("info", "photo: download budget reached "
                         f"({MAX_REAL_PHOTO_DOWNLOADS}) - stopping")
             return None, tried_downloads
+        # Rebuild #7.13: skip a host whose downloads failed recently
+        # (e.g. live.staticflickr.com 403) instead of re-trying the
+        # same dead host on every candidate in this pick.
+        host = (urlparse(url).netloc or "").lower()
+        if host and host in _FAILED_PHOTO_HOSTS and \
+                time.time() - _FAILED_PHOTO_HOSTS[host] < _FAILED_PHOTO_HOST_TTL_SECONDS:
+            log("info", f"photo: skipped (host {host} failed recently): {url[:100]}")
+            continue
         tried_downloads += 1
         local = download_image(url, topic)
         if local:
@@ -4076,14 +3741,18 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance):
                 log("info", f"photo: rejected (vision NO): {url[:100]}")
                 continue
             if gate is None:
-                # Rebuild #7.12: vision could not run (quota down) -
-                # do NOT accept on the weak keyword match alone. A
-                # flag / cartoon / clipart, or a photo whose source
-                # page is not a news article about the story, is
-                # rejected here; the next candidate is tried.
+                # Rebuild #7.12/#7.13: vision could not run (quota
+                # down) - do NOT accept on the weak keyword match
+                # alone. A flag / cartoon / clipart is rejected
+                # here; the next candidate is tried. Rebuild #7.13:
+                # ONLY the junk-image signals apply - the candidate
+                # ALREADY passed _photo_relevant above (its source
+                # page names the story's entities), so demanding the
+                # page TITLE alone name 2 entities rejected nearly
+                # every stock photo.
                 ok, why = _photo_strict_when_vision_down(
                     url, cand.get("page_url"), cand.get("page_title"),
-                    cand.get("alt"), topic)
+                    cand.get("alt"), topic, require_title=False)
                 if not ok:
                     log("info", f"photo: rejected (vision down, strict "
                                 f"check): {url[:100]} - {why}")
@@ -4097,6 +3766,8 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance):
                     "alt": cand.get("alt") or topic, "local_path": local,
                     "page_url": cand.get("page_url") or "",
                     "page_title": cand.get("page_title") or ""}, tried_downloads
+        if host:
+            _FAILED_PHOTO_HOSTS[host] = time.time()
         log("info", f"photo: candidate rejected (download/verify failed): {url[:100]}")
     return None, tried_downloads
 
@@ -4112,9 +3783,10 @@ def _pick_fresh_promo_news(card, state):
     the picker tries the NEXT fresh story at once - up to 6 fresh
     stories per post attempt (PICK_MAX_STORIES), each with a full
     photo attempt (the article's own og:image, then a real-photo
-    search). Only when ALL tried stories lack a photo does the run
-    SKIP posting (a clean skip, logged) - a wrong-category post is
-    worse than no post. Big-outlet stories are tried first, and a
+    search). Only when ALL tried stories lack a photo does the
+    attempt end WITHOUT a post (a hard failure, logged with
+    exactly what was tried) - never text-only, never another
+    category. Big-outlet stories are tried first, and a
     big outlet's own article page is fetched for its og:image. A
     real photo that carries a logo/text/watermark overlay is FINE.
     A story is fresh only
@@ -4186,7 +3858,7 @@ def _pick_fresh_promo_news(card, state):
     vision = {"used": 0}  # Rebuild #7.7: Gemini vision calls used
     # this pick - at most VISION_MAX_CHECKS_PER_POST per post; the
     # same budget covers the og:image gate and the fallback search,
-    # so one post can never burn more than 3 vision calls.
+    # so one post can never burn more than 6 vision calls.
     seen_imgs = set()    # image URLs already rejected this pick - the
     # same logo must never be fetched/downloaded twice in one run
     tried_fallback = set()  # normalised headlines already fallback-searched
@@ -4194,9 +3866,13 @@ def _pick_fresh_promo_news(card, state):
     # photo attempt this pick (og:image + optional fallback search).
     # The pick stops at PICK_MAX_STORIES - a story with no photo
     # never ends the run, only the budget does.
-    tried_story_keys = set()  # canonical event keys already tried
-    # this pick (the same story can appear in both categories' feeds
-    # under different links) - never re-try one.
+    tried_story_keys = {}  # canonical event key -> link domains already
+    # tried this pick. The same story can appear in both categories'
+    # feeds under different links: the SAME event may be tried TWICE
+    # when the second attempt comes from a DIFFERENT outlet (a
+    # different publisher = a different og:image - the "related post"
+    # the user ordered 2026-12-03). Only the same outlet for the same
+    # event is never re-tried.
     for topic in topics:
         try:
             _verified, _sources, items = verify_news(topic)
@@ -4256,11 +3932,13 @@ def _pick_fresh_promo_news(card, state):
             # counts against the story budget; the same event is
             # never tried twice in one pick.
             story_key = _norm_news_key(headline)
-            if story_key in tried_story_keys:
+            story_domain = (urlparse(link).netloc or "").lower()
+            if story_domain in tried_story_keys.get(story_key, set()):
                 log("info", f"photo candidate: '{headline[:60]}' - "
-                            "skipped (same story already tried this pick)")
+                            "skipped (same story from the same outlet "
+                            "already tried this pick)")
                 continue
-            tried_story_keys.add(story_key)
+            tried_story_keys.setdefault(story_key, set()).add(story_domain)
             stories_tried += 1
             src = item.get("source") or "news"
             # 1) The article's own og:image. Rebuild #7.4: a Google
@@ -4277,15 +3955,15 @@ def _pick_fresh_promo_news(card, state):
             # News link to the publisher's article, then read the
             # og:image from that page. Other stories use the link as
             # before (fetch_og_image resolves when it can).
-            if _big_outlet_rank(src, link) == 0:
-                article_url = _resolve_article_url(link)
-                if article_url != link:
-                    log("info", f"photo candidate: '{headline[:60]}' - "
-                                f"big outlet ({src}), resolved to "
-                                f"{urlparse(article_url).netloc}")
-                img = fetch_og_image(article_url, topic=headline)
-            else:
-                img = fetch_og_image(link, topic=headline)
+            # Rebuild #7.13: EVERY link is resolved to the publisher's
+            # article page first (not only big outlets) - a Google
+            # News link's og:image is the Google News logo otherwise,
+            # and the publisher page is where the real photo lives.
+            article_url = _resolve_article_url(link)
+            if article_url != link:
+                log("info", f"photo candidate: '{headline[:60]}' - "
+                            f"resolved to {urlparse(article_url).netloc}")
+            img = fetch_og_image(article_url, topic=headline)
             if img and img in seen_imgs:
                 log("info", f"photo candidate: '{headline[:60]}' - "
                             "rejected (same image already tried)")
@@ -4408,12 +4086,16 @@ def _pick_fresh_promo_news(card, state):
                 "no usable photo")
     if not had_items:
         LAST_BSKY_SKIP = "no_news"
-        log("info", "promo: no news available in Political / War - "
-                    "skipping (no fallback to other categories)")
+        log("info", "promo: no news at all in Political / War after "
+                    "checking every source - nothing to post (hard "
+                    "failure, not a skip; no fallback to other "
+                    "categories)")
     elif fresh_no_photo:
         LAST_BSKY_SKIP = "no_photo"
         log("info", "promo: fresh news exists but no real image could "
-                    "be fetched - skipping")
+                    f"be fetched after trying {stories_tried} stories "
+                    f"and {fallback_tries} real-photo searches - no "
+                    "post this attempt (never text-only)")
     else:
         LAST_BSKY_SKIP = "cooldown"
         log("info", "promo: every fresh news story was already used "
@@ -4449,26 +4131,8 @@ def log_card_settings(card):
     name = card.get("name", "")
     reply_own, reply_others, rpr, lb = card_reply_settings(card)
     extra = ""
-    if card.get("type") == "reddit_post":
-        extra = (" subreddit=r/" +
-                 (card.get("subreddit") or "").strip().lstrip("r/"))
-    if card.get("type") == "tumblr_post":
-        extra = (" blog=" + (card.get("account_handle") or "").strip())
     if card.get("type") == "threads_post":
         extra = (" user_id=" + (card.get("account_handle") or "").strip())
-    if card.get("type") == "mastodon_post":
-        extra = (" instance=" + (card.get("account_handle") or "").strip())
-    if card.get("type") == "telegram_post":
-        extra = (" channel=" + (card.get("channel") or "").strip())
-    if card.get("type") == "nostr_post":
-        extra = (" npub=" + (card.get("account_handle") or "").strip())
-    if card.get("type") == "lemmy_post":
-        extra = (" community=c/" +
-                 (card.get("community") or "").strip().lstrip("!").lstrip("c/"))
-    if card.get("type") == "devto_post":
-        extra = (" tags=" + ",".join(_devto_tags(card, "")) +
-                 (" canonical=set" if _devto_canonical_url(card)
-                  else " canonical=not-set"))
     log("info", f"card '{name}': settings type={card.get('type', '')} "
                 f"posts/day={card_posts_per_day(card)} "
                 f"posts/run={card_posts_per_run(card)} "
@@ -4670,15 +4334,26 @@ def blogger_posts_today():
 
 
 # ---------------------------------------------------------------- Bluesky client
+# Rebuild #7.13: the last Bluesky login error text, so the caller can
+# tell a wrong app password (login_failed) from a blocked/suspended
+# account (account_blocked) instead of the generic "post failed or
+# skipped". Never holds a credential - only the error message.
+LAST_BSKY_LOGIN_ERROR = ""
+
+
 def bsky_login(handle, app_password):
+    global LAST_BSKY_LOGIN_ERROR
     if not ATPROTO_AVAILABLE:
+        LAST_BSKY_LOGIN_ERROR = "atproto library not installed"
         log("warning", "bluesky: atproto library not installed")
         return None
     try:
         client = AtprotoClient()
         client.login(handle, app_password)
+        LAST_BSKY_LOGIN_ERROR = ""
         return client
     except Exception as e:
+        LAST_BSKY_LOGIN_ERROR = str(e)
         log("warning", f"bluesky login failed for {handle}: {e}")
         return None
 
@@ -4914,1287 +4589,6 @@ def list_accounts():
     return accounts
 
 
-# ---------------------------------------------------------------- Reddit
-# Reddit posting + replies, same model as Bluesky (user order 2026-11-24).
-# Reddit HAS a free OAuth API (script-type app): POST
-# https://www.reddit.com/api/v1/access_token with HTTP Basic auth
-# (client_id:client_secret), grant_type=password, username + password.
-# The token lives 1 hour; re-auth on 401. Posts go INTO a subreddit
-# (the card specifies which); each subreddit has its own rules, and
-# repeatedly posting the same link is spam-risky - so every post uses
-# a fresh Political/War story (same picker model as Bluesky) with a
-# different title, and the per-card daily caps apply. Quora was NOT
-# built: it has no public API (confirmed).
-# Rate limit: 100 queries/min per OAuth client ID. New apps need
-# approval under Reddit's Responsible Builder Policy.
-REDDIT_TOKEN_URL = "https://www.reddit.com/api/v1/access_token"
-REDDIT_API_BASE = "https://oauth.reddit.com"
-REDDIT_MIN_POST_GAP_MINUTES = 5
-# In-memory OAuth token cache: username -> (token, expires_at).
-# Tokens live 1 hour; the cache is per run (the worker is short-lived).
-_REDDIT_TOKENS = {}
-
-LAST_REDDIT_SKIP = None
-
-
-def list_reddit_accounts():
-    """All Reddit accounts: the REDDIT_ACCOUNTS env secret (JSON list)
-    or the single-account env vars. (The dashboard saves accounts
-    encrypted into the secret, same sealed-box pattern as Bluesky.)"""
-    return list(ENV_REDDIT_ACCOUNTS)
-
-
-def _reddit_user_agent(username):
-    # Reddit requires a descriptive User-Agent (not the default
-    # python-requests one) or the API rejects the call.
-    return f"automation-website/1.0 (by /u/{username})"
-
-
-def _reddit_token(account):
-    """OAuth access token for a Reddit account (script-type app).
-    Returns the token string or None. Cached until shortly before
-    expiry; a failed result is never cached. Logs only success or
-    failure - never the token or any credential value."""
-    username = (account or {}).get("username", "")
-    cached = _REDDIT_TOKENS.get(username)
-    if cached:
-        token, expires_at = cached
-        if expires_at > now_utc() + timedelta(seconds=30):
-            return token
-    try:
-        r = requests.post(
-            REDDIT_TOKEN_URL,
-            auth=HTTPBasicAuth(account.get("client_id", ""),
-                               account.get("client_secret", "")),
-            data={"grant_type": "password",
-                  "username": username,
-                  "password": account.get("password", "")},
-            headers={"User-Agent": _reddit_user_agent(username)},
-            timeout=20)
-    except Exception as e:
-        log("warning", f"reddit token request failed for u/{username}: {e}")
-        return None
-    if r.status_code != 200:
-        log("warning", f"reddit token request failed for u/{username}: "
-                       f"HTTP {r.status_code}")
-        return None
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", f"reddit token response not JSON for u/{username}")
-        return None
-    token = data.get("access_token", "")
-    if not token:
-        log("warning", f"reddit token request returned no token for u/{username}")
-        return None
-    try:
-        expires_in = int(data.get("expires_in") or 3600)
-    except Exception:
-        expires_in = 3600
-    _REDDIT_TOKENS[username] = (
-        token, now_utc() + timedelta(seconds=max(60, expires_in - 60)))
-    log("info", f"reddit: got access token for u/{username}")
-    return token
-
-
-def reddit_request(account, method, path, **kwargs):
-    """One authenticated Reddit API call. Returns the Response or None.
-    On a 401 the cached token is dropped and the call is retried once
-    with a fresh token. kwargs pass through to requests (params/data)."""
-    username = (account or {}).get("username", "")
-    headers = dict(kwargs.pop("headers", {}) or {})
-    headers["User-Agent"] = _reddit_user_agent(username)
-    url = REDDIT_API_BASE + path
-    for attempt in (1, 2):
-        token = _reddit_token(account)
-        if not token:
-            return None
-        headers["Authorization"] = f"bearer {token}"
-        try:
-            r = requests.request(method, url, headers=headers, timeout=25,
-                                 **kwargs)
-        except Exception as e:
-            log("warning", f"reddit {method} {path} failed: {e}")
-            return None
-        if r.status_code == 401 and attempt == 1:
-            _REDDIT_TOKENS.pop(username, None)
-            log("info", f"reddit: token expired for u/{username} - re-authenticating")
-            continue
-        return r
-    return None
-
-
-def reddit_submit(account, subreddit, title, url=None, text=None):
-    """Submit a Reddit post. A link post (title + url) when url is
-    given, else a text post (title + text). The title is hard-capped
-    at 300 chars at this single send point. Returns
-    (fullname, post_url) or None."""
-    sub = (subreddit or "").strip().lstrip("r/").strip()
-    if not sub:
-        return None
-    title = (title or "").strip()[:300]
-    if not title:
-        return None
-    if url:
-        payload = {"sr": sub, "kind": "link", "title": title,
-                   "url": (url or "").strip()}
-    else:
-        payload = {"sr": sub, "kind": "self", "title": title,
-                   "text": (text or "")[:10000]}
-    r = reddit_request(account, "POST", "/api/submit", data=payload)
-    if r is None or r.status_code != 200:
-        log("warning", "reddit submit failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    try:
-        data = (r.json().get("json") or {})
-    except Exception:
-        log("warning", "reddit submit response not JSON")
-        return None
-    errors = data.get("errors") or []
-    if errors:
-        log("warning", f"reddit submit rejected: {errors[0][:2] if errors else errors}")
-        return None
-    d = data.get("data") or {}
-    fullname = d.get("name", "")
-    post_url = d.get("url", "")
-    if not fullname:
-        log("warning", "reddit submit returned no post id")
-        return None
-    log("info", f"reddit: posted to r/{sub}: {post_url or fullname}")
-    return fullname, post_url
-
-
-def reddit_comment(account, thing_id, text):
-    """Reply to a Reddit post/comment (thing_id = fullname t3_/t1_).
-    Text is hard-capped at 10,000 chars. Returns the comment
-    fullname or None."""
-    text = (text or "").strip()[:10000]
-    if not text or not thing_id:
-        return None
-    r = reddit_request(account, "POST", "/api/comment",
-                       data={"thing_id": thing_id, "text": text})
-    if r is None or r.status_code != 200:
-        log("warning", "reddit comment failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    try:
-        data = (r.json().get("json") or {})
-    except Exception:
-        log("warning", "reddit comment response not JSON")
-        return None
-    errors = data.get("errors") or []
-    if errors:
-        log("warning", f"reddit comment rejected: {errors[0][:2] if errors else errors}")
-        return None
-    d = data.get("data") or {}
-    for thing in (d.get("things") or []):
-        name = ((thing or {}).get("data") or {}).get("name", "")
-        if name:
-            return name
-    return None
-
-
-def reddit_own_posts_with_comments(account, username, subreddit, limit=25,
-                                   since=None):
-    """Our recent posts in a subreddit + their un-replied comments.
-    Returns [{id, fullname, replies:[{id, fullname, author, text}]}].
-    A comment is skipped when we already replied to it (a nested reply
-    in the thread authored by our own username) - so a comment is never
-    answered twice, even if the run state is lost. Mirrors
-    bluesky_own_posts_with_replies."""
-    sub = (subreddit or "").strip().lstrip("r/").strip()
-    out = []
-    if not sub:
-        return out
-    try:
-        cap = int(limit or 25)
-    except Exception:
-        cap = 25
-    cap = max(1, min(25, cap))
-    r = reddit_request(account, "GET", f"/user/{username}/submitted",
-                       params={"limit": 25})
-    if r is None or r.status_code != 200:
-        log("warning", "reddit own-posts fetch failed")
-        return out
-    try:
-        children = (r.json().get("data") or {}).get("children") or []
-    except Exception:
-        return out
-    scanned = 0
-    for child in children:
-        d = (child or {}).get("data") or {}
-        if (d.get("subreddit") or "").lower() != sub.lower():
-            continue
-        created = d.get("created_utc") or 0
-        try:
-            ts = datetime.fromtimestamp(float(created), tz=UTC)
-        except Exception:
-            ts = None
-        if since is not None and ts is not None and ts < since:
-            continue
-        scanned += 1
-        if scanned > cap:
-            break
-        post_id = d.get("id", "")
-        fullname = d.get("name", "")
-        replies = []
-        try:
-            cr = reddit_request(account, "GET",
-                                f"/r/{sub}/comments/{post_id}",
-                                params={"depth": 2, "limit": 100})
-            if cr is not None and cr.status_code == 200:
-                listing = cr.json()
-                comments = []
-                if isinstance(listing, list) and len(listing) > 1:
-                    comments = ((listing[1] or {}).get("data") or {}).get("children") or []
-                for c in comments:
-                    cd = (c or {}).get("data") or {}
-                    if cd.get("author") == username:
-                        continue
-                    # Already answered? A nested reply by our username.
-                    answered = False
-                    nested = cd.get("replies")
-                    if isinstance(nested, dict):
-                        for rep in ((nested.get("data") or {}).get("children") or []):
-                            rd = (rep or {}).get("data") or {}
-                            if rd.get("author") == username:
-                                answered = True
-                                break
-                    if answered:
-                        continue
-                    replies.append({"id": cd.get("id", ""),
-                                    "fullname": cd.get("name", ""),
-                                    "author": cd.get("author", ""),
-                                    "text": (cd.get("body") or "")[:300]})
-        except Exception as e:
-            log("warning", f"reddit comments fetch failed for {post_id}: {e}")
-        out.append({"id": post_id, "fullname": fullname, "replies": replies})
-    return out
-
-
-def reddit_hot_posts(subreddit, limit=10):
-    """Hot posts in a subreddit, highest score first. Returns
-    [{id, fullname, author, title, score, num_comments}]. Mirrors
-    get_high_engagement_posts (hot posts are public - any login works,
-    so the first Reddit account is used)."""
-    sub = (subreddit or "").strip().lstrip("r/").strip()
-    posts = []
-    accounts = list_reddit_accounts()
-    if not sub or not accounts:
-        return posts
-    r = reddit_request(accounts[0], "GET", f"/r/{sub}/hot",
-                       params={"limit": 25})
-    if r is None or r.status_code != 200:
-        log("warning", f"reddit hot posts fetch failed for r/{sub}")
-        return posts
-    try:
-        children = (r.json().get("data") or {}).get("children") or []
-    except Exception:
-        return posts
-    for child in children:
-        d = (child or {}).get("data") or {}
-        try:
-            score = int(d.get("score") or 0)
-        except Exception:
-            score = 0
-        try:
-            ncom = int(d.get("num_comments") or 0)
-        except Exception:
-            ncom = 0
-        posts.append({"id": d.get("id", ""), "fullname": d.get("name", ""),
-                      "author": d.get("author", ""),
-                      "title": (d.get("title") or "")[:200],
-                      "score": score, "num_comments": ncom})
-    posts.sort(key=lambda x: x["score"], reverse=True)
-    try:
-        lim = int(limit or 10)
-    except Exception:
-        lim = 10
-    return posts[:max(1, lim)]
-
-
-def reddit_fresh_comments(account, subreddit, post_id, minutes=5):
-    """Top-level comments on a post made within the last `minutes`
-    minutes. Mirrors get_fresh_comments."""
-    sub = (subreddit or "").strip().lstrip("r/").strip()
-    fresh = []
-    if not sub or not post_id:
-        return fresh
-    r = reddit_request(account, "GET", f"/r/{sub}/comments/{post_id}",
-                       params={"depth": 1, "limit": 100})
-    if r is None or r.status_code != 200:
-        return fresh
-    try:
-        listing = r.json()
-        comments = []
-        if isinstance(listing, list) and len(listing) > 1:
-            comments = ((listing[1] or {}).get("data") or {}).get("children") or []
-    except Exception:
-        return fresh
-    cutoff = now_utc() - timedelta(minutes=minutes)
-    for c in comments:
-        d = (c or {}).get("data") or {}
-        try:
-            ts = datetime.fromtimestamp(float(d.get("created_utc") or 0), tz=UTC)
-        except Exception:
-            continue
-        if ts >= cutoff:
-            fresh.append({"id": d.get("id", ""),
-                          "fullname": d.get("name", ""),
-                          "author": d.get("author", ""),
-                          "text": (d.get("body") or "")[:300]})
-    return fresh
-
-
-REDDIT_REPLY_PROMPT = """Write ONE short, natural, relevant Reddit reply in ENGLISH to
-this comment. It must sound like a real person, not an ad. Do NOT repeat
-the comment. Do NOT add any link. Keep it under 200 characters.
-
-Comment: "{comment}"
-Context (the post it was on): "{context}"
-"""
-
-REDDIT_OWN_REPLY_PROMPT = """Write ONE short, warm, natural Reddit reply in ENGLISH to
-this comment on my post. It must sound like a real person, not an ad.
-Do NOT repeat the comment. Do NOT add any link. Keep it under 200
-characters.
-
-Comment: "{comment}"
-"""
-
-REDDIT_TITLE_PROMPT = """Write ONE short, exciting Reddit post title in ENGLISH about this news story, that makes people want to click it. Sound like a real person sharing breaking news, not an ad. Keep it under 200 characters. Do NOT add a link.
-
-News: {headline}
-"""
-
-
-def run_reddit_cycle(state, subreddit, reply_own=True, reply_others=True,
-                     replies_per_run=0, lookback_days=7, card_name="",
-                     account_username="", replies_per_day=0,
-                     reply_never="", reply_only="", reply_skip_words=""):
-    """Reply to comments for ONE Reddit card (same model as
-    run_bluesky_cycle). Only the card's own account is used.
-    - OWN posts: reply to EVERY unanswered comment (no per-run cap) -
-      over runs the card answers all of them inside the lookback window.
-    - OTHERS' posts: replies_per_run caps the replies per run (0 = no cap).
-    - replies_per_day caps ALL replies this card sends in a day (0 = no cap).
-    - Reddit replies NEVER carry the promo link (a link dropped in a
-      reply reads as spam to subreddit moderators and risks a ban) -
-      the link lives on the card's own posts. The card's link is not
-      needed at all here, so no article is required either.
-    Returns (own_replies_sent, others_replies_sent)."""
-    accounts = list_reddit_accounts()
-    if not accounts:
-        log("info", "reddit cycle: no accounts configured")
-        return 0, 0
-    sub = (subreddit or "").strip().lstrip("r/").strip()
-    if not sub:
-        log("info", f"card '{card_name}': no subreddit set - skipping replies")
-        return 0, 0
-    if account_username:
-        use_accounts = [a for a in accounts
-                        if a["username"] == account_username]
-        if not use_accounts:
-            log("warning", f"reddit cycle: card '{card_name}' account "
-                           f"'u/{account_username}' not found - skipping replies "
-                           "(add that account first)")
-            return 0, 0
-    else:
-        use_accounts = accounts[:1]
-    dry = is_dry_run()
-    try:
-        per_run_replies = int(replies_per_run or 0)
-    except Exception:
-        per_run_replies = 0
-    try:
-        lb = int(lookback_days or 7)
-    except Exception:
-        lb = 7
-    lb = max(1, min(30, lb))
-    try:
-        day_cap = int(replies_per_day or 0)
-    except Exception:
-        day_cap = 0
-    tag = f"card '{card_name}': " if card_name else ""
-    filter_card = {"reply_never": reply_never, "reply_only": reply_only,
-                   "reply_skip_words": reply_skip_words}
-    state.setdefault("replied_comments", [])
-    own_done = 0
-    others_done = 0
-
-    def day_cap_reached():
-        return day_cap > 0 and card_replies_today(state, card_name) >= day_cap
-
-    def others_under_cap():
-        return per_run_replies <= 0 or others_done < per_run_replies
-
-    # --- 1) Replies to fresh comments on hot posts (OTHERS).
-    if reply_others is False:
-        log("info", f"{tag}reddit replies to others are OFF for this card - skipping")
-    else:
-        hot = reddit_hot_posts(sub, limit=5)
-        acc_idx = 0
-        for post in hot:
-            if not others_under_cap() or day_cap_reached():
-                break
-            acc = use_accounts[acc_idx % len(use_accounts)]
-            acc_idx += 1
-            if not reddit_account_enabled(acc["username"]):
-                continue
-            for comment in reddit_fresh_comments(acc, sub, post["id"], minutes=5):
-                if not others_under_cap() or day_cap_reached():
-                    break
-                if comment["fullname"] in state["replied_comments"]:
-                    continue
-                ok, why = reply_allowed(comment["author"], comment["text"],
-                                        filter_card)
-                if not ok:
-                    log("info", f"{tag}skipped reply to {comment['author']}: {why}")
-                    continue
-                if dry:
-                    log("warning", f"[DRY RUN] {tag}would reply to "
-                                   f"{comment['author']} (u/{acc['username']})")
-                    continue
-                reply_text = groq_text(REDDIT_REPLY_PROMPT.format(
-                    comment=comment["text"], context=post["title"]),
-                    max_tokens=400)
-                if not reply_text:
-                    continue
-                uri = retry_with_backoff(
-                    lambda: reddit_comment(acc, comment["fullname"], reply_text),
-                    attempts=2, base_delay=5, label="reddit reply (others)")
-                if uri:
-                    state["replied_comments"].append(comment["fullname"])
-                    record_reply(post["fullname"], comment["fullname"],
-                                 reply_text, acc["username"])
-                    record_card_reply_today(state, card_name)
-                    others_done += 1
-                    log("info", f"{tag}replied to {comment['author']} "
-                                f"(hot post in r/{sub}, "
-                                f"comment: '{comment['text'][:60]}') "
-                                f"as u/{acc['username']}: '{reply_text[:80]}'")
-                    time.sleep(2)
-    # --- 2) Reply to comments on our OWN posts (ALL of them, lookback window).
-    if reply_own is False:
-        log("info", f"{tag}reddit replies to own posts are OFF for this card - skipping")
-        return own_done, others_done
-    own_cutoff = now_utc() - timedelta(days=lb)
-    for acc in use_accounts:
-        if day_cap_reached():
-            break
-        if not reddit_account_enabled(acc["username"]):
-            continue
-        if dry:
-            log("warning", f"[DRY RUN] {tag}would check own-post comments "
-                           f"from the last {lb} days (u/{acc['username']})")
-            continue
-        own_posts = reddit_own_posts_with_comments(
-            acc, acc["username"], sub, limit=25, since=own_cutoff)
-        pending = sum(len(o["replies"]) for o in own_posts)
-        log("info", f"{tag}found {pending} un-replied comment(s) on "
-                    f"{len(own_posts)} own post(s) from the last {lb} day(s) "
-                    f"(u/{acc['username']})")
-        for own in own_posts:
-            for comment in own["replies"]:
-                if day_cap_reached():
-                    break
-                if comment["fullname"] in state["replied_comments"]:
-                    continue
-                if comment["author"] == acc["username"]:
-                    continue
-                ok, why = reply_allowed(comment["author"], comment["text"],
-                                        filter_card)
-                if not ok:
-                    log("info", f"{tag}skipped reply to {comment['author']}: {why}")
-                    continue
-                reply_text = groq_text(REDDIT_OWN_REPLY_PROMPT.format(
-                    comment=comment["text"]), max_tokens=300)
-                if not reply_text:
-                    continue
-                uri = retry_with_backoff(
-                    lambda: reddit_comment(acc, comment["fullname"], reply_text),
-                    attempts=2, base_delay=5, label="reddit reply (own)")
-                if uri:
-                    state["replied_comments"].append(comment["fullname"])
-                    record_reply(own["fullname"], comment["fullname"],
-                                 reply_text, acc["username"])
-                    record_card_reply_today(state, card_name)
-                    own_done += 1
-                    log("info", f"{tag}replied to {comment['author']} on your "
-                                f"post (comment: '{comment['text'][:60]}') "
-                                f"as u/{acc['username']}: '{reply_text[:80]}'")
-                    time.sleep(2)
-    log("info", f"{tag}reply run done: {own_done} own + {others_done} others "
-                f"replies sent (lookback {lb} day(s))")
-    return own_done, others_done
-
-
-def _pick_fresh_reddit_news(card, state):
-    """Pick a FRESH news story for a Reddit post: (topic, headline,
-    article_url). Same categories as the Bluesky promo picker (ONLY USA
-    political news and war news, rotating; the card's topic_override is
-    the only other allowed topic) and the same 24h per-topic / per-link
-    cooldowns - but NO photo is needed (a Reddit link post is a title
-    + a link, no image), so a story is picked as soon as it is fresh.
-    Non-visual stories are skipped early (same as the Bluesky picker).
-    Returns (None, None, None) when no fresh story exists;
-    LAST_REDDIT_SKIP says why ("cooldown" or "no_news")."""
-    global LAST_REDDIT_SKIP
-    LAST_REDDIT_SKIP = None
-    cat_topics = _rotated_promo_categories(state)
-    topics = list(cat_topics)
-    if isinstance(card, dict):
-        override = (card.get("topic_override") or "").strip()
-        if override:
-            topics.append(override)
-    seen_topics = set()
-    uniq = []
-    for t in topics:
-        k = _norm_news_key(t)
-        if k and k not in seen_topics:
-            seen_topics.add(k)
-            uniq.append(t)
-    topics = uniq
-    had_items = False
-    tried_story_keys = set()
-    for topic in topics:
-        try:
-            _verified, _sources, items = verify_news(topic)
-        except Exception:
-            continue
-        if items:
-            had_items = True
-        seen = set()
-        items = sorted(items or [],
-                       key=lambda it: _big_outlet_rank(it.get("source"),
-                                                       it.get("link")))
-        for item in items[:PICK_MAX_ITEMS_PER_TOPIC]:
-            link = (item.get("link") or "").strip()
-            if not link or link in seen:
-                continue
-            seen.add(link)
-            headline = (item.get("title") or "").strip() or topic
-            if _is_non_visual_headline(headline):
-                continue
-            if _promo_topic_cooldown_left(state, headline) is not None:
-                continue
-            if _promo_link_topic_cooldown_left(
-                    state, (card.get("link") or ""), headline) is not None:
-                continue
-            if _headline_in_ready_queue(state, headline):
-                continue
-            story_key = _norm_news_key(headline)
-            if story_key in tried_story_keys:
-                continue
-            tried_story_keys.add(story_key)
-            return topic, headline, link
-    if not had_items:
-        LAST_REDDIT_SKIP = "no_news"
-        log("info", "reddit: no news available in Political / War - skipping")
-    else:
-        LAST_REDDIT_SKIP = "cooldown"
-        log("info", "reddit: every fresh news story was already used "
-                    "within 24h - cooldown, skipping")
-    return None, None, None
-
-
-def _reddit_gap_key(card):
-    """The key the 5-minute no-burst gap is stored under: the Reddit
-    username, not the card name (same rule as Bluesky - two cards
-    sharing one account must not burst-post to it)."""
-    if isinstance(card, dict):
-        return (card.get("account_handle") or "").strip() or card.get("name", "")
-    return str(card or "")
-
-
-def _reddit_gap_left(state, username):
-    """Time left on the 5-minute no-burst gap for a Reddit account,
-    or None when it may post again."""
-    last = (state.get("last_reddit_post_at") or {}).get(username or "")
-    if not last:
-        return None
-    try:
-        dt = datetime.fromisoformat(last)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=UTC)
-    except Exception:
-        return None
-    left = dt + timedelta(minutes=REDDIT_MIN_POST_GAP_MINUTES) - now_utc()
-    return left if left.total_seconds() > 0 else None
-
-
-def _record_reddit_post_at(state, username):
-    """Remember that this Reddit account posted now (state.json, so
-    the gap survives across worker runs)."""
-    state.setdefault("last_reddit_post_at", {})[username or ""] = now_iso()
-
-
-def record_reddit_post(state, username):
-    """Count a Reddit post for this account today (per-account limits)."""
-    counts = state.setdefault("reddit_post_counts", {})
-    today = counts.setdefault(today_str(), {})
-    today[username] = int(today.get(username, 0)) + 1
-    for d in list(counts.keys()):
-        try:
-            if (now_utc().date() - datetime.strptime(d, "%Y-%m-%d").date()).days > 3:
-                counts.pop(d, None)
-        except Exception:
-            counts.pop(d, None)
-
-
-def posts_today_for_reddit_account(state, username):
-    counts = state.get("reddit_post_counts", {})
-    return int(counts.get(today_str(), {}).get(username, 0))
-
-
-def _card_reddit_post(card, state):
-    """Post ONE Reddit card. Returns True on success.
-    The post is a LINK post to the card's subreddit: the title is an
-    AI hook about a fresh Political/War news story (the headline
-    itself when the AI is down, the card's own text when set) and the
-    URL is the card's link (or the story's own URL when the card has
-    no link). No photo is needed. Same 24h per-topic / per-link
-    cooldowns as Bluesky (shared stores - the same story never goes
-    to both Bluesky and Reddit on the same day) and the same 5-minute
-    no-burst gap per account. A cooldown / no-news / no-subreddit
-    skip is a clean no-op (LAST_REDDIT_SKIP)."""
-    global LAST_REDDIT_SKIP
-    LAST_REDDIT_SKIP = None
-    name = card.get("name", "")
-    sub = (card.get("subreddit") or "").strip().lstrip("r/").strip()
-    if not sub:
-        log("warning", f"card '{name}': no subreddit set - post skipped")
-        LAST_REDDIT_SKIP = "no_subreddit"
-        return False
-    accs = [a for a in list_reddit_accounts()
-            if not card.get("account_handle") or
-            a["username"] == card["account_handle"]]
-    if not accs:
-        log("warning", f"card '{name}': no usable Reddit account - post skipped")
-        return False
-    link = (card.get("link") or "").strip()
-    topic, headline, article_url = _pick_fresh_reddit_news(card, state)
-    if not headline:
-        log("warning", f"card '{name}': no fresh news - Reddit post skipped")
-        return False
-    effective_link = link or article_url
-    if _promo_topic_cooldown_left(state, headline) is not None:
-        log("info", f"card '{name}': news story already used within "
-                    f"24h - cooldown, skipping")
-        LAST_REDDIT_SKIP = "cooldown"
-        return False
-    if _promo_link_topic_cooldown_left(state, effective_link, headline) is not None:
-        log("info", f"card '{name}': same link + same event within "
-                    f"24h - cooldown, skipping")
-        LAST_REDDIT_SKIP = "cooldown"
-        return False
-    title = (card.get("text") or "").strip()
-    if not title:
-        try:
-            title = (ai_write(REDDIT_TITLE_PROMPT.format(headline=headline),
-                              max_tokens=200) or "").strip()
-        except Exception:
-            title = ""
-        if not title:
-            title = headline
-    title = title[:300]
-    if is_dry_run():
-        log("warning", f"[DRY RUN] card '{name}': would post to r/{sub} "
-                       f"(u/{accs[0]['username']}) '{title[:60]}' -> "
-                       f"{effective_link[:60]}")
-        return True
-    ok = False
-    for acc in accs[:1]:
-        if not reddit_account_enabled(acc["username"]):
-            continue
-        limit = reddit_account_posts_limit(acc["username"])
-        if limit > 0 and posts_today_for_reddit_account(state, acc["username"]) >= limit:
-            log("info", f"card '{name}': account u/{acc['username']} daily "
-                        "limit reached - skipping")
-            continue
-        res = retry_with_backoff(
-            lambda: reddit_submit(acc, sub, title, url=effective_link),
-            attempts=2, base_delay=5, label="reddit submit")
-        if res:
-            fullname, post_url = res
-            _record_promo_topic_posted(state, headline)
-            _record_promo_link_topic_posted(state, effective_link, headline)
-            _record_promo_account_posted(state, headline, acc["username"])
-            record_reddit_post(state, acc["username"])
-            _record_reddit_post_at(state, acc["username"])
-            log("info", f"card '{name}': posted to r/{sub} as "
-                        f"u/{acc['username']}: {post_url or fullname}")
-            ok = True
-            break
-        log("warning", f"card '{name}': reddit submit failed")
-    return ok
-
-
-def _post_reddit_card(card, state, due_slots):
-    """The posting loop for reddit_post cards. Returns (made, last_error).
-    Mirrors _post_bsky_card: 5-minute gap per account, posts-per-run,
-    due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news, no subreddit) are no-ops, not failures."""
-    global LAST_REDDIT_SKIP
-    name = card.get("name", "")
-    dry = is_dry_run()
-    made = 0
-    cooldown_hit = False
-    cap_hit = False
-    gap_key = _reddit_gap_key(card)
-    if not dry and _reddit_gap_left(state, gap_key) is not None:
-        log("info", f"card '{name}': posted less than "
-                    f"{REDDIT_MIN_POST_GAP_MINUTES} minutes ago - too soon, skipping")
-        return 0, "too soon"
-    while True:
-        card = _refresh_card(card)
-        log_card_settings(card)
-        remaining = card_caps_remaining(state, name, card)
-        if remaining is not None and remaining <= 0:
-            log("info", f"card '{name}': post cap reached - skipping")
-            cap_hit = True
-            break
-        if made >= card_posts_per_run(card):
-            break
-        if due_slots and made >= len(due_slots):
-            break
-        try:
-            posted = _card_reddit_post(card, state)
-        except Exception as e:
-            log("error", f"card '{name}': post attempt failed: {e}")
-            LAST_REDDIT_SKIP = None
-            break
-        if posted:
-            made += 1
-            if not dry:
-                record_card_post(state, name)
-                _record_reddit_post_at(state, gap_key)
-        else:
-            if LAST_REDDIT_SKIP == "cooldown":
-                cooldown_hit = True
-            break
-    if made and not dry and due_slots:
-        mark_slots_used(state, name, due_slots[:made])
-    if cooldown_hit and made == 0:
-        return 0, "cooldown"
-    if cap_hit and made == 0:
-        return 0, "post cap reached"
-    if made == 0 and LAST_REDDIT_SKIP == "no_news":
-        return 0, "no fresh news"
-    if made == 0 and LAST_REDDIT_SKIP == "no_subreddit":
-        return 0, "no subreddit set"
-    return made, ("" if made else "post failed or skipped")
-
-
-# ---------------------------------------------------------------- Tumblr
-# Free, no review (verified 2026-11-25 against Tumblr's own API docs,
-# github.com/tumblr/docs api.md, plus Breakreach's Oct 2026 check of
-# the same docs): register an app at tumblr.com/oauth/apps, OAuth2
-# scopes basic write offline_access, POST /v2/blog/{blog}/posts with
-# the post in NPF (Neue Post Format) blocks. Photos upload in the
-# SAME request as multipart/form-data: a "json" part first, then one
-# file part per media identifier. A remote image URL does NOT work
-# for a new photo (the docs only document media URLs for files
-# already on Tumblr) - the worker uploads the verified photo bytes
-# it already downloaded. Access tokens last 42 minutes (2,520s);
-# each refresh returns a NEW access token AND a new refresh token
-# (42 days). Rate: 1,000 calls/hour and 5,000/day per consumer key,
-# 250 posts/day per user. The worker refreshes ONLY on a 401, never
-# speculatively, and keeps refreshed tokens in memory for the rest
-# of the run - a rotated refresh token is NEVER written to a repo
-# file (state.json is committed back, so it must never hold a
-# secret). If the stored refresh token stops working after a
-# rotation, the log + health check say plainly to re-authorize in
-# the Tumblr tab. Tumblr has NO public comment-reply API, so
-# Tumblr cards post only - there is no reply cycle (unlike Reddit).
-TUMBLR_TOKEN_URL = "https://api.tumblr.com/v2/oauth2/token"
-TUMBLR_API_BASE = "https://api.tumblr.com"
-TUMBLR_MIN_POST_GAP_MINUTES = 5
-# In-memory OAuth2 token cache: blog -> (access_token, refresh_token,
-# expires_at). Tokens live 42 minutes; the cache is per run (the
-# worker is short-lived). Blogs whose refresh token rotated during
-# this run (the new token differs from the stored one).
-_TUMBLR_TOKENS = {}
-_TUMBLR_ROTATED = set()
-
-LAST_TUMBLR_SKIP = None
-
-
-def list_tumblr_accounts():
-    """All Tumblr accounts: the TUMBLR_ACCOUNTS env secret (JSON list)
-    or the single-account env vars. (The dashboard saves accounts
-    encrypted into the secret, same sealed-box pattern as Bluesky.)"""
-    return list(ENV_TUMBLR_ACCOUNTS)
-
-
-def _tumblr_user_agent():
-    # Tumblr requires a consistent User-Agent per app (it can
-    # suspend apps whose User-Agent changes) - one fixed value.
-    return "automation-website/1.0"
-
-
-def _tumblr_blog_key(account):
-    return ((account or {}).get("blog") or "").strip()
-
-
-def _tumblr_token(account):
-    """Current access token for a Tumblr account: the cached
-    (refreshed) token while it is valid, else the stored token from
-    the secret. Returns the token string or ''. Never logs a token."""
-    blog = _tumblr_blog_key(account)
-    cached = _TUMBLR_TOKENS.get(blog)
-    if cached:
-        token, _refresh, expires_at = cached
-        if token and expires_at > now_utc() + timedelta(seconds=30):
-            return token
-    return (account or {}).get("access_token", "") or ""
-
-
-def _tumblr_refresh(account):
-    """Refresh a Tumblr account's access token (grant_type=
-    refresh_token). Returns the new access token or None. The new
-    refresh token is cached in memory for the rest of this run (so
-    later posts in the same run reuse it) and NEVER written to disk:
-    state.json is committed back to the repo, so it must never hold
-    a secret. When Tumblr issues a different refresh token than the
-    one stored, the blog is marked rotated and the log says plainly
-    that the stored refresh token may stop working - re-authorize
-    in the Tumblr tab if the next run fails to refresh. Logs only
-    success or failure - never any token or credential value."""
-    blog = _tumblr_blog_key(account)
-    cached = _TUMBLR_TOKENS.get(blog)
-    refresh_token = ""
-    if cached and cached[1]:
-        refresh_token = cached[1]
-    if not refresh_token:
-        refresh_token = (account or {}).get("refresh_token", "") or ""
-    if not refresh_token:
-        log("warning", f"tumblr: no refresh token for blog '{blog}' - "
-                       "re-authorize in the Tumblr tab")
-        return None
-    try:
-        r = requests.post(
-            TUMBLR_TOKEN_URL,
-            data={"grant_type": "refresh_token",
-                  "client_id": account.get("client_id", ""),
-                  "client_secret": account.get("client_secret", ""),
-                  "refresh_token": refresh_token},
-            headers={"User-Agent": _tumblr_user_agent()},
-            timeout=20)
-    except Exception as e:
-        log("warning", f"tumblr token refresh failed for blog '{blog}': {e}")
-        return None
-    if r.status_code != 200:
-        try:
-            err = (r.json() or {}).get("error", "")
-        except Exception:
-            err = ""
-        log("warning", f"tumblr token refresh failed for blog '{blog}': "
-                       f"HTTP {r.status_code}"
-                       + (" (invalid_grant - the stored refresh token "
-                          "no longer works, re-authorize in the Tumblr tab)"
-                          if err == "invalid_grant" else ""))
-        return None
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", f"tumblr token refresh response not JSON for blog '{blog}'")
-        return None
-    token = data.get("access_token", "")
-    if not token:
-        log("warning", f"tumblr token refresh returned no token for blog '{blog}'")
-        return None
-    new_refresh = data.get("refresh_token", "") or refresh_token
-    try:
-        expires_in = int(data.get("expires_in") or 2520)
-    except Exception:
-        expires_in = 2520
-    _TUMBLR_TOKENS[blog] = (
-        token, new_refresh,
-        now_utc() + timedelta(seconds=max(60, expires_in - 60)))
-    if new_refresh != refresh_token:
-        _TUMBLR_ROTATED.add(blog)
-        log("warning", f"tumblr: Tumblr issued a new refresh token for "
-                       f"blog '{blog}' - the stored refresh token may "
-                       "stop working; if the next run fails to refresh, "
-                       "re-authorize in the Tumblr tab")
-    log("info", f"tumblr: refreshed access token for blog '{blog}'")
-    return token
-
-
-def tumblr_request(account, method, path, **kwargs):
-    """One authenticated Tumblr API call. Returns the Response or None.
-    On a 401 the token is refreshed and the call is retried once with
-    the fresh token. kwargs pass through to requests (params/data/
-    files). The User-Agent is fixed per app (Tumblr suspends apps
-    whose User-Agent changes)."""
-    blog = _tumblr_blog_key(account)
-    headers = dict(kwargs.pop("headers", {}) or {})
-    headers["User-Agent"] = _tumblr_user_agent()
-    url = TUMBLR_API_BASE + path
-    for attempt in (1, 2):
-        token = _tumblr_token(account)
-        if not token:
-            return None
-        headers["Authorization"] = f"Bearer {token}"
-        try:
-            r = requests.request(method, url, headers=headers, timeout=25,
-                                 **kwargs)
-        except Exception as e:
-            log("warning", f"tumblr {method} {path} failed: {e}")
-            return None
-        if r.status_code == 401 and attempt == 1:
-            _TUMBLR_TOKENS.pop(blog, None)
-            log("info", f"tumblr: token expired for blog '{blog}' - refreshing")
-            if not _tumblr_refresh(account):
-                return None
-            continue
-        return r
-    return None
-
-
-def _tumblr_tags(topic):
-    """NPF tags for a post, from the picker's category topic:
-    Political news -> news, politics, usa; war news -> news, war.
-    Returned as one comma-separated string, without '#'."""
-    t = (topic or "").lower()
-    if "war" in t:
-        return "news, war"
-    return "news, politics, usa"
-
-
-def _tumblr_npf_body(headline, hook, link, image_mime, topic=""):
-    """The NPF post body for POST /v2/blog/{blog}/posts: a heading
-    text block (the headline), an image block (media identifier
-    'photo1', matched by the multipart file part), the hook as a text
-    block, and a link block to the story. Pure function (no I/O) -
-    unit-tested. Caps are enforced here, at this single send point:
-    headline 300 chars, hook 400 chars (Tumblr allows 4,096 code
-    points per text block)."""
-    headline = (headline or "").strip()[:300]
-    hook = (hook or "").strip()[:400]
-    link = (link or "").strip()
-    content = []
-    if headline:
-        content.append({"type": "text", "subtype": "heading1",
-                        "text": headline})
-    content.append({"type": "image", "media": [
-        {"type": image_mime or "image/jpeg", "identifier": "photo1"}]})
-    if hook:
-        content.append({"type": "text", "text": hook})
-    if link:
-        content.append({"type": "link", "url": link, "title": headline})
-    body = {"content": content, "state": "published",
-            "tags": _tumblr_tags(topic)}
-    if link:
-        body["source_url"] = link
-    return body
-
-
-def tumblr_submit(account, blog, headline, hook, link, image_path,
-                  topic=""):
-    """Publish one Tumblr post: NPF content + the verified photo
-    bytes as multipart/form-data (json part first, then the 'photo1'
-    file part). Returns (post_id, post_url) or None. The photo must
-    already be downloaded + verified (download_image only ever
-    produces .jpg/.png, both accepted by Tumblr)."""
-    blog = (blog or "").strip()
-    if not blog:
-        return None
-    if not image_path or not os.path.exists(image_path):
-        log("warning", "tumblr submit failed: no verified photo file")
-        return None
-    mime = "image/png" if str(image_path).lower().endswith(".png") \
-        else "image/jpeg"
-    try:
-        with open(image_path, "rb") as f:
-            img_bytes = f.read()
-    except Exception as e:
-        log("warning", f"tumblr submit failed: cannot read photo: {e}")
-        return None
-    if len(img_bytes) < 1000:
-        log("warning", "tumblr submit failed: photo file too small")
-        return None
-    body = _tumblr_npf_body(headline, hook, link, mime, topic)
-    fname = os.path.basename(image_path) or "photo.jpg"
-    files = {"json": (None, json.dumps(body), "application/json"),
-             "photo1": (fname, img_bytes, mime)}
-    r = tumblr_request(account, "POST", f"/v2/blog/{blog}/posts",
-                       files=files)
-    if r is None or r.status_code != 201:
-        log("warning", "tumblr submit failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", "tumblr submit response not JSON")
-        return None
-    post_id = str(((data or {}).get("response") or {}).get("id", ""))
-    if not post_id:
-        log("warning", "tumblr submit returned no post id")
-        return None
-    post_url = ""
-    if "." not in blog and not blog.startswith("t:"):
-        post_url = f"https://{blog}.tumblr.com/post/{post_id}"
-    log("info", f"tumblr: posted to {blog}: {post_url or post_id}")
-    return post_id, post_url
-
-
-TUMBLR_ACCOUNT_SETTINGS_PATH = os.path.join(DATA_DIR, "tumblr_accounts.json")
-
-
-def get_tumblr_account_settings():
-    """Per-account settings from data/tumblr_accounts.json (public, no
-    passwords): [{blog, enabled, posts_per_day}]. Missing file = all
-    enabled. Kept in its own file (not accounts.json) so saving
-    Bluesky/Reddit controls can never wipe Tumblr entries and vice
-    versa - the dashboard writes this file from the Tumblr tab."""
-    if not os.path.exists(TUMBLR_ACCOUNT_SETTINGS_PATH):
-        return {}
-    try:
-        with open(TUMBLR_ACCOUNT_SETTINGS_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, list):
-            return {a["blog"]: a for a in data
-                    if isinstance(a, dict) and a.get("blog")}
-        if isinstance(data, dict):
-            return data
-    except Exception as e:
-        log("warning", f"tumblr_accounts.json load failed: {e}")
-    return {}
-
-
-def tumblr_account_enabled(blog):
-    cfg = get_tumblr_account_settings().get(blog)
-    if not cfg:
-        return True
-    return cfg.get("enabled", True) is not False
-
-
-def tumblr_account_posts_limit(blog):
-    cfg = get_tumblr_account_settings().get(blog)
-    if not cfg:
-        return 0
-    try:
-        return int(cfg.get("posts_per_day") or 0)
-    except Exception:
-        return 0
-
-
-TUMBLR_CAPTION_PROMPT = """Write ONE short, exciting Tumblr post in ENGLISH about this news story, that makes people want to click the link below it. Sound like a real person sharing breaking news, not an ad. Keep it under 400 characters. Do NOT add the link or a call-to-action yourself - they are added after your text.
-Style: {tone}
-News: {headline}
-Link: {link}
-"""
-
-
-def _tumblr_gap_key(card):
-    """The key the 5-minute no-burst gap is stored under: the Tumblr
-    blog, not the card name (same rule as Bluesky/Reddit - two cards
-    sharing one blog must not burst-post to it)."""
-    if isinstance(card, dict):
-        return (card.get("account_handle") or "").strip() or card.get("name", "")
-    return str(card or "")
-
-
-def _tumblr_gap_left(state, blog):
-    """Time left on the 5-minute no-burst gap for a Tumblr blog,
-    or None when it may post again."""
-    last = (state.get("last_tumblr_post_at") or {}).get(blog or "")
-    if not last:
-        return None
-    try:
-        dt = datetime.fromisoformat(last)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=UTC)
-    except Exception:
-        return None
-    left = dt + timedelta(minutes=TUMBLR_MIN_POST_GAP_MINUTES) - now_utc()
-    return left if left.total_seconds() > 0 else None
-
-
-def _record_tumblr_post_at(state, blog):
-    """Remember that this Tumblr blog posted now (state.json, so
-    the gap survives across worker runs)."""
-    state.setdefault("last_tumblr_post_at", {})[blog or ""] = now_iso()
-
-
-def record_tumblr_post(state, blog):
-    """Count a Tumblr post for this blog today (per-blog limits)."""
-    counts = state.setdefault("tumblr_post_counts", {})
-    today = counts.setdefault(today_str(), {})
-    today[blog] = int(today.get(blog, 0)) + 1
-    for d in list(counts.keys()):
-        try:
-            if (now_utc().date() - datetime.strptime(d, "%Y-%m-%d").date()).days > 3:
-                counts.pop(d, None)
-        except Exception:
-            counts.pop(d, None)
-
-
-def posts_today_for_tumblr_account(state, blog):
-    counts = state.get("tumblr_post_counts", {})
-    return int(counts.get(today_str(), {}).get(blog, 0))
-
-
-def _card_tumblr_post(card, state):
-    """Post ONE Tumblr card. Returns True on success.
-    The post is an NPF post to the card's blog: a heading (the fresh
-    story's headline), the story's VERIFIED real photo (uploaded as
-    multipart bytes - Tumblr does not take a remote image URL), a
-    hook caption, and a link block to the story (the card's link, or
-    the story's own URL when the card has no link). The story comes
-    from the SAME picker as Bluesky (_pick_fresh_promo_news) and the
-    SAME shared 24h per-topic / per-link cooldown stores are
-    recorded, so the same story never goes to Bluesky, Reddit and
-    Tumblr on the same day. No verified photo = skip (LAST_TUMBLR_SKIP
-    'no_photo'), never text-only. Same 5-minute no-burst gap per
-    blog. A cooldown / no-news / no-photo skip is a clean no-op."""
-    global LAST_TUMBLR_SKIP
-    LAST_TUMBLR_SKIP = None
-    name = card.get("name", "")
-    accs = [a for a in list_tumblr_accounts()
-            if not card.get("account_handle") or
-            a["blog"] == card["account_handle"]]
-    if not accs:
-        log("warning", f"card '{name}': no usable Tumblr account - post skipped")
-        return False
-    link = (card.get("link") or "").strip()
-    topic, headline, photo = _pick_fresh_promo_news(card, state)
-    if not photo:
-        # _pick_fresh_promo_news already logged why (LAST_BSKY_SKIP).
-        log("warning", f"card '{name}': no photo, skipped - Tumblr post "
-                       "needs a verified real news photo")
-        LAST_TUMBLR_SKIP = {"no_photo": "no_photo", "no_news": "no_news"}.get(
-            LAST_BSKY_SKIP, "cooldown")
-        return False
-    headline = headline or topic
-    effective_link = link or (photo.get("article_url") or "")
-    if _promo_topic_cooldown_left(state, headline) is not None:
-        log("info", f"card '{name}': news story already used within "
-                    f"24h - cooldown, skipping")
-        LAST_TUMBLR_SKIP = "cooldown"
-        return False
-    if _promo_link_topic_cooldown_left(state, effective_link, headline) is not None:
-        log("info", f"card '{name}': same link + same event within "
-                    f"24h - cooldown, skipping")
-        LAST_TUMBLR_SKIP = "cooldown"
-        return False
-    image_path = (photo or {}).get("local_path", "")
-    if not image_path or not os.path.exists(image_path):
-        log("warning", f"card '{name}': no photo, skipped - verified photo "
-                       "file is missing")
-        LAST_TUMBLR_SKIP = "no_photo"
-        return False
-    tone_text = ARTICLE_TONES[card_tone(card)]
-    text = (card.get("text") or "").strip()
-    if not text:
-        try:
-            text = (ai_write(
-                TUMBLR_CAPTION_PROMPT.format(
-                    headline=headline[:150], link=effective_link,
-                    tone=tone_text), max_tokens=400) or "").strip()
-        except Exception:
-            text = ""
-        if not text:
-            text = headline
-    text = text[:400]
-    if is_dry_run():
-        log("warning", f"[DRY RUN] card '{name}': would post to "
-                       f"{accs[0]['blog']} '{headline[:60]}' -> "
-                       f"{effective_link[:60]}")
-        return True
-    ok = False
-    for acc in accs[:1]:
-        blog = acc["blog"]
-        if not tumblr_account_enabled(blog):
-            continue
-        limit = tumblr_account_posts_limit(blog)
-        if limit > 0 and posts_today_for_tumblr_account(state, blog) >= limit:
-            log("info", f"card '{name}': blog {blog} daily limit "
-                        "reached - skipping")
-            continue
-        res = retry_with_backoff(
-            lambda: tumblr_submit(acc, blog, headline, text,
-                                  effective_link, image_path, topic),
-            attempts=2, base_delay=5, label="tumblr submit")
-        if res:
-            post_id, post_url = res
-            _record_promo_topic_posted(state, headline)
-            _record_promo_link_topic_posted(state, effective_link, headline)
-            _record_promo_account_posted(state, headline, blog)
-            record_tumblr_post(state, blog)
-            _record_tumblr_post_at(state, blog)
-            if blog in _TUMBLR_ROTATED:
-                # Timestamp only (never a token value): the dashboard
-                # can show that this blog's refresh token rotated.
-                state.setdefault("tumblr_refresh_rotated_at", {})[blog] = now_iso()
-            log("info", f"card '{name}': posted to {blog}: "
-                        f"{post_url or post_id}")
-            ok = True
-            break
-        log("warning", f"card '{name}': tumblr submit failed")
-    return ok
-
-
-def _post_tumblr_card(card, state, due_slots):
-    """The posting loop for tumblr_post cards. Returns (made, last_error).
-    Mirrors _post_reddit_card: 5-minute gap per blog, posts-per-run,
-    due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news, no photo) are no-ops, not failures."""
-    global LAST_TUMBLR_SKIP
-    name = card.get("name", "")
-    dry = is_dry_run()
-    made = 0
-    cooldown_hit = False
-    cap_hit = False
-    gap_key = _tumblr_gap_key(card)
-    if not dry and _tumblr_gap_left(state, gap_key) is not None:
-        log("info", f"card '{name}': posted less than "
-                    f"{TUMBLR_MIN_POST_GAP_MINUTES} minutes ago - too soon, skipping")
-        return 0, "too soon"
-    while True:
-        card = _refresh_card(card)
-        log_card_settings(card)
-        remaining = card_caps_remaining(state, name, card)
-        if remaining is not None and remaining <= 0:
-            log("info", f"card '{name}': post cap reached - skipping")
-            cap_hit = True
-            break
-        if made >= card_posts_per_run(card):
-            break
-        if due_slots and made >= len(due_slots):
-            break
-        try:
-            posted = _card_tumblr_post(card, state)
-        except Exception as e:
-            log("error", f"card '{name}': post attempt failed: {e}")
-            LAST_TUMBLR_SKIP = None
-            break
-        if posted:
-            made += 1
-            if not dry:
-                record_card_post(state, name)
-                _record_tumblr_post_at(state, gap_key)
-        else:
-            if LAST_TUMBLR_SKIP == "cooldown":
-                cooldown_hit = True
-            break
-    if made and not dry and due_slots:
-        mark_slots_used(state, name, due_slots[:made])
-    if cooldown_hit and made == 0:
-        return 0, "cooldown"
-    if cap_hit and made == 0:
-        return 0, "post cap reached"
-    if made == 0 and LAST_TUMBLR_SKIP == "no_photo":
-        return 0, "no photo, skipped"
-    if made == 0 and LAST_TUMBLR_SKIP == "no_news":
-        return 0, "no fresh news"
-    return made, ("" if made else "post failed or skipped")
-
-
 # ---------------------------------------------------------------- Threads
 # Free, no review for your OWN account (verified 2026-11-25 against
 # Meta's own Threads API docs, developers.facebook.com/documentation/
@@ -6219,8 +4613,9 @@ def _post_tumblr_card(card, state, due_slots):
 # 24h. Media: Threads downloads the image from a PUBLIC URL - the
 # worker uses the photo's ORIGINAL public URL (the news article's
 # og:image / search-result URL it downloaded from), never uploads
-# the image anywhere itself. If no public URL is available the post
-# goes out TEXT-only (never a skipped run for that reason alone).
+# the image anywhere itself. If no verified photo is available the
+# post does NOT go out (rebuild #7.13: never text-only - the run
+# ends without a post).
 # The worker refreshes a long-lived token ONLY when it is at least
 # 24 hours old (age from token_obtained_at, recorded by the
 # dashboard authorize helper) or on a 401, and keeps refreshed
@@ -6231,7 +4626,7 @@ def _post_tumblr_card(card, state, due_slots):
 # re-authorize in the Threads tab. Threads HAS reply endpoints
 # (threads_read_replies / threads_manage_replies), but they need two
 # extra permissions and a per-post reply-fetch loop - v1 is
-# POST-ONLY, like Tumblr (no reply API was built for it either).
+# POST-ONLY (no reply API was built for it).
 # Replies are a possible follow-up, not part of this build.
 THREADS_API_BASE = "https://graph.threads.net"
 THREADS_MIN_POST_GAP_MINUTES = 5
@@ -6547,7 +4942,7 @@ def get_threads_account_settings():
     """Per-account settings from data/threads_accounts.json (public, no
     passwords): [{user_id, enabled, posts_per_day}]. Missing file =
     all enabled. Kept in its own file (not accounts.json) so saving
-    Bluesky/Reddit/Tumblr controls can never wipe Threads entries
+    Bluesky controls can never wipe Threads entries
     and vice versa - the dashboard writes this file from the Threads
     tab."""
     if not os.path.exists(THREADS_ACCOUNT_SETTINGS_PATH):
@@ -6591,7 +4986,7 @@ Link: {link}
 
 def _threads_gap_key(card):
     """The key the 5-minute no-burst gap is stored under: the Threads
-    user ID, not the card name (same rule as Bluesky/Reddit/Tumblr -
+    user ID, not the card name (same rule as Bluesky -
     two cards sharing one account must not burst-post to it)."""
     if isinstance(card, dict):
         return (card.get("account_handle") or "").strip() or card.get("name", "")
@@ -6643,15 +5038,15 @@ def _card_threads_post(card, state):
     The post is a fresh Political/War story from the SAME picker as
     Bluesky (_pick_fresh_promo_news) with the SAME shared 24h
     per-topic / per-link cooldown stores recorded, so the same story
-    never goes to Bluesky, Reddit, Tumblr and Threads on the same
+    never goes to Bluesky and Threads on the same
     day. The photo is posted with its ORIGINAL public URL (Threads
-    downloads it) - the worker never uploads an image anywhere. When
-    the story has no usable photo, the post still goes out TEXT-only
-    (a fresh story from _pick_fresh_reddit_news, which needs no
-    photo) - a missing photo never ends the run. Text = hook + link,
-    hard-capped at 500 chars by _fit_threads_text. Same 5-minute
-    no-burst gap per account. A cooldown / no-news skip is a clean
-    no-op."""
+    downloads it) - the worker never uploads an image anywhere.
+    Rebuild #7.13 (user order 2026-12-03): NO text-only fallback,
+    ever - when no fresh story yields a verified photo, the run ends
+    WITHOUT a post (a hard failure, logged with the reason). Text =
+    hook + link, hard-capped at 500 chars by _fit_threads_text.
+    Same 5-minute no-burst gap per account. A cooldown / no-news
+    outcome is a clean no-op."""
     global LAST_THREADS_SKIP
     LAST_THREADS_SKIP = None
     name = card.get("name", "")
@@ -6666,22 +5061,17 @@ def _card_threads_post(card, state):
     image_url = (photo or {}).get("url", "") if photo else ""
     article_url = (photo or {}).get("article_url", "") if photo else ""
     if not photo:
-        # No verified photo for any fresh story - fall back to a
-        # fresh story that needs no photo and post TEXT-only (the
-        # picker already logged why; LAST_BSKY_SKIP says no_photo).
-        topic2, headline2, url2 = _pick_fresh_reddit_news(card, state)
-        if not headline2:
-            log("warning", f"card '{name}': no fresh news - Threads post "
-                           "skipped")
-            LAST_THREADS_SKIP = {"cooldown": "cooldown",
-                                 "no_news": "no_news"}.get(
-                LAST_REDDIT_SKIP, "no_news")
-            return False
-        log("info", f"card '{name}': no public photo URL - posting "
-                     "text-only to Threads")
-        topic, headline = topic2, headline2
-        article_url = url2 or ""
-        image_url = ""
+        # Rebuild #7.13 (user order 2026-12-03): NO text-only
+        # fallback, ever. _pick_fresh_promo_news already tried many
+        # fresh stories (and related stories) for a verified photo;
+        # if it found none, this run ends WITHOUT a post - a
+        # photo-less post is never an option. The picker already
+        # logged exactly what was tried (LAST_BSKY_SKIP says why).
+        log("warning", f"card '{name}': no verified photo after "
+                       "exhaustive search - Threads post skipped, "
+                       "never text-only")
+        LAST_THREADS_SKIP = LAST_BSKY_SKIP or "no_photo"
+        return False
     headline = headline or topic
     effective_link = link or article_url
     if _promo_topic_cooldown_left(state, headline) is not None:
@@ -6746,11 +5136,11 @@ def _card_threads_post(card, state):
 
 def _post_threads_card(card, state, due_slots):
     """The posting loop for threads_post cards. Returns (made, last_error).
-    Mirrors _post_tumblr_card: 5-minute gap per account, posts-per-run,
+    Mirrors _post_bsky_card: 5-minute gap per account, posts-per-run,
     due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news) are no-ops, not failures. There is no
-    'no photo' skip: a story without a public photo URL posts
-    text-only instead."""
+    cap, no fresh news) are no-ops, not failures. Rebuild #7.13: a
+    story without a verified photo is NEVER posted text-only - the
+    run ends without a post (a hard failure, logged)."""
     global LAST_THREADS_SKIP
     name = card.get("name", "")
     dry = is_dry_run()
@@ -6797,2056 +5187,9 @@ def _post_threads_card(card, state, due_slots):
         return 0, "post cap reached"
     if made == 0 and LAST_THREADS_SKIP == "no_news":
         return 0, "no fresh news"
-    return made, ("" if made else "post failed or skipped")
-
-
-# ---------------------------------------------------------------- Mastodon
-# Free, no review, no approval queue (verified 2026-11-25 against
-# Mastodon's own API docs, docs.joinmastodon.org/methods/statuses +
-# /methods/media): the API is per-instance - every request goes to
-# https://{instance_host}/api/v1/... . For the user's OWN account
-# the simple path is the instance web UI: log in, Preferences ->
-# Development -> New application -> copy the access token (scopes
-# write:statuses + write:media). The API path (POST /api/v1/apps to
-# register an app, then OAuth) is a follow-up, not required for the
-# user's own account. Auth is a Bearer <access token> header; tokens
-# do NOT expire, so there is no refresh flow - a 401 means the stored
-# token is wrong or revoked, and the log says plainly to check the
-# token in the Mastodon tab. Publishing is TWO calls: (1) POST
-# /api/v2/media uploads the photo as multipart (200 = processed,
-# 202 = still processing, then GET /api/v1/media/:id is polled until
-# the url appears), (2) POST /api/v1/statuses with status text,
-# media_ids[] and visibility public. 500 characters default (varies
-# by instance - text is capped at 500 to be safe). Rate ~300
-# requests per 5 minutes per account. The photo comes from the shared
-# Bluesky picker and is UPLOADED as bytes (Mastodon does not take a
-# remote image URL); when no verified photo is available the post
-# goes out TEXT-only (never a skipped run for that reason alone).
-# Mastodon v1 is POST-ONLY, like Tumblr/Threads: replies ARE
-# possible on Mastodon (GET /api/v1/statuses/:id/context +
-# in_reply_to_id), but need a per-post reply-fetch loop and posted-id
-# tracking, and were not built - a follow-up, not part of this build.
-MASTODON_MIN_POST_GAP_MINUTES = 5
-MASTODON_MAX_TEXT_CHARS = 500
-MASTODON_MEDIA_WAIT_SECONDS = 30
-
-LAST_MASTODON_SKIP = None
-
-
-def _mastodon_instance_base(account):
-    """The instance base URL for a Mastodon account: https://host.
-    Accepts 'mastodon.social', 'https://mastodon.social' or a pasted
-    profile URL - scheme, path and trailing slash are stripped."""
-    raw = ((account or {}).get("instance") or "").strip()
-    if not raw:
-        return ""
-    if "://" not in raw:
-        raw = "https://" + raw
-    try:
-        host = (urlparse(raw).netloc or "").strip().lower()
-    except Exception:
-        host = ""
-    if not host:
-        return ""
-    return "https://" + host
-
-
-def _mastodon_account_key(account):
-    """The per-account key for counts/gaps/settings: the instance
-    host, plus /@username when one is stored (two accounts on one
-    instance must not share a daily cap)."""
-    base = _mastodon_instance_base(account)
-    host = base.replace("https://", "", 1) if base else ""
-    user = ((account or {}).get("username") or "").strip().lstrip("@")
-    if host and user:
-        return host + "/@" + user
-    return host
-
-
-def list_mastodon_accounts():
-    """All Mastodon accounts: the MASTODON_ACCOUNTS env secret (JSON
-    list) or the single-account env vars. (The dashboard saves
-    accounts encrypted into the secret, same sealed-box pattern as
-    Bluesky/Reddit/Tumblr/Threads.)"""
-    return list(ENV_MASTODON_ACCOUNTS)
-
-
-def _mastodon_token(account):
-    """The access token for a Mastodon account, or ''. Never logged."""
-    return ((account or {}).get("access_token") or "").strip()
-
-
-def mastodon_request(account, method, path, **kwargs):
-    """One authenticated Mastodon API call against the account's own
-    instance. Returns the Response or None. The token travels as a
-    Bearer header, exactly as Mastodon's docs show it. Tokens do not
-    expire, so there is no refresh: a 401 means the stored token is
-    wrong or revoked - the log says so plainly (never the token
-    value) and the call is NOT retried. kwargs pass through to
-    requests (params/data/files/headers)."""
-    base = _mastodon_instance_base(account)
-    if not base:
-        log("warning", "mastodon: no instance set for this account - "
-                       "add one in the Mastodon tab")
-        return None
-    token = _mastodon_token(account)
-    if not token:
-        log("warning", f"mastodon: no access token for instance "
-                       f"'{_mastodon_account_key(account)}' - add one "
-                       "in the Mastodon tab")
-        return None
-    headers = dict(kwargs.pop("headers", {}) or {})
-    headers["Authorization"] = f"Bearer {token}"
-    url = base + path
-    try:
-        r = requests.request(method, url, headers=headers, timeout=25,
-                             **kwargs)
-    except Exception as e:
-        log("warning", f"mastodon {method} {path} failed: {e}")
-        return None
-    if r.status_code == 401:
-        log("warning", f"mastodon: access token rejected (401) for "
-                       f"instance '{_mastodon_account_key(account)}' - "
-                       "check the access token in the Mastodon tab "
-                       "(Preferences -> Development -> New application)")
-    return r
-
-
-def _fit_mastodon_text(hook, link):
-    """The Mastodon post text: hook + link, hard-capped at 500
-    characters at this single send point (Mastodon's default limit;
-    the link is never cut - the hook is trimmed to make room). Pure
-    function (no I/O) - unit-tested."""
-    hook = (hook or "").strip()
-    link = (link or "").strip()
-    if not link:
-        return hook[:MASTODON_MAX_TEXT_CHARS]
-    text = hook + "\n" + link if hook else link
-    if len(text) <= MASTODON_MAX_TEXT_CHARS:
-        return text
-    room = MASTODON_MAX_TEXT_CHARS - len(link) - 1
-    if room <= 0:
-        return link[:MASTODON_MAX_TEXT_CHARS]
-    return hook[:room].rstrip() + "\n" + link
-
-
-def mastodon_upload_media(account, image_path,
-                          wait_seconds=MASTODON_MEDIA_WAIT_SECONDS):
-    """Upload one photo to the account's instance: POST /api/v2/media
-    as multipart. Returns the media attachment id or None. A 200
-    means processed at once; a 202 means still processing, so GET
-    /api/v1/media/:id is polled (206 = still processing) until the
-    url appears, at most wait_seconds. The photo must already be
-    downloaded + verified (download_image only ever produces
-    .jpg/.png, both accepted by Mastodon)."""
-    if not image_path or not os.path.exists(image_path):
-        log("warning", "mastodon media upload failed: no verified photo file")
-        return None
-    mime = "image/png" if str(image_path).lower().endswith(".png") \
-        else "image/jpeg"
-    try:
-        with open(image_path, "rb") as f:
-            img_bytes = f.read()
-    except Exception as e:
-        log("warning", f"mastodon media upload failed: cannot read photo: {e}")
-        return None
-    if len(img_bytes) < 1000:
-        log("warning", "mastodon media upload failed: photo file too small")
-        return None
-    fname = os.path.basename(image_path) or "photo.jpg"
-    files = {"file": (fname, img_bytes, mime)}
-    r = mastodon_request(account, "POST", "/api/v2/media", files=files)
-    if r is None or r.status_code not in (200, 202):
-        log("warning", "mastodon media upload failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", "mastodon media upload response not JSON")
-        return None
-    media_id = str((data or {}).get("id", ""))
-    if not media_id:
-        log("warning", "mastodon media upload returned no id")
-        return None
-    if r.status_code == 200:
-        return media_id
-    # 202: still processing - poll until the url appears.
-    waited = 0
-    while waited < wait_seconds:
-        r2 = mastodon_request(account, "GET", f"/api/v1/media/{media_id}")
-        if r2 is not None and r2.status_code == 200:
-            try:
-                if (r2.json() or {}).get("url"):
-                    return media_id
-            except Exception:
-                pass
-        elif r2 is not None and r2.status_code not in (200, 206):
-            log("warning", "mastodon media status check failed (HTTP "
-                           f"{r2.status_code})")
-            return None
-        step = min(2, wait_seconds - waited)
-        time.sleep(step)
-        waited += step
-    log("warning", f"mastodon media {media_id} still processing after "
-                   f"{wait_seconds}s - posting without it")
-    return None
-
-
-def mastodon_submit(account, text, image_path=None,
-                    wait_seconds=MASTODON_MEDIA_WAIT_SECONDS):
-    """Publish one Mastodon status: upload the photo first (when one
-    is given), then POST /api/v1/statuses with the text, media_ids[]
-    and visibility public. Returns the published status id or None.
-    A failed media upload does NOT fail the post - it goes out
-    TEXT-only instead (logged plainly). An Idempotency-Key header
-    guards against a retried request double-posting."""
-    text = (text or "").strip()
-    if not text:
-        return None
-    media_ids = []
-    if image_path:
-        media_id = mastodon_upload_media(account, image_path,
-                                         wait_seconds=wait_seconds)
-        if media_id:
-            media_ids = [media_id]
-        else:
-            log("info", "mastodon: media upload failed - posting text-only")
-    data = {"status": text, "visibility": "public"}
-    if media_ids:
-        data["media_ids[]"] = media_ids
-    key = (f"mastodon-{int(time.time())}-"
-           f"{random.randint(0, 999999)}")
-    r = mastodon_request(account, "POST", "/api/v1/statuses",
-                         data=data,
-                         headers={"Idempotency-Key": key})
-    if r is None or r.status_code not in (200, 201):
-        log("warning", "mastodon status post failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", "mastodon status post response not JSON")
-        return None
-    post_id = str((data or {}).get("id", ""))
-    if not post_id:
-        log("warning", "mastodon status post returned no post id")
-        return None
-    log("info", f"mastodon: posted to "
-                f"{_mastodon_account_key(account)}: {post_id}")
-    return post_id
-
-
-MASTODON_ACCOUNT_SETTINGS_PATH = os.path.join(DATA_DIR, "mastodon_accounts.json")
-
-
-def get_mastodon_account_settings():
-    """Per-account settings from data/mastodon_accounts.json (public, no
-    passwords): [{instance, username, enabled, posts_per_day}].
-    Missing file = all enabled. Kept in its own file (not
-    accounts.json) so saving Bluesky/Reddit/Tumblr/Threads controls
-    can never wipe Mastodon entries and vice versa - the dashboard
-    writes this file from the Mastodon tab."""
-    if not os.path.exists(MASTODON_ACCOUNT_SETTINGS_PATH):
-        return {}
-    try:
-        with open(MASTODON_ACCOUNT_SETTINGS_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, list):
-            out = {}
-            for a in data:
-                if not isinstance(a, dict):
-                    continue
-                key = a.get("key") or _mastodon_account_key(a)
-                if key:
-                    out[key] = a
-            return out
-        if isinstance(data, dict):
-            return data
-    except Exception as e:
-        log("warning", f"mastodon_accounts.json load failed: {e}")
-    return {}
-
-
-def mastodon_account_enabled(key):
-    cfg = get_mastodon_account_settings().get(key)
-    if not cfg:
-        return True
-    return cfg.get("enabled", True) is not False
-
-
-def mastodon_account_posts_limit(key):
-    cfg = get_mastodon_account_settings().get(key)
-    if not cfg:
-        return 0
-    try:
-        return int(cfg.get("posts_per_day") or 0)
-    except Exception:
-        return 0
-
-
-MASTODON_CAPTION_PROMPT = """Write ONE short, exciting Mastodon post in ENGLISH about this news story, that makes people want to click the link below it. Sound like a real person sharing breaking news, not an ad. Keep it under 400 characters. Do NOT add the link or a call-to-action yourself - they are added after your text.
-Style: {tone}
-News: {headline}
-Link: {link}
-"""
-
-
-def _mastodon_gap_key(card):
-    """The key the 5-minute no-burst gap is stored under: the
-    Mastodon account key (instance host), not the card name (same
-    rule as Bluesky/Reddit/Tumblr/Threads - two cards sharing one
-    account must not burst-post to it)."""
-    if isinstance(card, dict):
-        return (card.get("account_handle") or "").strip() or card.get("name", "")
-    return str(card or "")
-
-
-def _mastodon_gap_left(state, key):
-    """Time left on the 5-minute no-burst gap for a Mastodon account,
-    or None when it may post again."""
-    last = (state.get("last_mastodon_post_at") or {}).get(key or "")
-    if not last:
-        return None
-    try:
-        dt = datetime.fromisoformat(last)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=UTC)
-    except Exception:
-        return None
-    left = dt + timedelta(minutes=MASTODON_MIN_POST_GAP_MINUTES) - now_utc()
-    return left if left.total_seconds() > 0 else None
-
-
-def _record_mastodon_post_at(state, key):
-    """Remember that this Mastodon account posted now (state.json, so
-    the gap survives across worker runs)."""
-    state.setdefault("last_mastodon_post_at", {})[key or ""] = now_iso()
-
-
-def record_mastodon_post(state, key):
-    """Count a Mastodon post for this account today (per-account limits)."""
-    counts = state.setdefault("mastodon_post_counts", {})
-    today = counts.setdefault(today_str(), {})
-    today[key] = int(today.get(key, 0)) + 1
-    for d in list(counts.keys()):
-        try:
-            if (now_utc().date() - datetime.strptime(d, "%Y-%m-%d").date()).days > 3:
-                counts.pop(d, None)
-        except Exception:
-            counts.pop(d, None)
-
-
-def posts_today_for_mastodon_account(state, key):
-    counts = state.get("mastodon_post_counts", {})
-    return int(counts.get(today_str(), {}).get(key, 0))
-
-
-def _card_mastodon_post(card, state):
-    """Post ONE Mastodon card. Returns True on success.
-    The post is a fresh Political/War story from the SAME picker as
-    Bluesky (_pick_fresh_promo_news) with the SAME shared 24h
-    per-topic / per-link cooldown stores recorded, so the same story
-    never goes to Bluesky, Reddit, Tumblr, Threads and Mastodon on
-    the same day. The photo is UPLOADED as bytes to the account's own
-    instance (POST /api/v2/media, then POST /api/v1/statuses with
-    media_ids[]). When the story has no usable photo, the post still
-    goes out TEXT-only (a fresh story from _pick_fresh_reddit_news,
-    which needs no photo) - a missing photo never ends the run.
-    Text = hook + link, hard-capped at 500 chars by
-    _fit_mastodon_text. Same 5-minute no-burst gap per account. A
-    cooldown / no-news skip is a clean no-op."""
-    global LAST_MASTODON_SKIP
-    LAST_MASTODON_SKIP = None
-    name = card.get("name", "")
-    accs = [a for a in list_mastodon_accounts()
-            if not card.get("account_handle") or
-            _mastodon_account_key(a) == card["account_handle"]]
-    if not accs:
-        log("warning", f"card '{name}': no usable Mastodon account - post skipped")
-        return False
-    link = (card.get("link") or "").strip()
-    topic, headline, photo = _pick_fresh_promo_news(card, state)
-    image_path = ""
-    if photo:
-        image_path = (photo or {}).get("local_path", "") or ""
-        if image_path and not os.path.exists(image_path):
-            image_path = ""
-    article_url = (photo or {}).get("article_url", "") if photo else ""
-    if not photo or not image_path:
-        # No verified photo for any fresh story - fall back to a
-        # fresh story that needs no photo and post TEXT-only (the
-        # picker already logged why; LAST_BSKY_SKIP says no_photo).
-        topic2, headline2, url2 = _pick_fresh_reddit_news(card, state)
-        if not headline2:
-            log("warning", f"card '{name}': no fresh news - Mastodon post "
-                           "skipped")
-            LAST_MASTODON_SKIP = {"cooldown": "cooldown",
-                                  "no_news": "no_news"}.get(
-                LAST_REDDIT_SKIP, "no_news")
-            return False
-        log("info", f"card '{name}': no verified photo - posting "
-                     "text-only to Mastodon")
-        topic, headline = topic2, headline2
-        article_url = url2 or ""
-        image_path = ""
-    headline = headline or topic
-    effective_link = link or article_url
-    if _promo_topic_cooldown_left(state, headline) is not None:
-        log("info", f"card '{name}': news story already used within "
-                    f"24h - cooldown, skipping")
-        LAST_MASTODON_SKIP = "cooldown"
-        return False
-    if _promo_link_topic_cooldown_left(state, effective_link, headline) is not None:
-        log("info", f"card '{name}': same link + same event within "
-                    f"24h - cooldown, skipping")
-        LAST_MASTODON_SKIP = "cooldown"
-        return False
-    tone_text = ARTICLE_TONES[card_tone(card)]
-    text = (card.get("text") or "").strip()
-    if not text:
-        try:
-            text = (ai_write(
-                MASTODON_CAPTION_PROMPT.format(
-                    headline=headline[:150], link=effective_link,
-                    tone=tone_text), max_tokens=400) or "").strip()
-        except Exception:
-            text = ""
-        if not text:
-            text = headline
-    post_text = _fit_mastodon_text(text, effective_link)
-    if is_dry_run():
-        log("warning", f"[DRY RUN] card '{name}': would post to Mastodon "
-                       f"(instance {_mastodon_account_key(accs[0])}) "
-                       f"'{headline[:60]}' -> {effective_link[:60]}")
-        return True
-    ok = False
-    for acc in accs[:1]:
-        key = _mastodon_account_key(acc)
-        if not mastodon_account_enabled(key):
-            continue
-        limit = mastodon_account_posts_limit(key)
-        if limit > 0 and posts_today_for_mastodon_account(state, key) >= limit:
-            log("info", f"card '{name}': Mastodon account {key} daily limit "
-                        "reached - skipping")
-            continue
-        res = retry_with_backoff(
-            lambda: mastodon_submit(acc, post_text,
-                                    image_path or None),
-            attempts=2, base_delay=5, label="mastodon submit")
-        if res:
-            _record_promo_topic_posted(state, headline)
-            _record_promo_link_topic_posted(state, effective_link, headline)
-            _record_promo_account_posted(state, headline, key)
-            record_mastodon_post(state, key)
-            _record_mastodon_post_at(state, key)
-            log("info", f"card '{name}': posted to Mastodon ({key}): {res}")
-            ok = True
-            break
-        log("warning", f"card '{name}': mastodon submit failed")
-    return ok
-
-
-def _post_mastodon_card(card, state, due_slots):
-    """The posting loop for mastodon_post cards. Returns (made, last_error).
-    Mirrors _post_threads_card: 5-minute gap per account, posts-per-run,
-    due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news) are no-ops, not failures. There is no
-    'no photo' skip: a story without a verified photo posts
-    text-only instead."""
-    global LAST_MASTODON_SKIP
-    name = card.get("name", "")
-    dry = is_dry_run()
-    made = 0
-    cooldown_hit = False
-    cap_hit = False
-    gap_key = _mastodon_gap_key(card)
-    if not dry and _mastodon_gap_left(state, gap_key) is not None:
-        log("info", f"card '{name}': posted less than "
-                    f"{MASTODON_MIN_POST_GAP_MINUTES} minutes ago - too soon, skipping")
-        return 0, "too soon"
-    while True:
-        card = _refresh_card(card)
-        log_card_settings(card)
-        remaining = card_caps_remaining(state, name, card)
-        if remaining is not None and remaining <= 0:
-            log("info", f"card '{name}': post cap reached - skipping")
-            cap_hit = True
-            break
-        if made >= card_posts_per_run(card):
-            break
-        if due_slots and made >= len(due_slots):
-            break
-        try:
-            posted = _card_mastodon_post(card, state)
-        except Exception as e:
-            log("error", f"card '{name}': post attempt failed: {e}")
-            LAST_MASTODON_SKIP = None
-            break
-        if posted:
-            made += 1
-            if not dry:
-                record_card_post(state, name)
-                _record_mastodon_post_at(state, gap_key)
-        else:
-            if LAST_MASTODON_SKIP == "cooldown":
-                cooldown_hit = True
-            break
-    if made and not dry and due_slots:
-        mark_slots_used(state, name, due_slots[:made])
-    if cooldown_hit and made == 0:
-        return 0, "cooldown"
-    if cap_hit and made == 0:
-        return 0, "post cap reached"
-    if made == 0 and LAST_MASTODON_SKIP == "no_news":
-        return 0, "no fresh news"
-    return made, ("" if made else "post failed or skipped")
-
-
-# ---------------------------------------------------------------- Telegram
-# Free, no review, no approval queue (verified 2026-11-25 against
-# core.telegram.org/bots/api, Bot API 10.5): the user creates a bot
-# with @BotFather (/newbot) and gets ONE token - that token IS the
-# auth (no OAuth, no refresh, no expiry). The bot is added as a
-# channel admin with Post Messages permission, and each card picks
-# its own destination channel (card field "channel", e.g.
-# @primotodaynews). Publishing is ONE call: POST
-# https://api.telegram.org/bot<token>/sendMessage with chat_id +
-# text (1-4096 chars), or /sendPhoto with the photo as multipart
-# bytes + caption (0-1024 chars, hook + link, link never cut).
-# The photo comes from the shared Bluesky picker and is UPLOADED as
-# bytes (the worker already has it as a local file); when no
-# verified photo is available the post goes out TEXT-only via
-# sendMessage (never a skipped run for that reason alone). Rate is
-# ~1 message per second per chat - a short wait spaces sends.
-# This posts to a CHANNEL: the audience must join the channel
-# first, it is not a discovery feed. Telegram v1 is POST-ONLY:
-# channel posts have no reply cycle in the Bot API sense (channel
-# comments live in a linked discussion group), so no replies were
-# built - a follow-up, not part of this build.
-TELEGRAM_API_BASE = "https://api.telegram.org"
-TELEGRAM_MIN_POST_GAP_MINUTES = 5
-TELEGRAM_MAX_TEXT_CHARS = 4096
-TELEGRAM_MAX_CAPTION_CHARS = 1024
-TELEGRAM_MIN_SEND_INTERVAL_SECONDS = 1.1
-
-LAST_TELEGRAM_SKIP = None
-
-_TELEGRAM_LAST_SEND_AT = 0.0
-
-
-def _telegram_account_key(account=None):
-    """The per-bot key for counts/gaps/settings: there is ONE bot,
-    so every Telegram card shares this key. The per-channel split
-    lives in the daily counts and the gap (keyed by channel)."""
-    return "telegram-bot"
-
-
-def list_telegram_accounts():
-    """The Telegram bot: the TELEGRAM_BOT_TOKEN env secret (one
-    token, from @BotFather). An empty list means no bot is
-    configured - a Telegram card cannot run at all then."""
-    token = (ENV_TELEGRAM_BOT_TOKEN or "").strip()
-    if not token:
-        return []
-    return [{"bot_token": token}]
-
-
-def _telegram_token(account):
-    """The bot token for a Telegram account, or ''. Never logged -
-    the token is part of the request URL, so no URL is ever logged
-    either (only the method name)."""
-    return ((account or {}).get("bot_token") or "").strip()
-
-
-def _telegram_channel(card):
-    """The destination channel for a Telegram card: the card's
-    "channel" field, normalised to @channelusername (a bare name
-    gets the @; a numeric chat id is kept as-is)."""
-    raw = ((card or {}).get("channel") or "").strip()
-    if not raw:
-        return ""
-    if raw.startswith("@") or raw.startswith("-") \
-            or raw.lstrip("-").isdigit():
-        return raw
-    return "@" + raw
-
-
-def _telegram_rate_wait():
-    """Space sends ~1.1s apart per chat (Telegram's ~1 message/sec
-    per chat limit). Only sleeps the remainder since the last send,
-    so a first send never waits."""
-    global _TELEGRAM_LAST_SEND_AT
-    elapsed = time.time() - _TELEGRAM_LAST_SEND_AT
-    wait = TELEGRAM_MIN_SEND_INTERVAL_SECONDS - elapsed
-    if wait > 0:
-        time.sleep(wait)
-
-
-def _telegram_note_sent():
-    """Remember a send just happened (for _telegram_rate_wait)."""
-    global _TELEGRAM_LAST_SEND_AT
-    _TELEGRAM_LAST_SEND_AT = time.time()
-
-
-def telegram_api(token, method, **kwargs):
-    """One Telegram Bot API call: POST
-    https://api.telegram.org/bot<token>/<method>. Returns the
-    Response or None. The token travels in the URL (that is how the
-    Bot API works), so the URL is NEVER logged - only the method
-    name and the status. A 401 means the stored token is wrong or
-    revoked; a 403 means the bot is not an admin of the channel
-    (or was blocked); a 400 is usually a bad channel name - the log
-    says so plainly (never the token value) and the call is NOT
-    retried. kwargs pass through to requests (json/data/files)."""
-    token = (token or "").strip()
-    if not token:
-        log("warning", "telegram: no bot token - add one in the "
-                       "Telegram tab")
-        return None
-    url = TELEGRAM_API_BASE + "/bot" + token + "/" + method
-    try:
-        r = requests.request("POST", url, timeout=25, **kwargs)
-    except Exception as e:
-        log("warning", f"telegram {method} failed: {e}")
-        return None
-    if r.status_code == 401:
-        log("warning", "telegram: bot token rejected (401) - check "
-                       "the bot token in the Telegram tab")
-    elif r.status_code == 403:
-        log("warning", "telegram: bot is not allowed here (403) - "
-                       "add the bot as a channel admin with Post "
-                       "Messages permission")
-    elif r.status_code == 400:
-        try:
-            desc = (r.json() or {}).get("description", "")
-        except Exception:
-            desc = ""
-        log("warning", "telegram " + method + " rejected (400)" +
-                       (f": {desc}" if desc else
-                        " - check the channel name"))
-    return r
-
-
-def _fit_telegram_text(hook, link):
-    """The Telegram text message: hook + link, hard-capped at 4096
-    characters at this single send point (sendMessage's limit; the
-    link is never cut - the hook is trimmed to make room). Pure
-    function (no I/O) - unit-tested."""
-    hook = (hook or "").strip()
-    link = (link or "").strip()
-    if not link:
-        return hook[:TELEGRAM_MAX_TEXT_CHARS]
-    text = hook + "\n" + link if hook else link
-    if len(text) <= TELEGRAM_MAX_TEXT_CHARS:
-        return text
-    room = TELEGRAM_MAX_TEXT_CHARS - len(link) - 1
-    if room <= 0:
-        return link[:TELEGRAM_MAX_TEXT_CHARS]
-    return hook[:room].rstrip() + "\n" + link
-
-
-def _fit_telegram_caption(hook, link):
-    """The Telegram photo caption: hook + link, hard-capped at 1024
-    characters at this single send point (sendPhoto's caption
-    limit; the link is never cut - the hook is trimmed to make
-    room). Pure function (no I/O) - unit-tested."""
-    hook = (hook or "").strip()
-    link = (link or "").strip()
-    if not link:
-        return hook[:TELEGRAM_MAX_CAPTION_CHARS]
-    text = hook + "\n" + link if hook else link
-    if len(text) <= TELEGRAM_MAX_CAPTION_CHARS:
-        return text
-    room = TELEGRAM_MAX_CAPTION_CHARS - len(link) - 1
-    if room <= 0:
-        return link[:TELEGRAM_MAX_CAPTION_CHARS]
-    return hook[:room].rstrip() + "\n" + link
-
-
-def _telegram_message_id(r):
-    """The message_id from a Telegram send response, or ''. A
-    non-JSON or ok:false response logs plainly and yields ''."""
-    if r is None or r.status_code != 200:
-        return ""
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", "telegram send response not JSON")
-        return ""
-    if not (data or {}).get("ok"):
-        return ""
-    mid = str(((data or {}).get("result") or {}).get("message_id", ""))
-    if not mid:
-        log("warning", "telegram send returned no message id")
-    return mid
-
-
-def telegram_send_message(token, chat_id, text):
-    """Send one text message to a channel: POST /sendMessage with
-    chat_id + text (1-4096 chars, fitted by _fit_telegram_text
-    before this is called). Returns the message_id or None."""
-    text = (text or "").strip()
-    if not text:
-        return None
-    _telegram_rate_wait()
-    r = telegram_api(token, "sendMessage",
-                     json={"chat_id": chat_id, "text": text})
-    _telegram_note_sent()
-    if r is None or r.status_code != 200:
-        log("warning", "telegram message post failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    return _telegram_message_id(r) or None
-
-
-def telegram_send_photo(token, chat_id, image_path, caption):
-    """Send one photo to a channel: POST /sendPhoto with the photo
-    as multipart bytes + caption (0-1024 chars). Returns the
-    message_id or None. The photo must already be downloaded +
-    verified (download_image only ever produces .jpg/.png)."""
-    if not image_path or not os.path.exists(image_path):
-        log("warning", "telegram photo send failed: no verified photo file")
-        return None
-    mime = "image/png" if str(image_path).lower().endswith(".png") \
-        else "image/jpeg"
-    try:
-        with open(image_path, "rb") as f:
-            img_bytes = f.read()
-    except Exception as e:
-        log("warning", f"telegram photo send failed: cannot read photo: {e}")
-        return None
-    if len(img_bytes) < 1000:
-        log("warning", "telegram photo send failed: photo file too small")
-        return None
-    fname = os.path.basename(image_path) or "photo.jpg"
-    files = {"photo": (fname, img_bytes, mime)}
-    _telegram_rate_wait()
-    r = telegram_api(token, "sendPhoto",
-                     data={"chat_id": chat_id, "caption": caption or ""},
-                     files=files)
-    _telegram_note_sent()
-    if r is None or r.status_code != 200:
-        log("warning", "telegram photo post failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    return _telegram_message_id(r) or None
-
-
-def telegram_submit(token, channel, hook, link, image_path=None):
-    """Publish one Telegram channel post: with a photo, sendPhoto
-    (caption = hook + link, capped at 1024); without one,
-    sendMessage (text = hook + link, capped at 4096). Returns the
-    published message_id or None. A failed photo send does NOT
-    fail the post - it goes out TEXT-only instead (logged
-    plainly)."""
-    hook = (hook or "").strip()
-    link = (link or "").strip()
-    if not hook and not link:
-        return None
-    if image_path:
-        mid = telegram_send_photo(
-            token, channel, image_path,
-            _fit_telegram_caption(hook, link))
-        if mid:
-            log("info", f"telegram: posted photo to {channel}: {mid}")
-            return mid
-        log("info", "telegram: photo send failed - posting text-only")
-    mid = telegram_send_message(token, channel,
-                                _fit_telegram_text(hook, link))
-    if mid:
-        log("info", f"telegram: posted to {channel}: {mid}")
-    else:
-        log("warning", "telegram message post failed")
-    return mid
-
-
-TELEGRAM_ACCOUNT_SETTINGS_PATH = os.path.join(DATA_DIR, "telegram_accounts.json")
-
-
-def get_telegram_account_settings():
-    """Per-bot settings from data/telegram_accounts.json (public, no
-    passwords): [{key: "telegram-bot", enabled, posts_per_day}].
-    Missing file = all enabled. Kept in its own file (not
-    accounts.json) so saving Bluesky/Reddit/Tumblr/Threads/Mastodon
-    controls can never wipe Telegram entries and vice versa - the
-    dashboard writes this file from the Telegram tab."""
-    if not os.path.exists(TELEGRAM_ACCOUNT_SETTINGS_PATH):
-        return {}
-    try:
-        with open(TELEGRAM_ACCOUNT_SETTINGS_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, list):
-            out = {}
-            for a in data:
-                if not isinstance(a, dict):
-                    continue
-                key = a.get("key") or _telegram_account_key()
-                if key:
-                    out[key] = a
-            return out
-        if isinstance(data, dict):
-            return data
-    except Exception as e:
-        log("warning", f"telegram_accounts.json load failed: {e}")
-    return {}
-
-
-def telegram_account_enabled(key):
-    cfg = get_telegram_account_settings().get(key)
-    if not cfg:
-        return True
-    return cfg.get("enabled", True) is not False
-
-
-def telegram_account_posts_limit(key):
-    cfg = get_telegram_account_settings().get(key)
-    if not cfg:
-        return 0
-    try:
-        return int(cfg.get("posts_per_day") or 0)
-    except Exception:
-        return 0
-
-
-TELEGRAM_CAPTION_PROMPT = """Write ONE short, exciting Telegram channel post in ENGLISH about this news story, that makes people want to click the link below it. Sound like a real person sharing breaking news, not an ad. Keep it under 900 characters. Do NOT add the link or a call-to-action yourself - they are added after your text.
-Style: {tone}
-News: {headline}
-Link: {link}
-"""
-
-
-def _telegram_gap_key(card):
-    """The key the 5-minute no-burst gap is stored under: the
-    destination CHANNEL (same rule as Bluesky/Reddit/Tumblr/
-    Threads/Mastodon - two cards sharing one channel must not
-    burst-post to it)."""
-    if isinstance(card, dict):
-        return _telegram_channel(card) or card.get("name", "")
-    return str(card or "")
-
-
-def _telegram_gap_left(state, key):
-    """Time left on the 5-minute no-burst gap for a Telegram
-    channel, or None when it may post again."""
-    last = (state.get("last_telegram_post_at") or {}).get(key or "")
-    if not last:
-        return None
-    try:
-        dt = datetime.fromisoformat(last)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=UTC)
-    except Exception:
-        return None
-    left = dt + timedelta(minutes=TELEGRAM_MIN_POST_GAP_MINUTES) - now_utc()
-    return left if left.total_seconds() > 0 else None
-
-
-def _record_telegram_post_at(state, key):
-    """Remember that this Telegram channel posted now (state.json,
-    so the gap survives across worker runs)."""
-    state.setdefault("last_telegram_post_at", {})[key or ""] = now_iso()
-
-
-def record_telegram_post(state, channel):
-    """Count a Telegram post for this channel today (per-channel
-    daily counts)."""
-    counts = state.setdefault("telegram_post_counts", {})
-    today = counts.setdefault(today_str(), {})
-    today[channel] = int(today.get(channel, 0)) + 1
-    for d in list(counts.keys()):
-        try:
-            if (now_utc().date() - datetime.strptime(d, "%Y-%m-%d").date()).days > 3:
-                counts.pop(d, None)
-        except Exception:
-            counts.pop(d, None)
-
-
-def posts_today_for_telegram_channel(state, channel):
-    counts = state.get("telegram_post_counts", {})
-    return int(counts.get(today_str(), {}).get(channel, 0))
-
-
-def posts_today_for_telegram_bot(state):
-    """All Telegram posts today across every channel (the bot's
-    daily total - the per-bot posts_per_day cap counts this)."""
-    counts = state.get("telegram_post_counts", {})
-    return sum(int(v or 0)
-               for v in (counts.get(today_str(), {}) or {}).values())
-
-
-def _card_telegram_post(card, state):
-    """Post ONE Telegram card. Returns True on success.
-    The post is a fresh Political/War story from the SAME picker as
-    Bluesky (_pick_fresh_promo_news) with the SAME shared 24h
-    per-topic / per-link cooldown stores recorded, so the same story
-    never goes to Bluesky, Reddit, Tumblr, Threads, Mastodon and
-    Telegram on the same day. The photo is UPLOADED as bytes to the
-    channel (POST /sendPhoto with a 1024-char caption). When the
-    story has no usable photo, the post still goes out TEXT-only
-    via /sendMessage (a fresh story from _pick_fresh_reddit_news,
-    which needs no photo) - a missing photo never ends the run.
-    Same 5-minute no-burst gap per channel. A cooldown / no-news
-    skip is a clean no-op. The bot token is never logged."""
-    global LAST_TELEGRAM_SKIP
-    LAST_TELEGRAM_SKIP = None
-    name = card.get("name", "")
-    accs = list_telegram_accounts()
-    if not accs:
-        log("warning", f"card '{name}': no Telegram bot token - post skipped")
-        return False
-    channel = _telegram_channel(card)
-    if not channel:
-        log("warning", f"card '{name}': no Telegram channel set - post "
-                       "skipped")
-        LAST_TELEGRAM_SKIP = "no_channel"
-        return False
-    link = (card.get("link") or "").strip()
-    topic, headline, photo = _pick_fresh_promo_news(card, state)
-    image_path = ""
-    if photo:
-        image_path = (photo or {}).get("local_path", "") or ""
-        if image_path and not os.path.exists(image_path):
-            image_path = ""
-    article_url = (photo or {}).get("article_url", "") if photo else ""
-    if not photo or not image_path:
-        # No verified photo for any fresh story - fall back to a
-        # fresh story that needs no photo and post TEXT-only (the
-        # picker already logged why; LAST_BSKY_SKIP says no_photo).
-        topic2, headline2, url2 = _pick_fresh_reddit_news(card, state)
-        if not headline2:
-            log("warning", f"card '{name}': no fresh news - Telegram post "
-                           "skipped")
-            LAST_TELEGRAM_SKIP = {"cooldown": "cooldown",
-                                  "no_news": "no_news"}.get(
-                LAST_REDDIT_SKIP, "no_news")
-            return False
-        log("info", f"card '{name}': no verified photo - posting "
-                     "text-only to Telegram")
-        topic, headline = topic2, headline2
-        article_url = url2 or ""
-        image_path = ""
-    headline = headline or topic
-    effective_link = link or article_url
-    if _promo_topic_cooldown_left(state, headline) is not None:
-        log("info", f"card '{name}': news story already used within "
-                    f"24h - cooldown, skipping")
-        LAST_TELEGRAM_SKIP = "cooldown"
-        return False
-    if _promo_link_topic_cooldown_left(state, effective_link, headline) is not None:
-        log("info", f"card '{name}': same link + same event within "
-                    f"24h - cooldown, skipping")
-        LAST_TELEGRAM_SKIP = "cooldown"
-        return False
-    tone_text = ARTICLE_TONES[card_tone(card)]
-    text = (card.get("text") or "").strip()
-    if not text:
-        try:
-            text = (ai_write(
-                TELEGRAM_CAPTION_PROMPT.format(
-                    headline=headline[:150], link=effective_link,
-                    tone=tone_text), max_tokens=400) or "").strip()
-        except Exception:
-            text = ""
-        if not text:
-            text = headline
-    if is_dry_run():
-        log("warning", f"[DRY RUN] card '{name}': would post to Telegram "
-                       f"(channel {channel}) "
-                       f"'{headline[:60]}' -> {effective_link[:60]}")
-        return True
-    ok = False
-    for acc in accs[:1]:
-        key = _telegram_account_key(acc)
-        if not telegram_account_enabled(key):
-            continue
-        limit = telegram_account_posts_limit(key)
-        if limit > 0 and posts_today_for_telegram_bot(state) >= limit:
-            log("info", f"card '{name}': Telegram bot daily limit "
-                        "reached - skipping")
-            continue
-        token = _telegram_token(acc)
-        res = retry_with_backoff(
-            lambda: telegram_submit(token, channel, text,
-                                    effective_link,
-                                    image_path or None),
-            attempts=2, base_delay=5, label="telegram submit")
-        if res:
-            _record_promo_topic_posted(state, headline)
-            _record_promo_link_topic_posted(state, effective_link, headline)
-            _record_promo_account_posted(state, headline, key)
-            record_telegram_post(state, channel)
-            _record_telegram_post_at(state, channel)
-            log("info", f"card '{name}': posted to Telegram ({channel}): {res}")
-            ok = True
-            break
-        log("warning", f"card '{name}': telegram submit failed")
-    return ok
-
-
-def _post_telegram_card(card, state, due_slots):
-    """The posting loop for telegram_post cards. Returns (made, last_error).
-    Mirrors _post_mastodon_card: 5-minute gap per channel, posts-per-run,
-    due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news, no channel set) are no-ops, not failures.
-    There is no 'no photo' skip: a story without a verified photo posts
-    text-only instead."""
-    global LAST_TELEGRAM_SKIP
-    name = card.get("name", "")
-    dry = is_dry_run()
-    made = 0
-    cooldown_hit = False
-    cap_hit = False
-    gap_key = _telegram_gap_key(card)
-    if not dry and _telegram_gap_left(state, gap_key) is not None:
-        log("info", f"card '{name}': posted less than "
-                    f"{TELEGRAM_MIN_POST_GAP_MINUTES} minutes ago - too soon, skipping")
-        return 0, "too soon"
-    while True:
-        card = _refresh_card(card)
-        log_card_settings(card)
-        remaining = card_caps_remaining(state, name, card)
-        if remaining is not None and remaining <= 0:
-            log("info", f"card '{name}': post cap reached - skipping")
-            cap_hit = True
-            break
-        if made >= card_posts_per_run(card):
-            break
-        if due_slots and made >= len(due_slots):
-            break
-        try:
-            posted = _card_telegram_post(card, state)
-        except Exception as e:
-            log("error", f"card '{name}': post attempt failed: {e}")
-            LAST_TELEGRAM_SKIP = None
-            break
-        if posted:
-            made += 1
-            if not dry:
-                record_card_post(state, name)
-                _record_telegram_post_at(state, gap_key)
-        else:
-            if LAST_TELEGRAM_SKIP == "cooldown":
-                cooldown_hit = True
-            break
-    if made and not dry and due_slots:
-        mark_slots_used(state, name, due_slots[:made])
-    if cooldown_hit and made == 0:
-        return 0, "cooldown"
-    if cap_hit and made == 0:
-        return 0, "post cap reached"
-    if made == 0 and LAST_TELEGRAM_SKIP == "no_news":
-        return 0, "no fresh news"
-    if made == 0 and LAST_TELEGRAM_SKIP == "no_channel":
-        return 0, "no channel set"
-    return made, ("" if made else "post failed or skipped")
-
-
-# ---------------------------------------------------------------- Nostr
-# Free, no account, no approval, no review (verified 2026-11-25
-# against NIP-01, github.com/nostr-protocol/nips/blob/master/01.md,
-# and pynostr 0.7.0 on PyPI): Nostr is a PROTOCOL, not a service -
-# there is no account to create and nobody to approve you. The user
-# already has (or makes) a keypair in any Nostr client (Primal,
-# Damus, Amethyst): the nsec private key IS the account, the npub
-# public key is the public identity. Publishing is ONE signed
-# kind-1 text-note event per post, broadcast over wss to public
-# relays (relay.damus.io, relay.nostr.band, nos.lol,
-# relay.snort.social): the worker sends ["EVENT", {...}] and waits
-# for ["OK", id, true, ""] - success is AT LEAST ONE relay acking.
-# Event fields per NIP-01: pubkey (hex), created_at (unix seconds),
-# kind 1, tags [], content; id = SHA-256 of the [0, pubkey,
-# created_at, kind, tags, content] serialization; sig = BIP-340
-# Schnorr signature of the id. Signing + broadcast use pynostr
-# (maintained fork of python-nostr, coincurve secp256k1) - no
-# hand-rolled crypto anywhere. The photo is NOT uploaded anywhere:
-# a kind-1 note is text, so the verified photo's PUBLIC URL goes in
-# the content as its own line (Nostr clients render image URLs
-# inline); a story with no photo URL posts text-only instead - there
-# is no 'no photo' skip. Nostr v1 is POST-ONLY: replies ARE possible
-# on Nostr (a kind-1 note with e/p tags per NIP-10), but need a
-# per-post reply-fetch loop (REQ subscription + EOSE) and posted-id
-# tracking, and were not built - see execute_card. Posting only.
-# The nsec is NEVER logged, never in state.json, never in a repo
-# file - only in the NOSTR_ACCOUNTS env secret. Counts and gaps are
-# keyed by the npub (public), which is safe to log and store.
-NOSTR_RELAYS = ["wss://relay.damus.io", "wss://relay.nostr.band",
-                "wss://nos.lol", "wss://relay.snort.social"]
-NOSTR_MIN_POST_GAP_MINUTES = 5
-NOSTR_MAX_TEXT_CHARS = 10000
-NOSTR_RELAY_TIMEOUT_SECONDS = 8
-
-LAST_NOSTR_SKIP = None
-
-
-def _nostr_private_key(account):
-    """The pynostr PrivateKey for a Nostr account, or None. Accepts
-    an nsec1... bech32 key (what Nostr clients show) or a 64-char
-    hex key. A bad key logs a plain warning - the key VALUE is never
-    logged, not even in part."""
-    if not _PYNOSTR_AVAILABLE:
-        return None
-    raw = ((account or {}).get("nsec") or "").strip()
-    if not raw:
-        return None
-    try:
-        if raw.lower().startswith("nsec1"):
-            return _NostrPrivateKey.from_nsec(raw)
-        return _NostrPrivateKey.from_hex(raw)
-    except Exception:
-        log("warning", "nostr: an account key could not be read - "
-                       "check the nsec in the Nostr tab")
-        return None
-
-
-def _nostr_account_key(account):
-    """The per-account key for counts/gaps/settings: the npub
-    (bech32 public key) DERIVED from the nsec. Public, safe to log
-    and store. A pasted npub is never trusted on its own - the
-    derived value always wins when the nsec can be read. "" when
-    the key is unreadable."""
-    sk = _nostr_private_key(account)
-    if sk is not None:
-        try:
-            return sk.public_key.bech32()
-        except Exception:
-            return ""
-    return ((account or {}).get("npub") or "").strip()
-
-
-def list_nostr_accounts():
-    """The Nostr accounts: the NOSTR_ACCOUNTS env secret (a JSON
-    list of {name?, npub?, nsec}). Each entry gains its DERIVED
-    npub (from the nsec) and keeps its nsec IN MEMORY ONLY for
-    signing. An unreadable nsec is skipped with a plain warning (no
-    key material in the log). An empty list means no key is
-    configured - a Nostr card cannot run at all then. The nsec NEVER
-    leaves this function except into the signing call - it is never
-    logged, never in state.json, never in a repo file."""
-    if not _PYNOSTR_AVAILABLE:
-        log("warning", "nostr: pynostr is not installed - add it to "
-                       "requirements.txt and reinstall")
-        return []
-    out = []
-    for acc in (ENV_NOSTR_ACCOUNTS or []):
-        if not isinstance(acc, dict):
-            continue
-        npub = _nostr_account_key(acc)
-        if not npub:
-            log("warning", "nostr: skipping an account whose key "
-                           "could not be read - check the nsec in "
-                           "the Nostr tab")
-            continue
-        entry = {"nsec": (acc.get("nsec") or "").strip(),
-                 "npub": npub}
-        if (acc.get("name") or "").strip():
-            entry["name"] = (acc.get("name") or "").strip()
-        out.append(entry)
-    return out
-
-
-def _fit_nostr_text(hook, link, image_url=None):
-    """The Nostr note text: hook, then the photo's public URL on its
-    own line when there is one (Nostr clients render image URLs
-    inline), then the link on its own line. Hard-capped at 10000
-    characters at this single send point (the Nostr note limit);
-    the link is never cut - the hook is trimmed to make room, and
-    the image URL is dropped before the link ever is. Pure function
-    (no I/O) - unit-tested."""
-    hook = (hook or "").strip()
-    link = (link or "").strip()
-    image_url = (image_url or "").strip()
-    lines = [hook] if hook else []
-    if image_url:
-        lines.append(image_url)
-    if link:
-        lines.append(link)
-    text = "\n".join(lines)
-    if len(text) <= NOSTR_MAX_TEXT_CHARS:
-        return text
-    tail = "\n".join([l for l in [image_url, link] if l])
-    room = NOSTR_MAX_TEXT_CHARS - len(tail) - (1 if tail else 0)
-    if room <= 0:
-        return tail[:NOSTR_MAX_TEXT_CHARS]
-    return hook[:room].rstrip() + ("\n" + tail if tail else "")
-
-
-def _nostr_build_event(account, text):
-    """Build + sign one kind-1 text-note event for an account.
-    Returns the signed pynostr Event, or None. The event id is the
-    NIP-01 SHA-256 of [0, pubkey, created_at, kind, tags, content]
-    and the signature is a BIP-340 Schnorr signature of the id -
-    both computed inside pynostr (coincurve), never here."""
-    if not _PYNOSTR_AVAILABLE:
-        return None
-    text = (text or "").strip()
-    if not text:
-        return None
-    sk = _nostr_private_key(account)
-    if sk is None:
-        return None
-    try:
-        event = _NostrEvent(content=text, tags=[])
-        event.sign(sk.hex())
-        return event
-    except Exception as e:
-        log("warning", f"nostr: could not sign the event: {e}")
-        return None
-
-
-def _nostr_count_oks(manager, event_id):
-    """Drain the relay manager's OK notices for one event id and
-    count the relays that ACCEPTED it (["OK", id, true, ...]).
-    Returns (accepted_count, [relay urls that accepted]). A relay
-    that rejected the event (ok=false, e.g. rate-limited) is NOT
-    counted - but a "duplicate:" ack still counts as accepted (the
-    event IS on that relay). Pure helper, no I/O."""
-    accepted = []
-    try:
-        pool = manager.message_pool
-        while pool.has_ok_notices():
-            notice = pool.get_ok_notice()
-            ok = notice.ok
-            if isinstance(ok, str):
-                ok = ok.strip().lower() == "true"
-            if notice.event_id == event_id and ok:
-                accepted.append(notice.url)
-    except Exception:
-        pass
-    return len(accepted), accepted
-
-
-def nostr_publish(account, text, relays=None):
-    """Publish one Nostr kind-1 note: sign it with the account's
-    nsec and broadcast it to the public relays, waiting for
-    ["OK", ...] acks. Returns the published event id (hex) or None.
-    Success is AT LEAST ONE relay acking - a dead relay never fails
-    the post, and a dead relay never hangs the worker: the relay
-    run is bounded by NOSTR_RELAY_TIMEOUT_SECONDS + 5s. The nsec is
-    never logged (only the public event id and the accepting relay
-    urls are)."""
-    if not _PYNOSTR_AVAILABLE:
-        log("warning", "nostr: pynostr is not installed - the post "
-                       "was skipped")
-        return None
-    event = _nostr_build_event(account, text)
-    if event is None:
-        return None
-    urls = list(relays or NOSTR_RELAYS)
-    manager = _NostrRelayManager(timeout=NOSTR_RELAY_TIMEOUT_SECONDS)
-    for url in urls:
-        try:
-            manager.add_relay(url)
-        except Exception:
-            pass
-
-    def _run():
-        try:
-            manager.publish_event(event)
-            manager.run_sync()
-        except Exception as e:
-            log("warning", f"nostr: relay broadcast failed: {e}")
-
-    worker = threading.Thread(target=_run, daemon=True)
-    worker.start()
-    worker.join(NOSTR_RELAY_TIMEOUT_SECONDS + 5)
-    try:
-        manager.close_all_relay_connections()
-    except Exception:
-        pass
-    count, accepted = _nostr_count_oks(manager, event.id)
-    if count:
-        log("info", f"nostr: published {event.id[:16]}... to "
-                    f"{count} relay(s): {', '.join(accepted)}")
-        return event.id
-    log("warning", "nostr: no relay accepted the event "
-                   f"({event.id[:16]}...) - post failed")
-    return None
-
-
-NOSTR_ACCOUNT_SETTINGS_PATH = os.path.join(DATA_DIR, "nostr_accounts.json")
-
-
-def get_nostr_account_settings():
-    """Per-key settings from data/nostr_accounts.json (public, no
-    secrets): [{key: <npub>, enabled, posts_per_day}]. Missing file
-    = all enabled. Kept in its own file (not accounts.json) so
-    saving Bluesky/Reddit/Tumblr/Threads/Mastodon/Telegram controls
-    can never wipe Nostr entries and vice versa - the dashboard
-    writes this file from the Nostr tab. The key is the npub
-    (public) - the nsec is never stored here."""
-    if not os.path.exists(NOSTR_ACCOUNT_SETTINGS_PATH):
-        return {}
-    try:
-        with open(NOSTR_ACCOUNT_SETTINGS_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, list):
-            out = {}
-            for a in data:
-                if not isinstance(a, dict):
-                    continue
-                key = a.get("key") or ""
-                if key:
-                    out[key] = a
-            return out
-        if isinstance(data, dict):
-            return data
-    except Exception as e:
-        log("warning", f"nostr_accounts.json load failed: {e}")
-    return {}
-
-
-def nostr_account_enabled(key):
-    cfg = get_nostr_account_settings().get(key)
-    if not cfg:
-        return True
-    return cfg.get("enabled", True) is not False
-
-
-def nostr_account_posts_limit(key):
-    cfg = get_nostr_account_settings().get(key)
-    if not cfg:
-        return 0
-    try:
-        return int(cfg.get("posts_per_day") or 0)
-    except Exception:
-        return 0
-
-
-NOSTR_CAPTION_PROMPT = """Write ONE short, exciting Nostr post in ENGLISH about this news story, that makes people want to click the link below it. Sound like a real person sharing breaking news, not an ad. Keep it under 400 characters. Do NOT add the link or a call-to-action yourself - they are added after your text.
-Style: {tone}
-News: {headline}
-Link: {link}
-"""
-
-
-def _nostr_gap_key(card):
-    """The key the 5-minute no-burst gap is stored under: the
-    account's npub (card field account_handle, the public key) -
-    two cards sharing one key must not burst-post as it."""
-    if isinstance(card, dict):
-        return (card.get("account_handle") or "").strip() or card.get("name", "")
-    return str(card or "")
-
-
-def _nostr_gap_left(state, key):
-    """Time left on the 5-minute no-burst gap for a Nostr key, or
-    None when it may post again."""
-    last = (state.get("last_nostr_post_at") or {}).get(key or "")
-    if not last:
-        return None
-    try:
-        dt = datetime.fromisoformat(last)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=UTC)
-    except Exception:
-        return None
-    left = dt + timedelta(minutes=NOSTR_MIN_POST_GAP_MINUTES) - now_utc()
-    return left if left.total_seconds() > 0 else None
-
-
-def _record_nostr_post_at(state, key):
-    """Remember that this Nostr key posted now (state.json, so the
-    gap survives across worker runs). The key is the npub - never
-    the nsec."""
-    state.setdefault("last_nostr_post_at", {})[key or ""] = now_iso()
-
-
-def record_nostr_post(state, key):
-    """Count a Nostr post for this key today (per-key daily
-    counts)."""
-    counts = state.setdefault("nostr_post_counts", {})
-    today = counts.setdefault(today_str(), {})
-    today[key] = int(today.get(key, 0)) + 1
-    for d in list(counts.keys()):
-        try:
-            if (now_utc().date() - datetime.strptime(d, "%Y-%m-%d").date()).days > 3:
-                counts.pop(d, None)
-        except Exception:
-            counts.pop(d, None)
-
-
-def posts_today_for_nostr_account(state, key):
-    counts = state.get("nostr_post_counts", {})
-    return int(counts.get(today_str(), {}).get(key, 0))
-
-
-def _card_nostr_post(card, state):
-    """Post ONE Nostr card. Returns True on success.
-    The post is a fresh Political/War story from the SAME picker as
-    Bluesky (_pick_fresh_promo_news) with the SAME shared 24h
-    per-topic / per-link cooldown stores recorded, so the same story
-    never goes to Bluesky, Reddit, Tumblr, Threads, Mastodon,
-    Telegram and Nostr on the same day. The verified photo's PUBLIC
-    URL goes in the note as its own line (Nostr clients render
-    image URLs inline) - nothing is uploaded. When the story has no
-    usable photo, the post still goes out TEXT-only (a fresh story
-    from _pick_fresh_reddit_news, which needs no photo) - a missing
-    photo never ends the run. Text = hook + photo URL + link,
-    hard-capped at 10000 chars by _fit_nostr_text. Same 5-minute
-    no-burst gap per key. A cooldown / no-news skip is a clean
-    no-op. The nsec is never logged."""
-    global LAST_NOSTR_SKIP
-    LAST_NOSTR_SKIP = None
-    name = card.get("name", "")
-    accs = [a for a in list_nostr_accounts()
-            if not card.get("account_handle") or
-            _nostr_account_key(a) == card["account_handle"]]
-    if not accs:
-        log("warning", f"card '{name}': no usable Nostr key - post skipped")
-        return False
-    link = (card.get("link") or "").strip()
-    topic, headline, photo = _pick_fresh_promo_news(card, state)
-    image_url = ""
-    if photo:
-        image_url = (photo or {}).get("url", "") or ""
-        if image_url and not image_url.lower().startswith("http"):
-            image_url = ""
-    article_url = (photo or {}).get("article_url", "") if photo else ""
-    if not photo:
-        # No verified photo for any fresh story - fall back to a
-        # fresh story that needs no photo and post TEXT-only (the
-        # picker already logged why; LAST_BSKY_SKIP says no_photo).
-        topic2, headline2, url2 = _pick_fresh_reddit_news(card, state)
-        if not headline2:
-            log("warning", f"card '{name}': no fresh news - Nostr post "
-                           "skipped")
-            LAST_NOSTR_SKIP = {"cooldown": "cooldown",
-                               "no_news": "no_news"}.get(
-                LAST_REDDIT_SKIP, "no_news")
-            return False
-        log("info", f"card '{name}': no verified photo - posting "
-                     "text-only to Nostr")
-        topic, headline = topic2, headline2
-        article_url = url2 or ""
-        image_url = ""
-    headline = headline or topic
-    effective_link = link or article_url
-    if _promo_topic_cooldown_left(state, headline) is not None:
-        log("info", f"card '{name}': news story already used within "
-                    f"24h - cooldown, skipping")
-        LAST_NOSTR_SKIP = "cooldown"
-        return False
-    if _promo_link_topic_cooldown_left(state, effective_link, headline) is not None:
-        log("info", f"card '{name}': same link + same event within "
-                    f"24h - cooldown, skipping")
-        LAST_NOSTR_SKIP = "cooldown"
-        return False
-    tone_text = ARTICLE_TONES[card_tone(card)]
-    text = (card.get("text") or "").strip()
-    if not text:
-        try:
-            text = (ai_write(
-                NOSTR_CAPTION_PROMPT.format(
-                    headline=headline[:150], link=effective_link,
-                    tone=tone_text), max_tokens=400) or "").strip()
-        except Exception:
-            text = ""
-        if not text:
-            text = headline
-    post_text = _fit_nostr_text(text, effective_link,
-                                image_url or None)
-    if is_dry_run():
-        log("warning", f"[DRY RUN] card '{name}': would post to Nostr "
-                       f"(npub {_nostr_account_key(accs[0])[:16]}...) "
-                       f"'{headline[:60]}' -> {effective_link[:60]}")
-        return True
-    ok = False
-    for acc in accs[:1]:
-        key = _nostr_account_key(acc)
-        if not key:
-            continue
-        if not nostr_account_enabled(key):
-            continue
-        limit = nostr_account_posts_limit(key)
-        if limit > 0 and posts_today_for_nostr_account(state, key) >= limit:
-            log("info", f"card '{name}': Nostr key {key[:16]}... daily "
-                        "limit reached - skipping")
-            continue
-        res = retry_with_backoff(
-            lambda: nostr_publish(acc, post_text),
-            attempts=2, base_delay=5, label="nostr publish")
-        if res:
-            _record_promo_topic_posted(state, headline)
-            _record_promo_link_topic_posted(state, effective_link, headline)
-            _record_promo_account_posted(state, headline, key)
-            record_nostr_post(state, key)
-            _record_nostr_post_at(state, key)
-            log("info", f"card '{name}': posted to Nostr ({key[:16]}...): "
-                        f"{res[:16]}...")
-            ok = True
-            break
-        log("warning", f"card '{name}': nostr publish failed")
-    return ok
-
-
-def _post_nostr_card(card, state, due_slots):
-    """The posting loop for nostr_post cards. Returns (made, last_error).
-    Mirrors _post_mastodon_card: 5-minute gap per key, posts-per-run,
-    due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news) are no-ops, not failures. There is no
-    'no photo' skip: a story without a verified photo posts
-    text-only instead (the photo URL line is simply absent)."""
-    global LAST_NOSTR_SKIP
-    name = card.get("name", "")
-    dry = is_dry_run()
-    made = 0
-    cooldown_hit = False
-    cap_hit = False
-    gap_key = _nostr_gap_key(card)
-    if not dry and _nostr_gap_left(state, gap_key) is not None:
-        log("info", f"card '{name}': posted less than "
-                    f"{NOSTR_MIN_POST_GAP_MINUTES} minutes ago - too soon, skipping")
-        return 0, "too soon"
-    while True:
-        card = _refresh_card(card)
-        log_card_settings(card)
-        remaining = card_caps_remaining(state, name, card)
-        if remaining is not None and remaining <= 0:
-            log("info", f"card '{name}': post cap reached - skipping")
-            cap_hit = True
-            break
-        if made >= card_posts_per_run(card):
-            break
-        if due_slots and made >= len(due_slots):
-            break
-        try:
-            posted = _card_nostr_post(card, state)
-        except Exception as e:
-            log("error", f"card '{name}': post attempt failed: {e}")
-            LAST_NOSTR_SKIP = None
-            break
-        if posted:
-            made += 1
-            if not dry:
-                record_card_post(state, name)
-                _record_nostr_post_at(state, gap_key)
-        else:
-            if LAST_NOSTR_SKIP == "cooldown":
-                cooldown_hit = True
-            break
-    if made and not dry and due_slots:
-        mark_slots_used(state, name, due_slots[:made])
-    if cooldown_hit and made == 0:
-        return 0, "cooldown"
-    if cap_hit and made == 0:
-        return 0, "post cap reached"
-    if made == 0 and LAST_NOSTR_SKIP == "no_news":
-        return 0, "no fresh news"
-    return made, ("" if made else "post failed or skipped")
-
-
-# ---------------------------------------------------------------- Lemmy
-# Free, open API, no app registration, no review (verified 2026-11-25
-# against join-lemmy.org/docs/contributors/04-api.html - Lemmy's own
-# API page, which links the OpenAPI spec + lemmy-js-client - and the
-# lemmy_api_common 0.16.7 CreatePost struct {name, community_id, url,
-# body, auth}): any user account on any Lemmy instance (e.g.
-# lemmy.world) can log in with username + password and post. There
-# is no app to register and no approval to wait for - that is the
-# door that was closed for Reddit and open here.
-# Login: POST /api/v3/user/login {username_or_email, password} ->
-# {"jwt": ...}. The JWT is cached in memory and sent as the "auth"
-# field of every later JSON body (POST) or query param (GET); a 401
-# drops the cached JWT and retries once with a fresh login. Create
-# post: POST /api/v3/post {community_id, name, url, body, auth}.
-# The post goes INTO a community, which has its own rules - the card
-# names the community (REQUIRED, like Reddit's subreddit) and the
-# worker resolves the name to a community_id first via
-# GET /api/v3/community?name=<name> (cached in memory per
-# account+name). Title is hard-capped at 200 chars (Lemmy's
-# post-name limit). url = the card's Smartlink, body = the hook
-# text. NO photo is needed (a link post carries the link's own
-# preview). Repeated Smartlink = spam/ban risk - same mitigation as
-# Reddit: fresh story per post, varied titles, per-card caps, shared
-# cooldowns. Lemmy v1 is POST-ONLY: replies ARE possible
-# (POST /api/v3/comment with a parent_id), but need a per-post
-# reply-fetch loop and posted-id tracking, and were not built - see
-# execute_card. Posting only. The JWT and password are NEVER logged,
-# never in state.json, never in a repo file - only in the
-# LEMMY_ACCOUNTS env secret. Counts and gaps are keyed by
-# "instance|username", which is safe to log and store. Lemmy
-# rate-limits per IP, so the worker's shared GitHub Actions IP can
-# hit limits on a busy instance - a 429 is a clean skip, not a retry.
-LEMMY_MIN_POST_GAP_MINUTES = 5
-LEMMY_MAX_TITLE_CHARS = 200
-LEMMY_MAX_BODY_CHARS = 10000
-
-LAST_LEMMY_SKIP = None
-_LEMMY_JWTS = {}
-_LEMMY_COMMUNITIES = {}
-
-
-def _lemmy_instance_base(account):
-    """The instance base URL for a Lemmy account, e.g.
-    "https://lemmy.world". A bare host ("lemmy.world") gains the
-    https:// scheme; a trailing slash is stripped. "" when no
-    instance is set."""
-    raw = ((account or {}).get("instance") or "").strip().rstrip("/")
-    if not raw:
-        return ""
-    if not raw.lower().startswith(("http://", "https://")):
-        raw = "https://" + raw
-    return raw
-
-
-def _lemmy_account_key(account):
-    """The per-account key for counts/gaps/settings/controls:
-    "instance|username" (e.g. "lemmy.world|testuser"). Public, safe
-    to log and store - it holds no password and no JWT. "" when the
-    instance or username is missing."""
-    base = _lemmy_instance_base(account)
-    host = base.split("://", 1)[-1].strip("/").lower() if base else ""
-    username = ((account or {}).get("username") or "").strip()
-    if not host or not username:
-        return ""
-    return f"{host}|{username}"
-
-
-def list_lemmy_accounts():
-    """All Lemmy accounts: the LEMMY_ACCOUNTS env secret (JSON list)
-    or the single-account env vars. (The dashboard saves accounts
-    encrypted into the secret, same sealed-box pattern as Bluesky.)"""
-    return list(ENV_LEMMY_ACCOUNTS)
-
-
-def _lemmy_clean_community(name):
-    """Normalise a community as typed on the card: strip whitespace,
-    a leading '!' (the !community@instance form) and a leading 'c/'
-    (the c/community form). "news@lemmy.world" passes through as-is
-    - Lemmy resolves federated communities by that handle."""
-    c = (name or "").strip()
-    c = c.lstrip("!").strip()
-    if c.lower().startswith("c/"):
-        c = c[2:].strip()
-    return c
-
-
-def _lemmy_login(account):
-    """The JWT for a Lemmy account (POST /api/v3/user/login).
-    Cached in memory until a 401 drops it; a failed result is never
-    cached. Logs only success or failure - never the JWT or the
-    password."""
-    key = _lemmy_account_key(account)
-    if not key:
-        return None
-    cached = _LEMMY_JWTS.get(key)
-    if cached:
-        return cached
-    base = _lemmy_instance_base(account)
-    if not base:
-        return None
-    username = (account or {}).get("username", "")
-    try:
-        r = requests.post(
-            base + "/api/v3/user/login",
-            json={"username_or_email": username,
-                  "password": account.get("password", "")},
-            timeout=20)
-    except Exception as e:
-        log("warning", f"lemmy login failed for {key}: {e}")
-        return None
-    if r.status_code != 200:
-        log("warning", f"lemmy login failed for {key}: HTTP {r.status_code}")
-        return None
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", f"lemmy login response not JSON for {key}")
-        return None
-    token = data.get("jwt", "")
-    if not token:
-        log("warning", f"lemmy login returned no token for {key}")
-        return None
-    _LEMMY_JWTS[key] = token
-    log("info", f"lemmy: logged in as {key}")
-    return token
-
-
-def lemmy_request(account, method, path, **kwargs):
-    """One authenticated Lemmy API call. Returns the Response or
-    None. The JWT goes in the JSON body as "auth" (POST) or in the
-    query params (GET), per the Lemmy API v3 convention. On a 401
-    the cached JWT is dropped and the call is retried once with a
-    fresh login. kwargs pass through to requests (params/json)."""
-    key = _lemmy_account_key(account)
-    base = _lemmy_instance_base(account)
-    if not key or not base:
-        return None
-    url = base + path
-    for attempt in (1, 2):
-        token = _lemmy_login(account)
-        if not token:
-            return None
-        kw = dict(kwargs)
-        if method.upper() == "GET":
-            params = dict(kw.pop("params", {}) or {})
-            params["auth"] = token
-            kw["params"] = params
-        else:
-            body = dict(kw.pop("json", {}) or {})
-            body["auth"] = token
-            kw["json"] = body
-        try:
-            r = requests.request(method, url, timeout=25, **kw)
-        except Exception as e:
-            log("warning", f"lemmy {method} {path} failed: {e}")
-            return None
-        if r.status_code == 401 and attempt == 1:
-            _LEMMY_JWTS.pop(key, None)
-            log("info", f"lemmy: token expired for {key} - re-authenticating")
-            continue
-        return r
-    return None
-
-
-def lemmy_resolve_community(account, name):
-    """Resolve a community NAME to its numeric community_id (cached
-    in memory per account+name, so a card does not re-resolve on
-    every post). Returns the id or None. The name is given as the
-    user typed it on the card (e.g. news, or news@lemmy.world for a
-    federated community)."""
-    comm = _lemmy_clean_community(name)
-    if not comm:
-        return None
-    key = _lemmy_account_key(account)
-    cache_key = (key, comm.lower())
-    if cache_key in _LEMMY_COMMUNITIES:
-        return _LEMMY_COMMUNITIES[cache_key]
-    r = lemmy_request(account, "GET", "/api/v3/community",
-                      params={"name": comm})
-    if r is None or r.status_code != 200:
-        log("warning", f"lemmy: community c/{comm} lookup failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    try:
-        cid = (((r.json().get("community_view") or {}).get("community")
-                or {}).get("id"))
-    except Exception:
-        log("warning", f"lemmy: community c/{comm} lookup not JSON")
-        return None
-    if not cid:
-        log("warning", f"lemmy: community c/{comm} not found on "
-                       f"{_lemmy_instance_base(account)}")
-        return None
-    _LEMMY_COMMUNITIES[cache_key] = cid
-    return cid
-
-
-def lemmy_submit(account, community, title, url=None, body=None):
-    """Create a Lemmy post in a community. A link post (title + url
-    + hook body). The title is hard-capped at 200 chars (Lemmy's
-    post-name limit) and the body at 10,000 chars at this single
-    send point. Returns (post_id, post_url) or None."""
-    comm = _lemmy_clean_community(community)
-    if not comm:
-        return None
-    title = (title or "").strip()[:LEMMY_MAX_TITLE_CHARS]
-    if not title:
-        return None
-    community_id = lemmy_resolve_community(account, comm)
-    if not community_id:
-        log("warning", f"lemmy: community c/{comm} could not be resolved")
-        return None
-    payload = {"community_id": community_id, "name": title}
-    if url:
-        payload["url"] = (url or "").strip()
-    if body:
-        payload["body"] = (body or "").strip()[:LEMMY_MAX_BODY_CHARS]
-    r = lemmy_request(account, "POST", "/api/v3/post", json=payload)
-    if r is None or r.status_code != 200:
-        log("warning", "lemmy submit failed (HTTP "
-                       f"{r.status_code if r is not None else 'no response'})")
-        return None
-    try:
-        post = ((r.json().get("post_view") or {}).get("post") or {})
-    except Exception:
-        log("warning", "lemmy submit response not JSON")
-        return None
-    post_id = post.get("id")
-    if not post_id:
-        log("warning", "lemmy submit returned no post id")
-        return None
-    post_url = post.get("ap_id", "") or ""
-    log("info", f"lemmy: posted to c/{comm}: {post_url or post_id}")
-    return post_id, post_url
-
-
-LEMMY_TITLE_PROMPT = """Write ONE short, exciting Lemmy post title in ENGLISH about this news story, that makes people want to click it. Sound like a real person sharing breaking news, not an ad. Keep it under 200 characters. Do NOT add a link.
-
-News: {headline}
-"""
-
-LEMMY_HOOK_PROMPT = """Write ONE short, exciting hook in ENGLISH about this news story, that makes people want to click the link. Sound like a real person sharing breaking news, not an ad. Keep it under 400 characters. Do NOT add the link or a call-to-action yourself - they are added after your text.
-
-News: {headline}
-"""
-
-
-def _pick_fresh_lemmy_news(card, state):
-    """Pick a FRESH news story for a Lemmy post: (topic, headline,
-    article_url). Reuses the Reddit picker verbatim - the same
-    categories (ONLY USA political news and war news, rotating; the
-    card's topic_override is the only other allowed topic) and the
-    same 24h per-topic / per-link cooldowns, and NO photo is needed
-    (a Lemmy link post is a title + a link + a hook body), so a
-    story is picked as soon as it is fresh. Returns
-    (None, None, None) when no fresh story exists;
-    LAST_LEMMY_SKIP says why ("cooldown" or "no_news") - copied
-    from LAST_REDDIT_SKIP, which the shared picker sets."""
-    global LAST_LEMMY_SKIP
-    topic, headline, url = _pick_fresh_reddit_news(card, state)
-    LAST_LEMMY_SKIP = LAST_REDDIT_SKIP
-    return topic, headline, url
-
-
-def _lemmy_gap_key(card):
-    """The key the 5-minute no-burst gap is stored under: the Lemmy
-    account key ("instance|username"), not the card name (same rule
-    as Bluesky - two cards sharing one account must not burst-post
-    to it)."""
-    if isinstance(card, dict):
-        return (card.get("account_handle") or "").strip() or card.get("name", "")
-    return str(card or "")
-
-
-def _lemmy_gap_left(state, key):
-    """Time left on the 5-minute no-burst gap for a Lemmy account,
-    or None when it may post again."""
-    last = (state.get("last_lemmy_post_at") or {}).get(key or "")
-    if not last:
-        return None
-    try:
-        dt = datetime.fromisoformat(last)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=UTC)
-    except Exception:
-        return None
-    left = dt + timedelta(minutes=LEMMY_MIN_POST_GAP_MINUTES) - now_utc()
-    return left if left.total_seconds() > 0 else None
-
-
-def _record_lemmy_post_at(state, key):
-    """Remember that this Lemmy account posted now (state.json, so
-    the gap survives across worker runs)."""
-    state.setdefault("last_lemmy_post_at", {})[key or ""] = now_iso()
-
-
-def record_lemmy_post(state, key):
-    """Count a Lemmy post for this account today (per-account limits)."""
-    counts = state.setdefault("lemmy_post_counts", {})
-    today = counts.setdefault(today_str(), {})
-    today[key] = int(today.get(key, 0)) + 1
-    for d in list(counts.keys()):
-        try:
-            if (now_utc().date() - datetime.strptime(d, "%Y-%m-%d").date()).days > 3:
-                counts.pop(d, None)
-        except Exception:
-            counts.pop(d, None)
-
-
-def posts_today_for_lemmy_account(state, key):
-    counts = state.get("lemmy_post_counts", {})
-    return int(counts.get(today_str(), {}).get(key, 0))
-
-
-LEMMY_ACCOUNT_SETTINGS_PATH = os.path.join(DATA_DIR, "lemmy_accounts.json")
-
-
-def get_lemmy_account_settings():
-    """Per-account settings from data/lemmy_accounts.json (public, no
-    passwords): [{key, enabled, posts_per_day}] keyed by
-    "instance|username". Missing file = all enabled. Kept in its own
-    file (not accounts.json) so saving Lemmy controls can never wipe
-    another platform's entries - the dashboard writes this file from
-    the Lemmy tab."""
-    if not os.path.exists(LEMMY_ACCOUNT_SETTINGS_PATH):
-        return {}
-    try:
-        with open(LEMMY_ACCOUNT_SETTINGS_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, list):
-            return {a["key"]: a for a in data
-                    if isinstance(a, dict) and a.get("key")}
-        if isinstance(data, dict):
-            return data
-    except Exception as e:
-        log("warning", f"lemmy_accounts.json load failed: {e}")
-    return {}
-
-
-def lemmy_account_enabled(key):
-    cfg = get_lemmy_account_settings().get(key)
-    if not cfg:
-        return True
-    return cfg.get("enabled", True) is not False
-
-
-def lemmy_account_posts_limit(key):
-    cfg = get_lemmy_account_settings().get(key)
-    if not cfg:
-        return 0
-    try:
-        return int(cfg.get("posts_per_day") or 0)
-    except Exception:
-        return 0
-
-
-def _card_lemmy_post(card, state):
-    """Post ONE Lemmy card. Returns True on success.
-    The post is a LINK post to the card's community: the title is an
-    AI hook about a fresh Political/War news story (the headline
-    itself when the AI is down, the card's own text when set), the
-    URL is the card's link (or the story's own URL when the card has
-    no link) and the body is a short AI hook about the same story.
-    No photo is needed. Same 24h per-topic / per-link cooldowns as
-    Bluesky (shared stores - the same story never goes to both
-    Bluesky and Lemmy on the same day) and the same 5-minute
-    no-burst gap per account. A cooldown / no-news / no-community
-    skip is a clean no-op (LAST_LEMMY_SKIP)."""
-    global LAST_LEMMY_SKIP
-    LAST_LEMMY_SKIP = None
-    name = card.get("name", "")
-    community = _lemmy_clean_community(card.get("community") or "")
-    if not community:
-        log("warning", f"card '{name}': no community set - post skipped")
-        LAST_LEMMY_SKIP = "no_community"
-        return False
-    accs = [a for a in list_lemmy_accounts()
-            if not card.get("account_handle") or
-            _lemmy_account_key(a) == card["account_handle"]]
-    if not accs:
-        log("warning", f"card '{name}': no usable Lemmy account - post skipped")
-        return False
-    link = (card.get("link") or "").strip()
-    topic, headline, article_url = _pick_fresh_lemmy_news(card, state)
-    if not headline:
-        # No fresh story (the picker already said why - "cooldown"
-        # or "no_news"; an absent reason defaults to no_news, same
-        # rule as Nostr).
-        if not LAST_LEMMY_SKIP:
-            LAST_LEMMY_SKIP = "no_news"
-        log("warning", f"card '{name}': no fresh news - Lemmy post skipped")
-        return False
-    effective_link = link or article_url
-    if _promo_topic_cooldown_left(state, headline) is not None:
-        log("info", f"card '{name}': news story already used within "
-                    f"24h - cooldown, skipping")
-        LAST_LEMMY_SKIP = "cooldown"
-        return False
-    if _promo_link_topic_cooldown_left(state, effective_link, headline) is not None:
-        log("info", f"card '{name}': same link + same event within "
-                    f"24h - cooldown, skipping")
-        LAST_LEMMY_SKIP = "cooldown"
-        return False
-    title = (card.get("text") or "").strip()
-    if not title:
-        try:
-            title = (ai_write(LEMMY_TITLE_PROMPT.format(headline=headline),
-                              max_tokens=200) or "").strip()
-        except Exception:
-            title = ""
-        if not title:
-            title = headline
-    title = title[:LEMMY_MAX_TITLE_CHARS]
-    try:
-        body = (ai_write(LEMMY_HOOK_PROMPT.format(headline=headline),
-                         max_tokens=400) or "").strip()
-    except Exception:
-        body = ""
-    if not body:
-        body = headline
-    body = body[:LEMMY_MAX_BODY_CHARS]
-    if is_dry_run():
-        log("warning", f"[DRY RUN] card '{name}': would post to c/{community} "
-                       f"({_lemmy_account_key(accs[0])}) '{title[:60]}' -> "
-                       f"{effective_link[:60]}")
-        return True
-    ok = False
-    for acc in accs[:1]:
-        key = _lemmy_account_key(acc)
-        if not key:
-            continue
-        if not lemmy_account_enabled(key):
-            continue
-        limit = lemmy_account_posts_limit(key)
-        if limit > 0 and posts_today_for_lemmy_account(state, key) >= limit:
-            log("info", f"card '{name}': Lemmy account {key} daily "
-                        "limit reached - skipping")
-            continue
-        res = retry_with_backoff(
-            lambda: lemmy_submit(acc, community, title,
-                                 url=effective_link, body=body),
-            attempts=2, base_delay=5, label="lemmy submit")
-        if res:
-            post_id, post_url = res
-            _record_promo_topic_posted(state, headline)
-            _record_promo_link_topic_posted(state, effective_link, headline)
-            _record_promo_account_posted(state, headline, key)
-            record_lemmy_post(state, key)
-            _record_lemmy_post_at(state, key)
-            log("info", f"card '{name}': posted to c/{community} as "
-                        f"{key}: {post_url or post_id}")
-            ok = True
-            break
-        log("warning", f"card '{name}': lemmy submit failed")
-    return ok
-
-
-def _post_lemmy_card(card, state, due_slots):
-    """The posting loop for lemmy_post cards. Returns (made, last_error).
-    Mirrors _post_reddit_card: 5-minute gap per account, posts-per-run,
-    due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news, no community) are no-ops, not failures."""
-    global LAST_LEMMY_SKIP
-    name = card.get("name", "")
-    dry = is_dry_run()
-    made = 0
-    cooldown_hit = False
-    cap_hit = False
-    gap_key = _lemmy_gap_key(card)
-    if not dry and _lemmy_gap_left(state, gap_key) is not None:
-        log("info", f"card '{name}': posted less than "
-                    f"{LEMMY_MIN_POST_GAP_MINUTES} minutes ago - too soon, skipping")
-        return 0, "too soon"
-    while True:
-        card = _refresh_card(card)
-        log_card_settings(card)
-        remaining = card_caps_remaining(state, name, card)
-        if remaining is not None and remaining <= 0:
-            log("info", f"card '{name}': post cap reached - skipping")
-            cap_hit = True
-            break
-        if made >= card_posts_per_run(card):
-            break
-        if due_slots and made >= len(due_slots):
-            break
-        try:
-            posted = _card_lemmy_post(card, state)
-        except Exception as e:
-            log("error", f"card '{name}': post attempt failed: {e}")
-            LAST_LEMMY_SKIP = None
-            break
-        if posted:
-            made += 1
-            if not dry:
-                record_card_post(state, name)
-                _record_lemmy_post_at(state, gap_key)
-        else:
-            if LAST_LEMMY_SKIP == "cooldown":
-                cooldown_hit = True
-            break
-    if made and not dry and due_slots:
-        mark_slots_used(state, name, due_slots[:made])
-    if cooldown_hit and made == 0:
-        return 0, "cooldown"
-    if cap_hit and made == 0:
-        return 0, "post cap reached"
-    if made == 0 and LAST_LEMMY_SKIP == "no_news":
-        return 0, "no fresh news"
-    if made == 0 and LAST_LEMMY_SKIP == "no_community":
-        return 0, "no community set"
+    if made == 0 and LAST_THREADS_SKIP == "no_photo":
+        # Rebuild #7.13: specific reason, never the generic message.
+        return 0, "no photo after exhaustive search - never text-only"
     return made, ("" if made else "post failed or skipped")
 
 
@@ -9575,489 +5918,6 @@ def prepare_bsky_image(local_path, ratio=None):
         return local_path
 
 
-# ---------------------------------------------------------------- dev.to
-# Free, full REST API, no app registration, no review, no approval
-# (verified 2026-11-25 against the official Forem API v1 reference
-# at developers.forem.com/api/v1 - "Publish article" - plus the
-# dev.to API guides): POST https://dev.to/api/articles with
-# {"article": {title, body_markdown, published, tags, main_image,
-# canonical_url, description}} creates an article (201). Auth is
-# ONE header, "api-key: <key>" (+ Accept:
-# application/vnd.forem.api-v1+json); the key is generated at
-# dev.to Settings > Extensions. Tags are a comma-separated string,
-# max 4. Rate limit on article creation: 10 requests per 30s.
-#
-# TWO DESIGN DECISIONS (stated plainly, not buried):
-# 1. CANONICAL URL: the canonical_url should point at the Blogger
-#    post - but the Blogger API is restricted and posts go up via
-#    the browser, so the worker does NOT know the Blogger post URL
-#    at post time. RULE: post WITHOUT canonical_url when the worker
-#    does not know it (dev.to allows the field to be omitted) and
-#    log plainly that the canonical link should be set once the
-#    Blogger post is live. The card carries an OPTIONAL
-#    canonical_url field the user can fill per post; the default is
-#    "omit when unknown". The worker NEVER fabricates a URL and
-#    NEVER points canonical_url at the blog homepage.
-# 2. BODY FORMAT: generate the article in Markdown DIRECTLY (option
-#    b) - no HTML->Markdown converter. The worker's Gemini article
-#    text IS already Markdown (## subheadings, **bold** - see
-#    ARTICLE_PROMPT); build_article_html converts it to HTML only
-#    for Blogger. For dev.to the raw article text is used as-is
-#    (only the HEADLINE: line is dropped - it becomes the title).
-#    The verified photo's public URL goes in as main_image (the
-#    cover image), not embedded in the body.
-# Audience is developers - this is an SEO/canonical play, not a
-# news-feed play. dev.to v1 is POST-ONLY: article comments exist
-# (POST /api/comments) but the comment-fetch loop was not built -
-# see execute_card. The API key is NEVER logged, never in
-# state.json, never in a repo file - only in the DEVTO_API_KEY env
-# secret. Counts and gaps are keyed by "devto" (one key - there is
-# no account name, and the key itself never appears in state).
-DEVTO_MIN_POST_GAP_MINUTES = 5
-DEVTO_MAX_TITLE_CHARS = 200
-DEVTO_MAX_BODY_CHARS = 100000
-DEVTO_API_URL = "https://dev.to/api/articles"
-
-LAST_DEVTO_SKIP = None
-
-
-def devto_api_key():
-    """The dev.to API key from the DEVTO_API_KEY env secret.
-    Empty when not configured - a dev.to card cannot run then.
-    The key value is NEVER logged."""
-    return ENV_DEVTO_API_KEY
-
-
-def list_devto_accounts():
-    """The dev.to 'account': the single API key (one key, from
-    dev.to Settings > Extensions). An empty list means no key is
-    configured - a dev.to card cannot run at all then."""
-    if not devto_api_key():
-        return []
-    return [{"api_key": devto_api_key(), "name": "dev.to"}]
-
-
-def _devto_account_key(account=None):
-    """The per-key key for counts/gaps/settings/controls: always
-    "devto" (one API key - there is no account name, and the key
-    itself never appears in state or logs)."""
-    return "devto"
-
-
-def _devto_clean_tags(raw):
-    """Normalise tags (a list or a comma string) for dev.to: up to
-    4, lowercase, no spaces (spaces become '-'), only a-z, 0-9 and
-    '-'. Duplicates dropped, order kept."""
-    if isinstance(raw, str):
-        parts = raw.split(",")
-    elif isinstance(raw, (list, tuple)):
-        parts = list(raw)
-    else:
-        parts = []
-    out = []
-    for p in parts:
-        t = re.sub(r"[^a-z0-9\-]", "",
-                   str(p or "").strip().lower().replace(" ", "-"))
-        if t and t not in out:
-            out.append(t)
-    return out[:4]
-
-
-def _devto_tags(card, topic):
-    """The tags for a dev.to article (max 4). The card's own tags
-    win when set; otherwise war news gets news+world and everything
-    else (political news, a custom topic) gets news+politics."""
-    tags = _devto_clean_tags((card or {}).get("tags"))
-    if tags:
-        return tags
-    if (topic or "").strip().lower() == "war news":
-        return ["news", "world"]
-    return ["news", "politics"]
-
-
-def _devto_canonical_url(card):
-    """The card's optional Canonical URL (the Blogger post URL, once
-    it is live). Empty when unknown - the worker NEVER guesses a URL
-    and NEVER points it at the blog homepage: dev.to allows
-    canonical_url to be omitted, and _card_devto_post logs plainly
-    when it posts without one."""
-    raw = ((card or {}).get("canonical_url") or "").strip()
-    if not raw or not raw.lower().startswith("http"):
-        return ""
-    return raw
-
-
-def card_devto_published(card):
-    """Publish immediately (True) or save as a draft (False)? The
-    card's devto_published field decides; the default is True -
-    a scheduled dev.to card publishes, like every other card."""
-    v = (card or {}).get("devto_published")
-    if v is None:
-        return True
-    if isinstance(v, str):
-        return v.strip().lower() != "false"
-    return bool(v)
-
-
-def _devto_body_markdown(article_text):
-    """The dev.to article body, in Markdown, from the Gemini article
-    text. The text IS already Markdown (## subheadings, **bold** -
-    see ARTICLE_PROMPT), so it is used as-is: only the HEADLINE:
-    line is dropped (it becomes the title) and leading/trailing
-    blank lines are trimmed. No HTML is involved at all - that is
-    the whole point (option b: generate in Markdown directly)."""
-    lines = []
-    for line in (article_text or "").splitlines():
-        if line.strip().startswith("HEADLINE:"):
-            continue
-        lines.append(line.rstrip())
-    while lines and not lines[0].strip():
-        lines.pop(0)
-    while lines and not lines[-1].strip():
-        lines.pop()
-    return "\n".join(lines)
-
-
-def devto_submit(title, body_markdown, tags, main_image=None,
-                 canonical_url=None, published=True):
-    """Create a dev.to article: POST /api/articles with
-    {"article": {...}}. The title is hard-capped at 200 chars and
-    the body at 100,000 chars at this single send point. Tags go as
-    the comma-separated string the official spec wants (max 4).
-    main_image is the cover image URL; canonical_url is only sent
-    when known (omitted otherwise - never fabricated, never the
-    homepage). Returns (article_id, article_url) or None. The API
-    key is NEVER logged (only the status and the article URL)."""
-    key = devto_api_key()
-    if not key:
-        log("warning", "dev.to submit failed: no API key configured")
-        return None
-    title = (title or "").strip()[:DEVTO_MAX_TITLE_CHARS]
-    body_markdown = (body_markdown or "").strip()[:DEVTO_MAX_BODY_CHARS]
-    if not title or not body_markdown:
-        return None
-    article = {"title": title, "body_markdown": body_markdown,
-               "published": bool(published)}
-    tag_list = _devto_clean_tags(tags)
-    if tag_list:
-        article["tags"] = ",".join(tag_list)
-    if main_image:
-        article["main_image"] = (main_image or "").strip()
-    if canonical_url:
-        article["canonical_url"] = (canonical_url or "").strip()
-    # description: the first real paragraph, plain text, <= 150 chars.
-    first_para = ""
-    for line in body_markdown.splitlines():
-        text = re.sub(r"[#*_`>\[\]()]", "", line).strip()
-        if len(text) >= 40:
-            first_para = text
-            break
-    if first_para:
-        article["description"] = first_para[:150]
-    try:
-        r = requests.post(
-            DEVTO_API_URL, json={"article": article},
-            headers={"api-key": key,
-                     "Accept": "application/vnd.forem.api-v1+json",
-                     "Content-Type": "application/json"},
-            timeout=25)
-    except Exception as e:
-        log("warning", f"dev.to submit failed: {e}")
-        return None
-    if r.status_code not in (200, 201):
-        log("warning", f"dev.to submit failed (HTTP {r.status_code})")
-        return None
-    try:
-        data = r.json()
-    except Exception:
-        log("warning", "dev.to submit response not JSON")
-        return None
-    art_id = data.get("id")
-    if not art_id:
-        log("warning", "dev.to submit returned no article id")
-        return None
-    art_url = data.get("url", "") or ""
-    log("info", f"dev.to: posted '{title[:60]}': {art_url or art_id}")
-    return art_id, art_url
-
-
-def _pick_fresh_devto_news(card, state):
-    """Pick a FRESH news story for a dev.to article: (topic,
-    headline, article_url). Reuses the Reddit picker verbatim - the
-    same categories (ONLY USA political news and war news, rotating;
-    the card's topic_override is the only other allowed topic) and
-    the same 24h per-topic / per-link cooldowns, so the same story
-    never goes to two platforms the same day. Returns
-    (None, None, None) when no fresh story exists; LAST_DEVTO_SKIP
-    says why ("cooldown" or "no_news") - copied from
-    LAST_REDDIT_SKIP, which the shared picker sets."""
-    global LAST_DEVTO_SKIP
-    topic, headline, url = _pick_fresh_reddit_news(card, state)
-    LAST_DEVTO_SKIP = LAST_REDDIT_SKIP
-    return topic, headline, url
-
-
-def _devto_gap_key(card):
-    """The key the 5-minute no-burst gap is stored under: "devto"
-    (one API key - two cards sharing the key must not burst-post)."""
-    return "devto"
-
-
-def _devto_gap_left(state, key):
-    """Time left on the 5-minute no-burst gap for the dev.to key,
-    or None when it may post again."""
-    last = (state.get("last_devto_post_at") or {}).get(key or "")
-    if not last:
-        return None
-    try:
-        dt = datetime.fromisoformat(last)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=UTC)
-    except Exception:
-        return None
-    left = dt + timedelta(minutes=DEVTO_MIN_POST_GAP_MINUTES) - now_utc()
-    return left if left.total_seconds() > 0 else None
-
-
-def _record_devto_post_at(state, key):
-    """Remember that dev.to posted now (state.json, so the gap
-    survives across worker runs)."""
-    state.setdefault("last_devto_post_at", {})[key or ""] = now_iso()
-
-
-def record_devto_post(state, key):
-    """Count a dev.to post for today (per-key daily counts)."""
-    counts = state.setdefault("devto_post_counts", {})
-    today = counts.setdefault(today_str(), {})
-    today[key] = int(today.get(key, 0)) + 1
-    for d in list(counts.keys()):
-        try:
-            if (now_utc().date() - datetime.strptime(d, "%Y-%m-%d").date()).days > 3:
-                counts.pop(d, None)
-        except Exception:
-            counts.pop(d, None)
-
-
-def posts_today_for_devto_account(state, key):
-    counts = state.get("devto_post_counts", {})
-    return int(counts.get(today_str(), {}).get(key, 0))
-
-
-DEVTO_ACCOUNT_SETTINGS_PATH = os.path.join(DATA_DIR, "devto_accounts.json")
-
-
-def get_devto_account_settings():
-    """Per-key settings from data/devto_accounts.json (public, no
-    key): [{key: "devto", enabled, posts_per_day}]. Missing file =
-    all enabled. Kept in its own file (not accounts.json) so saving
-    dev.to controls can never wipe another platform's entries - the
-    dashboard writes this file from the dev.to tab."""
-    if not os.path.exists(DEVTO_ACCOUNT_SETTINGS_PATH):
-        return {}
-    try:
-        with open(DEVTO_ACCOUNT_SETTINGS_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, list):
-            out = {}
-            for a in data:
-                if not isinstance(a, dict):
-                    continue
-                key = a.get("key") or _devto_account_key()
-                if key:
-                    out[key] = a
-            return out
-        if isinstance(data, dict):
-            return data
-    except Exception as e:
-        log("warning", f"devto_accounts.json load failed: {e}")
-    return {}
-
-
-def devto_account_enabled(key):
-    cfg = get_devto_account_settings().get(key)
-    if not cfg:
-        return True
-    return cfg.get("enabled", True) is not False
-
-
-def devto_account_posts_limit(key):
-    cfg = get_devto_account_settings().get(key)
-    if not cfg:
-        return 0
-    try:
-        return int(cfg.get("posts_per_day") or 0)
-    except Exception:
-        return 0
-
-
-def _card_devto_post(card, state):
-    """Post ONE dev.to article. Returns True on success.
-    The article is a FULL article about a fresh Political/War news
-    story (the same picker + shared cooldowns as Bluesky, so the
-    same story never goes to two platforms the same day), written
-    by Gemini in Markdown and posted with the verified photo as the
-    cover image (main_image). PHOTO FIRST (strict rule): no
-    verified photo = the story is dropped, never text-only - a
-    dev.to article without a cover image is not posted. The
-    canonical_url is the card's optional field, sent only when the
-    user filled it (the Blogger post URL, once live); when it is
-    empty the article posts WITHOUT canonical_url and the log says
-    so plainly. Same 5-minute no-burst gap per key. A cooldown /
-    no-news / no-photo skip is a clean no-op (LAST_DEVTO_SKIP)."""
-    global LAST_DEVTO_SKIP
-    LAST_DEVTO_SKIP = None
-    name = card.get("name", "")
-    key = _devto_account_key()
-    if not devto_api_key():
-        log("warning", f"card '{name}': no dev.to API key - post skipped")
-        LAST_DEVTO_SKIP = "no_key"
-        return False
-    if not devto_account_enabled(key):
-        log("info", f"card '{name}': dev.to key is disabled - skipping")
-        return False
-    limit = devto_account_posts_limit(key)
-    if limit > 0 and posts_today_for_devto_account(state, key) >= limit:
-        log("info", f"card '{name}': dev.to daily limit reached - skipping")
-        return False
-    topic, headline, article_url = _pick_fresh_devto_news(card, state)
-    if not headline:
-        # No fresh story (the picker already said why - "cooldown"
-        # or "no_news"; an absent reason defaults to no_news, same
-        # rule as Nostr/Lemmy).
-        if not LAST_DEVTO_SKIP:
-            LAST_DEVTO_SKIP = "no_news"
-        log("warning", f"card '{name}': no fresh news - dev.to post skipped")
-        return False
-    link = (card.get("link") or "").strip()
-    effective_link = link or article_url
-    if _promo_topic_cooldown_left(state, headline) is not None:
-        log("info", f"card '{name}': news story already used within "
-                    f"24h - cooldown, skipping")
-        LAST_DEVTO_SKIP = "cooldown"
-        return False
-    if _promo_link_topic_cooldown_left(state, effective_link, headline) is not None:
-        log("info", f"card '{name}': same link + same event within "
-                    f"24h - cooldown, skipping")
-        LAST_DEVTO_SKIP = "cooldown"
-        return False
-    # PHOTO FIRST: fetch + verify the photo BEFORE the AI writes
-    # anything - a dev.to article without a cover image is not
-    # posted (strict no-post-without-a-photo rule).
-    photo = fetch_verified_photo(topic)
-    if not photo:
-        log("warning", f"card '{name}': no photo, skipped - dev.to "
-                       f"article needs a verified real photo (cover image)")
-        LAST_DEVTO_SKIP = "no_photo"
-        return False
-    verified, sources, items = verify_news(topic)
-    if not verified:
-        log("warning", f"card '{name}': topic not verified (needs 2 "
-                       f"sources) - dev.to post skipped")
-        LAST_DEVTO_SKIP = "no_news"
-        return False
-    facts = "\n".join(f"- {i['title']} ({i['source']})" for i in items[:5])
-    length_text, max_tokens = ARTICLE_LENGTHS[card_length_mode(card)]
-    tone_text = ARTICLE_TONES[card_tone(card)]
-    article_text = ai_write(ARTICLE_PROMPT.format(
-        topic=topic, facts=facts, tone=tone_text, length=length_text),
-        max_tokens=max_tokens)
-    if not article_text:
-        log("warning", f"card '{name}': article writing failed for '{topic}'")
-        return False
-    title = extract_headline(article_text)
-    body = _devto_body_markdown(article_text)
-    if not body:
-        log("warning", f"card '{name}': empty article body for '{topic}'")
-        return False
-    tags = _devto_tags(card, topic)
-    canonical = _devto_canonical_url(card)
-    if not canonical:
-        log("info", f"card '{name}': no canonical URL set - posting "
-                    f"WITHOUT canonical_url; set the card's Canonical "
-                    f"URL once the Blogger post is live (never guessed, "
-                    f"never the homepage)")
-    main_image = (photo.get("url") or "").strip()
-    if is_dry_run():
-        log("warning", f"[DRY RUN] card '{name}': would post to dev.to "
-                       f"'{title[:60]}' tags={','.join(tags)}"
-                       f"{' canonical=' + canonical if canonical else ' (no canonical_url)'}")
-        return True
-    res = retry_with_backoff(
-        lambda: devto_submit(title, body, tags, main_image=main_image,
-                             canonical_url=canonical,
-                             published=card_devto_published(card)),
-        attempts=2, base_delay=5, label="dev.to submit")
-    if res:
-        art_id, art_url = res
-        _record_promo_topic_posted(state, headline)
-        _record_promo_link_topic_posted(state, effective_link, headline)
-        _record_promo_account_posted(state, headline, key)
-        record_devto_post(state, key)
-        _record_devto_post_at(state, key)
-        log("info", f"card '{name}': posted to dev.to: {art_url or art_id}")
-        return True
-    log("warning", f"card '{name}': dev.to submit failed")
-    return False
-
-
-def _post_devto_card(card, state, due_slots):
-    """The posting loop for devto_post cards. Returns (made, last_error).
-    Mirrors _post_lemmy_card: 5-minute gap per key, posts-per-run,
-    due slots, day/week/month caps. Clean skips (cooldown, too soon,
-    cap, no fresh news, no photo) are no-ops, not failures."""
-    global LAST_DEVTO_SKIP
-    name = card.get("name", "")
-    dry = is_dry_run()
-    made = 0
-    cooldown_hit = False
-    cap_hit = False
-    gap_key = _devto_gap_key(card)
-    if not dry and _devto_gap_left(state, gap_key) is not None:
-        log("info", f"card '{name}': posted less than "
-                    f"{DEVTO_MIN_POST_GAP_MINUTES} minutes ago - too soon, skipping")
-        return 0, "too soon"
-    while True:
-        card = _refresh_card(card)
-        log_card_settings(card)
-        remaining = card_caps_remaining(state, name, card)
-        if remaining is not None and remaining <= 0:
-            log("info", f"card '{name}': post cap reached - skipping")
-            cap_hit = True
-            break
-        if made >= card_posts_per_run(card):
-            break
-        if due_slots and made >= len(due_slots):
-            break
-        try:
-            posted = _card_devto_post(card, state)
-        except Exception as e:
-            log("error", f"card '{name}': post attempt failed: {e}")
-            LAST_DEVTO_SKIP = None
-            break
-        if posted:
-            made += 1
-            if not dry:
-                record_card_post(state, name)
-                _record_devto_post_at(state, gap_key)
-        else:
-            if LAST_DEVTO_SKIP == "cooldown":
-                cooldown_hit = True
-            break
-    if made and not dry and due_slots:
-        mark_slots_used(state, name, due_slots[:made])
-    if cooldown_hit and made == 0:
-        return 0, "cooldown"
-    if cap_hit and made == 0:
-        return 0, "post cap reached"
-    if made == 0 and LAST_DEVTO_SKIP == "no_news":
-        return 0, "no fresh news"
-    if made == 0 and LAST_DEVTO_SKIP == "no_photo":
-        return 0, "no photo, skipped"
-    if made == 0 and LAST_DEVTO_SKIP == "no_key":
-        return 0, "no api key"
-    return made, ("" if made else "post failed or skipped")
-
-
 def run_card_blogger(state, card, max_posts=None):
     """Write + publish articles for ONE Blogger card - the ONLY way
     the worker publishes to Blogger (card-only operation).
@@ -10685,7 +6545,8 @@ def _card_bluesky_post(card, state, article, promo=False):
       NO fallback to other categories) and the photo is that story's
       REAL online image (the news article's og:image; text/logo/
       watermark is FINE; never Pollinations or stock). No verified
-      real photo for that news = skipped, never link-only. The caption
+      real photo for that news = the attempt ends without a post,
+      never link-only, never text-only (rebuild #7.13). The caption
       is written about THAT news story, so the same link gets a
       different caption every time. When the card has NO link, the
       story's own URL is the link in the caption (rebuild #7.8) - so
@@ -10854,6 +6715,20 @@ def _card_bluesky_post(card, state, article, promo=False):
             continue
         client = bsky_login(acc["handle"], acc["app_password"])
         if not client:
+            # Rebuild #7.13: a silent login failure used to leave the
+            # card's last error as the generic "post failed or
+            # skipped". Say exactly what failed.
+            err = (LAST_BSKY_LOGIN_ERROR or "").lower()
+            if any(w in err for w in ("suspend", "block", "deactivat",
+                                      "takedown")):
+                LAST_BSKY_SKIP = "account_blocked"
+                log("warning", f"card '{name}': Bluesky account "
+                               f"{acc['handle']} looks blocked/suspended "
+                               "- login refused")
+            else:
+                LAST_BSKY_SKIP = "login_failed"
+                log("warning", f"card '{name}': Bluesky login failed for "
+                               f"{acc['handle']} - check the app password")
             continue
         if use_link:
             # Rebuild #7.1: the caption is written about THIS post's
@@ -10962,6 +6837,14 @@ def _card_bluesky_post(card, state, article, promo=False):
                     # it from the queue so it is never posted twice.
                     _consume_ready_item(card, state, news_headline)
             ok = True
+        else:
+            # Rebuild #7.13: a submit failure after retries is a
+            # specific reason, not the generic "post failed or
+            # skipped" - the post was prepared and the login worked,
+            # the SEND itself failed (rate limit / network / API).
+            log("warning", f"card '{name}': Bluesky post submit failed "
+                           "after retries")
+            LAST_BSKY_SKIP = "post_failed"
     return ok
 
 
@@ -11076,10 +6959,26 @@ def _post_bsky_card(card, state, due_slots):
     if cap_hit and made == 0:
         return 0, "post cap reached"
     if made == 0 and LAST_BSKY_SKIP == "no_photo":
-        # Rebuild #7.3: say the REAL reason in the run line, so the
-        # card's final log reads 'skipped: no photo, skipped' instead
-        # of the vague 'post failed or skipped'.
-        return 0, "no photo, skipped"
+        # Rebuild #7.3/#7.13: say the REAL reason in the run line, so
+        # the card's final log reads the actual cause instead of the
+        # vague 'post failed or skipped'. #7.13: the photo search is
+        # exhaustive now (12 stories, 8 searches) - a no-photo
+        # outcome means every source failed, and the post is never
+        # sent text-only.
+        return 0, "no photo after exhaustive search - never text-only"
+    if made == 0 and LAST_BSKY_SKIP == "login_failed":
+        # Rebuild #7.13: the Bluesky login itself failed (wrong app
+        # password / library missing) - not a photo problem.
+        return 0, "Bluesky login failed - check account / app password"
+    if made == 0 and LAST_BSKY_SKIP == "account_blocked":
+        # Rebuild #7.13: Bluesky refused the login for a
+        # blocked/suspended account - posting cannot work until the
+        # account is recovered.
+        return 0, "Bluesky account blocked/suspended - login refused"
+    if made == 0 and LAST_BSKY_SKIP == "post_failed":
+        # Rebuild #7.13: login worked and the photo was ready, but
+        # the SEND failed after retries (rate limit / network / API).
+        return 0, "Bluesky post submit failed after retries"
     if made == 0 and LAST_BSKY_SKIP == "no_news":
         # Rebuild #7.8: no fresh Political/War news with a verified
         # people's photo - a clean skip, NOT a failure, no retry.
@@ -11186,29 +7085,8 @@ def execute_card(card, state, test_mode=False, post_only=False):
     if ctype in ("bluesky_post", "bluesky_promo") and not workflow_enabled("bsky"):
         log("info", f"card '{name}': Bluesky workflow is OFF - skipping")
         return False
-    if ctype == "reddit_post" and not workflow_enabled("reddit"):
-        log("info", f"card '{name}': Reddit workflow is OFF - skipping")
-        return False
-    if ctype == "tumblr_post" and not workflow_enabled("tumblr"):
-        log("info", f"card '{name}': Tumblr workflow is OFF - skipping")
-        return False
     if ctype == "threads_post" and not workflow_enabled("threads"):
         log("info", f"card '{name}': Threads workflow is OFF - skipping")
-        return False
-    if ctype == "mastodon_post" and not workflow_enabled("mastodon"):
-        log("info", f"card '{name}': Mastodon workflow is OFF - skipping")
-        return False
-    if ctype == "telegram_post" and not workflow_enabled("telegram"):
-        log("info", f"card '{name}': Telegram workflow is OFF - skipping")
-        return False
-    if ctype == "nostr_post" and not workflow_enabled("nostr"):
-        log("info", f"card '{name}': Nostr workflow is OFF - skipping")
-        return False
-    if ctype == "lemmy_post" and not workflow_enabled("lemmy"):
-        log("info", f"card '{name}': Lemmy workflow is OFF - skipping")
-        return False
-    if ctype == "devto_post" and not workflow_enabled("devto"):
-        log("info", f"card '{name}': dev.to workflow is OFF - skipping")
         return False
     if ctype == "bluesky_reply" and not workflow_enabled("replies"):
         log("info", f"card '{name}': Bluesky replies are OFF - skipping")
@@ -11243,83 +7121,13 @@ def execute_card(card, state, test_mode=False, post_only=False):
             return 0
         if not workflow_enabled("replies"):
             return 0
-        if ctype == "reddit_post":
-            # Reddit replies never carry the link (spam risk) and need
-            # no article - the subreddit is the only extra input.
-            res = run_reddit_cycle(
-                state, subreddit=card.get("subreddit") or "",
-                reply_own=reply_own, reply_others=reply_others,
-                replies_per_run=rpr, lookback_days=lb, card_name=name,
-                account_username=card.get("account_handle") or "",
-                replies_per_day=card_replies_per_day(card),
-                reply_never=card.get("reply_never") or "",
-                reply_only=card.get("reply_only") or "",
-                reply_skip_words=card.get("reply_skip_words") or "")
-            if isinstance(res, (tuple, list)) and len(res) == 2:
-                return int(res[0] or 0) + int(res[1] or 0)
-            return 0
-        if ctype == "tumblr_post":
-            # Tumblr has NO public comment-reply API (notes are
-            # likes/reblogs; there is no endpoint to post a reply to
-            # a comment), so a Tumblr card never sends replies -
-            # posting only. This is a platform limit, not a bug.
-            log("info", f"card '{name}': Tumblr has no reply API - "
-                        "replies skipped, posting only")
-            return 0
         if ctype == "threads_post":
-            # Threads v1 is POST-ONLY (same call as Tumblr): the
+            # Threads v1 is POST-ONLY: the
             # reply endpoints (threads_read_replies /
             # threads_manage_replies) need two extra permissions and
             # a per-post reply-fetch loop, and were not built - see
             # the Threads section header. Posting only.
             log("info", f"card '{name}': Threads replies are not built - "
-                        "replies skipped, posting only")
-            return 0
-        if ctype == "mastodon_post":
-            # Mastodon v1 is POST-ONLY (same call as Tumblr/Threads):
-            # replies ARE possible on Mastodon (status context +
-            # in_reply_to_id), but need a per-post reply-fetch loop
-            # and posted-id tracking, and were not built - see the
-            # Mastodon section header. Posting only.
-            log("info", f"card '{name}': Mastodon replies are not built - "
-                        "replies skipped, posting only")
-            return 0
-        if ctype == "telegram_post":
-            # Telegram v1 is POST-ONLY (same call as Tumblr/Threads/
-            # Mastodon): channel posts have no reply cycle in the
-            # Bot API sense (channel comments live in a linked
-            # discussion group), so no replies were built - see the
-            # Telegram section header. Posting only.
-            log("info", f"card '{name}': Telegram replies are not built - "
-                        "replies skipped, posting only")
-            return 0
-        if ctype == "nostr_post":
-            # Nostr v1 is POST-ONLY (same call as Tumblr/Threads/
-            # Mastodon/Telegram): replies ARE possible on Nostr
-            # (kind-1 with e/p tags per NIP-10), but need a per-post
-            # reply-fetch loop and posted-id tracking, and were not
-            # built - see the Nostr section header. Posting only.
-            log("info", f"card '{name}': Nostr replies are not built - "
-                        "replies skipped, posting only")
-            return 0
-        if ctype == "lemmy_post":
-            # Lemmy v1 is POST-ONLY (same call as Tumblr/Threads/
-            # Mastodon/Telegram/Nostr): replies ARE possible on Lemmy
-            # (POST /api/v3/comment with a parent_id), but need a
-            # per-post reply-fetch loop and posted-id tracking, and
-            # were not built - see the Lemmy section header.
-            # Posting only.
-            log("info", f"card '{name}': Lemmy replies are not built - "
-                        "replies skipped, posting only")
-            return 0
-        if ctype == "devto_post":
-            # dev.to v1 is POST-ONLY (same call as Tumblr/Threads/
-            # Mastodon/Telegram/Nostr/Lemmy): article comments ARE
-            # possible on dev.to (POST /api/comments), but need a
-            # per-article reply-fetch loop and posted-id tracking,
-            # and were not built - see the dev.to section header.
-            # Posting only.
-            log("info", f"card '{name}': dev.to replies are not built - "
                         "replies skipped, posting only")
             return 0
         res = run_bluesky_cycle(state, article=article,
@@ -11344,52 +7152,10 @@ def execute_card(card, state, test_mode=False, post_only=False):
             last_error = "no Bluesky account added - add one first (Bluesky tab)"
             log("error", f"card '{name}': {last_error} - skipping, nothing posted")
             ok = False
-        elif ctype == "reddit_post" and not list_reddit_accounts():
-            # A Reddit card with NO account cannot run at all.
-            no_account = True
-            last_error = "no Reddit account added - add one first (Reddit tab)"
-            log("error", f"card '{name}': {last_error} - skipping, nothing posted")
-            ok = False
-        elif ctype == "tumblr_post" and not list_tumblr_accounts():
-            # A Tumblr card with NO account cannot run at all.
-            no_account = True
-            last_error = "no Tumblr account added - add one first (Tumblr tab)"
-            log("error", f"card '{name}': {last_error} - skipping, nothing posted")
-            ok = False
         elif ctype == "threads_post" and not list_threads_accounts():
             # A Threads card with NO account cannot run at all.
             no_account = True
             last_error = "no Threads account added - add one first (Threads tab)"
-            log("error", f"card '{name}': {last_error} - skipping, nothing posted")
-            ok = False
-        elif ctype == "mastodon_post" and not list_mastodon_accounts():
-            # A Mastodon card with NO account cannot run at all.
-            no_account = True
-            last_error = "no Mastodon account added - add one first (Mastodon tab)"
-            log("error", f"card '{name}': {last_error} - skipping, nothing posted")
-            ok = False
-        elif ctype == "telegram_post" and not list_telegram_accounts():
-            # A Telegram card with NO bot token cannot run at all.
-            no_account = True
-            last_error = "no Telegram bot token added - add one first (Telegram tab)"
-            log("error", f"card '{name}': {last_error} - skipping, nothing posted")
-            ok = False
-        elif ctype == "nostr_post" and not list_nostr_accounts():
-            # A Nostr card with NO key cannot run at all.
-            no_account = True
-            last_error = "no Nostr key added - add one first (Nostr tab)"
-            log("error", f"card '{name}': {last_error} - skipping, nothing posted")
-            ok = False
-        elif ctype == "lemmy_post" and not list_lemmy_accounts():
-            # A Lemmy card with NO account cannot run at all.
-            no_account = True
-            last_error = "no Lemmy account added - add one first (Lemmy tab)"
-            log("error", f"card '{name}': {last_error} - skipping, nothing posted")
-            ok = False
-        elif ctype == "devto_post" and not list_devto_accounts():
-            # A dev.to card with NO API key cannot run at all.
-            no_account = True
-            last_error = "no dev.to API key added - add one first (dev.to tab)"
             log("error", f"card '{name}': {last_error} - skipping, nothing posted")
             ok = False
         elif ctype == "blogger_post":
@@ -11508,55 +7274,14 @@ def execute_card(card, state, test_mode=False, post_only=False):
                 else:
                     replies_sent = _do_replies(article)
                     ok = True
-        elif ctype == "reddit_post":
-            # Reddit posts need no article and no photo: a link post
-            # (title + link) to the card's subreddit. Replies never
-            # carry the link (spam risk on Reddit) and need no article.
-            replies_sent = _do_replies(None)
-            if not post_due:
-                log("info", f"card '{name}': not a posting time - "
-                            "replies only, nothing posted this run")
-                last_error = "not a posting time"
-                ok = True
-            else:
-                made, err = _post_reddit_card(card, state, due_slots)
-                # Clean skip = successful run (same rule as Bluesky).
-                ok = made > 0 or err in (
-                    "cooldown", "too soon", "no fresh news",
-                    "post cap reached", "no subreddit set")
-                if ok:
-                    last_error = err or ""
-                else:
-                    last_error = err or "post failed or skipped"
-        elif ctype == "tumblr_post":
-            # Tumblr posts need a verified photo (uploaded as NPF
-            # multipart) and a fresh Political/War story from the
-            # SAME picker + shared cooldowns as Bluesky, so the same
-            # story never goes to two platforms the same day. Tumblr
-            # has no reply API - _do_replies logs that and sends 0.
-            replies_sent = _do_replies(None)
-            if not post_due:
-                log("info", f"card '{name}': not a posting time - "
-                            "nothing posted this run")
-                last_error = "not a posting time"
-                ok = True
-            else:
-                made, err = _post_tumblr_card(card, state, due_slots)
-                # Clean skip = successful run (same rule as Bluesky).
-                ok = made > 0 or err in (
-                    "cooldown", "too soon", "no fresh news",
-                    "post cap reached", "no photo, skipped")
-                if ok:
-                    last_error = err or ""
-                else:
-                    last_error = err or "post failed or skipped"
         elif ctype == "threads_post":
             # Threads posts need a fresh Political/War story from the
             # SAME picker + shared cooldowns as Bluesky, so the same
             # story never goes to two platforms the same day. The
             # photo posts with its original public URL (Threads
-            # downloads it); a story with no public photo URL posts
-            # TEXT-only instead - there is no 'no photo' skip.
+            # downloads it); a story with no verified photo is
+            # NEVER posted text-only (rebuild #7.13) - the run
+            # ends without a post.
             # Threads v1 is post-only - _do_replies logs that.
             replies_sent = _do_replies(None)
             if not post_due:
@@ -11570,129 +7295,6 @@ def execute_card(card, state, test_mode=False, post_only=False):
                 ok = made > 0 or err in (
                     "cooldown", "too soon", "no fresh news",
                     "post cap reached")
-                if ok:
-                    last_error = err or ""
-                else:
-                    last_error = err or "post failed or skipped"
-        elif ctype == "mastodon_post":
-            # Mastodon posts need a fresh Political/War story from the
-            # SAME picker + shared cooldowns as Bluesky, so the same
-            # story never goes to two platforms the same day. The
-            # photo is UPLOADED to the account's own instance; a
-            # story with no verified photo posts TEXT-only instead -
-            # there is no 'no photo' skip. Mastodon v1 is post-only
-            # - _do_replies logs that.
-            replies_sent = _do_replies(None)
-            if not post_due:
-                log("info", f"card '{name}': not a posting time - "
-                            "nothing posted this run")
-                last_error = "not a posting time"
-                ok = True
-            else:
-                made, err = _post_mastodon_card(card, state, due_slots)
-                # Clean skip = successful run (same rule as Bluesky).
-                ok = made > 0 or err in (
-                    "cooldown", "too soon", "no fresh news",
-                    "post cap reached")
-                if ok:
-                    last_error = err or ""
-                else:
-                    last_error = err or "post failed or skipped"
-        elif ctype == "telegram_post":
-            # Telegram posts need a fresh Political/War story from the
-            # SAME picker + shared cooldowns as Bluesky, so the same
-            # story never goes to two platforms the same day. The
-            # photo is UPLOADED as bytes to the card's channel
-            # (sendPhoto, 1024-char caption); a story with no
-            # verified photo posts TEXT-only via sendMessage instead
-            # (4096-char cap) - there is no 'no photo' skip.
-            # Telegram v1 is post-only - _do_replies logs that.
-            replies_sent = _do_replies(None)
-            if not post_due:
-                log("info", f"card '{name}': not a posting time - "
-                            "nothing posted this run")
-                last_error = "not a posting time"
-                ok = True
-            else:
-                made, err = _post_telegram_card(card, state, due_slots)
-                # Clean skip = successful run (same rule as Bluesky).
-                ok = made > 0 or err in (
-                    "cooldown", "too soon", "no fresh news",
-                    "post cap reached", "no channel set")
-                if ok:
-                    last_error = err or ""
-                else:
-                    last_error = err or "post failed or skipped"
-        elif ctype == "nostr_post":
-            # Nostr posts need a fresh Political/War story from the
-            # SAME picker + shared cooldowns as Bluesky, so the same
-            # story never goes to two platforms the same day. The
-            # verified photo's PUBLIC URL goes in the note as its own
-            # line (Nostr clients render image URLs inline); a story
-            # with no verified photo posts TEXT-only instead - there
-            # is no 'no photo' skip. Nostr v1 is post-only -
-            # _do_replies logs that.
-            replies_sent = _do_replies(None)
-            if not post_due:
-                log("info", f"card '{name}': not a posting time - "
-                            "nothing posted this run")
-                last_error = "not a posting time"
-                ok = True
-            else:
-                made, err = _post_nostr_card(card, state, due_slots)
-                # Clean skip = successful run (same rule as Bluesky).
-                ok = made > 0 or err in (
-                    "cooldown", "too soon", "no fresh news",
-                    "post cap reached")
-                if ok:
-                    last_error = err or ""
-                else:
-                    last_error = err or "post failed or skipped"
-        elif ctype == "lemmy_post":
-            # Lemmy posts need a fresh Political/War story from the
-            # SAME picker + shared cooldowns as Bluesky, so the same
-            # story never goes to two platforms the same day. NO
-            # photo is needed: a Lemmy link post is a title + a link
-            # + a hook body, posted INTO the card's community - there
-            # is no 'no photo' skip. Lemmy v1 is post-only -
-            # _do_replies logs that.
-            replies_sent = _do_replies(None)
-            if not post_due:
-                log("info", f"card '{name}': not a posting time - "
-                            "nothing posted this run")
-                last_error = "not a posting time"
-                ok = True
-            else:
-                made, err = _post_lemmy_card(card, state, due_slots)
-                # Clean skip = successful run (same rule as Bluesky).
-                ok = made > 0 or err in (
-                    "cooldown", "too soon", "no fresh news",
-                    "post cap reached", "no community set")
-                if ok:
-                    last_error = err or ""
-                else:
-                    last_error = err or "post failed or skipped"
-        elif ctype == "devto_post":
-            # dev.to posts are FULL articles about a fresh
-            # Political/War story from the SAME picker + shared
-            # cooldowns as Bluesky, so the same story never goes to
-            # two platforms the same day. A verified photo is
-            # REQUIRED (it is the cover image) - no photo is a clean
-            # skip. The canonical_url is the card's optional field,
-            # omitted when unknown. dev.to v1 is post-only -
-            # _do_replies logs that.
-            replies_sent = _do_replies(None)
-            if not post_due:
-                log("info", f"card '{name}': not a posting time - "
-                            "nothing posted this run")
-                last_error = "not a posting time"
-                ok = True
-            else:
-                made, err = _post_devto_card(card, state, due_slots)
-                # Clean skip = successful run (same rule as Bluesky).
-                ok = made > 0 or err in (
-                    "cooldown", "too soon", "no fresh news",
-                    "post cap reached", "no photo, skipped")
                 if ok:
                     last_error = err or ""
                 else:
@@ -11741,34 +7343,20 @@ def execute_card(card, state, test_mode=False, post_only=False):
 
 def _card_workflow(card):
     """Which GitHub Actions workflow runs this card: 'blogger' for
-    blogger_post, 'bluesky' for bluesky_* AND reddit_post cards, None
+    blogger_post, 'bluesky' for bluesky_* AND threads_post cards, None
     for unknown types. Blogger and Bluesky run as TWO separate
     workflows so each can be enabled/disabled on its own (the Blogger
-    API is restricted while Bluesky still works). Reddit cards run in
-    the Bluesky workflow (same 10-minute cadence, same --only bluesky
-    flag) - no separate schedule is needed, and the Reddit workflow
-    toggle (reddit_enabled) gates them inside that run. Tumblr cards
-    run in the Bluesky workflow too (same cadence, same --only
-    bluesky flag), gated by the tumblr_enabled toggle. Threads cards
-    run in the Bluesky workflow too (same cadence, same --only
-    bluesky flag), gated by the threads_enabled toggle. Mastodon cards
-    run in the Bluesky workflow too (same cadence, same --only
-    bluesky flag), gated by the mastodon_enabled toggle. Telegram
-    cards run in the Bluesky workflow too (same cadence, same --only
-    bluesky flag), gated by the telegram_enabled toggle. Nostr cards
-    run in the Bluesky workflow too (same cadence, same --only
-    bluesky flag), gated by the nostr_enabled toggle. Lemmy cards
-    run in the Bluesky workflow too (same cadence, same --only
-    bluesky flag), gated by the lemmy_enabled toggle. dev.to cards
-    run in the Bluesky workflow too (same cadence, same --only
-    bluesky flag), gated by the devto_enabled toggle."""
+    API is restricted while Bluesky still works). Threads cards run
+    in the Bluesky workflow too (same cadence, same --only bluesky
+    flag), gated by the threads_enabled toggle.
+    Rebuild #7.13 (2026-12-03, user order): Reddit, Tumblr, Mastodon,
+    Telegram, Nostr, Lemmy and dev.to were REMOVED - only Bluesky,
+    Blogger and Threads remain."""
     t = card.get("type", "")
     if t == "blogger_post":
         return "blogger"
     if t in ("bluesky_post", "bluesky_promo", "bluesky_reply",
-             "reddit_post", "tumblr_post", "threads_post",
-             "mastodon_post", "telegram_post", "nostr_post",
-             "lemmy_post", "devto_post"):
+             "threads_post"):
         return "bluesky"
     return None
 
@@ -11862,9 +7450,7 @@ def run_cards_cycle(state, only=None):
         post_only = False
         if not interval_due and card.get("type") in (
                 "bluesky_post", "bluesky_promo", "blogger_post",
-                "reddit_post", "tumblr_post", "threads_post",
-                "mastodon_post", "telegram_post", "nostr_post",
-                "lemmy_post", "devto_post"):
+                "threads_post"):
             if card_posts_per_day(card) > 0:
                 slot_due, _slots = card_post_due(card, state)
                 if slot_due:
@@ -11953,22 +7539,12 @@ FORCE_DRY = False
 def workflow_enabled(name):
     """Is a workflow cycle switched on? name: blogger|bsky|replies|cards."""
     key = {"blogger": "blogger_enabled", "bsky": "bsky_enabled",
-           "reddit": "reddit_enabled", "tumblr": "tumblr_enabled",
-           "threads": "threads_enabled", "mastodon": "mastodon_enabled",
-           "telegram": "telegram_enabled", "nostr": "nostr_enabled",
-           "lemmy": "lemmy_enabled", "devto": "devto_enabled",
+           "threads": "threads_enabled",
            "replies": "replies_enabled", "cards": "cards_enabled"}.get(name)
     if not key:
         return True
     default = {"blogger": DEFAULT_BLOGGER_ENABLED, "bsky": DEFAULT_BSKY_ENABLED,
-               "reddit": DEFAULT_REDDIT_ENABLED,
-               "tumblr": DEFAULT_TUMBLR_ENABLED,
                "threads": DEFAULT_THREADS_ENABLED,
-               "mastodon": DEFAULT_MASTODON_ENABLED,
-               "telegram": DEFAULT_TELEGRAM_ENABLED,
-               "nostr": DEFAULT_NOSTR_ENABLED,
-               "lemmy": DEFAULT_LEMMY_ENABLED,
-               "devto": DEFAULT_DEVTO_ENABLED,
                "replies": DEFAULT_REPLIES_ENABLED,
                "cards": DEFAULT_CARDS_ENABLED}[name]
     return str(get_setting(key, default)).strip().lower() != "false"
@@ -12004,47 +7580,6 @@ def account_enabled(handle):
 
 def account_posts_limit(handle):
     cfg = get_account_settings().get(handle)
-    if not cfg:
-        return 0
-    try:
-        return int(cfg.get("posts_per_day") or 0)
-    except Exception:
-        return 0
-
-
-REDDIT_ACCOUNT_SETTINGS_PATH = os.path.join(DATA_DIR, "reddit_accounts.json")
-
-
-def get_reddit_account_settings():
-    """Per-account settings from data/reddit_accounts.json (public, no
-    passwords): [{username, enabled, posts_per_day}]. Missing file =
-    all enabled. Kept in its own file (not accounts.json) so saving
-    Bluesky controls can never wipe Reddit entries and vice versa -
-    the dashboard writes this file from the Reddit tab."""
-    if not os.path.exists(REDDIT_ACCOUNT_SETTINGS_PATH):
-        return {}
-    try:
-        with open(REDDIT_ACCOUNT_SETTINGS_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, list):
-            return {a["username"]: a for a in data
-                    if isinstance(a, dict) and a.get("username")}
-        if isinstance(data, dict):
-            return data
-    except Exception as e:
-        log("warning", f"reddit_accounts.json load failed: {e}")
-    return {}
-
-
-def reddit_account_enabled(username):
-    cfg = get_reddit_account_settings().get(username)
-    if not cfg:
-        return True
-    return cfg.get("enabled", True) is not False
-
-
-def reddit_account_posts_limit(username):
-    cfg = get_reddit_account_settings().get(username)
     if not cfg:
         return 0
     try:
@@ -12114,41 +7649,11 @@ def health_check(state=None):
         "ok": bool(accounts),
         "detail": f"{len(accounts)} account(s)" if accounts
                   else "no BLUESKY_ACCOUNTS secret"}
-    reddit_accounts = list_reddit_accounts()
-    health["reddit"] = {
-        "ok": bool(reddit_accounts),
-        "detail": f"{len(reddit_accounts)} account(s)" if reddit_accounts
-                  else "no REDDIT_ACCOUNTS secret"}
-    tumblr_accounts = list_tumblr_accounts()
-    health["tumblr"] = {
-        "ok": bool(tumblr_accounts),
-        "detail": f"{len(tumblr_accounts)} account(s)" if tumblr_accounts
-                  else "no TUMBLR_ACCOUNTS secret"}
     threads_accounts = list_threads_accounts()
     health["threads"] = {
         "ok": bool(threads_accounts),
         "detail": f"{len(threads_accounts)} account(s)" if threads_accounts
                   else "no THREADS_ACCOUNTS secret"}
-    mastodon_accounts = list_mastodon_accounts()
-    health["mastodon"] = {
-        "ok": bool(mastodon_accounts),
-        "detail": f"{len(mastodon_accounts)} account(s)" if mastodon_accounts
-                  else "no MASTODON_ACCOUNTS secret"}
-    telegram_accounts = list_telegram_accounts()
-    health["telegram"] = {
-        "ok": bool(telegram_accounts),
-        "detail": "bot token set" if telegram_accounts
-                  else "no TELEGRAM_BOT_TOKEN secret"}
-    lemmy_accounts = list_lemmy_accounts()
-    health["lemmy"] = {
-        "ok": bool(lemmy_accounts),
-        "detail": f"{len(lemmy_accounts)} account(s)" if lemmy_accounts
-                  else "no LEMMY_ACCOUNTS secret"}
-    devto_accounts = list_devto_accounts()
-    health["devto"] = {
-        "ok": bool(devto_accounts),
-        "detail": "API key set" if devto_accounts
-                  else "no DEVTO_API_KEY secret"}
     health["pexels"] = {
         "ok": bool(os.environ.get("PEXELS_API_KEY")),
         "detail": "key present" if os.environ.get("PEXELS_API_KEY")
@@ -12162,29 +7667,8 @@ def health_check(state=None):
     if not health["bluesky"]["ok"]:
         record_issue("warning", "health",
                      "No Bluesky accounts - posts and replies are skipped")
-    # A Reddit card with no Reddit account is a setup problem (same as
-    # Bluesky) - but no warning when the user simply does not use Reddit.
-    try:
-        if not reddit_accounts and any(
-                c.get("type") == "reddit_post" for c in load_file_cards()):
-            record_issue("warning", "health",
-                         "Reddit card(s) exist but no Reddit account - "
-                         "add one in the Reddit tab")
-    except Exception:
-        pass
-    # A Tumblr card with no Tumblr account is a setup problem (same as
-    # Bluesky/Reddit) - but no warning when the user simply does not
-    # use Tumblr.
-    try:
-        if not tumblr_accounts and any(
-                c.get("type") == "tumblr_post" for c in load_file_cards()):
-            record_issue("warning", "health",
-                         "Tumblr card(s) exist but no Tumblr account - "
-                         "add one in the Tumblr tab")
-    except Exception:
-        pass
     # A Threads card with no Threads account is a setup problem (same
-    # as Bluesky/Reddit/Tumblr) - but no warning when the user simply
+    # as Bluesky) - but no warning when the user simply
     # does not use Threads.
     try:
         if not threads_accounts and any(
@@ -12192,39 +7676,6 @@ def health_check(state=None):
             record_issue("warning", "health",
                          "Threads card(s) exist but no Threads account - "
                          "add one in the Threads tab")
-    except Exception:
-        pass
-    # A Mastodon card with no Mastodon account is a setup problem (same
-    # as Bluesky/Reddit/Tumblr/Threads) - but no warning when the user
-    # simply does not use Mastodon.
-    try:
-        if not mastodon_accounts and any(
-                c.get("type") == "mastodon_post" for c in load_file_cards()):
-            record_issue("warning", "health",
-                         "Mastodon card(s) exist but no Mastodon account - "
-                         "add one in the Mastodon tab")
-    except Exception:
-        pass
-    # A Telegram card with no bot token is a setup problem (same
-    # as Bluesky/Reddit/Tumblr/Threads/Mastodon) - but no warning
-    # when the user simply does not use Telegram.
-    try:
-        if not telegram_accounts and any(
-                c.get("type") == "telegram_post" for c in load_file_cards()):
-            record_issue("warning", "health",
-                         "Telegram card(s) exist but no Telegram bot token - "
-                         "add one in the Telegram tab")
-    except Exception:
-        pass
-    # A dev.to card with no API key is a setup problem (same as
-    # Bluesky/Reddit/Tumblr/Threads/Mastodon/Telegram) - but no
-    # warning when the user simply does not use dev.to.
-    try:
-        if not devto_accounts and any(
-                c.get("type") == "devto_post" for c in load_file_cards()):
-            record_issue("warning", "health",
-                         "dev.to card(s) exist but no dev.to API key - "
-                         "add one in the dev.to tab")
     except Exception:
         pass
     return health
@@ -12811,8 +8262,7 @@ def api_settings():
     # Card-only: the only remaining global settings are the safety
     # switches, dry-run, circuit breaker and card defaults.
     keys = ("dry_run", "max_consecutive_failures",
-            "blogger_enabled", "bsky_enabled", "reddit_enabled",
-            "mastodon_enabled", "telegram_enabled", "nostr_enabled",
+            "blogger_enabled", "bsky_enabled",
             "replies_enabled",
             "cards_enabled", "blogger_bold_format",
             "card_default_interval_hours", "card_default_interval_minutes",
