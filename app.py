@@ -134,6 +134,10 @@ BLOG_ID = os.environ.get("BLOG_ID", "")
 
 PEXELS_API_KEY = os.environ.get("PEXELS_API_KEY", "")
 PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "")
+# Rebuild #7.15: Unsplash free Access Key (optional - the worker
+# auto-skips Unsplash silently when it is absent, exactly like
+# Pexels). Register a free app at unsplash.com/developers.
+UNSPLASH_ACCESS_KEY = os.environ.get("UNSPLASH_ACCESS_KEY", "")
 
 # Bluesky accounts can come from the env secret (GitHub Actions) or from
 # the dashboard database (cards). Env wins for the worker; the dashboard
@@ -1316,6 +1320,71 @@ def _pixabay_photo(topic, state=None):
     return None
 
 
+def _unsplash_photo(topic, state=None):
+    """First real photo from Unsplash (needs UNSPLASH_ACCESS_KEY).
+    Rebuild #7.15 (user order 2026-12-03: keep a backup plan so no
+    photo problem can stop a post): free, no watermarks, high
+    quality. Uses the public Search Photos endpoint
+    (GET https://api.unsplash.com/search/photos) with the Access Key
+    as the `client_id` query parameter (the other documented form is
+    the Authorization: Client-ID header - the query form matches how
+    Pixabay passes its key here). One page of results, the
+    `urls.regular` image URL. Free tier: demo 50 requests/hour,
+    production 1,000/hour after approval. No key = silent skip with
+    zero HTTP calls and zero counted failures (exactly like Pexels).
+    On accept, the photo's `download_location` is triggered
+    (best-effort GET, errors ignored, never a health failure) -
+    Unsplash asks that a download be counted when a photo is used;
+    the photographer is credited in the alt text. Logs WHY nothing
+    is found, like _pexels_photo / _pixabay_photo."""
+    if not UNSPLASH_ACCESS_KEY:
+        # Rebuild #7.14/#7.15: a missing key is 'not configured',
+        # never a failure - and never log-spam on every photo query.
+        _mark_source_not_configured(state, "unsplash")
+        return None
+    try:
+        r = requests.get("https://api.unsplash.com/search/photos",
+                         params={"query": topic, "per_page": 5,
+                                 "client_id": UNSPLASH_ACCESS_KEY},
+                         timeout=20)
+        if r.status_code != 200:
+            _record_source_failure(state, "unsplash", f"HTTP {r.status_code}")
+            log("info", f"unsplash: search HTTP {r.status_code} for '{topic[:60]}'")
+            return None
+        _record_source_success(state, "unsplash")
+        results = r.json().get("results", [])
+        log("info", f"unsplash: {len(results)} result(s) for '{topic[:60]}'")
+        for res in results:
+            urls = res.get("urls", {}) or {}
+            url = urls.get("regular") or urls.get("full") or urls.get("small")
+            desc = (res.get("description") or res.get("alt_description") or "")
+            user = (res.get("user") or {}).get("name") or ""
+            meta = {"alt": desc, "title": ""}
+            if url and _photo_ok(meta):
+                # Rebuild #7.6: the Unsplash photo page URL + the
+                # description are the relevance evidence; the
+                # photographer credit rides in the alt text.
+                alt = desc
+                if user:
+                    alt = (alt + f" (Photo by {user} on Unsplash)").strip()
+                try:
+                    dl = ((res.get("links") or {}).get("download_location") or "")
+                    if dl:
+                        requests.get(dl, params={"client_id": UNSPLASH_ACCESS_KEY},
+                                     timeout=10)
+                except Exception:
+                    pass
+                return {"url": url, "source": "unsplash", "alt": alt,
+                        "page_url": ((res.get("links") or {}).get("html") or ""),
+                        "page_title": desc}
+            if url:
+                log("info", f"unsplash: rejected candidate (bad title): {url[:100]}")
+    except Exception as e:
+        _record_source_failure(state, "unsplash", str(e))
+        log("warning", f"unsplash error: {e}")
+    return None
+
+
 # Rebuild #7.13: a 10-minute in-memory cache for KEYLESS photo
 # searches (Openverse / Wikimedia / Google Images / Bing Images).
 # One pick issues the same query many times (per story, per fallback
@@ -1350,7 +1419,8 @@ _FAILED_PHOTO_HOST_TTL_SECONDS = 600
 # "no results for this query" - an obscure topic with zero matches
 # must never disable a healthy source.
 PHOTO_SOURCE_NAMES = ("og_image", "pixabay", "pexels", "wikimedia",
-                      "openverse", "bing", "google_images")
+                      "openverse", "bing", "google_images", "unsplash",
+                      "article_images")
 PHOTO_SOURCE_LABELS = {
     "og_image": "Article og:image",
     "pixabay": "Pixabay",
@@ -1359,6 +1429,10 @@ PHOTO_SOURCE_LABELS = {
     "openverse": "Openverse",
     "bing": "Bing Images",
     "google_images": "Google Images",
+    # Rebuild #7.15: Unsplash (keyed, free) and article-body images
+    # (the article page's own <img> tags) are backup sources.
+    "unsplash": "Unsplash",
+    "article_images": "Article body images",
 }
 SOURCE_HEALTH_MAX_FAILURES = 3        # consecutive failures -> auto-disable
 SOURCE_HEALTH_COOLDOWN_HOURS = 24     # auto-disable duration
@@ -1396,11 +1470,14 @@ def _source_health_entry(state, name):
 def _source_configured(name):
     """False for keyed sources with no key configured (Pexels new-key
     issuance is PAUSED since Oct 2026 - a missing Pexels key is 'not
-    configured', never a failure)."""
+    configured', never a failure; Unsplash is the same - the key is
+    optional, rebuild #7.15)."""
     if name == "pexels":
         return bool(PEXELS_API_KEY)
     if name == "pixabay":
         return bool(PIXABAY_API_KEY)
+    if name == "unsplash":
+        return bool(UNSPLASH_ACCESS_KEY)
     return True
 
 
@@ -2147,6 +2224,41 @@ VISION_DOWN_JUNK_TITLE_PHRASES = ("cartoon", "clipart", "clip-art",
                                   "coloring", "colouring", "moral kids",
                                   "kids stories", "moral stories")
 
+# Rebuild #7.15 - STOCK-WATERMARK RULE (user order 2026-12-03: photos
+# must have NO stock logos/watermarks). Read this before changing
+# anything here - two DIFFERENT rules that must not be confused:
+#   (1) An incidental logo / text / watermark in the CORNER of a
+#       REAL news photograph is FINE (standing user rule since
+#       rebuild #7.10) - news photos carry outlet logos and captions,
+#       and they are accepted.
+#   (2) REJECTED is only an image that IS an unlicensed stock
+#       preview: a diagonal / repeated stock watermark (Getty Images,
+#       iStock, Shutterstock, Dreamstime, 123RF, Alamy) ACROSS the
+#       whole image, marking it as a preview nobody licensed. The
+#       vision gate flags it (WATERMARK in its answer - see
+#       _vision_prompt / _vision_gate) and the vision-down strict
+#       check rejects it by stock-preview host. The rejection reason
+#       logged everywhere is "watermarked_stock_preview".
+# A licensed stock photo used by a real news outlet (no visible
+# watermark) is FINE - vision accepts it. Only the vision-down host
+# fallback is conservative: it rejects a stock-hosted image it
+# cannot see, and the next candidate is tried - never a skip.
+STOCK_PREVIEW_HOSTS = ("gettyimages", "istockphoto", "shutterstock",
+                       "dreamstime", "123rf", "alamy")
+
+
+def _is_stock_preview_host(url):
+    """True when a URL is hosted on a stock-photo preview site (the
+    sites whose previews carry a diagonal/repeated watermark). Host
+    check ONLY - a real news outlet's domain never matches. Used by
+    the vision-down strict check; when vision CAN run, the image
+    itself is judged instead. Never raises."""
+    try:
+        netloc = (urlparse(str(url or "")).netloc or "").lower()
+    except Exception:
+        return False
+    return any(h in netloc for h in STOCK_PREVIEW_HOSTS)
+
 
 def _is_logo_image_url(url):
     """True if an image URL is a BARE logo / icon / generic graphic,
@@ -2247,6 +2359,226 @@ def _extract_redirect_url(html, base_url):
     return None
 
 
+# ---------------------------------------------------------------- rebuild #7.15
+# ARTICLE-BODY IMAGE FALLBACK (user order 2026-12-03: keep a backup
+# plan so a post never fails for want of a photo). When a story's
+# og:image is missing or dead, the SAME resolved article page's HTML
+# is parsed for <img> candidates - same story, same page, no new API,
+# no new key. Each candidate gets the SAME verification as og:image
+# (download + Pillow real-photo check + vision gate + vision-down
+# strict check). Tiny images, icons, logos, avatars and tracking
+# pixels are skipped (minimum size + filename/URL signals). Covered
+# by the #7.14 health tracker as its own source, "article_images":
+# a page that cannot be FETCHED is a service failure; zero usable
+# images on a fetched page is NOT a failure (the page simply has no
+# usable photo). A shared download budget bounds the run.
+ARTICLE_BODY_MAX_CANDIDATES = 8    # <img> candidates examined per article
+ARTICLE_BODY_MAX_TRIES = 3         # candidates downloaded per article
+ARTICLE_BODY_MAX_DOWNLOADS = 12    # image downloads per pick (shared budget)
+ARTICLE_BODY_MIN_WIDTH = 400       # same minimum as download_image
+ARTICLE_BODY_MIN_HEIGHT = 300
+# Filename / URL / alt / class words that mark an <img> as a logo,
+# icon, avatar or tracking pixel rather than a news photograph.
+# Checked against the image URL + alt/class text (lowercased).
+# "logo" here never rejects a REAL photo (rebuild #7.10) - but an
+# <img> whose own filename or class says "logo"/"avatar" IS the
+# site's logo/avatar, not the article's photo.
+ARTICLE_BODY_SKIP_WORDS = ("logo", "icon", "avatar", "author",
+                           "favicon", "sprite", "placeholder",
+                           "tracking", "pixel", "1x1", "spacer",
+                           "social-share", "share-icon")
+
+
+def _fetch_article_html(article_url):
+    """Fetch one resolved article page and return (html, final_url,
+    error). Follows redirects (requests) and resolves a Google News
+    link via _extract_redirect_url (max 1 redirect, like
+    fetch_og_image). Returns ("", final_url, error) on failure.
+    Never raises. The fetch is the "article_images" service call:
+    callers record a failure only when the page cannot be fetched."""
+    if not article_url or not str(article_url).startswith("http"):
+        return "", article_url or "", "no article URL"
+    try:
+        r = requests.get(article_url, timeout=20, allow_redirects=True,
+                         headers={"User-Agent": "Mozilla/5.0"})
+        if r.status_code != 200:
+            return "", article_url, f"HTTP {r.status_code}"
+        html = r.text or ""
+        final_url = r.url or article_url
+        final_host = (urlparse(final_url).netloc or "").lower()
+        if "news.google.com" in final_host:
+            target = _extract_redirect_url(html, final_url)
+            if target and "news.google.com" not in \
+                    (urlparse(target).netloc or "").lower():
+                try:
+                    r2 = requests.get(target, timeout=20,
+                                      allow_redirects=True,
+                                      headers={"User-Agent": "Mozilla/5.0"})
+                    if r2.status_code != 200:
+                        return "", target, f"HTTP {r2.status_code}"
+                    return r2.text or "", r2.url or target, ""
+                except Exception as e:
+                    return "", target, str(e)
+            return "", final_url, "Google News page did not resolve"
+        return html, final_url, ""
+    except Exception as e:
+        return "", article_url, str(e)
+
+
+def _article_body_image_candidates(html, base_url):
+    """<img> candidates from one article page's HTML, in page order:
+    [(url, alt)]. Skips data: URIs, logo/icon/avatar URLs
+    (_is_logo_image_url), <img> tags whose width/height attributes
+    declare a size below the minimum (a percentage width like
+    width="100%" is NOT a pixel size and is ignored), filenames /
+    alt / class naming a logo, icon, avatar or tracking pixel, and
+    .svg/.gif/.webp files (download_image only accepts JPEG/PNG, so
+    they would fail verification anyway - skipping them saves the
+    download). Resolves relative URLs against the page URL, dedupes,
+    caps at ARTICLE_BODY_MAX_CANDIDATES. Never raises."""
+    out = []
+    seen = set()
+    if not html:
+        return out
+    try:
+        for m in re.finditer(r"<img\b[^>]*>", html or "", re.IGNORECASE):
+            tag = m.group(0)
+            srcm = re.search(
+                r"""(?:src|data-src|data-lazy-src)=["']([^"']+)["']""",
+                tag, re.IGNORECASE)
+            src = (srcm.group(1) or "").strip() if srcm else ""
+            if not src:
+                ssm = re.search(r"""srcset=["']([^"']+)["']""",
+                                tag, re.IGNORECASE)
+                if ssm:
+                    parts = [p.strip().split()[0]
+                             for p in ssm.group(1).split(",") if p.strip()]
+                    src = parts[-1] if parts else ""
+            if not src or src.startswith("data:"):
+                continue
+            # Minimum size: an <img> that declares itself smaller
+            # than a news photo is an icon/thumbnail, not the photo.
+            wm = re.search(r"""width=["']?(\d+)(%?)""", tag, re.IGNORECASE)
+            hm = re.search(r"""height=["']?(\d+)(%?)""", tag, re.IGNORECASE)
+            if wm and not wm.group(2) \
+                    and int(wm.group(1)) < ARTICLE_BODY_MIN_WIDTH:
+                continue
+            if hm and not hm.group(2) \
+                    and int(hm.group(1)) < ARTICLE_BODY_MIN_HEIGHT:
+                continue
+            url = urljoin(base_url or "", src)
+            if not url.lower().startswith("http"):
+                continue
+            if url in seen:
+                continue
+            seen.add(url)
+            if _is_logo_image_url(url):
+                continue
+            if url.lower().split("?")[0].endswith((".svg", ".gif", ".webp")):
+                continue
+            altm = re.search(r"""alt=["']([^"']*)["']""", tag, re.IGNORECASE)
+            clsm = re.search(r"""class=["']([^"']*)["']""", tag, re.IGNORECASE)
+            sig = ((altm.group(1) if altm else "") + " " +
+                   (clsm.group(1) if clsm else "") + " " + url.lower())
+            if any(w in sig.lower() for w in ARTICLE_BODY_SKIP_WORDS):
+                continue
+            out.append((url, (altm.group(1) if altm else "").strip()))
+            if len(out) >= ARTICLE_BODY_MAX_CANDIDATES:
+                break
+    except Exception:
+        pass
+    return out
+
+
+def _article_body_images(article_url, headline, vision, state=None,
+                         budget=None):
+    """Try the article-body images of ONE resolved article page, in
+    order, with the SAME verification as og:image: relevance
+    (_photo_relevant on the article's own page title), download +
+    Pillow real-photo check (download_image), Gemini vision gate
+    (a vision NO tries the next candidate; a watermarked stock
+    preview is rejected with reason "watermarked_stock_preview"),
+    and the vision-down strict check. Returns a photo dict with
+    local_path, or None. budget is a shared {"used": n, "max": m}
+    dict (downloads across the whole pick); when it runs out, no
+    more candidates are downloaded. Health ("article_images"): a
+    fetch failure is a service failure; zero usable images on a
+    fetched page is NOT a failure (the page simply has no usable
+    photo). Never raises."""
+    if budget is None:
+        budget = {"used": 0, "max": ARTICLE_BODY_MAX_DOWNLOADS}
+    if vision is None:
+        vision = {"used": 0}
+    if not article_url:
+        return None
+    html, final_url, err = _fetch_article_html(article_url)
+    if err:
+        _record_source_failure(state, "article_images", err)
+        log("info", f"article images: page fetch failed for "
+                    f"{article_url[:100]} ({err})")
+        return None
+    # The page fetched: a missing usable image is NOT a service
+    # failure (the page simply has no usable photo).
+    _record_source_success(state, "article_images")
+    title = ""
+    tm = (re.search(r'<title[^>]*>([^<]{1,200})</title>', html, re.IGNORECASE)
+          or re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']',
+                       html, re.IGNORECASE))
+    if tm:
+        title = tm.group(1).strip()
+    rel, rel_reason = _photo_relevant(final_url, title, headline)
+    if not rel:
+        log("info", f"article images: page not about "
+                    f"'{headline[:50]}' ({rel_reason})")
+        return None
+    cands = _article_body_image_candidates(html, final_url)
+    log("info", f"article images: {len(cands)} candidate(s) on "
+                f"{final_url[:100]}")
+    tried = 0
+    for url, alt in cands:
+        if tried >= ARTICLE_BODY_MAX_TRIES:
+            break
+        if budget.get("used", 0) >= budget.get("max", ARTICLE_BODY_MAX_DOWNLOADS):
+            log("info", "article images: download budget reached - stopping")
+            break
+        if _is_pollinations_url(url):
+            continue
+        host = (urlparse(url).netloc or "").lower()
+        if host and host in _FAILED_PHOTO_HOSTS and \
+                time.time() - _FAILED_PHOTO_HOSTS[host] < _FAILED_PHOTO_HOST_TTL_SECONDS:
+            log("info", f"article images: skipped (host {host} failed recently): {url[:100]}")
+            continue
+        tried += 1
+        budget["used"] = budget.get("used", 0) + 1
+        local = download_image(url, headline)
+        if not local:
+            if host:
+                _FAILED_PHOTO_HOSTS[host] = time.time()
+            log("info", f"article images: rejected (download/verify failed): {url[:100]}")
+            continue
+        gate = _vision_gate(local, headline, vision)
+        if (vision or {}).get("watermark"):
+            log("info", f"article images: rejected "
+                        f"(watermarked_stock_preview): {url[:100]}")
+            continue
+        if gate is False:
+            log("info", f"article images: rejected (vision NO): {url[:100]}")
+            continue
+        if gate is None:
+            ok, why = _photo_strict_when_vision_down(
+                url, final_url, title, alt, headline, require_title=False)
+            if not ok:
+                log("info", f"article images: rejected (vision down, "
+                            f"strict check): {url[:100]} - {why}")
+                continue
+        log("info", f"article images: ACCEPTED photo for "
+                    f"'{headline[:60]}': {url[:100]}")
+        return {"url": url, "source": "article_images",
+                "alt": alt or headline, "local_path": local,
+                "page_url": final_url, "page_title": title}
+    return None
+
+
 def _news_photo(topic, state=None):
     """A REAL image from online news for a topic (rebuild #7).
     Uses Google News RSS (verify_news) and takes the first article
@@ -2302,6 +2634,15 @@ def _news_photo(topic, state=None):
             # failure falls back to the keyword check, which
             # fetch_og_image already passed.
             gate = _vision_gate(local, topic, vision)
+            if (vision or {}).get("watermark"):
+                # Rebuild #7.15: a visibly watermarked stock preview
+                # is rejected even when vision would otherwise accept
+                # it - reason "watermarked_stock_preview". The next
+                # candidate / real-photo fallback is tried.
+                log("info", f"photo candidate for '{topic}': "
+                            f"'{(item.get('title') or '')[:50]}' - rejected "
+                            "(watermarked_stock_preview)")
+                continue
             if gate is False:
                 log("info", f"photo candidate for '{topic}': "
                             f"'{(item.get('title') or '')[:50]}' - rejected "
@@ -2327,6 +2668,21 @@ def _news_photo(topic, state=None):
         log("info", f"photo candidate for '{topic}': "
                     f"'{(item.get('title') or '')[:50]}' - rejected "
                     "(og:image download failed)")
+    # Rebuild #7.15, step 1.5: ARTICLE-BODY fallback - no article's
+    # og:image worked, so parse each tried article's own page for
+    # <img> candidates (same story, same page) before falling back
+    # to a generic real-photo search. Bounded by a shared download
+    # budget (9 downloads for this lookup).
+    body_budget = {"used": 0, "max": 9}
+    for item in (items or [])[:5]:
+        link = (item.get("link") or "").strip()
+        if not link:
+            continue
+        resolved = _resolve_article_url(link)
+        photo = _article_body_images(resolved, topic, vision, state,
+                                     budget=body_budget)
+        if photo and photo.get("local_path"):
+            return photo
     # Rebuild #7.3: no article image worked - search real-photo
     # sources for this topic instead of giving up.
     photo = _real_photo_for_topic(topic, vision, state)
@@ -2563,19 +2919,33 @@ def _vision_prompt(headline, person_names):
     overlay_ok = ("A logo, text, caption or watermark overlaid on "
                   "the photo is fine - judge the photo itself, not "
                   "the overlay. ")
+    # Rebuild #7.15: STOCK-WATERMARK rule - the model must flag a
+    # diagonal / repeated stock watermark (Getty Images, iStock,
+    # Shutterstock, Dreamstime, 123RF, Alamy text ACROSS the photo)
+    # by writing WATERMARK right after YES or NO, so the caller can
+    # reject the unlicensed preview. A small logo or text in a
+    # corner is NOT a stock watermark - it must NOT be flagged
+    # (that rule is unchanged: a corner logo on a real photo is FINE).
+    watermark_note = ("If the photo carries a repeated or diagonal "
+                      "stock watermark across the image (Getty Images, "
+                      "iStock, Shutterstock, Dreamstime, 123RF or Alamy "
+                      "text over the photo itself), write WATERMARK "
+                      "right after YES or NO. A small logo or text in "
+                      "a corner is NOT a stock watermark - do not "
+                      "flag it. ")
     if person_names:
         names = " and ".join(person_names[:2])
         return (f"News headline: \"{headline}\"\n"
                 f"Does this photo clearly show {names}? "
                 "Answer YES only if the named person is clearly visible "
-                "in the photo. " + overlay_ok +
+                "in the photo. " + overlay_ok + watermark_note +
                 "Answer NO if the photo shows someone else, "
                 "a product, a cartoon, a chart, a poster, or anything "
                 "unrelated. Reply with YES or NO first, then one short reason.")
     return (f"News headline: \"{headline}\"\n"
             "Does this photo show the people, place or event in this "
             "headline? Answer YES only if the photo clearly matches the "
-            "headline. " + overlay_ok +
+            "headline. " + overlay_ok + watermark_note +
             "Answer NO if it shows a product, a cartoon, a "
             "chart, a poster, a different person, or anything unrelated. "
             "Reply with YES or NO first, then one short reason.")
@@ -2677,9 +3047,22 @@ def _vision_gate(local_path, headline, vision_state):
     which already passed for this candidate). Budget: at most
     VISION_MAX_CHECKS_PER_POST vision calls per post (vision_state
     is a shared {"used": n} dict); when the budget is used up, later
-    candidates are decided by the keyword check alone. Never raises."""
+    candidates are decided by the keyword check alone. Rebuild
+    #7.15: the gate also sets vision_state["watermark"] = True when
+    Gemini flags a stock watermark (WATERMARK right after YES/NO -
+    see _vision_prompt); the CALLER must check that flag and reject
+    the image as a watermarked stock preview (reason
+    "watermarked_stock_preview") even when the gate returns True.
+    The flag is reset to False on every gate call. Never raises."""
     if vision_state is None:
         vision_state = {"used": 0}
+    # Rebuild #7.15: reset the stock-watermark flag on EVERY gate
+    # call - including the early returns below (budget used up /
+    # image could not be prepared). The flag must reflect ONLY this
+    # call: a stale True from a previous watermarked candidate would
+    # falsely reject every later candidate once the vision budget is
+    # exhausted.
+    vision_state["watermark"] = False
     if vision_state.get("used", 0) >= VISION_MAX_CHECKS_PER_POST:
         log("info", "vision: budget used "
                     f"({VISION_MAX_CHECKS_PER_POST} checks) - keyword "
@@ -2693,6 +3076,16 @@ def _vision_gate(local_path, headline, vision_state):
     vision_state["used"] = vision_state.get("used", 0) + 1
     names = _headline_person_names(headline)
     ok, reason = _gemini_vision_check(b64, mime, headline, names)
+    # Rebuild #7.15: the model writes WATERMARK as the first word of
+    # its reason when the image is a stock preview (see
+    # _vision_prompt). "WATERMARKED" counts too. A reason that merely
+    # mentions "no watermark" later in the sentence does NOT count -
+    # only the first word is read.
+    _wm_first = re.split(r"[^A-Za-z]+", (reason or "").strip(), maxsplit=1)
+    if _wm_first and _wm_first[0].upper().startswith("WATERMARK"):
+        vision_state["watermark"] = True
+        log("info", f"vision: WATERMARK - stock preview flagged for "
+                    f"'{headline[:50]}' ({reason})")
     if ok is True:
         log("info", f"vision: YES - photo matches '{headline[:50]}' "
                     f"({reason})")
@@ -2761,9 +3154,11 @@ def _photo_strict_when_vision_down(url, page_url, page_title, alt,
     weak keyword match alone. Rebuild #7.12 (live failures 2026-11-25:
     an Iranian flag on a Saudi/Yemen Hodeidah story and a "MORAL KIDS
     STORIES" cartoon on a US election story both passed _photo_relevant
-    on 2 generic words while vision was 429-down). Two bars: (1) the
+    on 2 generic words while vision was 429-down). Three bars: (1) the
     image must not be a flag-only / cartoon / clipart / kids-story
     graphic (image URL, host, alt text or page title signals); (2) the
+    image must not be hosted on, or linked from, a stock-preview
+    site (rebuild #7.15 - reason "watermarked_stock_preview"); (3) the
     source page TITLE must contain at least 2 of the story's key
     entities - the page must be a news article ABOUT the story, not a
     page that merely mentions two words in its URL. When the page has
@@ -2778,6 +3173,16 @@ def _photo_strict_when_vision_down(url, page_url, page_title, alt,
         netloc = urlparse(u).netloc
         if any(h in netloc for h in VISION_DOWN_JUNK_HOSTS):
             return False, "image from a clipart/vector host"
+        # Rebuild #7.15: STOCK-WATERMARK rule, vision-down fallback
+        # (see the STOCK-WATERMARK RULE comment above
+        # STOCK_PREVIEW_HOSTS): when vision cannot run, an image
+        # hosted on - or linked from - a stock-preview site is
+        # rejected as an unlicensed stock preview (reason
+        # "watermarked_stock_preview"). Host check ONLY: a real news
+        # outlet's domain never matches, and a real news photo with a
+        # corner logo is never rejected here.
+        if _is_stock_preview_host(u) or _is_stock_preview_host(page_url):
+            return False, "watermarked_stock_preview"
         parsed = urlparse(u)
         stem = parsed.path.rsplit("/", 1)[-1]
         stem = stem.rsplit(".", 1)[0] if "." in stem else stem
@@ -3965,6 +4370,8 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=Non
     >=400px wide, not a bare logo) in download_image, and the Gemini
     vision gate. Returns (photo_dict_or_None, tried_downloads). Never
     raises."""
+    if vision is None:
+        vision = {"used": 0}
     # Rebuild #7.14: TRUE FAILOVER CHAIN - every configured source
     # is tried in order (keyed sources first, then keyless), and a
     # source that is auto-disabled or unconfigured is skipped WITHOUT
@@ -3981,6 +4388,15 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=Non
     if _source_available(state, "pixabay"):
         try:
             found = _pixabay_photo(query, state)
+        except Exception:
+            found = None
+        if found:
+            cands.append(found)
+    # Rebuild #7.15: Unsplash sits after Pixabay and before the
+    # keyless sources (free, no watermarks, high quality).
+    if _source_available(state, "unsplash"):
+        try:
+            found = _unsplash_photo(query, state)
         except Exception:
             found = None
         if found:
@@ -4052,6 +4468,13 @@ def _try_photo_query(query, topic, vision, tried_downloads, relevance, state=Non
         local = download_image(url, topic)
         if local:
             gate = _vision_gate(local, topic, vision)
+            if (vision or {}).get("watermark"):
+                # Rebuild #7.15: a visibly watermarked stock preview
+                # is rejected even when vision would otherwise accept
+                # it - reason "watermarked_stock_preview".
+                log("info", f"photo: rejected "
+                            f"(watermarked_stock_preview): {url[:100]}")
+                continue
             if gate is False:
                 log("info", f"photo: rejected (vision NO): {url[:100]}")
                 continue
@@ -4174,6 +4597,10 @@ def _pick_fresh_promo_news(card, state):
     # this pick - at most VISION_MAX_CHECKS_PER_POST per post; the
     # same budget covers the og:image gate and the fallback search,
     # so one post can never burn more than 6 vision calls.
+    # Rebuild #7.15: shared article-body image download budget for
+    # this pick (og:image missed -> body images, before the
+    # real-photo search).
+    body_budget = {"used": 0, "max": ARTICLE_BODY_MAX_DOWNLOADS}
     seen_imgs = set()    # image URLs already rejected this pick - the
     # same logo must never be fetched/downloaded twice in one run
     tried_fallback = set()  # normalised headlines already fallback-searched
@@ -4309,7 +4736,16 @@ def _pick_fresh_promo_news(card, state):
                     # back to the #7.6 keyword check in
                     # fetch_og_image, which already passed.
                     gate = _vision_gate(local, headline, vision)
-                    if gate is False:
+                    if (vision or {}).get("watermark"):
+                        # Rebuild #7.15: a visibly watermarked stock
+                        # preview is rejected even when vision would
+                        # otherwise accept it - reason
+                        # "watermarked_stock_preview". The real-photo
+                        # fallback below runs for the same story.
+                        seen_imgs.add(img)
+                        log("info", f"photo candidate: '{headline[:60]}' - "
+                                    "rejected (watermarked_stock_preview)")
+                    elif gate is False:
                         seen_imgs.add(img)
                         log("info", f"photo candidate: '{headline[:60]}' - "
                                     "rejected (vision NO - photo does not "
@@ -4353,6 +4789,24 @@ def _pick_fresh_promo_news(card, state):
                     seen_imgs.add(img)
                     log("info", f"photo candidate: '{headline[:60]}' - "
                                 "rejected (og:image download failed)")
+            # 1.5) Article-body fallback (rebuild #7.15): the story's
+            # own article page is parsed for <img> candidates - same
+            # story, same page, same verification as og:image. Runs
+            # when the og:image yielded nothing (missing, logo, AI,
+            # vision NO, download failed). Skipped for an AI-image
+            # story (skip_fallback).
+            if not skip_fallback:
+                body_photo = _article_body_images(
+                    article_url, headline, vision, state,
+                    budget=body_budget)
+                if body_photo and body_photo.get("local_path"):
+                    cat = category_of.get(_norm_news_key(topic))
+                    if cat:
+                        log("info", f"promo category: {cat}")
+                    log("info", f"photo candidate: '{headline[:60]}' - "
+                                "ACCEPTED article-body image")
+                    body_photo.setdefault("article_url", link)
+                    return topic, headline, body_photo
             # 2) Real-photo fallback (rebuild #7.3, user order): a REAL
             # photo for this story from real-photo sources (Openverse /
             # Pexels / Pixabay / Wikimedia / Google Images / Bing
@@ -6995,9 +7449,22 @@ def _card_bluesky_post(card, state, article, promo=False):
                 log("warning", f"card '{name}': no photo, skipped - article image "
                                "could not be downloaded/verified")
                 return False
-            if _vision_gate(local, title, {"used": 0}) is False:
+            _vg = {"used": 0}  # Rebuild #7.15: a named dict so the
+            # stock-watermark flag survives the gate call (a fresh
+            # inline dict would discard it).
+            if _vision_gate(local, title, _vg) is False:
                 log("info", f"card '{name}': article image failed the "
                             "vision check - searching for a real photo")
+                need_replacement = True
+                local = None
+            elif _vg.get("watermark"):
+                # Rebuild #7.15: a visibly watermarked stock preview
+                # is rejected even when vision would otherwise accept
+                # it - reason "watermarked_stock_preview". Falls back
+                # to a real-photo search, like a vision NO.
+                log("info", f"card '{name}': article image rejected "
+                            "(watermarked_stock_preview) - searching for "
+                            "a real photo")
                 need_replacement = True
                 local = None
         if need_replacement:
@@ -7977,6 +8444,10 @@ def health_check(state=None):
         "ok": bool(os.environ.get("PEXELS_API_KEY")),
         "detail": "key present" if os.environ.get("PEXELS_API_KEY")
                   else "no key (fallback: Pixabay / Openverse / Pollinations)"}
+    health["unsplash"] = {
+        "ok": bool(os.environ.get("UNSPLASH_ACCESS_KEY")),
+        "detail": "key present" if os.environ.get("UNSPLASH_ACCESS_KEY")
+                  else "no key (optional - Pixabay / Openverse cover photos)"}
     if not health["gemini"]["ok"]:
         record_issue("error", "health",
                      "Gemini keys missing - articles cannot be written")
@@ -8094,6 +8565,21 @@ def run_source_health_check(state):
         report["photo_sources"]["pexels"] = {
             "status": "not_configured",
             "detail": "no key - Pexels new-key issuance paused"}
+    # Rebuild #7.15: Unsplash probe - skips cleanly when no key is
+    # configured (optional source, never a failure).
+    if UNSPLASH_ACCESS_KEY:
+        ok, detail = _probe_http_json(
+            "https://api.unsplash.com/search/photos",
+            {"query": "news", "per_page": 1,
+             "client_id": UNSPLASH_ACCESS_KEY},
+            None, "unsplash", state)
+        report["photo_sources"]["unsplash"] = {
+            "status": "up" if ok else "down", "detail": detail}
+    else:
+        _mark_source_not_configured(state, "unsplash")
+        report["photo_sources"]["unsplash"] = {
+            "status": "not_configured",
+            "detail": "no UNSPLASH_ACCESS_KEY secret (optional)"}
     ok, detail = _probe_http_json(
         "https://commons.wikimedia.org/w/api.php",
         {"action": "query", "list": "search", "srsearch": "news",
@@ -8129,6 +8615,28 @@ def run_source_health_check(state):
         "status": "up" if _probe_og_image(state) else "down",
         "detail": "BBC og:image verified"
         if _source_status(state, "og_image") == "up" else "probe failed"}
+    # Rebuild #7.15: article_images probe - a FIXED known news page
+    # (the BBC homepage, the same stable page as the og:image probe),
+    # never a live post. A single article URL was NOT used: one
+    # article can be removed or redirected, which would fake a
+    # permanent "down". A fetch failure is a service failure; a page
+    # with no usable image is NOT a failure.
+    try:
+        _ahtml, _afinal, _aerr = _fetch_article_html("https://www.bbc.com/")
+        if _aerr:
+            _record_source_failure(state, "article_images", _aerr)
+            report["photo_sources"]["article_images"] = {
+                "status": "down", "detail": _aerr[:100]}
+        else:
+            _acands = _article_body_image_candidates(_ahtml, _afinal)
+            _record_source_success(state, "article_images")
+            report["photo_sources"]["article_images"] = {
+                "status": "up",
+                "detail": f"{len(_acands)} body image candidate(s) on probe page"}
+    except Exception as _ae:
+        _record_source_failure(state, "article_images", str(_ae))
+        report["photo_sources"]["article_images"] = {
+            "status": "down", "detail": str(_ae)[:100]}
     # --- Bluesky login (first configured account; only the status
     # and the error text are ever logged - never a credential).
     try:
