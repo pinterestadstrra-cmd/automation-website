@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T03:52:10.141654+00:00",
-  "last_run": "2026-12-03T03:50:53.312141+00:00",
-  "runs": 368,
+  "generated_at": "2026-12-03T04:48:14.586382+00:00",
+  "last_run": "2026-12-03T04:48:09.373500+00:00",
+  "runs": 369,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 1
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -94,11 +94,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-03T10:07:09.800958+06:00",
-        "2026-12-03T10:22:09.800958+06:00",
-        "2026-12-03T10:37:09.800958+06:00",
         "2026-12-03T10:52:09.800958+06:00",
-        "2026-12-03T11:07:09.800958+06:00"
+        "2026-12-03T11:07:09.800958+06:00",
+        "2026-12-03T11:22:09.800958+06:00",
+        "2026-12-03T11:37:09.800958+06:00",
+        "2026-12-03T11:52:09.800958+06:00"
       ],
       "next_post_times": [
         "2026-12-03T10:55:00+06:00",
@@ -166,11 +166,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-03T10:06:24.547597+06:00",
-        "2026-12-03T10:21:24.547597+06:00",
-        "2026-12-03T10:36:24.547597+06:00",
         "2026-12-03T10:51:24.547597+06:00",
-        "2026-12-03T11:06:24.547597+06:00"
+        "2026-12-03T11:06:24.547597+06:00",
+        "2026-12-03T11:21:24.547597+06:00",
+        "2026-12-03T11:36:24.547597+06:00",
+        "2026-12-03T11:51:24.547597+06:00"
       ],
       "next_post_times": [
         "2026-12-03T12:00:00+06:00",
@@ -222,30 +222,12 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "@markoxd.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "@markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "reddit_accounts_detail": [],
   "tumblr_accounts_detail": [],
   "threads_accounts_detail": [],
-  "mastodon_accounts_detail": [
-    {
-      "key": "mastodon.social",
-      "instance": "https://mastodon.social",
-      "username": "",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "mastodon_accounts_detail": [],
   "telegram_accounts_detail": [],
   "nostr_accounts_detail": [],
   "lemmy_accounts_detail": [],
@@ -260,12 +242,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "reddit": {
       "ok": false,
@@ -280,8 +262,8 @@
       "detail": "no THREADS_ACCOUNTS secret"
     },
     "mastodon": {
-      "ok": true,
-      "detail": "1 account(s)"
+      "ok": false,
+      "detail": "no MASTODON_ACCOUNTS secret"
     },
     "telegram": {
       "ok": false,
@@ -302,10 +284,16 @@
   },
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-03T03:50:53.408117+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-03T04:48:09.376697+00:00"
+    },
+    {
+      "level": "warning",
+      "code": "health",
+      "message": "Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "time": "2026-12-03T04:48:09.378250+00:00"
     }
   ],
   "dry_run": false,
@@ -314,19 +302,73 @@
     "open": false
   },
   "trending": [
-    "Name a quote from Star Trek",
-    "Trump says no Iran deal needed",
-    "This year's personal accomplishments",
-    "Nvidia corruption allegations",
+    "Anthropic details AI cryptography attack",
+    "Favorite R.E.M. songs",
+    "Bluesky Wrapped 2026",
     "Trump's ties to Jensen Huang",
+    "Renaming John Wayne Airport",
     "Warren Buffett dies at 96",
-    "Actor Chi McBride dies",
-    "Spotify Wrapped audio twins",
-    "November becomes first month above 2C",
-    "Ford recalls SUVs over carbon monoxide"
+    "Name a quote from Star Trek",
+    "ICE plans social media monitoring",
+    "Nvidia corruption allegations",
+    "Avengers: Doomsday surprise characters reported"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-03T04:48:14.203291+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-03T04:48:14.201574+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-03T04:48:13.725311+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-03T04:48:09.381064+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] Mastodon card(s) exist but no Mastodon account - add one in the Mastodon tab",
+      "created_at": "2026-12-03T04:48:09.378256+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-03T04:48:09.376705+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #369 started (--only blogger)",
+      "created_at": "2026-12-03T04:48:09.373533+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-03T03:52:10.144423+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Name a quote from Star Trek', 'Trump says no Iran deal needed', \"This year's personal accomplishments\", 'Nvidia corruption allegations', \"Trump's ties to Jensen Huang\"]",
+      "created_at": "2026-12-03T03:52:10.025112+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'mastodon.social' ran (skipped: post failed or skipped)",
@@ -571,60 +613,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'US House passes bill to force further Epstein file'): https://printable-us-map.com/wp-content/uploads/2025/09/map-of-the-united-states-nations-online-proj (page: https://americanenglishpodcast.com/120-5-minute-english-geography-of-the-us/ | Labeled Geographical  - only 0 of 9 key entities in the source page)",
       "created_at": "2026-12-03T03:51:27.271282+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US House passes bill to force further Epstein file'): http://www.vidiani.com/maps/maps_of_north_america/maps_of_usa/detailed_geographic_map_of_USA.jpg (page: https://printable-us-map.com/labeled-geographical-map-of-usa/ | Geographic United States Map - Ocont - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-03T03:51:27.270061+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US House passes bill to force further Epstein file'): http://2.bp.blogspot.com/-ye4t_DY4O8M/TCFE3It_ngI/AAAAAAAAAF0/IuDk3hhFIPU/s1600/usa.jpg (page: https://www.worldmap1.com/us-political-map-with-capital-washington,-most-important-cities-rivers-and - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-03T03:51:27.268731+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'US House passes bill to force further Epstein file releases'",
-      "created_at": "2026-12-03T03:51:27.263885+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'US House passes bill to force further Epstein file releases'",
-      "created_at": "2026-12-03T03:51:27.127661+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'US House passes bill to force further Epstein file releases'",
-      "created_at": "2026-12-03T03:51:26.987962+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'US House passes bill to force further Epstein file releases'",
-      "created_at": "2026-12-03T03:51:26.960212+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: API key not configured - skipping",
-      "created_at": "2026-12-03T03:51:26.718454+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pexels: API key not configured - skipping",
-      "created_at": "2026-12-03T03:51:26.716949+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US House passes bill to force further Epstein file'): https://daramap.com/wp-content/uploads/2026/01/map-of-usa-united-states-of-america-gis-geography.jpg (page: http://www.worldmap1.com/usa-map.asp | Us Geography States Map - Dara MAP - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-03T03:51:26.715332+00:00",
       "card": ""
     }
   ]
