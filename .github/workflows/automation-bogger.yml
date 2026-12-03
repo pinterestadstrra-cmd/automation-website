@@ -13,6 +13,9 @@
 #   BLOG_ID               Blogger blog id
 #   PEXELS_API_KEY        (optional) Pexels free key for photos
 #   PIXABAY_API_KEY       (optional) Pixabay free key for photos
+#   UNSPLASH_ACCESS_KEY   (optional) Unsplash free Access Key for photos
+#                         (rebuild #7.15: register a free app at
+#                         unsplash.com/developers - demo 50 req/hour)
 #   ADMIN_PASSWORD        dashboard password (also used by the web UI)
 name: Automation Blogger
 
@@ -55,6 +58,7 @@ jobs:
           BLOG_ID: ${{ secrets.BLOG_ID }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
 
       - name: Commit state back (dedup + activity)

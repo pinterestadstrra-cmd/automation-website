@@ -14,6 +14,9 @@
 #                         (new-key issuance is PAUSED since Oct 2026 -
 #                         without a key Pexels reports not_configured)
 #   PIXABAY_API_KEY       (optional) Pixabay free key for photos
+#   UNSPLASH_ACCESS_KEY   (optional) Unsplash free Access Key for photos
+#                         (rebuild #7.15: register a free app at
+#                         unsplash.com/developers - demo 50 req/hour)
 name: Automation Health Check
 
 concurrency:
@@ -49,6 +52,7 @@ jobs:
           BLOG_ID: ${{ secrets.BLOG_ID }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
 
       - name: Commit health report back
         if: always()
