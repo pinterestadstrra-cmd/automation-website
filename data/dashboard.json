@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T15:30:43.870530+00:00",
-  "last_run": "2026-12-04T15:29:01.819254+00:00",
-  "runs": 410,
+  "generated_at": "2026-12-04T15:39:43.055330+00:00",
+  "last_run": "2026-12-04T15:39:26.682522+00:00",
+  "runs": 411,
   "stats": {
     "blogger_today": 0,
-    "replies_today": 16,
+    "replies_today": 0,
     "total_posts": 0,
-    "total_replies": 16,
-    "accounts": 3
+    "total_replies": 0,
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 5
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 6
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T15:29:01.820254+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T15:39:26.683554+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Trump hints at Epstein bill veto",
     "Toby Fox's wife and child",
-    "US payrolls fall in November",
-    "Trump insults Collins over Huang question",
+    "Commerce pays Trump Jr.-linked startup",
     "Musk says many people seem like NPCs",
     "NSA urges post-quantum encryption shift",
-    "Taco Bell's butter chicken chalupa",
     "Bluesky Wrapped 2026",
-    "Bird photography",
-    "Dispatch season 2 announced"
+    "Boreen daily trivia scores",
+    "Harry Potter crew flies trans flag",
+    "Advent calendar day 3",
+    "Warren Buffett dies at 96"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T15:39:43.034412+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T15:39:43.033044+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-04T15:39:41.749237+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T15:39:26.684227+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T15:39:26.683563+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #411 started (--only blogger)",
+      "created_at": "2026-12-04T15:39:26.682547+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T15:30:43.872024+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump hints at Epstein bill veto', \"Toby Fox's wife and child\", 'US payrolls fall in November', 'Trump insults Collins over Huang question', 'Musk says many people seem like NPCs']",
+      "created_at": "2026-12-04T15:30:43.867820+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (ok - 16 replies sent)",
@@ -731,54 +756,6 @@
       "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-04T15:29:54.158604+00:00",
       "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-04T15:29:54.106391+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-04T15:29:54.057151+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-04T15:29:53.992996+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-04T15:29:53.856323+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "promo: no news at all in Political / War after checking every source - nothing to post (hard failure, not a skip; no fallback to other categories)",
-      "created_at": "2026-12-04T15:29:53.855589+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: photo search done - 0 candidate(s) tried, 0 fresh stories with a photo attempt, 0 real-photo search(es), no usable photo",
-      "created_at": "2026-12-04T15:29:53.854417+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD' ran (skipped: no fresh news)",
-      "created_at": "2026-12-04T15:29:41.881251+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "card 'Marko XD': no photo, skipped - Bluesky post needs a verified real news photo",
-      "created_at": "2026-12-04T15:29:41.880498+00:00",
-      "card": "Marko XD"
     }
   ]
 }
