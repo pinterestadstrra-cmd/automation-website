@@ -1,6 +1,84 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-04T03:38:12.952074+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-04T03:38:12.951146+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-04T03:38:12.950236+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-04T03:38:12.949219+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-04T03:38:12.948190+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-04T03:38:12.947238+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-04T03:38:12.946212+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-04T03:38:12.945165+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-04T03:38:12.944028+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-04T03:38:12.942258+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-04T03:38:12.750538+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-04T03:38:12.632851+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-04T03:38:12.584723+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-04T03:27:13.408159+00:00",
     "card": ""
@@ -2920,83 +2998,5 @@
     "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
     "created_at": "2026-12-04T01:32:34.651713+00:00",
     "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-    "created_at": "2026-12-04T01:32:34.650567+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-04T01:32:34.649374+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-04T01:32:34.562661+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-04T01:32:34.433036+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-04T01:32:34.282483+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-04T01:32:34.191201+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-04T01:32:33.585410+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-04T01:32:33.442489+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-04T01:32:33.313169+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-04T01:32:33.207159+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-04T01:32:33.082342+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-04T01:32:32.944249+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-04T01:32:32.852453+00:00",
-    "card": ""
   }
 ]

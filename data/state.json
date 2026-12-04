@@ -632,6 +632,20 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "USA political news",
+        "headline": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://i.abcnewsfe.com/a/7b88cf95-f80b-4972-9d8a-1d5137a6e6e7/james-comey-ap-jef-260427_1777315065709_hpMain.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "James Comey",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk?oc=5",
+        "hook": "Wait, James Comey is actually on the list?! 🚨 The Trump administration's full target list just leaked, and the names on here are wild. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T03:25:57.011228+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "USA political news",
@@ -671,32 +685,18 @@
         "strict_photo": true,
         "prepared_at": "2026-12-04T03:26:56.997388+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "USA political news",
-        "headline": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "https://i.abcnewsfe.com/a/7b88cf95-f80b-4972-9d8a-1d5137a6e6e7/james-comey-ap-jef-260427_1777315065709_hpMain.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "James Comey",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk?oc=5",
-        "hook": "Wait, James Comey is actually on the list?! 🚨 The Trump administration's full target list just leaked, and the names on here are wild. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T03:25:57.011228+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 0,
-      "failures": 5,
-      "consecutive": 5,
-      "last_error": "HTTP 429",
-      "last_success": "",
-      "last_check": "2026-12-04T03:24:08.034537+00:00",
-      "disabled_until": "2026-12-04T21:31:07.479114+00:00",
-      "status": "down"
+    "article_images": {
+      "success": 1,
+      "failures": 59,
+      "consecutive": 0,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-04T03:38:12.632836+00:00",
+      "last_check": "2026-12-04T03:38:12.632846+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "pexels": {
       "success": 0,
@@ -704,19 +704,29 @@
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "unknown"
+      "status": "not_configured"
     },
     "wikimedia": {
       "success": 0,
-      "failures": 3,
-      "consecutive": 3,
+      "failures": 4,
+      "consecutive": 4,
       "last_error": "HTTP 429",
       "last_success": "",
-      "last_check": "2026-12-03T06:56:39.952775+00:00",
+      "last_check": "2026-12-04T03:38:10.627710+00:00",
       "disabled_until": "2026-12-04T06:56:39.952787+00:00",
-      "status": "disabled"
+      "status": "down"
+    },
+    "pixabay": {
+      "success": 286,
+      "failures": 22,
+      "consecutive": 1,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-04T03:26:16.899596+00:00",
+      "last_check": "2026-12-04T03:38:09.873692+00:00",
+      "disabled_until": "",
+      "status": "down"
     },
     "unsplash": {
       "success": 0,
@@ -724,59 +734,49 @@
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "unknown"
+      "status": "not_configured"
     },
-    "pixabay": {
-      "success": 286,
-      "failures": 21,
+    "og_image": {
+      "success": 1,
+      "failures": 5,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-04T03:26:16.899596+00:00",
-      "last_check": "2026-12-04T03:26:16.899629+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 262,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-04T03:26:17.487825+00:00",
-      "last_check": "2026-12-04T03:26:17.487841+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 262,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-04T03:26:18.016005+00:00",
-      "last_check": "2026-12-04T03:26:18.016022+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-04T03:38:12.584704+00:00",
+      "last_check": "2026-12-04T03:38:12.584717+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "google_images": {
-      "success": 262,
+      "success": 263,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-04T03:26:17.675985+00:00",
-      "last_check": "2026-12-04T03:26:17.676003+00:00",
+      "last_success": "2026-12-04T03:38:11.670398+00:00",
+      "last_check": "2026-12-04T03:38:11.670412+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 0,
-      "failures": 59,
-      "consecutive": 59,
-      "last_error": "Google News page did not resolve",
-      "last_success": "",
-      "last_check": "2026-12-04T03:26:12.660691+00:00",
-      "disabled_until": "2026-12-04T07:49:55.392771+00:00",
-      "status": "down"
+    "bing": {
+      "success": 263,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-04T03:38:11.820940+00:00",
+      "last_check": "2026-12-04T03:38:11.820952+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 263,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-04T03:38:11.547471+00:00",
+      "last_check": "2026-12-04T03:38:11.547486+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
@@ -799,5 +799,56 @@
     "https://sundayguardianlive.com/wp-content/uploads/2026/09/katie-price-lee-andrews-news-2.png",
     "https://montessori-ami.org/sites/default/files/images/countries/france.jpg",
     "https://s.yimg.com/lo/mysterio/api/4096f6a99ee37cb44840d516bf3c16e426f4016e2610d27c532ddd313e36c363/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/ap.org/c2770d694df4118a42cfcf6df6e0fd1a.jpg"
-  ]
+  ],
+  "source_health": {
+    "checked_at": "2026-12-04T03:38:09.643988+00:00",
+    "photo_sources": {
+      "pixabay": {
+        "status": "down",
+        "detail": "HTTP 400"
+      },
+      "pexels": {
+        "status": "not_configured",
+        "detail": "no key - Pexels new-key issuance paused"
+      },
+      "unsplash": {
+        "status": "not_configured",
+        "detail": "no UNSPLASH_ACCESS_KEY secret (optional)"
+      },
+      "wikimedia": {
+        "status": "down",
+        "detail": "HTTP 429"
+      },
+      "openverse": {
+        "status": "up",
+        "detail": "ok"
+      },
+      "google_images": {
+        "status": "up",
+        "detail": "ok"
+      },
+      "bing": {
+        "status": "up",
+        "detail": "ok"
+      },
+      "og_image": {
+        "status": "up",
+        "detail": "BBC og:image verified"
+      },
+      "article_images": {
+        "status": "up",
+        "detail": "0 body image candidate(s) on probe page"
+      }
+    },
+    "all_photo_sources_down": false,
+    "bluesky": {
+      "status": "down",
+      "detail": "401 AccountTakedown: Account has been taken down"
+    },
+    "blogger": {
+      "status": "up",
+      "blog": "live",
+      "api": "reachable (account restricted - appeal is the route)"
+    }
+  }
 }

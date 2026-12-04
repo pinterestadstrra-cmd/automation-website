@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T03:27:13.406759+00:00",
+  "generated_at": "2026-12-04T03:38:13.175359+00:00",
   "last_run": "2026-12-04T03:23:58.325499+00:00",
   "runs": 392,
   "stats": {
     "blogger_today": 0,
-    "replies_today": 5,
+    "replies_today": 0,
     "total_posts": 0,
-    "total_replies": 5,
+    "total_replies": 0,
     "accounts": 3
   },
   "settings": {
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -363,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "disabled",
-      "success": 0,
+      "status": "up",
+      "success": 1,
       "failures": 5,
       "last_error": "HTTP 429",
-      "last_success": "",
-      "disabled_until": "2026-12-04T21:31:07.479114+00:00"
+      "last_success": "2026-12-04T03:38:12.584704+00:00",
+      "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 286,
-      "failures": 21,
+      "failures": 22,
       "last_error": "HTTP 400",
       "last_success": "2026-12-04T03:26:16.899596+00:00",
       "disabled_until": ""
@@ -395,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 0,
-      "failures": 3,
+      "failures": 4,
       "last_error": "HTTP 429",
       "last_success": "",
       "disabled_until": "2026-12-04T06:56:39.952787+00:00"
@@ -404,30 +404,30 @@
       "name": "openverse",
       "label": "Openverse",
       "status": "up",
-      "success": 262,
+      "success": 263,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T03:26:17.487825+00:00",
+      "last_success": "2026-12-04T03:38:11.547471+00:00",
       "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 262,
+      "success": 263,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T03:26:18.016005+00:00",
+      "last_success": "2026-12-04T03:38:11.820940+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 262,
+      "success": 263,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T03:26:17.675985+00:00",
+      "last_success": "2026-12-04T03:38:11.670398+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 0,
+      "status": "up",
+      "success": 1,
       "failures": 59,
       "last_error": "Google News page did not resolve",
-      "last_success": "",
-      "disabled_until": "2026-12-04T07:49:55.392771+00:00"
+      "last_success": "2026-12-04T03:38:12.632836+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "",
+  "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2026-12-04T03:23:58.326789+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-04T03:38:13.176323+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +475,107 @@
   "trending": [
     "Musk says many people seem like NPCs",
     "Jensen Huang's security clearance revoked",
-    "Warren Buffett dies at 96",
     "Bluesky Wrapped 2026",
-    "Trump issues new wave of pardons",
-    "Day of Persons with Disabilities",
-    "Netflix's Pride and Prejudice series",
-    "Marvel's Iron Man reveal trailer",
-    "Most annoying MLB fanbases survey",
-    "Zelda: Ocarina of Time remake"
+    "Warren Buffett dies at 96",
+    "Avengers: Doomsday surprise characters reported",
+    "NSA urges post-quantum encryption shift",
+    "ICE detention center conditions",
+    "Twitch names Stephen Gillett CEO",
+    "Harry Potter crew flies trans flag",
+    "MLB locks out players"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-04T03:38:12.952074+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-04T03:38:12.951146+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-04T03:38:12.950236+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-04T03:38:12.949219+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-04T03:38:12.948190+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-04T03:38:12.947238+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-04T03:38:12.946212+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-04T03:38:12.945165+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-04T03:38:12.944028+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-04T03:38:12.942258+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-04T03:38:12.750538+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-04T03:38:12.632851+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+      "created_at": "2026-12-04T03:38:12.584723+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T03:27:13.408159+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Musk says many people seem like NPCs', \"Jensen Huang's security clearance revoked\", 'Warren Buffett dies at 96', 'Bluesky Wrapped 2026', 'Trump issues new wave of pardons']",
+      "created_at": "2026-12-04T03:27:13.403310+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (ok - posted 1)",
@@ -688,96 +784,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'War over Taiwan'",
       "created_at": "2026-12-04T03:26:16.757926+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'War over Taiwan'",
-      "created_at": "2026-12-04T03:26:16.508526+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'War over Taiwan'",
-      "created_at": "2026-12-04T03:26:16.271083+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'War over Taiwan'",
-      "created_at": "2026-12-04T03:26:15.779663+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://s.abcnews.com/images/International/war-one-y_hpMain_20230221-151418.jpg (page: https://www.globsec.org/what-we-do/publications/five-security-scenarios-russian-war-ukraine-2024-202 - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:15.608122+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://img.freepik.com/premium-photo/armed-forces-maneuvering-forward-amidst-ruins-war-zone_73899-3 (page: https://abcnews.go.com/International/russia-ukraine-war-year-russias-invasion-ukraine/story?id=97247 - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:15.607025+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://www.publicdomainpictures.net/pictures/250000/velka/war-1515871499huT.jpg (page: https://www.freepik.com/premium-ai-image/armed-forces-maneuvering-forward-amidst-ruins-war-zone_2258 - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:15.592323+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://now.tufts.edu/sites/default/files/uploaded-assets/images/2023-03/230302_ukraine_overview_lg. (page: https://www.publicdomainpictures.net/en/view-image.php?image=240453&picture=war | Where the Ukraine  - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:15.579328+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://pixabay.com/get/g4a92c6bf923a473d056d65f9ca1c80c888c25dbee73e5f07c9bc6c7a77e8b6ededb3c84bfef (page: https://pixabay.com/photos/shirakawa-go-traditional-japan-gifu-3968395/ | shirakawa-go, traditional, - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:15.562950+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'War over Taiwan could go'",
-      "created_at": "2026-12-04T03:26:15.552615+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'War over Taiwan could go'",
-      "created_at": "2026-12-04T03:26:15.293937+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'War over Taiwan could go'",
-      "created_at": "2026-12-04T03:26:15.114313+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'War over Taiwan could go'",
-      "created_at": "2026-12-04T03:26:14.886843+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://s.abcnews.com/images/International/war-one-y_hpMain_20230221-151418.jpg (page: https://www.globsec.org/what-we-do/publications/five-security-scenarios-russian-war-ukraine-2024-202 - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:14.729234+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://img.freepik.com/premium-photo/armed-forces-maneuvering-forward-amidst-ruins-war-zone_73899-3 (page: https://abcnews.go.com/International/russia-ukraine-war-year-russias-invasion-ukraine/story?id=97247 - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:14.728142+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'War over Taiwan could go from Earth to orbit, form'): https://www.publicdomainpictures.net/pictures/250000/velka/war-1515871499huT.jpg (page: https://www.freepik.com/premium-ai-image/armed-forces-maneuvering-forward-amidst-ruins-war-zone_2258 - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-04T03:26:14.727018+00:00",
       "card": ""
     }
   ]
