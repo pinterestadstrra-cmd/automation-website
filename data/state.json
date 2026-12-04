@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 405,
-  "last_run": "2026-12-04T11:33:21.617688+00:00",
+  "runs": 406,
+  "last_run": "2026-12-04T11:47:23.764333+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 8,
-      "fail": 15,
+      "fail": 16,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-04T10:48:02.684220+00:00"
+      "last_run": "2026-12-04T11:49:08.089388+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 15,
-      "fail": 3,
+      "fail": 4,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-04T10:49:35.455639+00:00"
+      "last_run": "2026-12-04T11:49:42.414839+00:00"
     },
     "bbk177944": {
-      "success": 17,
+      "success": 18,
       "fail": 0,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-04T10:49:46.224103+00:00"
+      "last_run": "2026-12-04T11:49:58.330576+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-04T10:48:02.684223+00:00",
+    "Marko XD": "2026-12-04T11:49:08.089393+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-04T10:49:35.455642+00:00",
-    "bbk177944": "2026-12-04T10:49:46.224107+00:00"
+    "Ethan Mendoza": "2026-12-04T11:49:42.414842+00:00",
+    "bbk177944": "2026-12-04T11:49:58.330578+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-04",
-      "count": 8
+      "count": 9
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-04",
-      "count": 8
+      "count": 9
     },
     "bbk177944": {
       "date": "2026-12-04",
-      "count": 8
+      "count": 9
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-04T11:33:21.619563+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-04T11:47:23.765860+00:00"
     }
   ],
   "posted_urls": [],
@@ -603,7 +603,11 @@
     "at://did:plc:swxs2qcdmbzudli4qzhgd2h3/app.bsky.feed.post/3n3tjcom5fc2q",
     "at://did:plc:e3j4yrrzpaay2vbrayavk6vg/app.bsky.feed.post/3n3tjaigovk2w",
     "at://did:plc:vrliwsaqlsatidgmcrzf63zf/app.bsky.feed.post/3n3tmetm2as2i",
-    "at://did:plc:c3fo6wi6cuanex57xfn7aats/app.bsky.feed.post/3n3tmggaxfc2e"
+    "at://did:plc:c3fo6wi6cuanex57xfn7aats/app.bsky.feed.post/3n3tmggaxfc2e",
+    "at://did:plc:yct2m75fzrt245e4hdexgjd6/app.bsky.feed.post/3n3tprw7f5s2v",
+    "at://did:plc:ofwbgvrftinauvoxdrxal2mx/app.bsky.feed.post/3n3tpw4obk22b",
+    "at://did:plc:faxzcjpseeaivdfk5lad5cwm/app.bsky.feed.post/3n3tpw4obk225",
+    "at://did:plc:oxwxifuzpw3kefpgucse2ypo/app.bsky.feed.post/3n3tpomzk4s2h"
   ],
   "file_card_retries": {
     "BlueSky Trend": {
@@ -619,11 +623,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 10,
+      "fails": 11,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -679,37 +683,11 @@
     },
     "bbk177944": {
       "day": "2026-12-04",
-      "n": 25
+      "n": 29
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "USA political news",
-        "headline": "Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader - Al Jazeera",
-        "photo_url": "https://watermarkoutnews.com/wp-content/uploads/2026/12/Chuck-Schumer.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Chuck Schumer",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDU5U0dEZmpMZXVaWXhPNVJ2MkpJTmVPZzlzVEtwRDVtQWsySDJXa1gwcWtKVy02dVYtbW1nRVlOUWRuZ0JpV2szc3NZMVJZY29TY3B3bExpeFNPOER0c2tRVjFRc19pNk5KbzNoV01HN21CUzlBNEY2eEk4dHYzU3Q4dmhvY1o5XzY4ekJOcmY1RnNoekl0Y200MllGNWpwWnFhcG04WdIBrAFBVV95cUxQZ3R1ZDhZNlNnMExfV1Q4MEx1b1ZJaVdlaU9CRmxqZUVjNUwtYjZsa2tQS2c0LXhsemtsUzRCa21zb09HcnRuTUZTZ3FUQTB6cVBJaVNQSHBCRkhiaVROclRqbEQ4N3FiclFSZW13RmVNWFhXUFdYeTlQYklOVGcyVFVDTW1vMGV5ekdxTHpkaDZ4WmNEVHN5Mlk4VEVjalAxTzNiNDZvTVhCeTFf?oc=5",
-        "hook": "The power struggle is over. Democrats just made their final call for Senate Majority Leader—and it's a massive surprise.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T08:33:30.259011+00:00"
-      }
-    ],
     "Ethan Mendoza": [
-      {
-        "topic": "USA political news",
-        "headline": "Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy - USNI News",
-        "photo_url": "https://pixabay.com/get/g6b669762b1a15d2ddc4db57a9c24cf7fb78a60d9fe7557199d8b60081de4331444b0f415552dc75281e238315d9a2d04418aa1b185cf4eea79fc5c2ad724a515_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "national congress, brasilia, building, architecture, facade, exterior, modern, pond, senate, chamber of deputies, brazil, brasilia, brasilia, brasilia, brasilia, brasilia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjBJaTI2Q3kwNDBaNXpSZUJjUGMwVUVnbWdQRmhMM2Rmby1kQXVhZ21za0RadG45UnlHVDBEbmdQX0NsSy1teUt2b3BjNGI1dFZrd09JR0U2dU5DRVQ2aFdrNFhVOEtJNnlrWG9nckZNbHVEMzZ5b1UtMXY2SVBFM3hPcmRQdzJ5Skhkbi1wV1h0UGo3d2VrVEtZM2VrZW5lbTNkWlg2bC1rSTZNaG1EYXI0Yw?oc=5",
-        "hook": "Just dropped: The official playbook",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T08:33:58.738476+00:00"
-      },
       {
         "topic": "war news",
         "headline": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time - Bloomberg.com",
@@ -721,21 +699,47 @@
         "hook": "Estonia just drew a hard line: Russia could lose all access to the Baltic Sea if things escalate. This",
         "strict_photo": true,
         "prepared_at": "2026-12-04T10:49:32.105798+00:00"
+      },
+      {
+        "topic": "USA political news",
+        "headline": "Donald Trump News: Breaking Headlines and Video on President Trump - NBC News",
+        "photo_url": "https://cdn.abcotvs.com/dip/images/15819442_012025-cc-ap-trump-speaks-img.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Donald Trump News: Breaking Headlines and Video on President Trump - NBC News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+        "hook": "The latest Trump headlines just dropped and things are moving fast. You need to see this right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T11:49:36.408893+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes - NPR",
+        "photo_url": "https://live.staticflickr.com/5767/30796823531_85932ecaa0_b.jpg",
+        "photo_source": "openverse",
+        "photo_alt": "Jen-Hsun Huang, CEO of NVIDIA, carrying the torch for Moore’s Law",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFBkYnY1UUQwd21RVFE3ZW1yQ3N1NGFlT3g5VlMtczhXdW9kd2M1LXZYdXZmeEdkeElKa1hTeWFWSEIzSENzTk03RXJaWlNEZHpnbjRTMHhjdlIwOE8wNTQ5cE9kWDdHRnE5eWd2azhfeWhqZTFBdlFpOXRKZnhqMnFZVFQ5N3RROUptcTB1TkxEcVZQR3NtZ21pdU1ibld4S2tNV2M0cDcza19EbFQteGUyZTg?oc=5",
+        "hook": "Senators just subpoenaed Nvidia's board?! 🤯 Plus, the Gulf War is on the verge of expanding after terrifying new strikes. Things are moving FAST.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T11:48:17.815903+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Russia's 'fake' phone call claims 'the failing tactics of a losing side', Miliband says - Sky News",
+        "photo_url": "https://pixabay.com/get/g6bb40e3425e24b6ac13f6848dfef77a39f7c38688678a7b956316d17e294e3233c1d58c014423ef48920a0c8de8dee49cf98c0b8c42f65dc73aff1c81cba73dc_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
+        "hook": "Ed Miliband just didn't hold back. Russia's latest \"fake\" phone call stunt has been exposed as sheer desperation from a losing side. You have to read what he said.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T11:49:03.487114+00:00"
       }
     ],
     "bbk177944": [
-      {
-        "topic": "USA political news",
-        "headline": "Jewish communist kicks out white nationalist Nick Fuentes from Chicago eatery - Haaretz",
-        "photo_url": "https://wikicdn.destiny.gg/0/03/Njfuentespic.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Nick Fuentes",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS0VrYjZCaDRSaWtfeWVQLTFnZ1pzM2VEQXAyanZvNWNYdkdzdDJKcjJJT2RRRjF2MDgtM1VCT3F6dHNrMV9tMHk1aDJmdzVVZW1SZENEeUc3OUlvUW8wNHd2ZF9FaVpWQTBsTTljUGtJS2ttYktJekxFZUdPalNlc3NEY1hWZFdwTUhqTHdwWDNiTFdIZVN4M3MyWFFBcno2OUliaWptNFZNNGxDcTNMVmNkbWJXSXJsZmVsbE5oQS1LTVpTY1NWRkFaYzllTFlhVDJDelNFUmlVSVppblBqaktfRC1GTHBzZnRoYnFqekNpU0J2cUtSZkNaSEdVeVpnTFRMbVJIeFg?oc=5",
-        "hook": "You will NOT believe how this Chicago restaurant owner just handled Nick Fuentes. Absolute legend behavior. 💀🔥",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T08:34:54.187926+00:00"
-      },
       {
         "topic": "war news",
         "headline": "Ukraine war latest: Russia not serious about ending conflict, Rubio tells NATO allies - as four killed in Russian-held Kherson - Sky News",
@@ -751,23 +755,13 @@
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 0,
-      "failures": 7,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "",
-      "last_check": "2026-12-04T06:57:47.074656+00:00",
-      "disabled_until": "2026-12-05T06:57:47.074667+00:00",
-      "status": "disabled"
-    },
     "openverse": {
-      "success": 340,
+      "success": 350,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-04T10:49:03.654039+00:00",
-      "last_check": "2026-12-04T10:49:03.654054+00:00",
+      "last_success": "2026-12-04T11:49:10.384152+00:00",
+      "last_check": "2026-12-04T11:49:10.384167+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -781,53 +775,23 @@
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 1,
-      "failures": 78,
-      "consecutive": 19,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-04T03:38:12.632836+00:00",
-      "last_check": "2026-12-04T10:49:02.948824+00:00",
-      "disabled_until": "2026-12-05T04:50:15.330977+00:00",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 365,
-      "failures": 26,
+    "google_images": {
+      "success": 350,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-04T10:49:03.107478+00:00",
-      "last_check": "2026-12-04T10:49:03.107493+00:00",
+      "last_error": "",
+      "last_success": "2026-12-04T11:49:10.564600+00:00",
+      "last_check": "2026-12-04T11:49:10.564614+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "bing": {
-      "success": 340,
+      "success": 350,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-04T10:49:03.999908+00:00",
-      "last_check": "2026-12-04T10:49:03.999928+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 340,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-04T10:49:03.820906+00:00",
-      "last_check": "2026-12-04T10:49:03.820922+00:00",
+      "last_success": "2026-12-04T11:49:10.730545+00:00",
+      "last_check": "2026-12-04T11:49:10.730563+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -840,6 +804,46 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 0,
+      "failures": 7,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "",
+      "last_check": "2026-12-04T06:57:47.074656+00:00",
+      "disabled_until": "2026-12-05T06:57:47.074667+00:00",
+      "status": "disabled"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 373,
+      "failures": 28,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-04T11:49:09.532013+00:00",
+      "last_check": "2026-12-04T11:49:09.532027+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 1,
+      "failures": 81,
+      "consecutive": 22,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-04T03:38:12.632836+00:00",
+      "last_check": "2026-12-04T11:49:09.401210+00:00",
+      "disabled_until": "2026-12-05T04:50:15.330977+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
