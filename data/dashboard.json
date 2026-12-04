@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T19:54:38.440866+00:00",
-  "last_run": "2026-12-04T19:50:55.173148+00:00",
-  "runs": 418,
+  "generated_at": "2026-12-04T20:14:22.823079+00:00",
+  "last_run": "2026-12-04T20:14:06.045224+00:00",
+  "runs": 419,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T02:07:34.193676+06:00",
         "2026-12-05T02:22:34.193676+06:00",
         "2026-12-05T02:37:34.193676+06:00",
         "2026-12-05T02:52:34.193676+06:00",
-        "2026-12-05T03:07:34.193676+06:00"
+        "2026-12-05T03:07:34.193676+06:00",
+        "2026-12-05T03:22:34.193676+06:00"
       ],
       "next_post_times": [
-        "2026-12-05T02:03:00+06:00",
         "2026-12-05T03:57:00+06:00",
         "2026-12-05T05:52:00+06:00",
         "2026-12-05T08:09:00+06:00",
-        "2026-12-05T10:04:00+06:00"
+        "2026-12-05T10:04:00+06:00",
+        "2026-12-05T11:58:00+06:00"
       ],
       "success": 9,
       "fail": 22,
@@ -175,18 +175,18 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T02:09:36.398256+06:00",
         "2026-12-05T02:24:36.398256+06:00",
         "2026-12-05T02:39:36.398256+06:00",
         "2026-12-05T02:54:36.398256+06:00",
-        "2026-12-05T03:09:36.398256+06:00"
+        "2026-12-05T03:09:36.398256+06:00",
+        "2026-12-05T03:24:36.398256+06:00"
       ],
       "next_post_times": [
-        "2026-12-05T02:02:00+06:00",
         "2026-12-05T03:56:00+06:00",
         "2026-12-05T05:51:00+06:00",
         "2026-12-05T08:08:00+06:00",
-        "2026-12-05T10:03:00+06:00"
+        "2026-12-05T10:03:00+06:00",
+        "2026-12-05T11:57:00+06:00"
       ],
       "success": 15,
       "fail": 11,
@@ -247,11 +247,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T02:09:38.385020+06:00",
         "2026-12-05T02:24:38.385020+06:00",
         "2026-12-05T02:39:38.385020+06:00",
         "2026-12-05T02:54:38.385020+06:00",
-        "2026-12-05T03:09:38.385020+06:00"
+        "2026-12-05T03:09:38.385020+06:00",
+        "2026-12-05T03:24:38.385020+06:00"
       ],
       "next_post_times": [
         "2026-12-05T04:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 5
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 6
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T19:50:55.174519+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T20:14:06.046807+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Nidal Hasan execution case",
-    "John Bolton classified documents case",
-    "US loses 6,000 jobs in November",
-    "Renaming John Wayne Airport",
     "Last Bandcamp Friday of 2026",
-    "Richest 0.01% hold record wealth share",
-    "Toby Fox's wife and child",
-    "NYC line culture and transplants",
-    "Warren Buffett dies at 96",
-    "Avengers: Doomsday surprise characters reported"
+    "Netflix's Pride and Prejudice series",
+    "John Bolton classified documents case",
+    "Jensen Huang downfall biography titles",
+    "Renaming John Wayne Airport",
+    "Nidal Hasan execution case",
+    "NSA urges post-quantum encryption shift",
+    "US loses 6,000 jobs in November",
+    "Drake Kendrick Lamar lawsuit appeal",
+    "Richest 0.01% hold record wealth share"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T20:14:22.611470+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T20:14:22.609783+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-04T20:14:22.182861+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T20:14:06.047870+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T20:14:06.046815+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #419 started (--only blogger)",
+      "created_at": "2026-12-04T20:14:06.045252+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T19:54:38.442846+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Nidal Hasan execution case', 'John Bolton classified documents case', 'US loses 6,000 jobs in November', 'Renaming John Wayne Airport', 'Last Bandcamp Friday of 2026']",
+      "created_at": "2026-12-04T19:54:38.437661+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo_pick: source=bing-images url=https://cdn.enjoytravel.com/img/travel-news/saint-basils-cathedral.jpg ACCEPTED vision_ok",
       "created_at": "2026-12-04T19:53:57.749089+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Rubio warns of Russia-Ukraine war spillover with '' (\n\nReason: The photo shows Saint Basil's Cathedral in Moscow, representing Russia in the context of the Russia-Ukraine war headline.)",
-      "created_at": "2026-12-04T19:53:57.747565+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://wallpapercave.com/wp/wp1903287.jpg",
-      "created_at": "2026-12-04T19:53:45.298561+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://wallpapercave.com/wp/wp1903287.jpg REJECTED download_failed",
-      "created_at": "2026-12-04T19:53:45.297388+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "download_image error: HTTPSConnectionPool(host='wallpapercave.com', port=443): Max retries exceeded with url: /wp/wp1903287.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='wallpapercave.com', port=443): Failed to resolve 'wallpapercave.com' ([Errno -2] Name or service not known)\"))",
-      "created_at": "2026-12-04T19:53:45.295579+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg",
-      "created_at": "2026-12-04T19:53:42.193623+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg REJECTED download_failed",
-      "created_at": "2026-12-04T19:53:42.192037+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://www.tripsavvy.com/thmb/pXawGeVMnK5IvMUEQ2z9_8mDiF0=/2121x1414/filters:fill(auto,1)/the-churc",
-      "created_at": "2026-12-04T19:53:42.087426+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.tripsavvy.com/thmb/pXawGeVMnK5IvMUEQ2z9_8mDiF0=/2121x1414/filters:fill(auto,1)/the-church-of-the-savior-on-spilled-blood-503257072-7640c6e REJECTED topic_mismatch",
-      "created_at": "2026-12-04T19:53:42.085723+00:00",
       "card": ""
     }
   ]
