@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T04:54:41.707255+00:00",
-  "last_run": "2026-12-04T04:48:48.449471+00:00",
-  "runs": 394,
+  "generated_at": "2026-12-04T05:12:09.420331+00:00",
+  "last_run": "2026-12-04T05:12:07.067958+00:00",
+  "runs": 395,
   "stats": {
     "blogger_today": 0,
-    "replies_today": 3,
+    "replies_today": 0,
     "total_posts": 0,
-    "total_replies": 3,
-    "accounts": 3
+    "total_replies": 0,
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-04T11:05:14.342307+06:00",
         "2026-12-04T11:20:14.342307+06:00",
         "2026-12-04T11:35:14.342307+06:00",
         "2026-12-04T11:50:14.342307+06:00",
-        "2026-12-04T12:05:14.342307+06:00"
+        "2026-12-04T12:05:14.342307+06:00",
+        "2026-12-04T12:20:14.342307+06:00"
       ],
       "next_post_times": [
         "2026-12-04T12:08:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 3,
       "posts_today": 4,
       "next_runs": [
-        "2026-12-04T11:08:39.318584+06:00",
         "2026-12-04T11:23:39.318584+06:00",
         "2026-12-04T11:38:39.318584+06:00",
         "2026-12-04T11:53:39.318584+06:00",
-        "2026-12-04T12:08:39.318584+06:00"
+        "2026-12-04T12:08:39.318584+06:00",
+        "2026-12-04T12:23:39.318584+06:00"
       ],
       "next_post_times": [
         "2026-12-04T12:07:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 3,
       "posts_today": 4,
       "next_runs": [
-        "2026-12-04T11:09:41.593398+06:00",
         "2026-12-04T11:24:41.593398+06:00",
         "2026-12-04T11:39:41.593398+06:00",
         "2026-12-04T11:54:41.593398+06:00",
-        "2026-12-04T12:09:41.593398+06:00"
+        "2026-12-04T12:09:41.593398+06:00",
+        "2026-12-04T12:24:41.593398+06:00"
       ],
       "next_post_times": [
         "2026-12-04T11:55:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 3
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 3
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T04:48:48.451135+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T05:12:07.069420+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Musk says many people seem like NPCs",
-    "Warren Buffett dies at 96",
-    "Jensen Huang's security clearance revoked",
-    "Bluesky Wrapped 2026",
     "Carney says Canada will miss climate targets",
-    "Avengers: Doomsday surprise characters reported",
+    "Bluesky Wrapped 2026",
+    "Advent calendar day 3",
+    "Nvidia and Trump ties debated",
     "Kākāpō population reaches 325",
-    "Zelda: Ocarina of Time remake",
-    "Day of Persons with Disabilities",
-    "Advent calendar day 3"
+    "Warren Buffett dies at 96",
+    "Skydance plans Warner Bros. layoffs",
+    "Rockefeller Center tree lighting",
+    "Workers' income share hits century low"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T05:12:09.130682+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T05:12:09.112172+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-04T05:12:08.857636+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T05:12:07.070693+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T05:12:07.069433+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #395 started (--only blogger)",
+      "created_at": "2026-12-04T05:12:07.067982+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T04:54:41.709652+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Musk says many people seem like NPCs', 'Warren Buffett dies at 96', \"Jensen Huang's security clearance revoked\", 'Bluesky Wrapped 2026', 'Carney says Canada will miss climate targets']",
+      "created_at": "2026-12-04T04:54:41.703800+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (ok - posted 1)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'US soldiers' accounts contradict Army's finding that it made'",
       "created_at": "2026-12-04T04:54:06.556170+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US soldiers' accounts contradict Army's finding th'): https://free-printablemap.com/wp-content/uploads/2018/10/map-us-state-borders-printable-new-printabl (page: https://social.cyware.com/news/how-the-united-states-lost-to-hackers-d9dbbe52 | Us Map With State Bo - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-04T04:54:06.441501+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US soldiers' accounts contradict Army's finding th'): https://cdn.mos.cms.futurecdn.net/2tU6QMFtYxP35p2qFB2Uv7-1077-80.jpg (page: https://free-printablemap.com/us-map-with-state-borders/ | US Congressional Budget Office hit by sus - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-04T04:54:06.440090+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US soldiers' accounts contradict Army's finding th'): https://printable-us-map.com/wp-content/uploads/2019/05/us-map-with-cities-printable-us-political-ma (page: https://www.techradar.com/pro/security/us-congressional-budget-office-hit-by-suspected-cyberattack-h - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-04T04:54:06.438767+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US soldiers' accounts contradict Army's finding th'): http://2.bp.blogspot.com/-ye4t_DY4O8M/TCFE3It_ngI/AAAAAAAAAF0/IuDk3hhFIPU/s1600/usa.jpg (page: https://printable-us-map.com/printable-us-map-with-cities-and-states/ | BUY RARE COINS: ONE US DOLLA - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-04T04:54:06.436926+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'US soldiers' accounts contradict Army's finding that it made'",
-      "created_at": "2026-12-04T04:54:06.434443+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'US soldiers' accounts contradict Army's finding that it made'",
-      "created_at": "2026-12-04T04:54:06.305267+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'US soldiers' accounts contradict Army's finding that it made'",
-      "created_at": "2026-12-04T04:54:06.201413+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: search HTTP 400 for 'US soldiers' accounts contradict Army's finding that it made'",
-      "created_at": "2026-12-04T04:54:05.676913+00:00",
       "card": ""
     }
   ]
