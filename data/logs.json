@@ -1,6 +1,54 @@
 [
   {
     "level": "info",
+    "message": "worker run finished",
+    "created_at": "2026-12-04T03:40:57.230573+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "trending (bluesky): ['Musk says many people seem like NPCs', \"Jensen Huang's security clearance revoked\", 'Bluesky Wrapped 2026', 'Harry Potter crew flies trans flag', 'Arson at West Bank churches']",
+    "created_at": "2026-12-04T03:40:57.227555+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "no card due - nothing published this run",
+    "created_at": "2026-12-04T03:40:57.136515+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: groq ok (openai/gpt-oss-120b)",
+    "created_at": "2026-12-04T03:40:57.135267+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: gemini ok (gemini-4-hydrogen)",
+    "created_at": "2026-12-04T03:40:56.709647+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+    "created_at": "2026-12-04T03:40:52.975324+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "[health] No Bluesky accounts - posts and replies are skipped",
+    "created_at": "2026-12-04T03:40:52.974355+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "worker run #393 started (--only blogger)",
+    "created_at": "2026-12-04T03:40:52.973195+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
     "created_at": "2026-12-04T03:38:12.952074+00:00",
     "card": ""
@@ -2950,53 +2998,5 @@
     "message": "photo candidate: 'Donald Trump News: Breaking Headlines and Video on President' - skipped (already prepared in the ready queue)",
     "created_at": "2026-12-04T01:32:34.983537+00:00",
     "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD' ran (skipped: Bluesky login failed - check account / app password)",
-    "created_at": "2026-12-04T01:32:34.861031+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-    "created_at": "2026-12-04T01:32:34.859950+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-    "created_at": "2026-12-04T01:32:34.858897+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-04T01:32:34.857863+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: published 972x842 (ratio 1.15) - unchanged",
-    "created_at": "2026-12-04T01:32:34.767929+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: original 972x842 (ratio 1.15) - kept, no crop",
-    "created_at": "2026-12-04T01:32:34.766994+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': posted from ready queue - 'Donald Trump News: Breaking Headlines and Video on President'",
-    "created_at": "2026-12-04T01:32:34.762048+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-    "created_at": "2026-12-04T01:32:34.651713+00:00",
-    "card": "Marko XD"
   }
 ]
