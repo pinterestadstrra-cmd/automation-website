@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T17:37:48.892754+00:00",
-  "last_run": "2026-12-04T17:37:15.449638+00:00",
-  "runs": 414,
+  "generated_at": "2026-12-04T18:00:43.208629+00:00",
+  "last_run": "2026-12-04T18:00:19.849546+00:00",
+  "runs": 415,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-04T23:52:28.366327+06:00",
         "2026-12-05T00:07:28.366327+06:00",
         "2026-12-05T00:22:28.366327+06:00",
         "2026-12-05T00:37:28.366327+06:00",
-        "2026-12-05T00:52:28.366327+06:00"
+        "2026-12-05T00:52:28.366327+06:00",
+        "2026-12-05T01:07:28.366327+06:00"
       ],
       "next_post_times": [
         "2026-12-05T00:08:00+06:00",
@@ -173,13 +173,13 @@
       "schedule_times": [],
       "last_run": "2026-12-04T17:37:47.501986+00:00",
       "runs_today": 14,
-      "posts_today": 6,
+      "posts_today": 0,
       "next_runs": [
-        "2026-12-04T23:52:47.501986+06:00",
         "2026-12-05T00:07:47.501986+06:00",
         "2026-12-05T00:22:47.501986+06:00",
         "2026-12-05T00:37:47.501986+06:00",
-        "2026-12-05T00:52:47.501986+06:00"
+        "2026-12-05T00:52:47.501986+06:00",
+        "2026-12-05T01:07:47.501986+06:00"
       ],
       "next_post_times": [
         "2026-12-05T00:07:00+06:00",
@@ -245,13 +245,13 @@
       "schedule_times": [],
       "last_run": "2026-12-04T17:37:48.764662+00:00",
       "runs_today": 14,
-      "posts_today": 7,
+      "posts_today": 0,
       "next_runs": [
-        "2026-12-04T23:52:48.764662+06:00",
         "2026-12-05T00:07:48.764662+06:00",
         "2026-12-05T00:22:48.764662+06:00",
         "2026-12-05T00:37:48.764662+06:00",
-        "2026-12-05T00:52:48.764662+06:00"
+        "2026-12-05T00:52:48.764662+06:00",
+        "2026-12-05T01:07:48.764662+06:00"
       ],
       "next_post_times": [
         "2026-12-05T00:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 5
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 6
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T17:37:15.451454+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T18:00:19.850581+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "US loses 6,000 jobs in November",
-    "Officer reported shot in Minneapolis",
+    "Trump hints at Epstein bill veto",
     "Trump insults Collins over Huang question",
-    "Musk says many people seem like NPCs",
-    "Richest 0.01% hold record wealth share",
+    "Renaming John Wayne Airport",
+    "Jensen Huang downfall biography titles",
     "Toby Fox's wife and child",
     "Drake Kendrick Lamar lawsuit appeal",
+    "Richest 0.01% hold record wealth share",
     "Avengers: Doomsday surprise characters reported",
-    "NSA urges post-quantum encryption shift",
-    "Warren Buffett dies at 96"
+    "Musk says many people seem like NPCs"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T18:00:43.143176+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T18:00:43.141849+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-04T18:00:42.851555+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T18:00:19.851257+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T18:00:19.850590+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #415 started (--only blogger)",
+      "created_at": "2026-12-04T18:00:19.849570+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T17:37:48.895983+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['US loses 6,000 jobs in November', 'Officer reported shot in Minneapolis', 'Trump insults Collins over Huang question', 'Musk says many people seem like NPCs', 'Richest 0.01% hold record wealth share']",
+      "created_at": "2026-12-04T17:37:48.888439+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Healthcare, tariffs – but not Trump impeachment: D' (The photo shows Donald Trump, who is directly referenced in the headline.)",
       "created_at": "2026-12-04T17:37:42.543442+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host cdnph.upi.com failed recently): https://cdnph.upi.com/pv/upi/b2bc418aed35551c764bc19d1b6097c1/TRUMP-DEPARTS.jpg",
-      "created_at": "2026-12-04T17:37:37.301600+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://cdnph.upi.com/pv/upi/2100cc06bf8d3542c3bfe9e4d4576c5d/TRUMP-DEPARTS.jpg",
-      "created_at": "2026-12-04T17:37:37.300098+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://cdnph.upi.com/pv/upi/2100cc06bf8d3542c3bfe9e4d4576c5d/TRUMP-DEPARTS.jpg REJECTED download_failed",
-      "created_at": "2026-12-04T17:37:37.296569+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/03/USAT/93075443007-20261203-t-2110",
-      "created_at": "2026-12-04T17:37:37.223158+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/03/USAT/93075443007-20261203-t-211021-z-355030171-rc-2-k-0-pa-3-u-9-sr-rtrmadp-3-usat REJECTED download_failed",
-      "created_at": "2026-12-04T17:37:37.221495+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/7639/17028472220_7a96e86dc3_b.jpg",
-      "created_at": "2026-12-04T17:37:37.198338+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3882/14235998650_40a01eae16_b.jpg",
-      "created_at": "2026-12-04T17:37:37.197047+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/2917/14419251471_e064d8a2fd_b.jpg",
-      "created_at": "2026-12-04T17:37:37.195560+00:00",
       "card": ""
     }
   ]
