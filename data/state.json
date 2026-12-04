@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 421,
-  "last_run": "2026-12-04T21:25:13.949576+00:00",
+  "runs": 422,
+  "last_run": "2026-12-04T21:38:57.933934+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 9,
-      "fail": 23,
+      "fail": 24,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-04T20:49:39.610310+00:00"
+      "last_run": "2026-12-04T21:39:10.682913+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 15,
-      "fail": 12,
+      "fail": 13,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-04T20:52:41.443634+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-04T21:39:12.445939+00:00"
     },
     "bbk177944": {
       "success": 23,
-      "fail": 3,
+      "fail": 4,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-04T20:52:42.372982+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-04T21:39:13.579437+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-04T20:49:39.610314+00:00",
+    "Marko XD": "2026-12-04T21:39:10.682917+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-04T20:52:41.443637+00:00",
-    "bbk177944": "2026-12-04T20:52:42.372985+00:00"
+    "Ethan Mendoza": "2026-12-04T21:39:12.445941+00:00",
+    "bbk177944": "2026-12-04T21:39:13.579440+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-04",
-      "count": 17
+      "count": 18
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-04",
-      "count": 17
+      "count": 18
     },
     "bbk177944": {
       "date": "2026-12-04",
-      "count": 17
+      "count": 18
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-04T21:25:13.950590+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-04T21:38:57.935216+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters",
+        "photo_url": "https://cdn.enjoytravel.com/img/travel-news/saint-basils-cathedral.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
+        "hook": "Senator Rubio just dropped a massive warning: the Russia-Ukraine war is on the brink of spilling over into something with \"unimaginable\" dangers. This is terrifying.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T19:54:33.756219+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera",
+        "photo_url": "https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
+        "hook": "Wait, what?! Iran is suddenly pushing for a peaceful end to the war?! President Pezeshkian just made a massive move. You need to read this right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T20:52:39.415407+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -765,55 +791,9 @@
         "strict_photo": true,
         "prepared_at": "2026-12-04T18:41:06.229727+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters",
-        "photo_url": "https://cdn.enjoytravel.com/img/travel-news/saint-basils-cathedral.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
-        "hook": "Senator Rubio just dropped a massive warning: the Russia-Ukraine war is on the brink of spilling over into something with \"unimaginable\" dangers. This is terrifying.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T19:54:33.756219+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera",
-        "photo_url": "https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
-        "hook": "Wait, what?! Iran is suddenly pushing for a peaceful end to the war?! President Pezeshkian just made a massive move. You need to read this right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T20:52:39.415407+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 1,
-      "failures": 94,
-      "consecutive": 35,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-04T03:38:12.632836+00:00",
-      "last_check": "2026-12-04T20:49:40.536946+00:00",
-      "disabled_until": "2026-12-05T04:50:15.330977+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -834,15 +814,15 @@
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
-      "success": 395,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-04T20:49:41.259049+00:00",
-      "last_check": "2026-12-04T20:49:41.259065+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "article_images": {
+      "success": 1,
+      "failures": 94,
+      "consecutive": 35,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-04T03:38:12.632836+00:00",
+      "last_check": "2026-12-04T20:49:40.536946+00:00",
+      "disabled_until": "2026-12-05T04:50:15.330977+00:00",
+      "status": "down"
     },
     "openverse": {
       "success": 395,
@@ -851,16 +831,6 @@
       "last_error": "",
       "last_success": "2026-12-04T20:49:40.935961+00:00",
       "last_check": "2026-12-04T20:49:40.935977+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 1,
-      "failures": 5,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-04T03:38:12.584704+00:00",
-      "last_check": "2026-12-04T03:38:12.584717+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -883,6 +853,36 @@
       "last_check": "2026-12-04T06:57:47.074656+00:00",
       "disabled_until": "2026-12-05T06:57:47.074667+00:00",
       "status": "disabled"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 1,
+      "failures": 5,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-04T03:38:12.584704+00:00",
+      "last_check": "2026-12-04T03:38:12.584717+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 395,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-04T20:49:41.259049+00:00",
+      "last_check": "2026-12-04T20:49:41.259065+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
