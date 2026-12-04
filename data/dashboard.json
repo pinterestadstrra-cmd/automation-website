@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T20:52:42.407175+00:00",
-  "last_run": "2026-12-04T20:48:33.250706+00:00",
-  "runs": 420,
+  "generated_at": "2026-12-04T21:25:18.074316+00:00",
+  "last_run": "2026-12-04T21:25:13.949576+00:00",
+  "runs": 421,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 17,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T03:04:39.610314+06:00",
-        "2026-12-05T03:19:39.610314+06:00",
         "2026-12-05T03:34:39.610314+06:00",
         "2026-12-05T03:49:39.610314+06:00",
-        "2026-12-05T04:04:39.610314+06:00"
+        "2026-12-05T04:04:39.610314+06:00",
+        "2026-12-05T04:19:39.610314+06:00",
+        "2026-12-05T04:34:39.610314+06:00"
       ],
       "next_post_times": [
         "2026-12-05T03:57:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 17,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T03:07:41.443637+06:00",
-        "2026-12-05T03:22:41.443637+06:00",
         "2026-12-05T03:37:41.443637+06:00",
         "2026-12-05T03:52:41.443637+06:00",
-        "2026-12-05T04:07:41.443637+06:00"
+        "2026-12-05T04:07:41.443637+06:00",
+        "2026-12-05T04:22:41.443637+06:00",
+        "2026-12-05T04:37:41.443637+06:00"
       ],
       "next_post_times": [
         "2026-12-05T03:56:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 17,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T03:07:42.372985+06:00",
-        "2026-12-05T03:22:42.372985+06:00",
         "2026-12-05T03:37:42.372985+06:00",
         "2026-12-05T03:52:42.372985+06:00",
-        "2026-12-05T04:07:42.372985+06:00"
+        "2026-12-05T04:07:42.372985+06:00",
+        "2026-12-05T04:22:42.372985+06:00",
+        "2026-12-05T04:37:42.372985+06:00"
       ],
       "next_post_times": [
         "2026-12-05T04:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 5
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 6
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T20:48:33.252214+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T21:25:13.950590+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Amazing Digital Circus SideShow announced",
-    "Endwalker's fifth anniversary",
+    "Geoff Keighley teases Game Awards tech reveal",
     "Israel's military campaign in Gaza",
+    "Endwalker's fifth anniversary",
+    "US loses 6,000 jobs in November",
     "John Bolton classified documents case",
     "Ohio State declines bowl game",
-    "Renaming John Wayne Airport",
-    "Bluesky Wrapped 2026",
+    "Amazing Digital Circus SideShow announced",
+    "Jensen Huang downfall biography titles",
     "Hanukkah begins",
-    "Netflix's Pride and Prejudice series",
-    "US loses 6,000 jobs in November"
+    "Renaming John Wayne Airport"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T21:25:17.966756+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T21:25:17.965452+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-04T21:25:17.618912+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T21:25:13.951312+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T21:25:13.950599+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #421 started (--only blogger)",
+      "created_at": "2026-12-04T21:25:13.949602+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T20:52:42.409126+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Amazing Digital Circus SideShow announced', \"Endwalker's fifth anniversary\", \"Israel's military campaign in Gaza\", 'John Bolton classified documents case', 'Ohio State declines bowl game']",
+      "created_at": "2026-12-04T20:52:42.404276+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "promo category: war news",
       "created_at": "2026-12-04T20:50:00.541007+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Iran war live: Iran insists on peaceful resolution to war, s': https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg (from bing-images, query 'Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera', page: https://www.cnbctv18.com/world/exclusive-irans-ambassador-to-india-says-tehran-is-ready-for-both-war - matches 2 key entities (iran, war))",
-      "created_at": "2026-12-04T20:50:00.539798+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg ACCEPTED vision_ok",
-      "created_at": "2026-12-04T20:50:00.538517+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Iran war live: Iran insists on peaceful resolution' (. The photo shows the Azadi Tower in Tehran, Iran, which visually represents the subject \"Iran\" mentioned in the headline about Iranian leadership.)",
-      "created_at": "2026-12-04T20:50:00.536642+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Iran insists on peaceful resolution'): https://sm.pcmag.com/t/pcmag_au/news/i/iran-alleg/iran-allegedly-used-starlink-to-conduct-military-o (page: https://www.youtube.com/watch?v=8L1YsIsOEvE | Iran Allegedly Used Starlink to Conduct Military Opera - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-04T20:49:41.267568+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war live: Iran insists on peaceful resolution to war, s'",
-      "created_at": "2026-12-04T20:49:41.264299+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war live: Iran insists on peaceful resolution to war, s'",
-      "created_at": "2026-12-04T20:49:41.060244+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran war live: Iran insists on peaceful resolution to war, s'",
-      "created_at": "2026-12-04T20:49:40.936003+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Iran war live: Iran insists on peaceful resolution to war, s'",
-      "created_at": "2026-12-04T20:49:40.645479+00:00",
       "card": ""
     }
   ]
