@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T16:40:04.051463+00:00",
-  "last_run": "2026-12-04T16:33:29.220515+00:00",
-  "runs": 412,
+  "generated_at": "2026-12-04T17:01:51.262485+00:00",
+  "last_run": "2026-12-04T17:01:43.407632+00:00",
+  "runs": 413,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-04T22:54:01.218103+06:00",
         "2026-12-04T23:09:01.218103+06:00",
         "2026-12-04T23:24:01.218103+06:00",
         "2026-12-04T23:39:01.218103+06:00",
-        "2026-12-04T23:54:01.218103+06:00"
+        "2026-12-04T23:54:01.218103+06:00",
+        "2026-12-05T00:09:01.218103+06:00"
       ],
       "next_post_times": [
         "2026-12-05T00:08:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 13,
       "posts_today": 6,
       "next_runs": [
-        "2026-12-04T22:55:02.991571+06:00",
         "2026-12-04T23:10:02.991571+06:00",
         "2026-12-04T23:25:02.991571+06:00",
         "2026-12-04T23:40:02.991571+06:00",
-        "2026-12-04T23:55:02.991571+06:00"
+        "2026-12-04T23:55:02.991571+06:00",
+        "2026-12-05T00:10:02.991571+06:00"
       ],
       "next_post_times": [
         "2026-12-05T00:07:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 13,
       "posts_today": 7,
       "next_runs": [
-        "2026-12-04T22:55:03.990988+06:00",
         "2026-12-04T23:10:03.990988+06:00",
         "2026-12-04T23:25:03.990988+06:00",
         "2026-12-04T23:40:03.990988+06:00",
-        "2026-12-04T23:55:03.990988+06:00"
+        "2026-12-04T23:55:03.990988+06:00",
+        "2026-12-05T00:10:03.990988+06:00"
       ],
       "next_post_times": [
         "2026-12-05T00:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 5
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 6
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T16:33:29.221973+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T17:01:43.417668+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "US loses 6,000 jobs in November",
-    "Richest 0.01% hold record wealth share",
-    "Commerce pays Trump Jr.-linked startup",
-    "Trump hints at Epstein bill veto",
-    "Musk says many people seem like NPCs",
+    "Nick Fuentes kicked out of Chicago restaurant",
     "Toby Fox's wife and child",
-    "Bird photography",
-    "Bluesky Wrapped 2026",
+    "Richest 0.01% hold record wealth share",
+    "Trump insults Collins over Huang question",
+    "Musk says many people seem like NPCs",
     "Avengers: Doomsday surprise characters reported",
+    "Rockefeller Center tree lighting",
+    "Warren Buffett dies at 96",
     "NSA urges post-quantum encryption shift"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T17:01:51.191914+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T17:01:51.187848+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-04T17:01:50.769077+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T17:01:43.427164+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T17:01:43.417683+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #413 started (--only blogger)",
+      "created_at": "2026-12-04T17:01:43.407664+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T16:40:04.053028+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['US loses 6,000 jobs in November', 'Richest 0.01% hold record wealth share', 'Commerce pays Trump Jr.-linked startup', 'Trump hints at Epstein bill veto', 'Musk says many people seem like NPCs']",
+      "created_at": "2026-12-04T16:40:04.048307+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "prepare_bsky_image: published 976x549 (ratio 1.78) - unchanged",
       "created_at": "2026-12-04T16:39:00.994511+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 976x549 (ratio 1.78) - kept, no crop",
-      "created_at": "2026-12-04T16:39:00.993285+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'They left Iraq for a better life. They died on the front lin'",
-      "created_at": "2026-12-04T16:39:00.991205+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-04T16:39:00.859058+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-04T16:39:00.855496+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-04T16:39:00.852100+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-04T16:39:00.436776+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-04T16:39:00.246101+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-04T16:39:00.031697+00:00",
       "card": ""
     }
   ]
