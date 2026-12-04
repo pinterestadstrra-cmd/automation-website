@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 401,
-  "last_run": "2026-12-04T09:11:44.343401+00:00",
+  "runs": 402,
+  "last_run": "2026-12-04T09:49:08.716073+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 8,
-      "fail": 13,
+      "fail": 14,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-04T08:33:33.183165+00:00"
+      "last_run": "2026-12-04T09:49:15.708527+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 15,
-      "fail": 1,
+      "fail": 2,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-04T08:33:59.777118+00:00"
+      "last_run": "2026-12-04T09:49:16.945209+00:00"
     },
     "bbk177944": {
-      "success": 15,
+      "success": 16,
       "fail": 0,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-04T08:35:05.394478+00:00"
+      "last_run": "2026-12-04T09:52:30.856620+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-04T08:33:33.183171+00:00",
+    "Marko XD": "2026-12-04T09:49:15.708531+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-04T08:33:59.777121+00:00",
-    "bbk177944": "2026-12-04T08:35:05.394480+00:00"
+    "Ethan Mendoza": "2026-12-04T09:49:16.945214+00:00",
+    "bbk177944": "2026-12-04T09:52:30.856623+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-04",
-      "count": 6
+      "count": 7
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-04",
-      "count": 6
+      "count": 7
     },
     "bbk177944": {
       "date": "2026-12-04",
-      "count": 6
+      "count": 7
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-04T09:11:44.345105+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-04T09:49:08.717852+00:00"
     }
   ],
   "posted_urls": [],
@@ -599,7 +599,9 @@
     "at://did:plc:ntiweazv2uz6gjzzgjqfxy3j/app.bsky.feed.post/3n3t3qr5x2k2d",
     "at://did:plc:xta6l3iotipyezggpejinf7q/app.bsky.feed.post/3n3t3vhjcwc2w",
     "at://did:plc:6smu5ms7mhqlsmqpjallffv3/app.bsky.feed.post/3n3t7rbdcgk2g",
-    "at://did:plc:udamuz7l24k7wfznkp6os6ft/app.bsky.feed.post/3n3teuywwos2e"
+    "at://did:plc:udamuz7l24k7wfznkp6os6ft/app.bsky.feed.post/3n3teuywwos2e",
+    "at://did:plc:swxs2qcdmbzudli4qzhgd2h3/app.bsky.feed.post/3n3tjcom5fc2q",
+    "at://did:plc:e3j4yrrzpaay2vbrayavk6vg/app.bsky.feed.post/3n3tjaigovk2w"
   ],
   "file_card_retries": {
     "BlueSky Trend": {
@@ -615,12 +617,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 1,
-      "next_retry": "2026-12-04T09:03:59.775943+00:00"
+      "fails": 2,
+      "next_retry": "2026-12-04T10:19:16.943978+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -675,50 +677,10 @@
     },
     "bbk177944": {
       "day": "2026-12-04",
-      "n": 21
+      "n": 23
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Tale of Two Bridges Encapsulates a Fractured Europe - Bloomberg.com",
-        "photo_url": "https://img.freepik.com/premium-photo/numerical-number-two-creative-digital-art-style_1151123-958.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Two",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmh5d0lJazVvT2dIV0N2VUx2T1NQYzJMMlRMcmljN0JQd01mNGxtWXNRTjZRRmxEQktFdm5kRWc3Yk1xazhUVzc3Z05rdmw2R2Q5Q2NTSDZQdDZ0QTEwM3ozNGJCWkE5a2dyRTJfUGVQWFZYdjVQY0ZYUmpJV2lFQzVjdlhuc2piMnBfeS13cXV1cklEZ0lJU3ZZYlNjQ1A4eDBhOTUyOA?oc=5",
-        "hook": "Two bridges. Two totally different worlds. This stunning new Bloomberg story exposes a fractured Europe like we've never seen before. 🤯",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T06:57:27.252234+00:00"
-      },
-      {
-        "topic": "USA political news",
-        "headline": "Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy - USNI News",
-        "photo_url": "https://pixabay.com/get/g6b669762b1a15d2ddc4db57a9c24cf7fb78a60d9fe7557199d8b60081de4331444b0f415552dc75281e238315d9a2d04418aa1b185cf4eea79fc5c2ad724a515_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "national congress, brasilia, building, architecture, facade, exterior, modern, pond, senate, chamber of deputies, brazil, brasilia, brasilia, brasilia, brasilia, brasilia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjBJaTI2Q3kwNDBaNXpSZUJjUGMwVUVnbWdQRmhMM2Rmby1kQXVhZ21za0RadG45UnlHVDBEbmdQX0NsSy1teUt2b3BjNGI1dFZrd09JR0U2dU5DRVQ2aFdrNFhVOEtJNnlrWG9nckZNbHVEMzZ5b1UtMXY2SVBFM3hPcmRQdzJ5Skhkbi1wV1h0UGo3d2VrVEtZM2VrZW5lbTNkWlg2bC1rSTZNaG1EYXI0Yw?oc=5",
-        "hook": "Just dropped: The official playbook",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T08:33:58.738476+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "USA political news",
-        "headline": "Jewish communist kicks out white nationalist Nick Fuentes from Chicago eatery - Haaretz",
-        "photo_url": "https://wikicdn.destiny.gg/0/03/Njfuentespic.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Nick Fuentes",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS0VrYjZCaDRSaWtfeWVQLTFnZ1pzM2VEQXAyanZvNWNYdkdzdDJKcjJJT2RRRjF2MDgtM1VCT3F6dHNrMV9tMHk1aDJmdzVVZW1SZENEeUc3OUlvUW8wNHd2ZF9FaVpWQTBsTTljUGtJS2ttYktJekxFZUdPalNlc3NEY1hWZFdwTUhqTHdwWDNiTFdIZVN4M3MyWFFBcno2OUliaWptNFZNNGxDcTNMVmNkbWJXSXJsZmVsbE5oQS1LTVpTY1NWRkFaYzllTFlhVDJDelNFUmlVSVppblBqaktfRC1GTHBzZnRoYnFqekNpU0J2cUtSZkNaSEdVeVpnTFRMbVJIeFg?oc=5",
-        "hook": "You will NOT believe how this Chicago restaurant owner just handled Nick Fuentes. Absolute legend behavior. 💀🔥",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T08:34:54.187926+00:00"
-      }
-    ],
     "Marko XD": [
       {
         "topic": "USA political news",
@@ -744,26 +706,118 @@
         "strict_photo": true,
         "prepared_at": "2026-12-04T08:33:30.259011+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "USA political news",
+        "headline": "Jewish communist kicks out white nationalist Nick Fuentes from Chicago eatery - Haaretz",
+        "photo_url": "https://wikicdn.destiny.gg/0/03/Njfuentespic.png",
+        "photo_source": "bing-images",
+        "photo_alt": "Nick Fuentes",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS0VrYjZCaDRSaWtfeWVQLTFnZ1pzM2VEQXAyanZvNWNYdkdzdDJKcjJJT2RRRjF2MDgtM1VCT3F6dHNrMV9tMHk1aDJmdzVVZW1SZENEeUc3OUlvUW8wNHd2ZF9FaVpWQTBsTTljUGtJS2ttYktJekxFZUdPalNlc3NEY1hWZFdwTUhqTHdwWDNiTFdIZVN4M3MyWFFBcno2OUliaWptNFZNNGxDcTNMVmNkbWJXSXJsZmVsbE5oQS1LTVpTY1NWRkFaYzllTFlhVDJDelNFUmlVSVppblBqaktfRC1GTHBzZnRoYnFqekNpU0J2cUtSZkNaSEdVeVpnTFRMbVJIeFg?oc=5",
+        "hook": "You will NOT believe how this Chicago restaurant owner just handled Nick Fuentes. Absolute legend behavior. 💀🔥",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T08:34:54.187926+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Russia not serious about ending conflict, Rubio tells NATO allies - as four killed in Russian-held Kherson - Sky News",
+        "photo_url": "https://pixabay.com/get/g2221eb667081d1d908b4bc3b033d70f32415b4c6f368ec4443f44f25e6165824d5575e0270c1474bc06767342b3598a15030d13f1452b2502b5a081458470c79_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "ukraine, russia, flags, conflict, war, diplomacy, peace, territories, ukraine, conflict, conflict, conflict, conflict, conflict, diplomacy",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
+        "hook": "Marco Rubio just dropped a bombshell at NATO: Russia is totally faking desire for peace. 🚨 Meanwhile, tragedy strikes Kherson. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T09:52:17.591645+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Tale of Two Bridges Encapsulates a Fractured Europe - Bloomberg.com",
+        "photo_url": "https://img.freepik.com/premium-photo/numerical-number-two-creative-digital-art-style_1151123-958.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Two",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmh5d0lJazVvT2dIV0N2VUx2T1NQYzJMMlRMcmljN0JQd01mNGxtWXNRTjZRRmxEQktFdm5kRWc3Yk1xazhUVzc3Z05rdmw2R2Q5Q2NTSDZQdDZ0QTEwM3ozNGJCWkE5a2dyRTJfUGVQWFZYdjVQY0ZYUmpJV2lFQzVjdlhuc2piMnBfeS13cXV1cklEZ0lJU3ZZYlNjQ1A4eDBhOTUyOA?oc=5",
+        "hook": "Two bridges. Two totally different worlds. This stunning new Bloomberg story exposes a fractured Europe like we've never seen before. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T06:57:27.252234+00:00"
+      },
+      {
+        "topic": "USA political news",
+        "headline": "Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy - USNI News",
+        "photo_url": "https://pixabay.com/get/g6b669762b1a15d2ddc4db57a9c24cf7fb78a60d9fe7557199d8b60081de4331444b0f415552dc75281e238315d9a2d04418aa1b185cf4eea79fc5c2ad724a515_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "national congress, brasilia, building, architecture, facade, exterior, modern, pond, senate, chamber of deputies, brazil, brasilia, brasilia, brasilia, brasilia, brasilia",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjBJaTI2Q3kwNDBaNXpSZUJjUGMwVUVnbWdQRmhMM2Rmby1kQXVhZ21za0RadG45UnlHVDBEbmdQX0NsSy1teUt2b3BjNGI1dFZrd09JR0U2dU5DRVQ2aFdrNFhVOEtJNnlrWG9nckZNbHVEMzZ5b1UtMXY2SVBFM3hPcmRQdzJ5Skhkbi1wV1h0UGo3d2VrVEtZM2VrZW5lbTNkWlg2bC1rSTZNaG1EYXI0Yw?oc=5",
+        "hook": "Just dropped: The official playbook",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T08:33:58.738476+00:00"
+      }
     ]
   },
   "photo_sources": {
+    "article_images": {
+      "success": 1,
+      "failures": 76,
+      "consecutive": 17,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-04T03:38:12.632836+00:00",
+      "last_check": "2026-12-04T09:52:05.494752+00:00",
+      "disabled_until": "2026-12-05T04:50:15.330977+00:00",
+      "status": "down"
+    },
+    "wikimedia": {
+      "success": 0,
+      "failures": 7,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "",
+      "last_check": "2026-12-04T06:57:47.074656+00:00",
+      "disabled_until": "2026-12-05T06:57:47.074667+00:00",
+      "status": "disabled"
+    },
     "bing": {
-      "success": 324,
+      "success": 333,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-04T08:34:02.772789+00:00",
-      "last_check": "2026-12-04T08:34:02.772797+00:00",
+      "last_success": "2026-12-04T09:52:07.623158+00:00",
+      "last_check": "2026-12-04T09:52:07.623176+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 1,
+      "failures": 5,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-04T03:38:12.584704+00:00",
+      "last_check": "2026-12-04T03:38:12.584717+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "pixabay": {
-      "success": 350,
-      "failures": 25,
+      "success": 358,
+      "failures": 26,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-04T08:34:02.501824+00:00",
-      "last_check": "2026-12-04T08:34:02.501834+00:00",
+      "last_success": "2026-12-04T09:52:07.109128+00:00",
+      "last_check": "2026-12-04T09:52:07.109142+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 333,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-04T09:52:07.504049+00:00",
+      "last_check": "2026-12-04T09:52:07.504065+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -777,56 +831,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "og_image": {
-      "success": 1,
-      "failures": 5,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-04T03:38:12.584704+00:00",
-      "last_check": "2026-12-04T03:38:12.584717+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 324,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-04T08:34:02.660150+00:00",
-      "last_check": "2026-12-04T08:34:02.660157+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 324,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-04T08:34:02.543022+00:00",
-      "last_check": "2026-12-04T08:34:02.543029+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 0,
-      "failures": 7,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "",
-      "last_check": "2026-12-04T06:57:47.074656+00:00",
-      "disabled_until": "2026-12-05T06:57:47.074667+00:00",
-      "status": "disabled"
-    },
-    "article_images": {
-      "success": 1,
-      "failures": 74,
-      "consecutive": 15,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-04T03:38:12.632836+00:00",
-      "last_check": "2026-12-04T08:34:00.575808+00:00",
-      "disabled_until": "2026-12-05T04:50:15.330977+00:00",
-      "status": "down"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -836,6 +840,16 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "openverse": {
+      "success": 333,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-04T09:52:07.378086+00:00",
+      "last_check": "2026-12-04T09:52:07.378101+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
