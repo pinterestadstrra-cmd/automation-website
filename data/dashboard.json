@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T08:35:05.558799+00:00",
-  "last_run": "2026-12-04T08:30:33.491022+00:00",
-  "runs": 400,
+  "generated_at": "2026-12-04T09:11:49.964214+00:00",
+  "last_run": "2026-12-04T09:11:44.343401+00:00",
+  "runs": 401,
   "stats": {
     "blogger_today": 0,
-    "replies_today": 1,
+    "replies_today": 0,
     "total_posts": 0,
-    "total_replies": 1,
-    "accounts": 3
+    "total_replies": 0,
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-04T14:48:33.183171+06:00",
-        "2026-12-04T15:03:33.183171+06:00",
         "2026-12-04T15:18:33.183171+06:00",
         "2026-12-04T15:33:33.183171+06:00",
-        "2026-12-04T15:48:33.183171+06:00"
+        "2026-12-04T15:48:33.183171+06:00",
+        "2026-12-04T16:03:33.183171+06:00",
+        "2026-12-04T16:18:33.183171+06:00"
       ],
       "next_post_times": [
         "2026-12-04T15:55:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 6,
       "posts_today": 6,
       "next_runs": [
-        "2026-12-04T14:48:59.777121+06:00",
-        "2026-12-04T15:03:59.777121+06:00",
         "2026-12-04T15:18:59.777121+06:00",
         "2026-12-04T15:33:59.777121+06:00",
-        "2026-12-04T15:48:59.777121+06:00"
+        "2026-12-04T15:48:59.777121+06:00",
+        "2026-12-04T16:03:59.777121+06:00",
+        "2026-12-04T16:18:59.777121+06:00"
       ],
       "next_post_times": [
         "2026-12-04T15:54:00+06:00",
@@ -241,24 +241,24 @@
       "channel": "",
       "account_handle": "bbk177944.bsky.social",
       "interval_minutes": 15,
-      "posts_per_day": 12,
+      "posts_per_day": 6,
       "schedule_times": [],
       "last_run": "2026-12-04T08:35:05.394480+00:00",
       "runs_today": 6,
       "posts_today": 7,
       "next_runs": [
-        "2026-12-04T14:50:05.394480+06:00",
-        "2026-12-04T15:05:05.394480+06:00",
         "2026-12-04T15:20:05.394480+06:00",
         "2026-12-04T15:35:05.394480+06:00",
-        "2026-12-04T15:50:05.394480+06:00"
+        "2026-12-04T15:50:05.394480+06:00",
+        "2026-12-04T16:05:05.394480+06:00",
+        "2026-12-04T16:20:05.394480+06:00"
       ],
       "next_post_times": [
-        "2026-12-04T16:16:00+06:00",
-        "2026-12-04T18:20:00+06:00",
-        "2026-12-04T20:04:00+06:00",
-        "2026-12-04T22:00:00+06:00",
-        "2026-12-05T00:29:00+06:00"
+        "2026-12-04T16:03:00+06:00",
+        "2026-12-04T20:07:00+06:00",
+        "2026-12-05T00:29:00+06:00",
+        "2026-12-05T04:25:00+06:00",
+        "2026-12-05T08:21:00+06:00"
       ],
       "success": 15,
       "fail": 0,
@@ -273,7 +273,7 @@
       "posts_per_run": 1,
       "reply_own": true,
       "reply_others": true,
-      "replies_per_run": 10,
+      "replies_per_run": 0,
       "lookback_days": 7,
       "spread_mode": "even",
       "length_mode": "auto",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 5
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 6
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T08:30:33.492803+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T09:11:44.345105+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Labour plans wider BBC licence fee",
+    "Boreen daily trivia scores",
     "Jensen Huang's Senate testimony",
-    "Advent calendar day 3",
+    "Bluesky Wrapped 2026",
     "NSA urges post-quantum encryption shift",
     "Musk says many people seem like NPCs",
-    "Boreen daily trivia scores",
-    "Harry Potter crew flies trans flag",
-    "Twitch names Stephen Gillett CEO",
-    "David Jason denies online rumors",
-    "Chiefs vs. Rams"
+    "Labour plans wider BBC licence fee",
+    "Avengers: Doomsday surprise characters reported",
+    "Michael Caine dies",
+    "Advent calendar day 3",
+    "Bird photography"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T09:11:49.726943+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T09:11:49.724894+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-04T09:11:49.367971+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T09:11:44.346588+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T09:11:44.345114+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #401 started (--only blogger)",
+      "created_at": "2026-12-04T09:11:44.343422+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T08:35:05.561015+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Labour plans wider BBC licence fee', \"Jensen Huang's Senate testimony\", 'Advent calendar day 3', 'NSA urges post-quantum encryption shift', 'Musk says many people seem like NPCs']",
+      "created_at": "2026-12-04T08:35:05.555449+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (ok - posted 1)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "openverse: 0 result(s) for 'Jewish communist kicks'",
       "created_at": "2026-12-04T08:34:02.075913+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Jewish communist kicks'",
-      "created_at": "2026-12-04T08:34:02.033008+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock agency in image URL/filename): https://static.independent.co.uk/s3fs-public/thumbnails/image/2012/12/18/17/web-jews-getty.jpg",
-      "created_at": "2026-12-04T08:34:01.928800+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://static.independent.co.uk/s3fs-public/thumbnails/image/2012/12/18/17/web-jews-getty.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-04T08:34:01.927566+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Jewish communist kicks out white nationalist Nick '): https://media.pri.org/s3fs-public/styles/w2304/public/images/2019/05/20190530dox.jpg?itok=GOPA8Rdr (page: https://free-calendars-printable.com/print/jewish-holidays-sept-2025/ | Israel's new election reveal - the named person is not in the source page (fuente, nick))",
-      "created_at": "2026-12-04T08:34:01.926260+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Jewish communist kicks out white nationalist Nick '): https://cdn.britannica.com/00/194900-050-08A5F053/boy-bar-mitzvah-service-Torah-Western-Wall.jpg (page: https://www.pri.org/stories/2019-05-30/what-israels-new-election-reveals-about-struggle-over-jewishn - the named person is not in the source page (fuente, nick))",
-      "created_at": "2026-12-04T08:34:01.924791+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Jewish communist kicks out white nationalist Nick '): https://shopisrael.com/cdn/shop/articles/top-jewish-symbols-and-their-meaning-207481.png?v=173930296 (page: https://www.religiousquestion.com/what-makes-a-person-a-jew/ | Tree of Life Spiritual Meaning in Jud - the named person is not in the source page (fuente, nick))",
-      "created_at": "2026-12-04T08:34:01.923130+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Jewish communist kicks out white nationalist Nick '): https://pixabay.com/get/gf8d44042beb12a11ef28b0b3b65cfbd93eee9f119acd034a7b3342d72e502efb9e32b76e68c (page: https://pixabay.com/photos/oil-candles-burning-candles-hanukkah-7672890/ | oil candles, burning cand - the named person is not in the source page (fuente, nick))",
-      "created_at": "2026-12-04T08:34:01.921366+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Jewish communist kicks out white'",
-      "created_at": "2026-12-04T08:34:01.918938+00:00",
       "card": ""
     }
   ]
