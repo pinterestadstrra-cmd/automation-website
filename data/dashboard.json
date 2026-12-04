@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T05:52:31.784146+00:00",
-  "last_run": "2026-12-04T05:49:45.928935+00:00",
-  "runs": 396,
+  "generated_at": "2026-12-04T06:33:44.798290+00:00",
+  "last_run": "2026-12-04T06:33:40.337628+00:00",
+  "runs": 397,
   "stats": {
     "blogger_today": 0,
-    "replies_today": 3,
+    "replies_today": 0,
     "total_posts": 0,
-    "total_replies": 3,
-    "accounts": 3
+    "total_replies": 0,
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-04T12:06:27.385824+06:00",
-        "2026-12-04T12:21:27.385824+06:00",
         "2026-12-04T12:36:27.385824+06:00",
         "2026-12-04T12:51:27.385824+06:00",
-        "2026-12-04T13:06:27.385824+06:00"
+        "2026-12-04T13:06:27.385824+06:00",
+        "2026-12-04T13:21:27.385824+06:00",
+        "2026-12-04T13:36:27.385824+06:00"
       ],
       "next_post_times": [
-        "2026-12-04T12:08:00+06:00",
         "2026-12-04T13:52:00+06:00",
         "2026-12-04T15:55:00+06:00",
         "2026-12-04T18:00:00+06:00",
-        "2026-12-04T19:54:00+06:00"
+        "2026-12-04T19:54:00+06:00",
+        "2026-12-04T22:10:00+06:00"
       ],
       "success": 8,
       "fail": 11,
@@ -175,18 +175,18 @@
       "runs_today": 4,
       "posts_today": 5,
       "next_runs": [
-        "2026-12-04T12:06:54.620067+06:00",
-        "2026-12-04T12:21:54.620067+06:00",
         "2026-12-04T12:36:54.620067+06:00",
         "2026-12-04T12:51:54.620067+06:00",
-        "2026-12-04T13:06:54.620067+06:00"
+        "2026-12-04T13:06:54.620067+06:00",
+        "2026-12-04T13:21:54.620067+06:00",
+        "2026-12-04T13:36:54.620067+06:00"
       ],
       "next_post_times": [
-        "2026-12-04T12:07:00+06:00",
         "2026-12-04T13:51:00+06:00",
         "2026-12-04T15:54:00+06:00",
         "2026-12-04T17:59:00+06:00",
-        "2026-12-04T20:05:00+06:00"
+        "2026-12-04T20:05:00+06:00",
+        "2026-12-04T22:00:00+06:00"
       ],
       "success": 14,
       "fail": 0,
@@ -247,18 +247,18 @@
       "runs_today": 4,
       "posts_today": 5,
       "next_runs": [
-        "2026-12-04T12:07:31.198967+06:00",
-        "2026-12-04T12:22:31.198967+06:00",
         "2026-12-04T12:37:31.198967+06:00",
         "2026-12-04T12:52:31.198967+06:00",
-        "2026-12-04T13:07:31.198967+06:00"
+        "2026-12-04T13:07:31.198967+06:00",
+        "2026-12-04T13:22:31.198967+06:00",
+        "2026-12-04T13:37:31.198967+06:00"
       ],
       "next_post_times": [
-        "2026-12-04T11:55:00+06:00",
         "2026-12-04T13:59:00+06:00",
         "2026-12-04T16:16:00+06:00",
         "2026-12-04T18:20:00+06:00",
-        "2026-12-04T20:04:00+06:00"
+        "2026-12-04T20:04:00+06:00",
+        "2026-12-04T22:00:00+06:00"
       ],
       "success": 13,
       "fail": 0,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 4
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 4
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-04T05:49:45.930406+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-04T06:33:40.339043+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Jensen Huang's Senate testimony",
     "Bluesky Wrapped 2026",
-    "ICE plans social media monitoring",
     "Musk says many people seem like NPCs",
-    "Jensen Huang biography title jokes",
+    "Boreen daily trivia scores",
     "Russia strikes Kyiv shopping center",
-    "Harry Potter crew flies trans flag",
-    "Marvel's Iron Man reveal trailer",
-    "Netflix's Pride and Prejudice series",
-    "The Onion Holiday Bowl matchup",
-    "Record El Niño drives global heat"
+    "GTA VI's Jason and Lucia",
+    "NSA urges post-quantum encryption shift",
+    "Dune: Part Three premiere",
+    "Skydance plans Warner Bros. layoffs",
+    "Bird photography"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-04T06:33:44.238022+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-04T06:33:44.102920+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-04T06:33:43.808449+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-04T06:33:40.340033+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-04T06:33:40.339051+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #397 started (--only blogger)",
+      "created_at": "2026-12-04T06:33:40.337651+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-04T05:52:31.786126+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Bluesky Wrapped 2026', 'ICE plans social media monitoring', 'Musk says many people seem like NPCs', 'Jensen Huang biography title jokes', 'Russia strikes Kyiv shopping center']",
+      "created_at": "2026-12-04T05:52:31.522264+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (ok - posted 1)",
@@ -731,54 +756,6 @@
       "message": "card 'Ethan Mendoza': found 0 un-replied comment(s) on 25 own post(s) from the last 7 day(s) (ethanmendoza.bsky.social)",
       "created_at": "2026-12-04T05:51:53.080423+00:00",
       "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': replied to dirkvdberg68.bsky.social (hot post by mrsbettybowers.bsky.social, comment: 'Whenever a Republican administration thinks they can get awa') as ethanmendoza.bsky.social: 'Sounds like history’s on repeat—just with louder tweets.  \n\nhttps://shorturl.at/'",
-      "created_at": "2026-12-04T05:51:48.050338+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': replied to karmageddon14.bsky.social (hot post by mary1kathy.bsky.social, comment: 'This is how you do it.\n\nGet cut off when you bring up anythi') as ethanmendoza.bsky.social: 'Sounds like a wild ride—hope the facts finally see daylight.  \n\nhttps://shorturl'",
-      "created_at": "2026-12-04T05:51:44.817522+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': replied to mikethebrewer.bsky.social (hot post by michaelkarlik.bsky.social, comment: 'Deportation is a term for returning a person to a country wh') as ethanmendoza.bsky.social: 'That's horrifying. No one should be treated like a criminal for just being human'",
-      "created_at": "2026-12-04T05:51:41.739948+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-04T05:51:40.169028+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Al' for card 'Ethan Mendoza' (queue now 2)",
-      "created_at": "2026-12-04T05:51:40.167451+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Al' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-04T05:51:36.655249+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-04T05:51:36.654248+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Al': https://wallpaperaccess.com/full/1150040.jpg (from bing-images, query 'Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Along - Bloomberg.com', page: https://www.tastefulspace.com/2019/02/28/the-most-worth-visiting-places-in-saudi-arabia/ | Saudi Ara - matches 3 key entities (arabia, com, saudi))",
-      "created_at": "2026-12-04T05:51:36.653282+00:00",
-      "card": ""
     }
   ]
 }
