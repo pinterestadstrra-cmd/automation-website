@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T10:42:46.392776+00:00",
-  "last_run": "2026-12-05T10:42:37.064153+00:00",
-  "runs": 446,
+  "generated_at": "2026-12-05T11:27:31.794283+00:00",
+  "last_run": "2026-12-05T11:27:25.504414+00:00",
+  "runs": 447,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T16:57:42.479006+06:00",
-        "2026-12-05T17:12:42.479006+06:00",
         "2026-12-05T17:27:42.479006+06:00",
         "2026-12-05T17:42:42.479006+06:00",
-        "2026-12-05T17:57:42.479006+06:00"
+        "2026-12-05T17:57:42.479006+06:00",
+        "2026-12-05T18:12:42.479006+06:00",
+        "2026-12-05T18:27:42.479006+06:00"
       ],
       "next_post_times": [
         "2026-12-05T18:05:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T16:57:43.732415+06:00",
-        "2026-12-05T17:12:43.732415+06:00",
         "2026-12-05T17:27:43.732415+06:00",
         "2026-12-05T17:42:43.732415+06:00",
-        "2026-12-05T17:57:43.732415+06:00"
+        "2026-12-05T17:57:43.732415+06:00",
+        "2026-12-05T18:12:43.732415+06:00",
+        "2026-12-05T18:27:43.732415+06:00"
       ],
       "next_post_times": [
         "2026-12-05T18:04:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T16:57:46.195097+06:00",
-        "2026-12-05T17:12:46.195097+06:00",
         "2026-12-05T17:27:46.195097+06:00",
         "2026-12-05T17:42:46.195097+06:00",
-        "2026-12-05T17:57:46.195097+06:00"
+        "2026-12-05T17:57:46.195097+06:00",
+        "2026-12-05T18:12:46.195097+06:00",
+        "2026-12-05T18:27:46.195097+06:00"
       ],
       "next_post_times": [
         "2026-12-05T19:40:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-05T02:54:48.472479+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-05T10:42:37.065529+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-05T11:27:25.505808+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Russia strikes Kyiv shopping center",
     "Jensen Huang downfall biography titles",
-    "Selling ad space in GTA",
-    "Winter storm floods Gaza tents",
+    "Trump names Waltz press secretary",
+    "Russia strikes Kyiv shopping center",
     "Advent calendar day 4",
     "Avengers: Doomsday new teaser",
-    "Toby Fox's wife and child",
-    "NSA urges post-quantum encryption shift",
+    "Boreen daily trivia scores",
+    "Selling ad space in GTA",
     "Bluesky Wrapped 2026",
-    "US loses 6,000 jobs in November"
+    "AI-generated games flood storefronts",
+    "Winter sunset photos"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-05T11:27:31.521042+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-05T11:27:31.518671+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-05T11:27:31.250551+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-05T11:27:25.506702+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-05T11:27:25.505817+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #447 started (--only blogger)",
+      "created_at": "2026-12-05T11:27:25.504437+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-05T10:42:46.394125+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Russia strikes Kyiv shopping center', 'Jensen Huang downfall biography titles', 'Selling ad space in GTA', 'Winter storm floods Gaza tents', 'Advent calendar day 4']",
+      "created_at": "2026-12-05T10:42:46.389754+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "worker run finished",
       "created_at": "2026-12-05T10:29:40.593785+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Boreen daily trivia scores', 'AI-generated games flood storefronts', 'Selling ad space in GTA', 'Bluesky Wrapped 2026', 'Jensen Huang downfall biography titles']",
-      "created_at": "2026-12-05T10:29:40.588740+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-12-05T10:29:40.474507+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-05T10:29:40.472135+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-12-05T10:29:40.151093+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-05T10:29:34.912486+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] No Bluesky accounts - posts and replies are skipped",
-      "created_at": "2026-12-05T10:29:34.911314+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #445 started (--only blogger)",
-      "created_at": "2026-12-05T10:29:34.909677+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-05T09:43:00.283759+00:00",
       "card": ""
     }
   ]
