@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T12:46:11.027872+00:00",
-  "last_run": "2026-12-05T12:42:59.415971+00:00",
-  "runs": 450,
+  "generated_at": "2026-12-05T13:44:16.506462+00:00",
+  "last_run": "2026-12-05T13:43:12.969906+00:00",
+  "runs": 451,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 12,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T18:58:41.828181+06:00",
-        "2026-12-05T19:13:41.828181+06:00",
-        "2026-12-05T19:28:41.828181+06:00",
-        "2026-12-05T19:43:41.828181+06:00",
-        "2026-12-05T19:58:41.828181+06:00"
+        "2026-12-05T19:58:41.828181+06:00",
+        "2026-12-05T20:13:41.828181+06:00",
+        "2026-12-05T20:28:41.828181+06:00",
+        "2026-12-05T20:43:41.828181+06:00",
+        "2026-12-05T20:58:41.828181+06:00"
       ],
       "next_post_times": [
         "2026-12-05T20:00:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 12,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T18:58:42.738945+06:00",
-        "2026-12-05T19:13:42.738945+06:00",
-        "2026-12-05T19:28:42.738945+06:00",
-        "2026-12-05T19:43:42.738945+06:00",
-        "2026-12-05T19:58:42.738945+06:00"
+        "2026-12-05T19:58:42.738945+06:00",
+        "2026-12-05T20:13:42.738945+06:00",
+        "2026-12-05T20:28:42.738945+06:00",
+        "2026-12-05T20:43:42.738945+06:00",
+        "2026-12-05T20:58:42.738945+06:00"
       ],
       "next_post_times": [
         "2026-12-05T19:54:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 12,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T19:01:10.918008+06:00",
-        "2026-12-05T19:16:10.918008+06:00",
-        "2026-12-05T19:31:10.918008+06:00",
         "2026-12-05T19:46:10.918008+06:00",
-        "2026-12-05T20:01:10.918008+06:00"
+        "2026-12-05T20:01:10.918008+06:00",
+        "2026-12-05T20:16:10.918008+06:00",
+        "2026-12-05T20:31:10.918008+06:00",
+        "2026-12-05T20:46:10.918008+06:00"
       ],
       "next_post_times": [
-        "2026-12-05T19:40:00+06:00",
         "2026-12-05T23:30:00+06:00",
         "2026-12-06T03:34:00+06:00",
         "2026-12-06T07:38:00+06:00",
-        "2026-12-06T11:42:00+06:00"
+        "2026-12-06T11:42:00+06:00",
+        "2026-12-06T15:46:00+06:00"
       ],
       "success": 23,
       "fail": 18,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-05T02:54:48.472479+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-05T12:42:59.417916+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-05T13:43:12.971643+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Post on working with conservatives",
-    "Jensen Huang downfall biography titles",
     "Trump names Waltz press secretary",
+    "Russia strikes Kyiv shopping center",
     "Toby Fox's wife and child",
-    "Nvidia partner's Chinese military ties",
+    "Selling ad space in GTA",
+    "Avengers: Doomsday new teaser",
     "Advent calendar day 4",
-    "NSA urges post-quantum encryption shift",
-    "Warren Buffett dies at 96",
-    "Rockefeller Center tree lighting",
-    "AI-generated games flood storefronts"
+    "Winter sunset photos",
+    "DoorDash discloses customer data breach",
+    "Streamers move to AltStream",
+    "Warren Buffett dies at 96"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-05T13:44:16.220007+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-05T13:44:16.218178+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-05T13:44:15.826108+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-05T13:43:12.973113+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-05T13:43:12.971649+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #451 started (--only blogger)",
+      "created_at": "2026-12-05T13:43:12.969926+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-05T12:46:11.030213+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Post on working with conservatives', 'Jensen Huang downfall biography titles', 'Trump names Waltz press secretary', \"Toby Fox's wife and child\", \"Nvidia partner's Chinese military ties\"]",
+      "created_at": "2026-12-05T12:46:11.023912+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo_pick: source=bing-images url=https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg REJECTED watermarked_stock_preview",
       "created_at": "2026-12-05T12:45:28.330168+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: UK defence secretary backs calls for N'",
-      "created_at": "2026-12-05T12:45:28.327568+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: UK defence secretary backs calls for N'",
-      "created_at": "2026-12-05T12:45:28.109597+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Ukraine war briefing: UK defence secretary backs calls for N'",
-      "created_at": "2026-12-05T12:45:28.004428+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: search HTTP 400 for 'Ukraine war briefing: UK defence secretary backs calls for N'",
-      "created_at": "2026-12-05T12:45:27.704685+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWt (Google News page did not resolve)",
-      "created_at": "2026-12-05T12:45:27.507223+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: UK defence secretary backs calls for N' - rejected (no og:image)",
-      "created_at": "2026-12-05T12:45:27.381130+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUV) - skipping, og:image would be the logo",
-      "created_at": "2026-12-05T12:45:27.378522+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: story 1/12 tried: 'MI6 chief warns of ‘catastrophic risks’ of AI and Russian us' - no usable photo, trying the next story",
-      "created_at": "2026-12-05T12:45:27.052263+00:00",
       "card": ""
     }
   ]
