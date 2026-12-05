@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T09:43:00.281848+00:00",
-  "last_run": "2026-12-05T09:41:03.293907+00:00",
-  "runs": 444,
+  "generated_at": "2026-12-05T10:29:40.591710+00:00",
+  "last_run": "2026-12-05T10:29:34.909659+00:00",
+  "runs": 445,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T15:57:57.858110+06:00",
-        "2026-12-05T16:12:57.858110+06:00",
-        "2026-12-05T16:27:57.858110+06:00",
         "2026-12-05T16:42:57.858110+06:00",
-        "2026-12-05T16:57:57.858110+06:00"
+        "2026-12-05T16:57:57.858110+06:00",
+        "2026-12-05T17:12:57.858110+06:00",
+        "2026-12-05T17:27:57.858110+06:00",
+        "2026-12-05T17:42:57.858110+06:00"
       ],
       "next_post_times": [
-        "2026-12-05T16:10:00+06:00",
         "2026-12-05T18:05:00+06:00",
         "2026-12-05T20:00:00+06:00",
         "2026-12-05T22:05:00+06:00",
-        "2026-12-05T23:59:00+06:00"
+        "2026-12-05T23:59:00+06:00",
+        "2026-12-06T02:04:00+06:00"
       ],
       "success": 9,
       "fail": 35,
@@ -175,18 +175,18 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T15:57:58.843163+06:00",
-        "2026-12-05T16:12:58.843163+06:00",
-        "2026-12-05T16:27:58.843163+06:00",
         "2026-12-05T16:42:58.843163+06:00",
-        "2026-12-05T16:57:58.843163+06:00"
+        "2026-12-05T16:57:58.843163+06:00",
+        "2026-12-05T17:12:58.843163+06:00",
+        "2026-12-05T17:27:58.843163+06:00",
+        "2026-12-05T17:42:58.843163+06:00"
       ],
       "next_post_times": [
-        "2026-12-05T16:09:00+06:00",
         "2026-12-05T18:04:00+06:00",
         "2026-12-05T19:54:00+06:00",
         "2026-12-05T21:59:00+06:00",
-        "2026-12-05T23:52:00+06:00"
+        "2026-12-05T23:52:00+06:00",
+        "2026-12-06T01:57:00+06:00"
       ],
       "success": 15,
       "fail": 24,
@@ -247,18 +247,18 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T15:58:00.128558+06:00",
-        "2026-12-05T16:13:00.128558+06:00",
-        "2026-12-05T16:28:00.128558+06:00",
         "2026-12-05T16:43:00.128558+06:00",
-        "2026-12-05T16:58:00.128558+06:00"
+        "2026-12-05T16:58:00.128558+06:00",
+        "2026-12-05T17:13:00.128558+06:00",
+        "2026-12-05T17:28:00.128558+06:00",
+        "2026-12-05T17:43:00.128558+06:00"
       ],
       "next_post_times": [
-        "2026-12-05T15:44:00+06:00",
         "2026-12-05T19:40:00+06:00",
         "2026-12-05T23:30:00+06:00",
         "2026-12-06T03:34:00+06:00",
-        "2026-12-06T07:38:00+06:00"
+        "2026-12-06T07:38:00+06:00",
+        "2026-12-06T11:42:00+06:00"
       ],
       "success": 23,
       "fail": 15,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-05T02:54:48.472479+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-05T09:41:03.295406+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-05T10:29:34.911305+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Jensen Huang downfall biography titles",
-    "Advent calendar day 4",
-    "Russia strikes Kyiv shopping center",
     "Boreen daily trivia scores",
-    "Selling ad space in GTA",
-    "Post on working with conservatives",
-    "Michael Caine dies",
-    "Bird photography",
     "AI-generated games flood storefronts",
-    "NSA urges post-quantum encryption shift"
+    "Selling ad space in GTA",
+    "Bluesky Wrapped 2026",
+    "Jensen Huang downfall biography titles",
+    "US warns UK over BBC licence fee",
+    "Advent calendar day 4",
+    "Winter storm floods Gaza tents",
+    "US loses 6,000 jobs in November",
+    "Rayman Legends Retold release"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-05T10:29:40.474507+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-05T10:29:40.472135+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-05T10:29:40.151093+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-05T10:29:34.912486+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-05T10:29:34.911314+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #445 started (--only blogger)",
+      "created_at": "2026-12-05T10:29:34.909677+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-05T09:43:00.283759+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Jensen Huang downfall biography titles', 'Advent calendar day 4', 'Russia strikes Kyiv shopping center', 'Boreen daily trivia scores', 'Selling ad space in GTA']",
+      "created_at": "2026-12-05T09:43:00.278514+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Iran war updates: Iran insists on peaceful resolut' (. The photo shows crowds waving Iranian flags, which aligns with the news context of events concerning Iran.)",
       "created_at": "2026-12-05T09:42:44.997705+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war updates: Iran insists on peaceful resolution to war'",
-      "created_at": "2026-12-05T09:41:13.292860+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war updates: Iran insists on peaceful resolution to war'",
-      "created_at": "2026-12-05T09:41:13.137054+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran war updates: Iran insists on peaceful resolution to war'",
-      "created_at": "2026-12-05T09:41:13.010626+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Iran war updates: Iran insists on peaceful resolution to war' - retrying once after 5s",
-      "created_at": "2026-12-05T09:41:07.983906+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran war updates: Iran insists on peaceful resolution to war'",
-      "created_at": "2026-12-05T09:41:07.888340+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Iran war updates: Iran insists on peaceful resolution to war'",
-      "created_at": "2026-12-05T09:41:07.599452+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ (Google News page did not resolve)",
-      "created_at": "2026-12-05T09:41:07.517003+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war updates: Iran insists on peaceful resolution to war' - rejected (no og:image)",
-      "created_at": "2026-12-05T09:41:07.380998+00:00",
       "card": ""
     }
   ]
