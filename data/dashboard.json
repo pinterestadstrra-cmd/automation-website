@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T00:45:34.603022+00:00",
-  "last_run": "2026-12-05T00:43:39.615166+00:00",
-  "runs": 428,
+  "generated_at": "2026-12-05T02:01:43.749764+00:00",
+  "last_run": "2026-12-05T02:01:39.733675+00:00",
+  "runs": 429,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T06:58:46.042902+06:00",
-        "2026-12-05T07:13:46.042902+06:00",
-        "2026-12-05T07:28:46.042902+06:00",
-        "2026-12-05T07:43:46.042902+06:00",
-        "2026-12-05T07:58:46.042902+06:00"
+        "2026-12-05T08:13:46.042902+06:00",
+        "2026-12-05T08:28:46.042902+06:00",
+        "2026-12-05T08:43:46.042902+06:00",
+        "2026-12-05T08:58:46.042902+06:00",
+        "2026-12-05T09:13:46.042902+06:00"
       ],
       "next_post_times": [
         "2026-12-05T08:09:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T07:00:32.010926+06:00",
-        "2026-12-05T07:15:32.010926+06:00",
-        "2026-12-05T07:30:32.010926+06:00",
-        "2026-12-05T07:45:32.010926+06:00",
-        "2026-12-05T08:00:32.010926+06:00"
+        "2026-12-05T08:15:32.010926+06:00",
+        "2026-12-05T08:30:32.010926+06:00",
+        "2026-12-05T08:45:32.010926+06:00",
+        "2026-12-05T09:00:32.010926+06:00",
+        "2026-12-05T09:15:32.010926+06:00"
       ],
       "next_post_times": [
         "2026-12-05T08:08:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T07:00:34.286487+06:00",
-        "2026-12-05T07:15:34.286487+06:00",
-        "2026-12-05T07:30:34.286487+06:00",
-        "2026-12-05T07:45:34.286487+06:00",
-        "2026-12-05T08:00:34.286487+06:00"
+        "2026-12-05T08:15:34.286487+06:00",
+        "2026-12-05T08:30:34.286487+06:00",
+        "2026-12-05T08:45:34.286487+06:00",
+        "2026-12-05T09:00:34.286487+06:00",
+        "2026-12-05T09:15:34.286487+06:00"
       ],
       "next_post_times": [
         "2026-12-05T08:21:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-04T03:38:09.643988+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-05T00:43:39.616724+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-05T02:01:39.734943+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "ICE officer shoots man in San Antonio",
     "Jensen Huang downfall biography titles",
     "F-16 goes down near Hormuz",
-    "Brooke Rollins defends SNAP cuts",
-    "Geoff Keighley teases Game Awards tech reveal",
     "Avengers: Doomsday new teaser",
-    "US loses 6,000 jobs in November",
+    "Hanukkah begins",
     "Nvidia expected to delay filing",
-    "Last Bandcamp Friday of 2026",
-    "Advent calendar day 4",
-    "Ohio State declines bowl game"
+    "Netflix's Pride and Prejudice series",
+    "US loses 6,000 jobs in November",
+    "Endwalker's fifth anniversary",
+    "Warren Buffett dies at 96"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-05T02:01:43.659938+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-05T02:01:43.658419+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-05T02:01:43.366237+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-05T02:01:39.735872+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-05T02:01:39.734949+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #429 started (--only blogger)",
+      "created_at": "2026-12-05T02:01:39.733702+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-05T00:45:34.605354+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Jensen Huang downfall biography titles', 'F-16 goes down near Hormuz', 'Brooke Rollins defends SNAP cuts', 'Geoff Keighley teases Game Awards tech reveal', 'Avengers: Doomsday new teaser']",
+      "created_at": "2026-12-05T00:45:34.599390+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "card 'Marko XD' ran (skipped: Bluesky account blocked/suspended - login refused)",
       "created_at": "2026-12-05T00:43:46.042951+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-05T00:43:46.041842+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "card 'Marko XD': Bluesky account markoxd.bsky.social looks blocked/suspended - login refused",
-      "created_at": "2026-12-05T00:43:46.040733+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-05T00:43:46.039151+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 979x1200 (ratio 0.82) - unchanged",
-      "created_at": "2026-12-05T00:43:45.937840+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 979x1200 (ratio 0.82) - kept, no crop",
-      "created_at": "2026-12-05T00:43:45.936478+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'They left Iraq for a better life. They died on the front lin'",
-      "created_at": "2026-12-05T00:43:45.934287+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-05T00:43:45.755125+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-05T00:43:45.753710+00:00",
       "card": "Marko XD"
     }
   ]
