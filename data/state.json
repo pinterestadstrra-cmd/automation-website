@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 471,
-  "last_run": "2026-12-05T22:45:58.903281+00:00",
+  "runs": 472,
+  "last_run": "2026-12-05T23:24:30.154582+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 12,
-      "fail": 46,
+      "fail": 47,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-05T22:30:32.913063+00:00"
+      "last_run": "2026-12-05T23:26:04.663688+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 36,
+      "fail": 37,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-05T22:30:33.758240+00:00"
+      "last_run": "2026-12-05T23:27:48.824440+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 25,
+      "fail": 26,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-05T22:30:34.707055+00:00"
+      "last_run": "2026-12-05T23:27:50.778198+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-05T22:30:32.913065+00:00",
+    "Marko XD": "2026-12-05T23:26:04.663690+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-05T22:30:33.758244+00:00",
-    "bbk177944": "2026-12-05T22:30:34.707058+00:00"
+    "Ethan Mendoza": "2026-12-05T23:27:48.824442+00:00",
+    "bbk177944": "2026-12-05T23:27:50.778199+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-05",
-      "count": 23
+      "count": 24
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-05",
-      "count": 23
+      "count": 24
     },
     "bbk177944": {
       "date": "2026-12-05",
-      "count": 23
+      "count": 24
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-05T22:45:58.905328+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-05T23:24:30.155750+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 2,
-      "next_retry": "2026-12-05T23:00:34.705706+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -717,42 +717,30 @@
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "They left Iraq for a better life. They died on the front lines of Russia's war - NPR",
-        "photo_url": "https://i.pinimg.com/originals/5c/5b/ce/5c5bce8529b7dfc89e5a6fbec45e71fa.jpg",
+        "headline": "Trump strongly defends war with Iran even after midterms drubbing - The Guardian",
+        "photo_url": "https://media.cnn.com/api/v1/images/stellar/prod/still-22502621-3045094-347-still-crop.jpg?c=16x9&q=w_1280,c_fill",
         "photo_source": "bing-images",
-        "photo_alt": "Iraq",
+        "photo_alt": "Trump strongly defends war with Iran even after midterms drubbing - The Guardian",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGlMVDM0VHpnN3JwcS0yUjdwclFvQVBiMmtMMG1tbVJocFVlMWVEdkFodmp4RWFSS1RPQ2dHTlp6M0wzM2EwZm5mTjF3dUhvUEswY2VZaExmbk9JSU9heDQ2N3hGbkZjWnhkSUhtejlhZ1pZY19hdUF1Mi1hclVaMGp1MEpVRHM?oc=5",
-        "hook": "They thought they were escaping for a better life. Instead, they ended up dead on the front lines of Russia's war. This is heartbreaking.",
+        "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tdjlYOEJ1Q2RQd3lSNzBfakk1TnJ0eUpxQnd0WXJuREFwNEEyQmlCbTlSY2EteDRocHpYUWlLc2kwUDF6WEx6S1N3Q09SWWMwdU5vTmVGMTEzdDRWSzJkczJnNnlBZDhZbnpLTllOVnJLS1pCM0dHWUlB?oc=5",
+        "hook": "Trump is doubling down on a war with Iran—even after getting crushed in the midterms. You will NOT believe what he just said about this.",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T20:03:19.322901+00:00"
+        "prepared_at": "2026-12-05T23:26:49.165095+00:00"
       },
       {
         "topic": "war news",
-        "headline": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech - CNN",
-        "photo_url": "https://i.etsystatic.com/11162602/r/il/48513e/2305538926/il_fullxfull.2305538926_k9oz.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
-        "hook": "Over 600,000 Russian troops now dead or wounded in Ukraine. The MI6 chief just dropped these staggering numbers in a rare public speech. The scale of this is just unbelievable.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-05T20:04:46.845261+00:00"
-      }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Araghchi says US achieved none of its goals in war with Iran - Al Jazeera",
-        "photo_url": "https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
+        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
-        "hook": "Iran says the US completely failed to",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+        "hook": "Wait, did Hegseth actually just tone it down?! 👀 Iran tensions are forcing a totally different side of him we haven't seen yet. Wild read:",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T20:01:47.477891+00:00"
-      },
+        "prepared_at": "2026-12-05T23:27:45.830691+00:00"
+      }
+    ],
+    "Marko XD": [
       {
         "topic": "war news",
         "headline": "Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
@@ -764,6 +752,18 @@
         "hook": "Wait, what?! Iran is suddenly pushing for a peaceful resolution right now?! This changes EVERYTHING. 🤯",
         "strict_photo": true,
         "prepared_at": "2026-12-05T20:55:10.458440+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hormuz_map.png",
+        "photo_source": "openverse",
+        "photo_alt": "Hormuz map",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
+        "hook": "Wait, an F-16 was just downed near the Strait of Hormuz?! 🚨 The numbers coming out about US aircraft losses in the Iran conflict are wild. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-05T23:26:00.972157+00:00"
       }
     ],
     "bbk177944": [
@@ -814,26 +814,6 @@
       "disabled_until": "2026-12-06T11:41:37.765173+00:00",
       "status": "disabled"
     },
-    "article_images": {
-      "success": 2,
-      "failures": 142,
-      "consecutive": 38,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-05T02:54:49.431883+00:00",
-      "last_check": "2026-12-05T21:44:43.501104+00:00",
-      "disabled_until": "2026-12-06T03:37:19.937017+00:00",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 573,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-05T21:44:46.148289+00:00",
-      "last_check": "2026-12-05T21:44:46.148297+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -844,13 +824,23 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "pixabay": {
+      "success": 601,
+      "failures": 54,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-05T23:26:53.854274+00:00",
+      "last_check": "2026-12-05T23:26:53.854279+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "bing": {
-      "success": 573,
+      "success": 584,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-05T21:44:46.358649+00:00",
-      "last_check": "2026-12-05T21:44:46.358660+00:00",
+      "last_success": "2026-12-05T23:26:54.406400+00:00",
+      "last_check": "2026-12-05T23:26:54.406406+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -865,22 +855,32 @@
       "status": "not_configured"
     },
     "google_images": {
-      "success": 573,
+      "success": 584,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-05T21:44:46.253806+00:00",
-      "last_check": "2026-12-05T21:44:46.253819+00:00",
+      "last_success": "2026-12-05T23:26:54.065809+00:00",
+      "last_check": "2026-12-05T23:26:54.065814+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "pixabay": {
-      "success": 590,
-      "failures": 54,
+    "article_images": {
+      "success": 2,
+      "failures": 145,
+      "consecutive": 41,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-05T02:54:49.431883+00:00",
+      "last_check": "2026-12-05T23:26:50.058382+00:00",
+      "disabled_until": "2026-12-06T03:37:19.937017+00:00",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 584,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-05T21:44:46.118286+00:00",
-      "last_check": "2026-12-05T21:44:46.118300+00:00",
+      "last_error": "",
+      "last_success": "2026-12-05T23:26:53.909315+00:00",
+      "last_check": "2026-12-05T23:26:53.909320+00:00",
       "disabled_until": "",
       "status": "up"
     }
