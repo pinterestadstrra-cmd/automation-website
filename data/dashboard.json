@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T08:50:31.784267+00:00",
-  "last_run": "2026-12-05T08:48:27.151920+00:00",
-  "runs": 442,
+  "generated_at": "2026-12-05T09:29:20.366542+00:00",
+  "last_run": "2026-12-05T09:29:08.333347+00:00",
+  "runs": 443,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T15:03:40.225969+06:00",
-        "2026-12-05T15:18:40.225969+06:00",
         "2026-12-05T15:33:40.225969+06:00",
         "2026-12-05T15:48:40.225969+06:00",
-        "2026-12-05T16:03:40.225969+06:00"
+        "2026-12-05T16:03:40.225969+06:00",
+        "2026-12-05T16:18:40.225969+06:00",
+        "2026-12-05T16:33:40.225969+06:00"
       ],
       "next_post_times": [
         "2026-12-05T16:10:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T15:03:41.045991+06:00",
-        "2026-12-05T15:18:41.045991+06:00",
         "2026-12-05T15:33:41.045991+06:00",
         "2026-12-05T15:48:41.045991+06:00",
-        "2026-12-05T16:03:41.045991+06:00"
+        "2026-12-05T16:03:41.045991+06:00",
+        "2026-12-05T16:18:41.045991+06:00",
+        "2026-12-05T16:33:41.045991+06:00"
       ],
       "next_post_times": [
         "2026-12-05T16:09:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T15:05:31.671010+06:00",
-        "2026-12-05T15:20:31.671010+06:00",
         "2026-12-05T15:35:31.671010+06:00",
         "2026-12-05T15:50:31.671010+06:00",
-        "2026-12-05T16:05:31.671010+06:00"
+        "2026-12-05T16:05:31.671010+06:00",
+        "2026-12-05T16:20:31.671010+06:00",
+        "2026-12-05T16:35:31.671010+06:00"
       ],
       "next_post_times": [
         "2026-12-05T15:44:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-05T02:54:48.472479+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-05T08:48:27.153474+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-05T09:29:08.334829+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Advent calendar day 4",
     "Selling ad space in GTA",
     "Russia strikes Kyiv shopping center",
-    "Advent calendar day 4",
-    "Boreen daily trivia scores",
-    "Trump names Waltz press secretary",
+    "Trump issues new wave of pardons",
+    "Avengers: Doomsday new teaser",
+    "Michael Caine dies",
+    "Bird photography",
     "Jensen Huang downfall biography titles",
-    "Toby Fox's wife and child",
-    "Winter sunset photos",
-    "Warren Buffett dies at 96",
-    "Nvidia misses quarterly filing deadline"
+    "Bluesky Wrapped 2026",
+    "No lead after Iowa blast"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-05T09:29:20.301339+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-05T09:29:20.299365+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-05T09:29:19.945670+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-05T09:29:08.335969+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-05T09:29:08.334838+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #443 started (--only blogger)",
+      "created_at": "2026-12-05T09:29:08.333365+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-05T08:50:31.786545+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Selling ad space in GTA', 'Russia strikes Kyiv shopping center', 'Advent calendar day 4', 'Boreen daily trivia scores', 'Trump names Waltz press secretary']",
+      "created_at": "2026-12-05T08:50:31.780790+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Andrew_Scheer_dicussing_Ethics_Commissioner (page: https://commons.wikimedia.org/wiki/File:Andrew_Scheer_dicussing_Ethics_Commissioner_report_(48587396 - only 0 of 9 key entities in the source page)",
       "created_at": "2026-12-05T08:49:57.328560+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Andrew_Scheer_%2848587396257%29_%28cropped% (page: https://commons.wikimedia.org/wiki/File:Andrew_Scheer_(48587396257)_(cropped).jpg | File:Andrew Sche - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-05T08:49:57.327198+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://live.staticflickr.com/5552/14723925708_90a99c8120_b.jpg (page: https://www.flickr.com/photos/25874444@N00/14723925708 | Castlepollard 5KM 2014 -The race start - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-05T08:49:57.325925+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://live.staticflickr.com/3905/14723876668_91a390f00b_b.jpg (page: https://www.flickr.com/photos/25874444@N00/14723876668 | Castlepollard 5KM 2014 -The race start - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-05T08:49:57.324682+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://live.staticflickr.com/5585/14723846200_37e8bede40_b.jpg (page: https://www.flickr.com/photos/25874444@N00/14723846200 | Castlepollard 5KM 2014 -The race start - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-05T08:49:57.323225+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://live.staticflickr.com/5582/14723947457_61e06f9312_b.jpg (page: https://www.flickr.com/photos/25874444@N00/14723947457 | Castlepollard 5KM 2014 -The race start - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-05T08:49:57.321984+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://live.staticflickr.com/3881/14910149312_75239b117f_b.jpg (page: https://www.flickr.com/photos/25874444@N00/14910149312 | Castlepollard 5KM 2014 -The race start - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-05T08:49:57.320662+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Grassroots supporters are starting to refill Trump'): https://pixabay.com/get/g55ab990a35993101e84e7f8a4feac56b1d2f8863f651410f408a31d82bd61c83b5e200d9abd (page: https://pixabay.com/photos/woman-athlete-running-exercise-498257/ | woman, athlete, running, exercis - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-05T08:49:57.319275+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Grassroots supporters starting'",
-      "created_at": "2026-12-05T08:49:57.316217+00:00",
       "card": ""
     }
   ]
