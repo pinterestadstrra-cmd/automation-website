@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T16:29:47.166887+00:00",
-  "last_run": "2026-12-05T16:25:00.926555+00:00",
-  "runs": 457,
+  "generated_at": "2026-12-05T16:50:35.197934+00:00",
+  "last_run": "2026-12-05T16:50:32.933900+00:00",
+  "runs": 458,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T22:41:49.856406+06:00",
         "2026-12-05T22:56:49.856406+06:00",
         "2026-12-05T23:11:49.856406+06:00",
         "2026-12-05T23:26:49.856406+06:00",
-        "2026-12-05T23:41:49.856406+06:00"
+        "2026-12-05T23:41:49.856406+06:00",
+        "2026-12-05T23:56:49.856406+06:00"
       ],
       "next_post_times": [
         "2026-12-05T23:59:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T22:41:51.242205+06:00",
         "2026-12-05T22:56:51.242205+06:00",
         "2026-12-05T23:11:51.242205+06:00",
         "2026-12-05T23:26:51.242205+06:00",
-        "2026-12-05T23:41:51.242205+06:00"
+        "2026-12-05T23:41:51.242205+06:00",
+        "2026-12-05T23:56:51.242205+06:00"
       ],
       "next_post_times": [
         "2026-12-05T23:52:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-05T22:44:46.972112+06:00",
         "2026-12-05T22:59:46.972112+06:00",
         "2026-12-05T23:14:46.972112+06:00",
         "2026-12-05T23:29:46.972112+06:00",
-        "2026-12-05T23:44:46.972112+06:00"
+        "2026-12-05T23:44:46.972112+06:00",
+        "2026-12-05T23:59:46.972112+06:00"
       ],
       "next_post_times": [
         "2026-12-05T23:30:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-05T02:54:48.472479+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-05T16:25:00.927942+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-05T16:50:32.934840+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "RFK Jr. blames Biden for measles",
-    "Strike on Zaporizhzhia Christmas crowd",
-    "Toby Fox's wife and child",
-    "Selling ad space in GTA",
-    "Avengers: Doomsday new teaser",
+    "Brooke Rollins defends SNAP cuts",
     "Jensen Huang's China device testimony",
     "Bluesky Wrapped 2026",
-    "Winter sunset photos",
-    "AI-generated games flood storefronts",
+    "Avengers: Doomsday new teaser",
+    "Toby Fox's wife and child",
+    "November becomes first month above 2C",
+    "College football conference title games",
+    "Warren Buffett dies at 96",
     "Bird photography"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-05T16:50:35.105620+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-05T16:50:35.104346+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-05T16:50:34.828745+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-05T16:50:32.935500+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-05T16:50:32.934846+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #458 started (--only blogger)",
+      "created_at": "2026-12-05T16:50:32.933919+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-05T16:29:47.168314+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['RFK Jr. blames Biden for measles', 'Strike on Zaporizhzhia Christmas crowd', \"Toby Fox's wife and child\", 'Selling ad space in GTA', 'Avengers: Doomsday new teaser']",
+      "created_at": "2026-12-05T16:29:47.163860+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'They left Iraq for a better life. They died on the'): https://live.staticflickr.com/2675/3814771344_ab328420bb_b.jpg (page: https://www.flickr.com/photos/28650594@N03/3814771344 | Bringing Clean Water to Rural Iraqis - only 0 of 10 key entities in the source page)",
       "created_at": "2026-12-05T16:29:36.234115+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'They left Iraq for a better life. They died on the'): https://live.staticflickr.com/12/18713764_08b7978923_b.jpg (page: https://www.flickr.com/photos/15469460@N00/18713764 | Sole of shoe at Highway of Death in Iraq - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-05T16:29:36.233023+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'They left Iraq for a better life. They died on the'): https://live.staticflickr.com/2506/5814931045_6012e2b2c0_b.jpg (page: https://www.flickr.com/photos/28650594@N03/5814931045 | 321st EMEDS treats, evacuates blast victims  - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-05T16:29:36.231878+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'They left Iraq for a better life. They died on the'): https://pixabay.com/get/gdcecb0853430dc90bead66eb4652b6ced3ae7a79507ed162ac5551ee6785a8cc32df5146e24 (page: https://pixabay.com/photos/man-elderly-portrait-old-senior-80105/ | man, elderly, portrait, old, sen - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-05T16:29:36.230741+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: bing-images 'They left Iraq' (4 result(s))",
-      "created_at": "2026-12-05T16:29:36.229559+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'They left Iraq' (0 result(s))",
-      "created_at": "2026-12-05T16:29:36.228677+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: openverse 'They left Iraq' (5 result(s))",
-      "created_at": "2026-12-05T16:29:36.227684+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'They left Iraq'",
-      "created_at": "2026-12-05T16:29:36.225507+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'They left Iraq for a better life. They died on the'): https://www.comicsandcosplay.com/wp-content/uploads/2022/02/denbaer-johnmcclane.jpeg (page: https://in.pinterest.com/pin/how-to-make-your-john-mcclane-costume-from-die-hard--457959855850661924 - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-05T16:29:36.172588+00:00",
       "card": ""
     }
   ]
