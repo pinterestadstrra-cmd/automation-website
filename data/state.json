@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 464,
-  "last_run": "2026-12-05T19:55:23.166958+00:00",
+  "runs": 465,
+  "last_run": "2026-12-05T20:00:17.391203+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 11,
+      "success": 12,
       "fail": 43,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-05T19:04:42.673317+00:00"
+      "last_run": "2026-12-05T20:01:51.013053+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 32,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-05T19:04:44.675468+00:00"
+      "fail": 33,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-05T20:04:49.722978+00:00"
     },
     "bbk177944": {
-      "success": 25,
+      "success": 26,
       "fail": 23,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-05T19:04:46.379952+00:00"
+      "last_run": "2026-12-05T20:04:51.183341+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-05T19:04:42.673326+00:00",
+    "Marko XD": "2026-12-05T20:01:51.013055+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-05T19:04:44.675495+00:00",
-    "bbk177944": "2026-12-05T19:04:46.379958+00:00"
+    "Ethan Mendoza": "2026-12-05T20:04:49.722980+00:00",
+    "bbk177944": "2026-12-05T20:04:51.183344+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-05",
-      "count": 19
+      "count": 20
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-05",
-      "count": 19
+      "count": 20
     },
     "bbk177944": {
       "date": "2026-12-05",
-      "count": 19
+      "count": 20
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-05T19:55:23.168971+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-05T20:00:17.392228+00:00"
     }
   ],
   "posted_urls": [],
@@ -644,6 +644,10 @@
     "Marko XD (copy)": {
       "fails": 1,
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
+    },
+    "Ethan Mendoza": {
+      "fails": 1,
+      "next_retry": "2026-12-05T20:34:49.722302+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -705,64 +709,74 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
-        "photo_url": "https://www.dailyherald.com/wp-content/uploads/2026/12/House_Democrats_86782-1.jpg",
+        "headline": "Iran war live: Araghchi says US achieved none of its goals in war with Iran - Al Jazeera",
+        "photo_url": "https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
-        "hook": "Wait, are Democrats actually about to use the budget shutdown to block Trump’s war powers on Iran?! This is huge.",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
+        "hook": "Iran says the US completely failed to",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T16:26:47.074118+00:00"
+        "prepared_at": "2026-12-05T20:01:47.477891+00:00"
       }
     ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours - The Guardian",
-        "photo_url": "https://pixabay.com/get/gf59d2ade5b4006a5c1ddf94cce52e6799e16b926965f24566395d086a9eb21860537f9c4d7c3934219df20fe9a611737d28b644f45320ab5a6d705fa6921886f_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUVQWm5SV1JHVnRIRjNzNHNtYldhQWhxc3VnOXpMV1VDYzJvVUhqcGtFQzFZenlKS2trRG90M2FyRFFPWE02Z2RRdmJ5R2JnLW1VYXhnZTZiRGlqYWM2T1JpX25SSWV4dDlMQzRKYXROSjBmaFVmQ0c0ME5YNzhuN1V6ZlV0ZXNrUlpoZGZkRFRwM0xYcW5nVVI1VVY5Vlc3ZWhHNmpxOTRZbWs?oc=5",
-        "hook": "Wait, did the UK just draw a major line?! Defense Sec is officially backing NATO protection for Ukraine's neighbors. This could change EVERYTHING.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-05T16:29:34.723563+00:00"
-      },
+    "Ethan Mendoza": [
       {
         "topic": "war news",
         "headline": "They left Iraq for a better life. They died on the front lines of Russia's war - NPR",
-        "photo_url": "https://i.pinimg.com/originals/7c/4c/8a/7c4c8a0916f166e3f48d1a0664098b24.jpg",
+        "photo_url": "https://i.pinimg.com/originals/5c/5b/ce/5c5bce8529b7dfc89e5a6fbec45e71fa.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Iraq",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGlMVDM0VHpnN3JwcS0yUjdwclFvQVBiMmtMMG1tbVJocFVlMWVEdkFodmp4RWFSS1RPQ2dHTlp6M0wzM2EwZm5mTjF3dUhvUEswY2VZaExmbk9JSU9heDQ2N3hGbkZjWnhkSUhtejlhZ1pZY19hdUF1Mi1hclVaMGp1MEpVRHM?oc=5",
-        "hook": "They moved to Russia for a fresh start. Instead, they were thrown onto the front lines of Putin's war—and didn't make it back. Absolutely heartbreaking.",
+        "hook": "They thought they were escaping for a better life. Instead, they ended up dead on the front lines of Russia's war. This is heartbreaking.",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T16:29:44.104550+00:00"
+        "prepared_at": "2026-12-05T20:03:19.322901+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech - CNN",
+        "photo_url": "https://i.etsystatic.com/11162602/r/il/48513e/2305538926/il_fullxfull.2305538926_k9oz.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
+        "hook": "Over 600,000 Russian troops now dead or wounded in Ukraine. The MI6 chief just dropped these staggering numbers in a rare public speech. The scale of this is just unbelievable.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-05T20:04:46.845261+00:00"
       }
     ]
   },
   "photo_sources": {
-    "article_images": {
+    "og_image": {
       "success": 2,
-      "failures": 134,
-      "consecutive": 30,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-05T02:54:49.431883+00:00",
-      "last_check": "2026-12-05T16:29:36.001115+00:00",
-      "disabled_until": "2026-12-06T03:37:19.937017+00:00",
-      "status": "down"
+      "failures": 5,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-05T02:54:49.386235+00:00",
+      "last_check": "2026-12-05T02:54:49.386250+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
-    "unsplash": {
-      "success": 0,
+    "pixabay": {
+      "success": 574,
+      "failures": 54,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-05T20:03:50.188638+00:00",
+      "last_check": "2026-12-05T20:03:50.188649+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 557,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_success": "2026-12-05T20:03:49.804573+00:00",
+      "last_check": "2026-12-05T20:03:49.804589+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     },
     "wikimedia": {
       "success": 6,
@@ -774,36 +788,6 @@
       "disabled_until": "2026-12-06T11:41:37.765173+00:00",
       "status": "disabled"
     },
-    "pixabay": {
-      "success": 548,
-      "failures": 52,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-05T16:29:36.302533+00:00",
-      "last_check": "2026-12-05T16:29:36.302548+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 536,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-05T16:29:08.346101+00:00",
-      "last_check": "2026-12-05T16:29:08.346116+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 536,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-05T16:29:08.515466+00:00",
-      "last_check": "2026-12-05T16:29:08.515484+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -814,25 +798,45 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "og_image": {
-      "success": 2,
-      "failures": 5,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-05T02:54:49.386235+00:00",
-      "last_check": "2026-12-05T02:54:49.386250+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "bing": {
-      "success": 536,
+      "success": 557,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-05T16:29:08.723053+00:00",
-      "last_check": "2026-12-05T16:29:08.723073+00:00",
+      "last_success": "2026-12-05T20:03:50.130081+00:00",
+      "last_check": "2026-12-05T20:03:50.130100+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "article_images": {
+      "success": 2,
+      "failures": 139,
+      "consecutive": 35,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-05T02:54:49.431883+00:00",
+      "last_check": "2026-12-05T20:03:45.475812+00:00",
+      "disabled_until": "2026-12-06T03:37:19.937017+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 557,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-05T20:03:49.966817+00:00",
+      "last_check": "2026-12-05T20:03:49.966831+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
