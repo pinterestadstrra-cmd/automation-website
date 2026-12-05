@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 427,
-  "last_run": "2026-12-05T00:30:07.675041+00:00",
+  "runs": 428,
+  "last_run": "2026-12-05T00:43:39.615166+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 9,
-      "fail": 26,
+      "fail": 27,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-04T23:42:42.204156+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-05T00:43:46.042898+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 15,
-      "fail": 15,
+      "fail": 16,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-04T23:43:43.876894+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-05T00:45:32.010922+00:00"
     },
     "bbk177944": {
       "success": 23,
-      "fail": 6,
+      "fail": 7,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-04T23:43:44.704375+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-05T00:45:34.286483+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-04T23:42:42.204158+00:00",
+    "Marko XD": "2026-12-05T00:43:46.042902+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-04T23:43:43.876896+00:00",
-    "bbk177944": "2026-12-04T23:43:44.704377+00:00"
+    "Ethan Mendoza": "2026-12-05T00:45:32.010926+00:00",
+    "bbk177944": "2026-12-05T00:45:34.286487+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-04",
-      "count": 20
+      "date": "2026-12-05",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-04",
-      "count": 20
+      "date": "2026-12-05",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-04",
-      "count": 20
+      "date": "2026-12-05",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-05T00:30:07.676570+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-05T00:43:39.616724+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 15,
+      "fails": 16,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera",
-        "photo_url": "https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
-        "hook": "Wait, what?! Iran is suddenly pushing for a peaceful end to the war?! President Pezeshkian just made a massive move. You need to read this right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T20:52:39.415407+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "UK and French leaders slam 'disinformation' as Russia says 'call' shows they want war - Reuters",
-        "photo_url": "https://pixabay.com/get/g20262f03008bd7d496d4695c6627bf0d13b2fff85f590101d7cde0fe01ad3b42b5819d22f189ddb7281f7905e44d1e07_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "train, railroad, transportation, trail raffic, railway, rail, rail track, transport, locomotive, steam locomotive, russia, train, train, train, train, train",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSC11SnA3M2U5NENwdGxMVTdCdkIwZmpldjh3MmdoMEZFRGllcFZnZ2U4SW5wN2JfdXJhX2J6V3BWZTJidDdheTRfTDlaU1BhLUJyd1dFdXFmNDQ5S2xBREs1aVdkanVqNlp6V1RWc2V4S0Q2M0hrb0p2TDdrVmxhQjhVa2RWUUxnR2JQRXpHRVN2Umx0c29hblI2VUpweWlCa1hRakFIRjRhSmdETUtnOXV3SWpVVEZ6RU5VeQ?oc=5",
-        "hook": "London and Paris just hit back hard at Moscow, calling out wild disinformation after Russia claimed their recent talks proved they actually *want* war. This is getting intense.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-04T23:43:41.933822+00:00"
-      }
-    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -764,6 +738,32 @@
         "hook": "Iran is refusing to back down, and Trump just said *what* about more Israeli strikes?! This escalation is moving fast.",
         "strict_photo": true,
         "prepared_at": "2026-12-04T23:42:40.001042+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "UK and French leaders slam 'disinformation' as Russia says 'call' shows they want war - Reuters",
+        "photo_url": "https://pixabay.com/get/g20262f03008bd7d496d4695c6627bf0d13b2fff85f590101d7cde0fe01ad3b42b5819d22f189ddb7281f7905e44d1e07_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "train, railroad, transportation, trail raffic, railway, rail, rail track, transport, locomotive, steam locomotive, russia, train, train, train, train, train",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSC11SnA3M2U5NENwdGxMVTdCdkIwZmpldjh3MmdoMEZFRGllcFZnZ2U4SW5wN2JfdXJhX2J6V3BWZTJidDdheTRfTDlaU1BhLUJyd1dFdXFmNDQ5S2xBREs1aVdkanVqNlp6V1RWc2V4S0Q2M0hrb0p2TDdrVmxhQjhVa2RWUUxnR2JQRXpHRVN2Umx0c29hblI2VUpweWlCa1hRakFIRjRhSmdETUtnOXV3SWpVVEZ6RU5VeQ?oc=5",
+        "hook": "London and Paris just hit back hard at Moscow, calling out wild disinformation after Russia claimed their recent talks proved they actually *want* war. This is getting intense.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-04T23:43:41.933822+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
+        "photo_url": "https://sm.pcmag.com/t/pcmag_au/news/i/iran-alleg/iran-allegedly-used-starlink-to-conduct-military-operations_u9ms.1200.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
+        "hook": "Wait, what?! Iran is suddenly pushing for a peaceful end to the war?! This changes EVERYTHING. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-05T00:45:28.716982+00:00"
       }
     ],
     "bbk177944": [
@@ -794,65 +794,45 @@
     ]
   },
   "photo_sources": {
-    "openverse": {
-      "success": 433,
+    "pixabay": {
+      "success": 449,
+      "failures": 37,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-05T00:43:47.452601+00:00",
+      "last_check": "2026-12-05T00:43:47.452616+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 434,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-04T23:43:39.195610+00:00",
-      "last_check": "2026-12-04T23:43:39.195619+00:00",
+      "last_success": "2026-12-05T00:43:48.206515+00:00",
+      "last_check": "2026-12-05T00:43:48.206531+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "article_images": {
       "success": 1,
-      "failures": 101,
-      "consecutive": 42,
+      "failures": 102,
+      "consecutive": 43,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-04T03:38:12.632836+00:00",
-      "last_check": "2026-12-04T23:43:03.227594+00:00",
+      "last_check": "2026-12-05T00:43:47.316765+00:00",
       "disabled_until": "2026-12-05T04:50:15.330977+00:00",
       "status": "down"
     },
-    "pixabay": {
-      "success": 448,
-      "failures": 37,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-04T23:43:39.149538+00:00",
-      "last_check": "2026-12-04T23:43:39.149554+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 433,
+    "openverse": {
+      "success": 434,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-04T23:43:39.307460+00:00",
-      "last_check": "2026-12-04T23:43:39.307471+00:00",
+      "last_success": "2026-12-05T00:43:47.800169+00:00",
+      "last_check": "2026-12-05T00:43:47.800181+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "bing": {
-      "success": 433,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-04T23:43:39.415063+00:00",
-      "last_check": "2026-12-04T23:43:39.415080+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "wikimedia": {
       "success": 0,
@@ -883,6 +863,26 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 434,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-05T00:43:47.984946+00:00",
+      "last_check": "2026-12-05T00:43:47.984959+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
