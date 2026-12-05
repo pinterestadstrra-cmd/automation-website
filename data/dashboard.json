@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T21:45:12.244359+00:00",
-  "last_run": "2026-12-05T21:43:58.775883+00:00",
-  "runs": 468,
+  "generated_at": "2026-12-05T21:48:10.830813+00:00",
+  "last_run": "2026-12-05T21:48:04.913999+00:00",
+  "runs": 469,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-05T02:54:48.472479+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-05T21:43:58.777536+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-05T21:48:04.915643+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-05T21:48:10.716845+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-05T21:48:10.715046+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-05T21:48:10.366007+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-05T21:48:04.916800+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-05T21:48:04.915654+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #469 started (--only blogger)",
+      "created_at": "2026-12-05T21:48:04.914020+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-05T21:45:12.246667+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Toby Fox's wife and child\", \"Pete Hegseth's Iran war conduct\", 'Nidal Hasan execution filming', \"Zendaya's Dune: Part 3 press tour look\", 'Unseasonably warm December weather']",
+      "created_at": "2026-12-05T21:45:12.240985+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'Iran'",
       "created_at": "2026-12-05T21:44:46.118356+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'All sides of the Iran War are finding incentives t' - trying entity search 'Iran'",
-      "created_at": "2026-12-05T21:44:45.933747+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'All sides of the Iran War are finding incentives t'): https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/02/all-might-pose.jpg?q=49&fit= (page: https://www.cbr.com/iconic-mha-all-might-scenes/ | My Hero Academia: All Might's American Inspiratio - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-05T21:44:45.932604+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'All sides of the Iran War are finding incentives t'): https://www.ofzenandcomputing.com/wp-content/uploads/2025/12/All-Mights-Most-OP-Moments-Ranked.jpeg (page: https://gamerant.com/my-hero-academia-all-mights-american-inspiration-explained/ | All Might's Most  - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-05T21:44:45.931274+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'All sides of the Iran War are finding incentives t'): https://cdn.pixabay.com/photo/2016/11/06/02/51/all-1802150_1280.jpg (page: https://www.ofzenandcomputing.com/all-mights-most-op-moments-ranked/ | All In One Lg All In One Wash - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-05T21:44:45.930003+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'All sides of the Iran War are finding incentives t'): https://f.fcdn.app/imgs/72db65/www.palaciodelamusica.com.uy/pmusuy/8081/original/catalogo/5021732612 (page: https://s3.amazonaws.com/awslipqmuonw/all-in-one-lg-all-in-one-washer-dryer.html | All Saints - All  - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-05T21:44:45.928440+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'All sides of the Iran War are finding incentives t'): https://live.staticflickr.com/1254/1313923579_56df54d253_b.jpg (page: https://www.flickr.com/photos/44124425616@N01/1313923579 | Curves of Ali-Qapu - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-05T21:44:45.927054+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'All sides of the Iran War are finding incentives t'): https://live.staticflickr.com/3144/2545271820_f84444039d_b.jpg (page: https://www.flickr.com/photos/25182210@N07/2545271820 | All nations gate - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-05T21:44:45.925697+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'All sides of the Iran War are finding incentives t'): https://live.staticflickr.com/3032/3113138550_c7435b3a93_b.jpg (page: https://www.flickr.com/photos/25182210@N07/3113138550 | Firuzabad II closer view - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-05T21:44:45.924336+00:00",
       "card": ""
     }
   ]
