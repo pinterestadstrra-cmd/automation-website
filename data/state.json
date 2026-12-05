@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 447,
-  "last_run": "2026-12-05T11:27:25.504414+00:00",
+  "runs": 448,
+  "last_run": "2026-12-05T11:40:27.158497+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 9,
-      "fail": 36,
+      "fail": 37,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-05T10:42:42.479004+00:00"
+      "last_run": "2026-12-05T11:42:32.783260+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 15,
-      "fail": 25,
+      "fail": 26,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-05T10:42:43.732412+00:00"
+      "last_run": "2026-12-05T11:46:02.487404+00:00"
     },
     "bbk177944": {
       "success": 23,
-      "fail": 16,
+      "fail": 17,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-05T10:42:46.195095+00:00"
+      "last_run": "2026-12-05T11:46:03.667569+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-05T10:42:42.479006+00:00",
+    "Marko XD": "2026-12-05T11:42:32.783263+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-05T10:42:43.732415+00:00",
-    "bbk177944": "2026-12-05T10:42:46.195097+00:00"
+    "Ethan Mendoza": "2026-12-05T11:46:02.487407+00:00",
+    "bbk177944": "2026-12-05T11:46:03.667572+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-05",
-      "count": 10
+      "count": 11
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-05",
-      "count": 10
+      "count": 11
     },
     "bbk177944": {
       "date": "2026-12-05",
-      "count": 10
+      "count": 11
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-05T11:27:25.505808+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-05T11:40:27.160129+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 25,
+      "fails": 26,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 18,
+      "fails": 19,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 16,
+      "fails": 17,
       "next_retry": ""
     }
   },
@@ -714,30 +714,56 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
+        "photo_url": "https://www.israelhayom.com/wp-content/uploads/2026/10/Iran_War_12969-c24e7.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
+        "hook": "Wait, what?! Iran is suddenly pushing for a peaceful resolution right now?!",
+        "strict_photo": true,
+        "prepared_at": "2026-12-05T09:42:54.965186+00:00"
+      },
       {
         "topic": "war news",
         "headline": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/donald-trump-iran.jpg?ve=1&tl=1",
+        "photo_url": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/4a2f7b75-748f-4cf0-9812-edc7a97a1829-Donald-Trump-EPA-1-.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
-        "hook": "Did Trump just hint at full-scale war?! Calling the massive political toll of the Iran conflict a “small price to pay,” he’s doubling down. This is terrifying.",
+        "hook": "Trump just called the massive political toll of the Iran conflict a \"small price to pay\"—and hinted full-scale war might be next. You need to read this.",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T07:58:07.648468+00:00"
-      },
+        "prepared_at": "2026-12-05T11:42:30.266881+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
       {
         "topic": "war news",
         "headline": "Trump strongly defends war with Iran even after midterms drubbing - The Guardian",
-        "photo_url": "https://media.cnn.com/api/v1/images/stellar/prod/still-22502621-3045094-347-still-crop.jpg?c=16x9&q=w_1280,c_fill",
+        "photo_url": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/4a2f7b75-748f-4cf0-9812-edc7a97a1829-Donald-Trump-EPA-1-.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump strongly defends war with Iran even after midterms drubbing - The Guardian",
+        "photo_alt": "Trump strongly defends war with Iran even after midterms drubbing",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tdjlYOEJ1Q2RQd3lSNzBfakk1TnJ0eUpxQnd0WXJuREFwNEEyQmlCbTlSY2EteDRocHpYUWlLc2kwUDF6WEx6S1N3Q09SWWMwdU5vTmVGMTEzdDRWSzJkczJnNnlBZDhZbnpLTllOVnJLS1pCM0dHWUlB?oc=5",
-        "hook": "Trump is doubling down hard on the Iran war—even after taking a brutal beating in the midterms. You have to see what he's saying now.",
+        "hook": "Trump is doubling down on war with Iran despite a brutal midterm defeat. How is he defending this?!",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T07:58:24.790384+00:00"
+        "prepared_at": "2026-12-05T11:43:11.630739+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Live Updates: Iran doubles down on demands to end war as Trump says new Israeli strikes would \"make sense\" - CBS News",
+        "photo_url": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/11/4a2f7b75-748f-4cf0-9812-edc7a97a1829-Donald-Trump-EPA-1-.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
+        "hook": "Iran just doubled down, and Trump says more Israeli strikes \"make sense.\" This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-05T11:46:00.183684+00:00"
       }
     ],
     "bbk177944": [
@@ -765,35 +791,29 @@
         "strict_photo": true,
         "prepared_at": "2026-12-05T08:50:29.577938+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN",
-        "photo_url": "https://media.cnn.com/api/v1/images/stellar/prod/230112130126-02-ukraine-drone-tech.jpg?q=w_1110,c_fill",
-        "photo_source": "bing-images",
-        "photo_alt": "As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3djWkpSbnNoMGFRcjY2ZVNSVF9RVjNPRXdQMFd0RFBCQ3dXT3Jja2h2ejd0V3Q1c3d0TnZHR3RCWEw1YmpZX2QzZ0dldFdoaG1zQmNyRkRMREU2NmNkazN2aWdOenh5RU9DS3o1N2xiTkYzczhBQzNuUGpfNnB2eEJLQQ?oc=5",
-        "hook": "Winter is coming, but Ukraine just pulled off a shocking battlefield win using pure tech and ingenuity. Total game-changer. 🇺🇦🔥",
-        "strict_photo": true,
-        "prepared_at": "2026-12-05T07:57:09.151143+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
-        "photo_url": "https://www.israelhayom.com/wp-content/uploads/2026/10/Iran_War_12969-c24e7.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war updates: Iran insists on peaceful resolution to war - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
-        "hook": "Wait, what?! Iran is suddenly pushing for a peaceful resolution right now?!",
-        "strict_photo": true,
-        "prepared_at": "2026-12-05T09:42:54.965186+00:00"
-      }
     ]
   },
   "photo_sources": {
+    "openverse": {
+      "success": 508,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-05T11:44:37.853442+00:00",
+      "last_check": "2026-12-05T11:44:37.853456+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 508,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-05T11:44:38.187289+00:00",
+      "last_check": "2026-12-05T11:44:38.187302+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -804,73 +824,33 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 513,
-      "failures": 45,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-05T09:41:07.599414+00:00",
-      "last_check": "2026-12-05T09:41:07.599429+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 2,
-      "failures": 5,
-      "consecutive": 0,
+    "wikimedia": {
+      "success": 6,
+      "failures": 13,
+      "consecutive": 3,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-05T02:54:49.386235+00:00",
-      "last_check": "2026-12-05T02:54:49.386250+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 499,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-05T09:41:07.888301+00:00",
-      "last_check": "2026-12-05T09:41:07.888316+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "last_success": "2026-12-05T08:49:57.044946+00:00",
+      "last_check": "2026-12-05T11:41:37.765161+00:00",
+      "disabled_until": "2026-12-06T11:41:37.765173+00:00",
+      "status": "disabled"
     },
     "article_images": {
       "success": 2,
-      "failures": 120,
-      "consecutive": 16,
+      "failures": 123,
+      "consecutive": 19,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-05T02:54:49.431883+00:00",
-      "last_check": "2026-12-05T09:41:07.516980+00:00",
+      "last_check": "2026-12-05T11:43:12.699900+00:00",
       "disabled_until": "2026-12-06T03:37:19.937017+00:00",
       "status": "down"
     },
-    "wikimedia": {
-      "success": 6,
-      "failures": 12,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-05T08:49:57.044946+00:00",
-      "last_check": "2026-12-05T09:41:13.010613+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
     "google_images": {
-      "success": 499,
+      "success": 508,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-05T09:41:13.134586+00:00",
-      "last_check": "2026-12-05T09:41:13.134602+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 499,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-05T09:41:13.287885+00:00",
-      "last_check": "2026-12-05T09:41:13.287901+00:00",
+      "last_success": "2026-12-05T11:44:38.018902+00:00",
+      "last_check": "2026-12-05T11:44:38.018911+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -883,6 +863,26 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "og_image": {
+      "success": 2,
+      "failures": 5,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-05T02:54:49.386235+00:00",
+      "last_check": "2026-12-05T02:54:49.386250+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 519,
+      "failures": 48,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-05T11:44:37.286306+00:00",
+      "last_check": "2026-12-05T11:44:37.286317+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
