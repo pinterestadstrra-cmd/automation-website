@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 501,
-  "last_run": "2026-12-06T15:47:07.749506+00:00",
+  "runs": 502,
+  "last_run": "2026-12-06T15:59:10.870766+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 12,
-      "fail": 62,
+      "fail": 63,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-06T15:11:01.272485+00:00"
+      "last_run": "2026-12-06T15:59:35.894458+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 52,
+      "fail": 53,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-06T15:11:06.124367+00:00"
+      "last_run": "2026-12-06T15:59:39.406807+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 41,
+      "fail": 42,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T15:15:26.153609+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-06T15:59:41.942511+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-06T15:11:01.272488+00:00",
+    "Marko XD": "2026-12-06T15:59:35.894461+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-06T15:11:06.124371+00:00",
-    "bbk177944": "2026-12-06T15:15:26.153612+00:00"
+    "Ethan Mendoza": "2026-12-06T15:59:39.406810+00:00",
+    "bbk177944": "2026-12-06T15:59:41.942514+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-06",
-      "count": 14
+      "count": 15
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-06",
-      "count": 14
+      "count": 15
     },
     "bbk177944": {
       "date": "2026-12-06",
-      "count": 14
+      "count": 15
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-06T15:47:07.751382+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-06T15:59:10.872076+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 20,
+      "fails": 21,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 18,
+      "fails": 19,
       "next_retry": ""
     }
   },
@@ -740,32 +740,6 @@
         "prepared_at": "2026-12-06T14:19:24.309828+00:00"
       }
     ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
-        "hook": "Wait, Republicans are trying to restrict Iran war funding on their way out?! This is a massive plot twist.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T13:15:06.420345+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
-        "photo_url": "https://i.abcnewsfe.com/a/bd2a04d6-08a2-46c0-8d39-45048a14eb4e/Hegseth-ap-er-250926_1758921655562_hpMain.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
-        "hook": "Wait, did Hegseth actually just tone it down?! 👀 Iran tensions are forcing a totally different side of him we haven't seen yet. Wild shift.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T13:16:36.487733+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -791,9 +765,55 @@
         "strict_photo": true,
         "prepared_at": "2026-12-06T15:15:22.420394+00:00"
       }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
+        "hook": "Wait, Republicans are trying to restrict Iran war funding on their way out?! This is a massive plot twist.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T13:15:06.420345+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+        "photo_url": "https://i.abcnewsfe.com/a/bd2a04d6-08a2-46c0-8d39-45048a14eb4e/Hegseth-ap-er-250926_1758921655562_hpMain.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+        "hook": "Wait, did Hegseth actually just tone it down?! 👀 Iran tensions are forcing a totally different side of him we haven't seen yet. Wild shift.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T13:16:36.487733+00:00"
+      }
     ]
   },
   "photo_sources": {
+    "bing": {
+      "success": 711,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T15:14:19.011227+00:00",
+      "last_check": "2026-12-06T15:14:19.011252+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 711,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T15:14:18.850189+00:00",
+      "last_check": "2026-12-06T15:14:18.850206+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "pixabay": {
       "success": 735,
       "failures": 64,
@@ -804,15 +824,25 @@
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
+    "openverse": {
       "success": 711,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T15:14:19.011227+00:00",
-      "last_check": "2026-12-06T15:14:19.011252+00:00",
+      "last_success": "2026-12-06T15:14:18.656939+00:00",
+      "last_check": "2026-12-06T15:14:18.656956+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     },
     "pexels": {
       "success": 0,
@@ -833,36 +863,6 @@
       "last_check": "2026-12-06T15:14:12.999253+00:00",
       "disabled_until": "2026-12-07T04:51:54.243067+00:00",
       "status": "down"
-    },
-    "openverse": {
-      "success": 711,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T15:14:18.656939+00:00",
-      "last_check": "2026-12-06T15:14:18.656956+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 711,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T15:14:18.850189+00:00",
-      "last_check": "2026-12-06T15:14:18.850206+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "og_image": {
       "success": 3,
