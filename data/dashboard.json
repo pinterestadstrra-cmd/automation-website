@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T12:10:57.078926+00:00",
-  "last_run": "2026-12-06T12:08:07.471767+00:00",
-  "runs": 494,
+  "generated_at": "2026-12-06T12:24:43.588133+00:00",
+  "last_run": "2026-12-06T12:24:36.296320+00:00",
+  "runs": 495,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T18:23:37.826587+06:00",
         "2026-12-06T18:38:37.826587+06:00",
         "2026-12-06T18:53:37.826587+06:00",
         "2026-12-06T19:08:37.826587+06:00",
-        "2026-12-06T19:23:37.826587+06:00"
+        "2026-12-06T19:23:37.826587+06:00",
+        "2026-12-06T19:38:37.826587+06:00"
       ],
       "next_post_times": [
         "2026-12-06T20:10:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T18:23:40.552238+06:00",
         "2026-12-06T18:38:40.552238+06:00",
         "2026-12-06T18:53:40.552238+06:00",
         "2026-12-06T19:08:40.552238+06:00",
-        "2026-12-06T19:23:40.552238+06:00"
+        "2026-12-06T19:23:40.552238+06:00",
+        "2026-12-06T19:38:40.552238+06:00"
       ],
       "next_post_times": [
         "2026-12-06T19:53:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T12:08:07.473109+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T12:24:36.298023+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Schumer to retire in 2028",
-    "Televised firing squad execution",
+    "Israel's military campaign in Gaza",
     "Advent calendar day 5",
-    "Unseasonably warm December weather",
     "Michael Caine dies",
-    "Bluesky Wrapped 2026",
-    "Rockefeller Center tree lighting",
-    "College football conference title games",
-    "Fan protest delays Manchester United match",
-    "Toby Fox's wife and child"
+    "AI-generated games flood storefronts",
+    "US loses 6,000 jobs in November",
+    "Unseasonably warm December weather",
+    "Jensen Huang's China device testimony",
+    "Winter sunset photos",
+    "Boreen daily trivia scores"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T12:24:43.355765+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T12:24:43.354154+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T12:24:43.095924+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T12:24:36.299139+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T12:24:36.298032+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #495 started (--only blogger)",
+      "created_at": "2026-12-06T12:24:36.296348+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T12:10:57.080392+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Schumer to retire in 2028', 'Televised firing squad execution', 'Advent calendar day 5', 'Unseasonably warm December weather', 'Michael Caine dies']",
+      "created_at": "2026-12-06T12:10:57.076049+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: ACCEPTED relevant photo for 'Live Updates: Trump is exercising \"strategic patience,\" Iran': https://media.kgw.com/assets/KGW/images/b09e0cb0-9540-4617-9514-44930ddff275/20260402T004542/b09e0cb (from bing-images, query 'Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News', page: https://gcaptain.com/trump-says-patience-with-iran-running-out-after-xi-talks-on-hormuz/ | Trump say - matches 5 key entities (iran, oil, out, patience))",
       "created_at": "2026-12-06T12:09:07.016738+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://media.kgw.com/assets/KGW/images/b09e0cb0-9540-4617-9514-44930ddff275/20260402T004542/b09e0cb0-9540-4617-9514-44930ddff275_1920x1080.jpg ACCEPTED vision_ok",
-      "created_at": "2026-12-06T12:09:07.015633+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Live Updates: Trump is exercising \"strategic patie' (. The photo shows Donald Trump, who is the subject of the news headline regarding CIA assessments of Iran's oil revenue.)",
-      "created_at": "2026-12-06T12:09:07.014025+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Live Updates: Trump is exercising \"strategic patience,\" Iran'",
-      "created_at": "2026-12-06T12:08:48.554197+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Live Updates: Trump is exercising \"strategic patience,\" Iran'",
-      "created_at": "2026-12-06T12:08:48.157279+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Live Updates: Trump is exercising \"strategic patience,\" Iran'",
-      "created_at": "2026-12-06T12:08:47.991921+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "wikimedia: search HTTP 429 for 'Live Updates: Trump is exercising \"strategic patience,\" Iran' - retrying once after 5s",
-      "created_at": "2026-12-06T12:08:42.908951+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Live Updates: Trump is exercising \"strategic patience,\" Iran'",
-      "created_at": "2026-12-06T12:08:42.791849+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: search HTTP 400 for 'Live Updates: Trump is exercising \"strategic patience,\" Iran'",
-      "created_at": "2026-12-06T12:08:42.055348+00:00",
       "card": ""
     }
   ]
