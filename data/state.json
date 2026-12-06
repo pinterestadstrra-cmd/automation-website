@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 506,
-  "last_run": "2026-12-06T17:45:39.896939+00:00",
+  "runs": 507,
+  "last_run": "2026-12-06T18:24:44.460097+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 12,
+      "success": 13,
       "fail": 65,
-      "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T17:34:40.354348+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-06T18:24:49.178480+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 55,
+      "fail": 56,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T17:34:41.167212+00:00"
+      "last_run": "2026-12-06T18:24:50.775479+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 44,
+      "fail": 45,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T17:34:41.920037+00:00"
+      "last_run": "2026-12-06T18:25:44.434099+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-06T17:34:40.354351+00:00",
+    "Marko XD": "2026-12-06T18:24:49.178484+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-06T17:34:41.167220+00:00",
-    "bbk177944": "2026-12-06T17:34:41.920045+00:00"
+    "Ethan Mendoza": "2026-12-06T18:24:50.775482+00:00",
+    "bbk177944": "2026-12-06T18:25:44.434102+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-06",
-      "count": 17
+      "count": 18
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-06",
-      "count": 17
+      "count": 18
     },
     "bbk177944": {
       "date": "2026-12-06",
-      "count": 17
+      "count": 18
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-06T17:45:39.898498+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-06T18:24:44.461646+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 23,
-      "next_retry": ""
-    },
-    "Marko XD": {
-      "fails": 22,
+      "fails": 24,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     }
   },
@@ -740,32 +736,6 @@
         "prepared_at": "2026-12-06T17:34:38.756338+00:00"
       }
     ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war: Russia occupies Europe's largest nuclear plant - and that's a 'threat to the world' - Sky News",
-        "photo_url": "https://pixabay.com/get/ga96692861da4b0cfd63b49bcd16899d92e456f24dc5337b83a1921921ddc0f5ba9e3403e0acb0699c053c6562ec7a8e6118f4f9c1606e6bdc283d9c8e178e008_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "ukraine, russia, flags, conflict, war, diplomacy, peace, territories, ukraine, conflict, conflict, conflict, conflict, conflict, diplomacy",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
-        "hook": "Russia just seized Europe’s biggest nuclear plant. Experts are calling it a direct threat to the entire world. This is terrifying.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T15:13:29.486860+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine Gains $1.6 Billion Deal With IMF as War Spending Mounts - Bloomberg",
-        "photo_url": "https://cdn-icons-png.flaticon.com/512/5412/5412659.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Deal",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1g3Ujcwb3R2a3dzNWlTRlNJVno3WEc5WEYxNVRpSkt1TWdLNFBqNDV5SHV0VlFkX0xHcy1Qamp3R0NVZjBrM2gxWF80WDNqNnR3RXZyOWI5aWhNN0E3bGgzSnA0T0R4UE5MNE9FU2VIcEZJM2k0ZGVfMWk5NjQzSF9USlQ4X00yMW9ic3E5NzdkZ1dDeHFCOUNxN0dKRUlQM2NDTGp3QkI2UFBCSU1FblpQaw?oc=5",
-        "hook": "Ukraine just secured a massive $1.6 BILLION lifeline from the IMF as war costs soar. This changes everything on the financial front.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T15:15:22.420394+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,18 +761,94 @@
         "strict_photo": true,
         "prepared_at": "2026-12-06T16:53:43.441135+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
+        "hook": "Trump just called the massive political toll of a potential Iran war a \"small price to pay\"—and heavily hinted at full-scale conflict. This is terrifying.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T18:25:08.446165+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+        "photo_url": "https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+        "hook": "Wait, did Pete Hegseth just actually dial it back?! Facing the shadow of an Iran war, his whole vibe has completely shifted. You have to read this.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T18:25:41.983622+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 732,
+    "og_image": {
+      "success": 3,
+      "failures": 6,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-06T02:50:27.262388+00:00",
+      "last_check": "2026-12-06T16:51:48.986245+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 738,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T17:34:25.383056+00:00",
-      "last_check": "2026-12-06T17:34:25.383063+00:00",
+      "last_success": "2026-12-06T18:25:14.245676+00:00",
+      "last_check": "2026-12-06T18:25:14.245688+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "pixabay": {
+      "success": 760,
+      "failures": 67,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-06T18:25:12.092847+00:00",
+      "last_check": "2026-12-06T18:25:12.092854+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 738,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T18:25:14.412885+00:00",
+      "last_check": "2026-12-06T18:25:14.412895+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 738,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T18:25:14.671289+00:00",
+      "last_check": "2026-12-06T18:25:14.671304+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 3,
+      "failures": 185,
+      "consecutive": 33,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-06T02:50:27.334453+00:00",
+      "last_check": "2026-12-06T18:25:09.313236+00:00",
+      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
+      "status": "down"
     },
     "pexels": {
       "success": 0,
@@ -814,36 +860,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "openverse": {
-      "success": 732,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T17:34:25.263471+00:00",
-      "last_check": "2026-12-06T17:34:25.263484+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "bing": {
-      "success": 732,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T17:34:25.561587+00:00",
-      "last_check": "2026-12-06T17:34:25.561597+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "wikimedia": {
       "success": 6,
       "failures": 17,
@@ -854,35 +870,15 @@
       "disabled_until": "2026-12-07T13:12:07.334661+00:00",
       "status": "disabled"
     },
-    "og_image": {
-      "success": 3,
-      "failures": 6,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-06T02:50:27.262388+00:00",
-      "last_check": "2026-12-06T16:51:48.986245+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 755,
-      "failures": 66,
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-06T17:34:24.216611+00:00",
-      "last_check": "2026-12-06T17:34:24.216621+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 3,
-      "failures": 183,
-      "consecutive": 31,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-06T02:50:27.334453+00:00",
-      "last_check": "2026-12-06T17:33:42.655267+00:00",
-      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
-      "status": "down"
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
