@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T01:43:33.984436+00:00",
-  "last_run": "2026-12-06T01:40:35.816424+00:00",
-  "runs": 476,
+  "generated_at": "2026-12-06T02:33:34.503279+00:00",
+  "last_run": "2026-12-06T02:33:30.908539+00:00",
+  "runs": 477,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T07:56:37.106215+06:00",
-        "2026-12-06T08:11:37.106215+06:00",
-        "2026-12-06T08:26:37.106215+06:00",
         "2026-12-06T08:41:37.106215+06:00",
-        "2026-12-06T08:56:37.106215+06:00"
+        "2026-12-06T08:56:37.106215+06:00",
+        "2026-12-06T09:11:37.106215+06:00",
+        "2026-12-06T09:26:37.106215+06:00",
+        "2026-12-06T09:41:37.106215+06:00"
       ],
       "next_post_times": [
-        "2026-12-06T08:00:00+06:00",
         "2026-12-06T10:05:00+06:00",
         "2026-12-06T11:50:00+06:00",
         "2026-12-06T13:55:00+06:00",
-        "2026-12-06T16:01:00+06:00"
+        "2026-12-06T16:01:00+06:00",
+        "2026-12-06T18:06:00+06:00"
       ],
       "success": 12,
       "fail": 49,
@@ -175,18 +175,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T07:56:39.139965+06:00",
-        "2026-12-06T08:11:39.139965+06:00",
-        "2026-12-06T08:26:39.139965+06:00",
         "2026-12-06T08:41:39.139965+06:00",
-        "2026-12-06T08:56:39.139965+06:00"
+        "2026-12-06T08:56:39.139965+06:00",
+        "2026-12-06T09:11:39.139965+06:00",
+        "2026-12-06T09:26:39.139965+06:00",
+        "2026-12-06T09:41:39.139965+06:00"
       ],
       "next_post_times": [
-        "2026-12-06T07:53:00+06:00",
         "2026-12-06T09:58:00+06:00",
         "2026-12-06T12:04:00+06:00",
         "2026-12-06T14:09:00+06:00",
-        "2026-12-06T15:54:00+06:00"
+        "2026-12-06T15:54:00+06:00",
+        "2026-12-06T17:59:00+06:00"
       ],
       "success": 17,
       "fail": 39,
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T07:58:33.877557+06:00",
-        "2026-12-06T08:13:33.877557+06:00",
-        "2026-12-06T08:28:33.877557+06:00",
         "2026-12-06T08:43:33.877557+06:00",
-        "2026-12-06T08:58:33.877557+06:00"
+        "2026-12-06T08:58:33.877557+06:00",
+        "2026-12-06T09:13:33.877557+06:00",
+        "2026-12-06T09:28:33.877557+06:00",
+        "2026-12-06T09:43:33.877557+06:00"
       ],
       "next_post_times": [
         "2026-12-06T11:42:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-05T02:54:48.472479+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T01:40:35.818159+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T02:33:30.909571+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Televised firing squad execution",
-    "ICE plans social media monitoring",
-    "Winter sunset photos",
-    "Rockefeller Center tree lighting",
-    "AI-generated games flood storefronts",
+    "Toby Fox's wife and child",
     "Fortnite event features Drake concert",
+    "F-16 crash: friendly fire suspected",
     "Zendaya's Dune: Part 3 press tour look",
-    "Fox News raw roadkill diet story",
+    "AI-generated games flood storefronts",
+    "Jensen Huang's China device testimony",
+    "College football conference title games",
     "Richest 0.01% hold record wealth share",
-    "DoorDash discloses customer data breach"
+    "Unseasonably warm December weather"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T02:33:34.369028+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T02:33:34.367598+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T02:33:33.859612+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T02:33:30.910235+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T02:33:30.909580+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #477 started (--only blogger)",
+      "created_at": "2026-12-06T02:33:30.908559+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T01:43:33.986820+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Televised firing squad execution', 'ICE plans social media monitoring', 'Winter sunset photos', 'Rockefeller Center tree lighting', 'AI-generated games flood storefronts']",
+      "created_at": "2026-12-06T01:43:33.981041+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Iran war live: IRGC says five tankers on fire; Hez'): https://axar.az/media/2019/07/08/tehran_iran.jpg (page: https://legis1.com/news/iran-sanctions-history-and-congresss-role-in | WSJ: Russian experts help Ira - only 1 of 11 key entities in the source page)",
       "created_at": "2026-12-06T01:41:46.093226+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: IRGC says five tankers on fire; Hez'): https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg (page: https://en.axar.az/news/world/1154564.html | Iran 4K 🇮🇷 | Discover the Beauty of Iran | Cinematic Tr - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-06T01:41:46.091934+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war live: IRGC says five tankers on fire; Hezbollah pro'",
-      "created_at": "2026-12-06T01:41:46.089296+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war live: IRGC says five tankers on fire; Hezbollah pro'",
-      "created_at": "2026-12-06T01:41:45.976913+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Iran war live: IRGC says five tankers on fire; Hezbollah pro'",
-      "created_at": "2026-12-06T01:41:45.835789+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Iran war live: IRGC says five tankers on fire; Hezbollah pro'",
-      "created_at": "2026-12-06T01:41:45.675415+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (duplicate_photo - already posted): https://images.cnbctv18.com/uploads/2026/09/iran-iraq-sep28-2026-09-e28d4d6d3067d3fa8ecb1a61bea7b18a",
-      "created_at": "2026-12-06T01:41:45.510157+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://images.cnbctv18.com/uploads/2026/09/iran-iraq-sep28-2026-09-e28d4d6d3067d3fa8ecb1a61bea7b18a.jpg?im=FitAndFill,width=1200,height=675 REJECTED duplicate_photo",
-      "created_at": "2026-12-06T01:41:45.508407+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-      "created_at": "2026-12-06T01:41:45.507119+00:00",
       "card": ""
     }
   ]
