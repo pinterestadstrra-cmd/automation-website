@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 512,
-  "last_run": "2026-12-06T20:50:23.788196+00:00",
+  "runs": 513,
+  "last_run": "2026-12-06T21:21:18.672219+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 14,
-      "fail": 66,
+      "fail": 67,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-06T20:25:46.665840+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-06T21:22:20.481949+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 58,
+      "fail": 59,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-06T20:27:52.493569+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-06T21:22:21.928301+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 47,
+      "fail": 48,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-06T20:27:55.130247+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-06T21:22:23.555063+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-06T20:25:46.665843+00:00",
+    "Marko XD": "2026-12-06T21:22:20.481952+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-06T20:27:52.493571+00:00",
-    "bbk177944": "2026-12-06T20:27:55.130253+00:00"
+    "Ethan Mendoza": "2026-12-06T21:22:21.928304+00:00",
+    "bbk177944": "2026-12-06T21:22:23.555066+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-06",
-      "count": 20
+      "count": 21
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-06",
-      "count": 20
+      "count": 21
     },
     "bbk177944": {
       "date": "2026-12-06",
-      "count": 20
+      "count": 21
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-06T20:50:23.790403+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-06T21:21:18.673672+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 26,
+      "fails": 27,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 24,
+      "fails": 25,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 1,
-      "next_retry": "2026-12-06T20:55:46.664684+00:00"
+      "fails": 2,
+      "next_retry": "2026-12-06T21:52:20.434216+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -714,30 +714,30 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
+    "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
-        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
+        "headline": "CIA director: By end of month, Iran will have no more oil revenue - NBC News",
+        "photo_url": "https://pixabay.com/get/g245d2e62dfe7e42eeb7d39cc46c04495d00dc1d21e7286f234493056d46cb6102799aa67499fbb2ee44ffec9d658e29ba26fc9ff5b4bca056a918ef5d4bfed96_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "nbc, nbc studios, radio, new york, new york city, nyc, studios, sign, city, buildings, new york street, architecture, urban, lights, radio, new york, new york, new york, new york, new york",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
-        "hook": "Trump just called the massive political toll of a potential Iran war a \"small price to pay\"—and heavily hinted at full-scale conflict. This is terrifying.",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmN5UW5GZ3JEcUNoWnphSTR6YVdYV0hVcWszdDlabVZ5ODNaNGpWMDRSdGxZbTBhU2JtZ2E4bk9BdlhpOE9lSUdvSVA0cHRlZ2hENEpjWEotaDRaTUhxd08zelMwVWE2NXpuOFA3S0pqdDZLVXV6WWNSZGJ0VkRWelpRUzNPY0pxNGgzaUtMMWxScjdCRmFRdEk0UG5OeTVFZW9WRmhrZElOOW4ySkE?oc=5",
+        "hook": "This is huge. The CIA director just dropped a massive timeline: Iran is about to lose *every single cent* of its oil revenue by the end of the month.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T18:25:08.446165+00:00"
+        "prepared_at": "2026-12-06T20:25:42.146221+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
-        "photo_url": "https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
+        "headline": "Iran war live: Office tower hit in Riyadh; tankers on fire in Hormuz - Al Jazeera",
+        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2026/03/oil_tanker_strait_of_hormuz_oman_hit_projectile-1772386633.jpg?resize=1920%2C1080&quality=80",
         "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "photo_alt": "Iran war live: Office tower hit in Riyadh; tankers on fire in Hormuz - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
-        "hook": "Wait, did Pete Hegseth just actually dial it back?! Facing the shadow of an Iran war, his whole vibe has completely shifted. You have to read this.",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+        "hook": "An office tower just got hit in Riyadh and oil tankers are burning in Hormuz. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T18:25:41.983622+00:00"
+        "prepared_at": "2026-12-06T21:22:17.582986+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -766,41 +766,61 @@
         "prepared_at": "2026-12-06T20:27:48.100684+00:00"
       }
     ],
-    "Marko XD": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Office tower hit in Riyadh; tankers on fire in Hormuz - Al Jazeera",
-        "photo_url": "https://i.pinimg.com/originals/dd/17/29/dd172902d205e1d639bbab999bf979b7.jpg",
+        "headline": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Riyadh",
+        "photo_alt": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
-        "hook": "An office tower just got hit in Riyadh and oil tankers are burning in Hormuz. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
+        "hook": "Trump just called the massive political toll of a potential Iran war a \"small price to pay\"—and heavily hinted at full-scale conflict. This is terrifying.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T17:34:38.756338+00:00"
+        "prepared_at": "2026-12-06T18:25:08.446165+00:00"
       },
       {
         "topic": "war news",
-        "headline": "CIA director: By end of month, Iran will have no more oil revenue - NBC News",
-        "photo_url": "https://pixabay.com/get/g245d2e62dfe7e42eeb7d39cc46c04495d00dc1d21e7286f234493056d46cb6102799aa67499fbb2ee44ffec9d658e29ba26fc9ff5b4bca056a918ef5d4bfed96_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "nbc, nbc studios, radio, new york, new york city, nyc, studios, sign, city, buildings, new york street, architecture, urban, lights, radio, new york, new york, new york, new york, new york",
+        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+        "photo_url": "https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmN5UW5GZ3JEcUNoWnphSTR6YVdYV0hVcWszdDlabVZ5ODNaNGpWMDRSdGxZbTBhU2JtZ2E4bk9BdlhpOE9lSUdvSVA0cHRlZ2hENEpjWEotaDRaTUhxd08zelMwVWE2NXpuOFA3S0pqdDZLVXV6WWNSZGJ0VkRWelpRUzNPY0pxNGgzaUtMMWxScjdCRmFRdEk0UG5OeTVFZW9WRmhrZElOOW4ySkE?oc=5",
-        "hook": "This is huge. The CIA director just dropped a massive timeline: Iran is about to lose *every single cent* of its oil revenue by the end of the month.",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+        "hook": "Wait, did Pete Hegseth just actually dial it back?! Facing the shadow of an Iran war, his whole vibe has completely shifted. You have to read this.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T20:25:42.146221+00:00"
+        "prepared_at": "2026-12-06T18:25:41.983622+00:00"
       }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 765,
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T20:27:40.088060+00:00",
-      "last_check": "2026-12-06T20:27:40.088075+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 800,
+      "failures": 68,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-06T21:21:26.664653+00:00",
+      "last_check": "2026-12-06T21:21:26.664669+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 766,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T21:21:27.426000+00:00",
+      "last_check": "2026-12-06T21:21:27.426015+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -814,15 +834,15 @@
       "disabled_until": "",
       "status": "down"
     },
-    "google_images": {
-      "success": 765,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T20:27:39.671493+00:00",
-      "last_check": "2026-12-06T20:27:39.671507+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "article_images": {
+      "success": 3,
+      "failures": 193,
+      "consecutive": 41,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-06T02:50:27.334453+00:00",
+      "last_check": "2026-12-06T21:21:26.425389+00:00",
+      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
+      "status": "down"
     },
     "wikimedia": {
       "success": 6,
@@ -834,46 +854,6 @@
       "disabled_until": "2026-12-07T13:12:07.334661+00:00",
       "status": "disabled"
     },
-    "article_images": {
-      "success": 3,
-      "failures": 192,
-      "consecutive": 40,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-06T02:50:27.334453+00:00",
-      "last_check": "2026-12-06T20:27:19.532602+00:00",
-      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "openverse": {
-      "success": 765,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T20:27:39.507554+00:00",
-      "last_check": "2026-12-06T20:27:39.507568+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 799,
-      "failures": 68,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-06T20:27:39.063136+00:00",
-      "last_check": "2026-12-06T20:27:39.063150+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -883,6 +863,26 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "google_images": {
+      "success": 766,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T21:21:27.534562+00:00",
+      "last_check": "2026-12-06T21:21:27.534579+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 766,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T21:21:27.980985+00:00",
+      "last_check": "2026-12-06T21:21:27.981004+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
