@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T10:17:31.722508+00:00",
-  "last_run": "2026-12-06T10:16:20.058872+00:00",
-  "runs": 490,
+  "generated_at": "2026-12-06T10:28:36.546255+00:00",
+  "last_run": "2026-12-06T10:28:21.224644+00:00",
+  "runs": 491,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T10:16:20.060074+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T10:28:21.226368+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Russia's record troop losses in Ukraine",
     "Advent calendar day 5",
+    "Russia's record troop losses in Ukraine",
+    "Televised firing squad execution",
     "Bluesky Wrapped 2026",
-    "Boreen daily trivia scores",
+    "Embarrassing work holiday party stories",
     "Toby Fox's wife and child",
-    "Zendaya's Dune: Part 3 press tour look",
-    "Israel's military campaign in Gaza",
+    "Netflix's Pride and Prejudice series",
     "Bird photography",
     "Richest 0.01% hold record wealth share",
-    "Embarrassing work holiday party stories"
+    "Zendaya's Dune: Part 3 press tour look"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T10:28:36.215269+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T10:28:36.212632+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T10:28:35.755301+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T10:28:21.227641+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T10:28:21.226377+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #491 started (--only blogger)",
+      "created_at": "2026-12-06T10:28:21.224664+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T10:17:31.723745+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Russia's record troop losses in Ukraine\", 'Advent calendar day 5', 'Bluesky Wrapped 2026', 'Boreen daily trivia scores', \"Toby Fox's wife and child\"]",
+      "created_at": "2026-12-06T10:17:31.720227+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-12-06T10:17:25.326054+00:00",
       "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Iran war live: Houthi drones destroyed; tankers on fire in H' for card 'Marko XD' (queue now 2)",
-      "created_at": "2026-12-06T10:17:25.324568+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Houthi drones destroyed; tankers on fire in H' - ACCEPTED real photo (from openverse)",
-      "created_at": "2026-12-06T10:17:05.274384+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-06T10:17:05.273481+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Iran war live: Houthi drones destroyed; tankers on fire in H': https://upload.wikimedia.org/wikipedia/commons/1/1a/Muhammad_Ali_Al_Houthi_%28cropped%29.png (from openverse, query 'Houthi', page: https://commons.wikimedia.org/w/index.php?curid=128135474 | Muhammad Ali Al Houthi (cropped) - page names the entity (Houthi))",
-      "created_at": "2026-12-06T10:17:05.272440+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=openverse url=https://upload.wikimedia.org/wikipedia/commons/1/1a/Muhammad_Ali_Al_Houthi_%28cropped%29.png ACCEPTED vision_ok",
-      "created_at": "2026-12-06T10:17:05.271415+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Iran war live: Houthi drones destroyed; tankers on' (. The photo shows Mohammed Ali al-Houthi, a senior leader of the Houthi movement, who is a central figure related to the events mentioned in the Houth)",
-      "created_at": "2026-12-06T10:17:05.269413+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Houthi'",
-      "created_at": "2026-12-06T10:16:32.878460+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Houthi'",
-      "created_at": "2026-12-06T10:16:32.727476+00:00",
-      "card": ""
     }
   ]
 }
