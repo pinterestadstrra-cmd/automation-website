@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 489,
-  "last_run": "2026-12-06T09:26:06.760926+00:00",
+  "runs": 490,
+  "last_run": "2026-12-06T10:16:20.058872+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 12,
-      "fail": 56,
+      "fail": 57,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T09:18:16.869586+00:00"
+      "last_run": "2026-12-06T10:17:28.666011+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 46,
+      "fail": 47,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T09:19:35.446611+00:00"
+      "last_run": "2026-12-06T10:17:30.227636+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 35,
+      "fail": 36,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T09:19:37.082181+00:00"
+      "last_run": "2026-12-06T10:17:31.672517+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-06T09:18:16.869590+00:00",
+    "Marko XD": "2026-12-06T10:17:28.666012+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-06T09:19:35.446615+00:00",
-    "bbk177944": "2026-12-06T09:19:37.082185+00:00"
+    "Ethan Mendoza": "2026-12-06T10:17:30.227638+00:00",
+    "bbk177944": "2026-12-06T10:17:31.672518+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-06",
-      "count": 8
+      "count": 9
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-06",
-      "count": 8
+      "count": 9
     },
     "bbk177944": {
       "date": "2026-12-06",
-      "count": 8
+      "count": 9
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-06T09:26:06.762611+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-06T10:16:20.060074+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 14,
+      "fails": 15,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 13,
+      "fails": 14,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     }
   },
@@ -714,20 +714,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy - Al Jazeera",
-        "photo_url": "https://media-storage.informat.ro/6b06bde5708a4_shutterstock_2745514759.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
-        "hook": "Major regional powers are stepping in right now. Saudi Arabia, Iran, Qatar and others are making an urgent push for diplomacy as the crisis peaks. This could change everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T09:18:12.969077+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -779,28 +765,44 @@
         "strict_photo": true,
         "prepared_at": "2026-12-06T08:20:47.855510+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy - Al Jazeera",
+        "photo_url": "https://media-storage.informat.ro/6b06bde5708a4_shutterstock_2745514759.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+        "hook": "Major regional powers are stepping in right now. Saudi Arabia, Iran, Qatar and others are making an urgent push for diplomacy as the crisis peaks. This could change everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T09:18:12.969077+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Houthi drones destroyed; tankers on fire in Hormuz - Al Jazeera",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Muhammad_Ali_Al_Houthi_%28cropped%29.png",
+        "photo_source": "openverse",
+        "photo_alt": "Muhammad Ali Al Houthi (cropped)",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+        "hook": "Drones destroyed and oil tankers on fire in the Strait of Hormuz. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T10:17:25.324554+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 667,
+    "openverse": {
+      "success": 672,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T09:18:43.683080+00:00",
-      "last_check": "2026-12-06T09:18:43.683102+00:00",
+      "last_success": "2026-12-06T10:16:32.577938+00:00",
+      "last_check": "2026-12-06T10:16:32.577944+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "article_images": {
-      "success": 3,
-      "failures": 166,
-      "consecutive": 14,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-06T02:50:27.334453+00:00",
-      "last_check": "2026-12-06T09:18:43.075372+00:00",
-      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
-      "status": "down"
     },
     "og_image": {
       "success": 3,
@@ -809,36 +811,6 @@
       "last_error": "HTTP 429",
       "last_success": "2026-12-06T02:50:27.262388+00:00",
       "last_check": "2026-12-06T02:50:27.262405+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 667,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T09:18:43.582912+00:00",
-      "last_check": "2026-12-06T09:18:43.582931+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "openverse": {
-      "success": 667,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T09:18:43.464053+00:00",
-      "last_check": "2026-12-06T09:18:43.464074+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -852,15 +824,25 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 683,
-      "failures": 61,
+    "google_images": {
+      "success": 672,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-06T09:18:43.225025+00:00",
-      "last_check": "2026-12-06T09:18:43.225045+00:00",
+      "last_error": "",
+      "last_success": "2026-12-06T10:16:32.726039+00:00",
+      "last_check": "2026-12-06T10:16:32.726045+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     },
     "wikimedia": {
       "success": 6,
@@ -871,6 +853,36 @@
       "last_check": "2026-12-06T02:50:25.133057+00:00",
       "disabled_until": "2026-12-06T11:41:37.765173+00:00",
       "status": "down"
+    },
+    "article_images": {
+      "success": 3,
+      "failures": 167,
+      "consecutive": 15,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-06T02:50:27.334453+00:00",
+      "last_check": "2026-12-06T10:16:27.683950+00:00",
+      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 672,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T10:16:32.875676+00:00",
+      "last_check": "2026-12-06T10:16:32.875682+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 688,
+      "failures": 61,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-06T10:16:32.216629+00:00",
+      "last_check": "2026-12-06T10:16:32.216635+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
