@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 495,
-  "last_run": "2026-12-06T12:24:36.296320+00:00",
+  "runs": 496,
+  "last_run": "2026-12-06T13:11:28.158642+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 12,
-      "fail": 59,
+      "fail": 60,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T12:08:37.826585+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-06T13:13:19.559837+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 49,
+      "fail": 50,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T12:08:40.552237+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-06T13:16:44.179115+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 38,
+      "fail": 39,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T12:10:56.754493+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-06T13:16:49.381614+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-06T12:08:37.826587+00:00",
+    "Marko XD": "2026-12-06T13:13:19.559840+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-06T12:08:40.552238+00:00",
-    "bbk177944": "2026-12-06T12:10:56.754495+00:00"
+    "Ethan Mendoza": "2026-12-06T13:16:44.179118+00:00",
+    "bbk177944": "2026-12-06T13:16:49.381617+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-06",
-      "count": 11
+      "count": 12
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-06",
-      "count": 11
+      "count": 12
     },
     "bbk177944": {
       "date": "2026-12-06",
-      "count": 11
+      "count": 12
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-06T12:24:36.298023+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-06T13:11:28.160446+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 16,
+      "fails": 17,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 15,
+      "fails": 16,
       "next_retry": ""
     }
   },
@@ -714,30 +714,30 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy - Al Jazeera",
-        "photo_url": "https://media-storage.informat.ro/6b06bde5708a4_shutterstock_2745514759.jpg",
+        "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy - Al Jazeera",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
-        "hook": "Major regional powers are stepping in right now. Saudi Arabia, Iran, Qatar and others are making an urgent push for diplomacy as the crisis peaks. This could change everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
+        "hook": "Wait, Republicans are trying to restrict Iran war funding on their way out?! This is a massive plot twist.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T09:18:12.969077+00:00"
+        "prepared_at": "2026-12-06T13:15:06.420345+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Iran war live: Houthi drones destroyed; tankers on fire in Hormuz - Al Jazeera",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Muhammad_Ali_Al_Houthi_%28cropped%29.png",
-        "photo_source": "openverse",
-        "photo_alt": "Muhammad Ali Al Houthi (cropped)",
+        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+        "photo_url": "https://i.abcnewsfe.com/a/bd2a04d6-08a2-46c0-8d39-45048a14eb4e/Hegseth-ap-er-250926_1758921655562_hpMain.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
-        "hook": "Drones destroyed and oil tankers on fire in the Strait of Hormuz. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+        "hook": "Wait, did Hegseth actually just tone it down?! 👀 Iran tensions are forcing a totally different side of him we haven't seen yet. Wild shift.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T10:17:25.324554+00:00"
+        "prepared_at": "2026-12-06T13:16:36.487733+00:00"
       }
     ],
     "bbk177944": [
@@ -766,43 +766,53 @@
         "prepared_at": "2026-12-06T12:10:52.985981+00:00"
       }
     ],
-    "Ethan Mendoza": [
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Houthi drones destroyed; tankers on fire in Hormuz - Al Jazeera",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Muhammad_Ali_Al_Houthi_%28cropped%29.png",
+        "photo_source": "openverse",
+        "photo_alt": "Muhammad Ali Al Houthi (cropped)",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+        "hook": "Drones destroyed and oil tankers on fire in the Strait of Hormuz. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T10:17:25.324554+00:00"
+      },
       {
         "topic": "war news",
         "headline": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief - The Guardian",
-        "photo_url": "https://pixabay.com/get/ga82be2633ac14f4bb7c74c6cc07997dd7c270566f014f987f0f28315a0e436fcc1613309c703d818349406a9f3e3e7680247a3747c135b9ce1b443fc564d6cf2_1280.jpg",
+        "photo_url": "https://pixabay.com/get/g7b3d76dea6a83c5e48ac3440d3bcf02c6f2618a96f09715fc1f05607cdb28aed84d1127ac8d4c2b828430e2f166b319dcc8b0623563ac98aa3186a21bccbcad8_1280.jpg",
         "photo_source": "pixabay",
         "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjgyWEFpdDhDMDF1N2NYV0tNZzRPSUlRQm9adEQ5UkpKSE85NC1KVHRfTHBtM01JQlZvMWZrYkVrazdVSkVhNjFzRVBPaG5ObHRqWkJJbnI0ZndBMnpQZVlUcWtWaUxSZWNzMFUxcXl6TnNNbmNUeUFjaHd3MUtGQ2Jfcm1zcGtsb3A5UVhuSWhfM3FEbWp6WE9NNnVQMmZoUC1DXzhWNmhQaUtldXNjUmRoSVNwS3diTDFPNDdSckt6N210Z1JMTmxGcmdrZUpj?oc=5",
-        "hook": "Over 600,000 Russian troops now dead or wounded in Ukraine, according to British intelligence. The scale of this is staggering.",
+        "hook": "Over 600,000 Russian troops now dead or wounded in Ukraine. The head of MI6 just dropped these staggering new numbers. The scale of this war is officially mind-blowing.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T09:18:30.147984+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
-        "photo_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2501/8844545/1000w_q95.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
-        "hook": "Wait, did Hegseth just actually dial it back?! 👀 \n\nAs the Iran war shadows his every move, his trademark bravado is suddenly missing. This is a massive shift.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T09:19:32.974101+00:00"
+        "prepared_at": "2026-12-06T13:13:13.393641+00:00"
       }
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 6,
-      "failures": 16,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-05T08:49:57.044946+00:00",
-      "last_check": "2026-12-06T12:09:20.346157+00:00",
+    "pixabay": {
+      "success": 710,
+      "failures": 63,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-06T13:15:30.339778+00:00",
+      "last_check": "2026-12-06T13:15:30.339790+00:00",
       "disabled_until": "",
-      "status": "down"
+      "status": "up"
+    },
+    "openverse": {
+      "success": 690,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T13:15:30.384219+00:00",
+      "last_check": "2026-12-06T13:15:30.384228+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "unsplash": {
       "success": 0,
@@ -814,36 +824,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pixabay": {
-      "success": 689,
-      "failures": 62,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-06T12:09:14.640955+00:00",
-      "last_check": "2026-12-06T12:09:14.640971+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 674,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T12:09:15.177925+00:00",
-      "last_check": "2026-12-06T12:09:15.177941+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 3,
       "failures": 5,
@@ -854,35 +834,55 @@
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
-      "success": 674,
+    "google_images": {
+      "success": 690,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T12:09:20.914638+00:00",
-      "last_check": "2026-12-06T12:09:20.914658+00:00",
+      "last_success": "2026-12-06T13:15:30.521252+00:00",
+      "last_check": "2026-12-06T13:15:30.521261+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "google_images": {
-      "success": 674,
+    "pexels": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T12:09:20.524786+00:00",
-      "last_check": "2026-12-06T12:09:20.524802+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "article_images": {
       "success": 3,
-      "failures": 169,
-      "consecutive": 17,
+      "failures": 174,
+      "consecutive": 22,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-06T02:50:27.334453+00:00",
-      "last_check": "2026-12-06T12:09:14.445011+00:00",
+      "last_check": "2026-12-06T13:15:30.129230+00:00",
       "disabled_until": "2026-12-07T04:51:54.243067+00:00",
       "status": "down"
+    },
+    "wikimedia": {
+      "success": 6,
+      "failures": 17,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-05T08:49:57.044946+00:00",
+      "last_check": "2026-12-06T13:12:07.334650+00:00",
+      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
+      "status": "disabled"
+    },
+    "bing": {
+      "success": 690,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T13:15:30.644962+00:00",
+      "last_check": "2026-12-06T13:15:30.644972+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
