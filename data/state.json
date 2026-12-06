@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 475,
-  "last_run": "2026-12-06T01:05:46.599451+00:00",
+  "runs": 476,
+  "last_run": "2026-12-06T01:40:35.816424+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 12,
-      "fail": 48,
+      "fail": 49,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T00:15:38.131326+00:00"
+      "last_run": "2026-12-06T01:41:37.106212+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 38,
+      "fail": 39,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T00:15:38.973560+00:00"
+      "last_run": "2026-12-06T01:41:39.139962+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 27,
+      "fail": 28,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-06T00:15:40.172257+00:00"
+      "last_run": "2026-12-06T01:43:33.877550+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-06T00:15:38.131328+00:00",
+    "Marko XD": "2026-12-06T01:41:37.106215+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-06T00:15:38.973562+00:00",
-    "bbk177944": "2026-12-06T00:15:40.172262+00:00"
+    "Ethan Mendoza": "2026-12-06T01:41:39.139965+00:00",
+    "bbk177944": "2026-12-06T01:43:33.877557+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-06",
-      "count": 1
+      "count": 2
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-06",
-      "count": 1
+      "count": 2
     },
     "bbk177944": {
       "date": "2026-12-06",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-06T01:05:46.600911+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-06T01:40:35.818159+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -714,30 +714,56 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
+    "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: IRGC reports tankers ablaze in Hormuz - Al Jazeera",
-        "photo_url": "https://cdn.globalinfo.az/2026/11/hormuz-111-900x600-5-768x512.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Hormuz",
+        "headline": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hormuz_map.png",
+        "photo_source": "openverse",
+        "photo_alt": "Hormuz map",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
-        "hook": "🚨 Tankers are literally on fire in the Strait of Hormuz right now. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
+        "hook": "Wait, an F-16 was just downed near the Strait of Hormuz?! 🚨 The numbers coming out about US aircraft losses in the Iran conflict are wild. This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T21:44:43.011602+00:00"
+        "prepared_at": "2026-12-05T23:26:00.972157+00:00"
       },
       {
         "topic": "war news",
-        "headline": "All sides of the Iran War are finding incentives to escalate - The Hill",
-        "photo_url": "https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "headline": "Iran war updates: Araghchi tells Doha Forum that US has achieved no goals - Al Jazeera",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Meeting_with_Foreign_Minister_of_Iran_Abbas_Araghchi.png",
+        "photo_source": "openverse",
+        "photo_alt": "Meeting with Foreign Minister of Iran Abbas Araghchi",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjZHYkppdDBkeG1TcXZULThPOGNKRkNKS0dWcFNwbkVEcE41MzZQZVR1OE4xWVhZanVPTHJCSy1RcXVoOTJyaUlvWmVhWGg4X0RzbDNsdl9zaFZUeWs0eUR5Z2RnTEdKeFZScGxOekJfbndHSUp1UWNHdzJGUnk2c3lFbmhSSk8yVUJJVldB0gGTAUFVX3lxTFBxdXFPb2NWaWk1RzVPNHNEYzRsSWpUZkxzTHZteGZNX25tZ0E3LVVYclZWZVpDcnc2djM4Wm95SXVJOXY2dVZ5aVJ2OWVmUkgxa2JZaS1qMmNGRzZ6cGJfVlZ1V0s3cHpNaVlIN21iangtNjJjVUNNd3o0MXdLZTRXVHBJOEtGUW9yaXhCWFdmVW95NA?oc=5",
-        "hook": "Every single side in the Iran war is suddenly finding reasons to ESCALATE. This is getting dangerously out of hand.",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
+        "hook": "Just dropped: Iran’s foreign minister just called out the US at the Doha Forum, claiming Washington has completely failed its goals. This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-05T21:45:08.690801+00:00"
+        "prepared_at": "2026-12-06T00:15:36.302010+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut - Al Jazeera",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+        "hook": "Five oil tankers are actively on fire right now as the IRGC makes its move, and major protests just erupted in Beirut. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T01:43:00.895581+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Spy boss tallies Russian casualties - which show 'it's not working' - Sky News",
+        "photo_url": "https://hermes.media.static.aol.com/media/2026/12/05/0ee83511-a5a2-3496-8366-f6ca942e6c64/68b61d3b-89be-4662-9f64-395f4f532027.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war latest: Spy boss tallies Russian casualties - which show 'it's not working' - Sky News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2lLZ0FJSDlZak9nTmZHYnE3bU5mc1dWbFJ6MFItR3lqSFVpWWRTUWNKUW01SlFtTXJwdXVQS19oYmJuWG12RFlHVDlPUDdvbU5GLWsxcV9oMUhfOVZFRUtJLVdvNGMxeWpFY2NBSXBES2RnTWs1Ym5TeHljemZydC01U09vaktDaGVSdnlBMUhmeDhJeGc?oc=5",
+        "hook": "Over 700,000 casualties and Putin's strategy is officially collapsing. Ukrainian intelligence reveals the shocking toll of the war—and why it's all falling apart for Moscow. 📉💥",
+        "strict_photo": true,
+        "prepared_at": "2026-12-06T01:43:30.148264+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -765,35 +791,19 @@
         "strict_photo": true,
         "prepared_at": "2026-12-05T23:27:45.830691+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hormuz_map.png",
-        "photo_source": "openverse",
-        "photo_alt": "Hormuz map",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
-        "hook": "Wait, an F-16 was just downed near the Strait of Hormuz?! 🚨 The numbers coming out about US aircraft losses in the Iran conflict are wild. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-05T23:26:00.972157+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Araghchi tells Doha Forum that US has achieved no goals - Al Jazeera",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Meeting_with_Foreign_Minister_of_Iran_Abbas_Araghchi.png",
-        "photo_source": "openverse",
-        "photo_alt": "Meeting with Foreign Minister of Iran Abbas Araghchi",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
-        "hook": "Just dropped: Iran’s foreign minister just called out the US at the Doha Forum, claiming Washington has completely failed its goals. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T00:15:36.302010+00:00"
-      }
     ]
   },
   "photo_sources": {
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "wikimedia": {
       "success": 6,
       "failures": 13,
@@ -804,35 +814,15 @@
       "disabled_until": "2026-12-06T11:41:37.765173+00:00",
       "status": "disabled"
     },
-    "openverse": {
-      "success": 589,
+    "google_images": {
+      "success": 592,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T00:15:28.413368+00:00",
-      "last_check": "2026-12-06T00:15:28.413403+00:00",
+      "last_success": "2026-12-06T01:43:02.533068+00:00",
+      "last_check": "2026-12-06T01:43:02.533082+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "og_image": {
-      "success": 2,
-      "failures": 5,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-05T02:54:49.386235+00:00",
-      "last_check": "2026-12-05T02:54:49.386250+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 2,
-      "failures": 146,
-      "consecutive": 42,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-05T02:54:49.431883+00:00",
-      "last_check": "2026-12-06T00:15:24.299605+00:00",
-      "disabled_until": "2026-12-06T03:37:19.937017+00:00",
-      "status": "down"
     },
     "unsplash": {
       "success": 0,
@@ -844,43 +834,53 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "bing": {
-      "success": 589,
-      "failures": 0,
+    "og_image": {
+      "success": 2,
+      "failures": 5,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-06T00:15:28.710440+00:00",
-      "last_check": "2026-12-06T00:15:28.710458+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-05T02:54:49.386235+00:00",
+      "last_check": "2026-12-05T02:54:49.386250+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "pixabay": {
-      "success": 606,
+      "success": 609,
       "failures": 54,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-06T00:15:28.374740+00:00",
-      "last_check": "2026-12-06T00:15:28.374754+00:00",
+      "last_success": "2026-12-06T01:43:01.672778+00:00",
+      "last_check": "2026-12-06T01:43:01.672792+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+    "article_images": {
+      "success": 2,
+      "failures": 148,
+      "consecutive": 44,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-05T02:54:49.431883+00:00",
+      "last_check": "2026-12-06T01:43:01.513083+00:00",
+      "disabled_until": "2026-12-06T03:37:19.937017+00:00",
+      "status": "down"
     },
-    "google_images": {
-      "success": 589,
+    "openverse": {
+      "success": 592,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-06T00:15:28.553141+00:00",
-      "last_check": "2026-12-06T00:15:28.553156+00:00",
+      "last_success": "2026-12-06T01:43:02.359689+00:00",
+      "last_check": "2026-12-06T01:43:02.359703+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 592,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-06T01:43:02.633640+00:00",
+      "last_check": "2026-12-06T01:43:02.633658+00:00",
       "disabled_until": "",
       "status": "up"
     }
