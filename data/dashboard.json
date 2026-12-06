@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T15:15:26.331402+00:00",
-  "last_run": "2026-12-06T15:09:50.385674+00:00",
-  "runs": 500,
+  "generated_at": "2026-12-06T15:48:05.560635+00:00",
+  "last_run": "2026-12-06T15:47:07.749506+00:00",
+  "runs": 501,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T21:26:01.272488+06:00",
-        "2026-12-06T21:41:01.272488+06:00",
         "2026-12-06T21:56:01.272488+06:00",
         "2026-12-06T22:11:01.272488+06:00",
-        "2026-12-06T22:26:01.272488+06:00"
+        "2026-12-06T22:26:01.272488+06:00",
+        "2026-12-06T22:41:01.272488+06:00",
+        "2026-12-06T22:56:01.272488+06:00"
       ],
       "next_post_times": [
         "2026-12-06T22:05:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T21:26:06.124371+06:00",
-        "2026-12-06T21:41:06.124371+06:00",
         "2026-12-06T21:56:06.124371+06:00",
         "2026-12-06T22:11:06.124371+06:00",
-        "2026-12-06T22:26:06.124371+06:00"
+        "2026-12-06T22:26:06.124371+06:00",
+        "2026-12-06T22:41:06.124371+06:00",
+        "2026-12-06T22:56:06.124371+06:00"
       ],
       "next_post_times": [
         "2026-12-06T22:09:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-06T21:30:26.153612+06:00",
-        "2026-12-06T21:45:26.153612+06:00",
         "2026-12-06T22:00:26.153612+06:00",
         "2026-12-06T22:15:26.153612+06:00",
-        "2026-12-06T22:30:26.153612+06:00"
+        "2026-12-06T22:30:26.153612+06:00",
+        "2026-12-06T22:45:26.153612+06:00",
+        "2026-12-06T23:00:26.153612+06:00"
       ],
       "next_post_times": [
         "2026-12-07T00:17:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T15:09:50.387639+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T15:47:07.751382+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Toby Fox's wife and child",
-    "Russia's record troop losses in Ukraine",
-    "Israel's military campaign in Gaza",
-    "Unseasonably warm December weather",
+    "Elon Musk's wealth and power",
     "Winter sunset photos",
+    "Blanche defends Nvidia's Huang",
+    "Toby Fox's wife and child",
+    "NSA urges post-quantum encryption shift",
+    "US loses 6,000 jobs in November",
     "Bird photography",
-    "Zendaya's Dune: Part 3 press tour look",
-    "AI-generated games flood storefronts",
-    "Advent calendar day 5",
-    "Fox News raw roadkill diet story"
+    "Fox News raw roadkill diet story",
+    "College football conference title games",
+    "Roscoe's Chicken 'N Waffles suspends operations"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T15:48:05.275210+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T15:48:05.273146+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T15:48:05.016651+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T15:47:07.752670+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T15:47:07.751391+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #501 started (--only blogger)",
+      "created_at": "2026-12-06T15:47:07.749531+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T15:15:26.333231+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Toby Fox's wife and child\", \"Russia's record troop losses in Ukraine\", \"Israel's military campaign in Gaza\", 'Unseasonably warm December weather', 'Winter sunset photos']",
+      "created_at": "2026-12-06T15:15:26.326832+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3607/3494234400_64f611e135.jpg",
       "created_at": "2026-12-06T15:14:18.166493+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/4614/39696153432_05c20c5d6a_b.jpg",
-      "created_at": "2026-12-06T15:14:18.162849+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/5475/11136981673_da33473e08_b.jpg",
-      "created_at": "2026-12-06T15:14:18.161146+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3284/2899197879_5f4ef75fe0_b.jpg",
-      "created_at": "2026-12-06T15:14:18.158840+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3288/2693551009_f873f8a058_b.jpg",
-      "created_at": "2026-12-06T15:14:18.156921+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine Gains $1.6 Billion Deal With IMF as War Sp'): https://pixabay.com/get/g51c2166416fd420106e8c19bc1c06780211416c46b2734649351cdbd9a88cb6d2ed61279cc8 (page: https://pixabay.com/photos/banknote-money-finance-currencies-3736083/ | banknote, money, finance, cu - page does not name the entity (Billion))",
-      "created_at": "2026-12-06T15:14:18.155068+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Billion'",
-      "created_at": "2026-12-06T15:14:18.151408+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Billion'",
-      "created_at": "2026-12-06T15:14:17.865111+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Billion'",
-      "created_at": "2026-12-06T15:14:17.645842+00:00",
       "card": ""
     }
   ]
