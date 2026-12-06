@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T09:19:37.281319+00:00",
-  "last_run": "2026-12-06T09:16:59.922334+00:00",
-  "runs": 488,
+  "generated_at": "2026-12-06T09:26:35.031875+00:00",
+  "last_run": "2026-12-06T09:26:06.760926+00:00",
+  "runs": 489,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T09:16:59.924746+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T09:26:06.762611+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T09:26:34.678149+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T09:26:34.675593+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T09:26:34.231073+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T09:26:06.763996+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T09:26:06.762624+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #489 started (--only blogger)",
+      "created_at": "2026-12-06T09:26:06.760949+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T09:19:37.283843+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Russia's record troop losses in Ukraine\", 'BBC pushes for household levy', 'Advent calendar day 5', \"Netflix's Pride and Prejudice series\", 'AI-generated games flood storefronts']",
+      "created_at": "2026-12-06T09:19:37.276376+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'MI6 chief warns of ‘catastrophic risks’ of AI and '): https://likeapic.com/files/9979/christmas-tree-and-fireplace-living-room_3840x2160_likeapic.com.jpg (page: https://likeapic.com/en/wallpaper/christmas-tree-and-fireplace-living-room-9979/1440x3120/ | Christm - page does not name the entity (Guardian))",
       "created_at": "2026-12-06T09:18:42.480525+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/42/123626154_b42bb73e74_b.jpg",
-      "created_at": "2026-12-06T09:18:42.478460+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3655/3343253933_919363963e_b.jpg",
-      "created_at": "2026-12-06T09:18:42.476802+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/2871/12112618684_0de7bc5944.jpg",
-      "created_at": "2026-12-06T09:18:42.475121+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3028/3041502593_05e8ffcea8_b.jpg",
-      "created_at": "2026-12-06T09:18:42.473316+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3581/3343253811_345d43d36d_b.jpg",
-      "created_at": "2026-12-06T09:18:42.471405+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'MI6 chief warns of ‘catastrophic risks’ of AI and '): https://pixabay.com/get/g2d8da761b415923bca5caf43769cd88fbf7cdf373ef121aea8fb10ca7b829fb4b8ce4d00ca8 (page: https://pixabay.com/photos/angel-sword-woman-wings-749625/ | angel, sword, woman, wings, angel wings - page does not name the entity (Guardian))",
-      "created_at": "2026-12-06T09:18:42.469445+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Guardian'",
-      "created_at": "2026-12-06T09:18:42.465683+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Guardian'",
-      "created_at": "2026-12-06T09:18:42.304858+00:00",
       "card": ""
     }
   ]
