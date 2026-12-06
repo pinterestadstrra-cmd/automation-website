@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T17:34:41.949066+00:00",
-  "last_run": "2026-12-06T17:33:39.435338+00:00",
-  "runs": 505,
+  "generated_at": "2026-12-06T17:45:43.921931+00:00",
+  "last_run": "2026-12-06T17:45:39.896939+00:00",
+  "runs": 506,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T17:33:39.437279+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T17:45:39.898498+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "AI-generated games flood storefronts",
-    "Trump waives Texas plant pollution rules",
     "Kennedy questions Lutnick on Nvidia chips",
+    "Trump names Waltz press secretary",
     "Toby Fox's wife and child",
     "Advent calendar day 5",
-    "Embarrassing work holiday party stories",
-    "Bluesky Wrapped 2026",
-    "Michael Caine dies",
-    "Roscoe's Chicken 'N Waffles suspends operations",
-    "Netflix's Pride and Prejudice series"
+    "AI-generated games flood storefronts",
+    "College football conference title games",
+    "Rockefeller Center tree lighting",
+    "PWHL debuts on Hockey Night in Canada",
+    "GTA VI's Jason and Lucia",
+    "Winter sunset photos"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T17:45:43.775613+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T17:45:43.773975+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T17:45:43.405204+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T17:45:39.899666+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T17:45:39.898509+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #506 started (--only blogger)",
+      "created_at": "2026-12-06T17:45:39.896965+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T17:34:41.951715+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['AI-generated games flood storefronts', 'Trump waives Texas plant pollution rules', 'Kennedy questions Lutnick on Nvidia chips', \"Toby Fox's wife and child\", 'Advent calendar day 5']",
+      "created_at": "2026-12-06T17:34:41.945422+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "promo category: war news",
       "created_at": "2026-12-06T17:34:37.088493+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Iran war live: Office tower hit in Riyadh; tankers on fire i': https://i.pinimg.com/originals/dd/17/29/dd172902d205e1d639bbab999bf979b7.jpg (from bing-images, query 'Riyadh', page: https://populous.com/office/riyadh | Riyadh - Saudi Arabia #city #cities #buildings #photography | R - page names the entity (Riyadh))",
-      "created_at": "2026-12-06T17:34:37.086868+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://i.pinimg.com/originals/dd/17/29/dd172902d205e1d639bbab999bf979b7.jpg ACCEPTED vision_ok",
-      "created_at": "2026-12-06T17:34:37.085357+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: budget used (6 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-06T17:34:37.083521+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3844/14267105470_c0a45b0d5e_b.jpg",
-      "created_at": "2026-12-06T17:34:36.898839+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/7161/6514259551_00479f6dc9_b.jpg",
-      "created_at": "2026-12-06T17:34:36.897411+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/7023/6514263587_91e3efe71c_b.jpg",
-      "created_at": "2026-12-06T17:34:36.895825+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/7163/6514259621_b639b32a91_b.jpg",
-      "created_at": "2026-12-06T17:34:36.894056+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/7003/6514259875_9441cb33c6_b.jpg",
-      "created_at": "2026-12-06T17:34:36.892208+00:00",
       "card": ""
     }
   ]
