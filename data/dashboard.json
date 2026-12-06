@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T18:25:44.620145+00:00",
-  "last_run": "2026-12-06T18:24:44.460097+00:00",
-  "runs": 507,
+  "generated_at": "2026-12-06T18:49:59.806681+00:00",
+  "last_run": "2026-12-06T18:49:56.643197+00:00",
+  "runs": 508,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T00:39:49.178484+06:00",
         "2026-12-07T00:54:49.178484+06:00",
         "2026-12-07T01:09:49.178484+06:00",
         "2026-12-07T01:24:49.178484+06:00",
-        "2026-12-07T01:39:49.178484+06:00"
+        "2026-12-07T01:39:49.178484+06:00",
+        "2026-12-07T01:54:49.178484+06:00"
       ],
       "next_post_times": [
         "2026-12-07T02:10:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T00:39:50.775482+06:00",
         "2026-12-07T00:54:50.775482+06:00",
         "2026-12-07T01:09:50.775482+06:00",
         "2026-12-07T01:24:50.775482+06:00",
-        "2026-12-07T01:39:50.775482+06:00"
+        "2026-12-07T01:39:50.775482+06:00",
+        "2026-12-07T01:54:50.775482+06:00"
       ],
       "next_post_times": [
         "2026-12-07T01:59:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T00:40:44.434102+06:00",
         "2026-12-07T00:55:44.434102+06:00",
         "2026-12-07T01:10:44.434102+06:00",
         "2026-12-07T01:25:44.434102+06:00",
-        "2026-12-07T01:40:44.434102+06:00"
+        "2026-12-07T01:40:44.434102+06:00",
+        "2026-12-07T01:55:44.434102+06:00"
       ],
       "next_post_times": [
         "2026-12-07T04:13:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T18:24:44.461646+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T18:49:56.661758+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Trump's Washington building projects",
+    "Rick Scott criticizes Canadian healthcare",
     "Schumer and Jeffries leadership",
-    "GTA VI's Jason and Lucia",
-    "Trump Media faces margin call",
-    "NSA urges post-quantum encryption shift",
-    "Newcastle vs. Sunderland",
-    "Avengers: Doomsday crossover meme",
     "Unseasonably warm December weather",
+    "GTA VI's Jason and Lucia",
+    "Toby Fox's wife and child",
+    "Bluesky Wrapped 2026",
+    "Anthropic's Claude AI",
     "Bird photography",
-    "Liang Jiecai subway beating death"
+    "Full Man City ruling published",
+    "US loses 6,000 jobs in November"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T18:49:59.523412+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T18:49:59.521745+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T18:49:59.123877+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T18:49:56.663121+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T18:49:56.661775+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #508 started (--only blogger)",
+      "created_at": "2026-12-06T18:49:56.643229+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T18:25:44.622359+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Trump's Washington building projects\", 'Schumer and Jeffries leadership', \"GTA VI's Jason and Lucia\", 'Trump Media faces margin call', 'NSA urges post-quantum encryption shift']",
+      "created_at": "2026-12-06T18:25:44.616503+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Hegseth, shadowed by Iran war, tones down his trad'): https://www.grillnation.com/wp-content/uploads/2024/06/grill-nation-about-hero.jpg (page: https://grillnationbbq.com/recipe-index/ | About - Grill Nation - only 0 of 9 key entities in the source page)",
       "created_at": "2026-12-06T18:25:11.314286+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Hegseth, shadowed by Iran war, tones down his trad'): https://grillnationbbq.com/wp-content/uploads/2025/07/james-grill-nation-500x500.jpg (page: https://www.grillnation.com/about/ | The Oklahoma Onion SmashBurger - Grill Nation - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-06T18:25:11.313096+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Hegseth, shadowed by Iran war, tones down his trad'): https://grillnationbbq.com/wp-content/uploads/2025/06/pork-1024x1024.png (page: https://grillnationbbq.com/2023/05/11/the-oklahoma-onion-smashburger/ | Home Page - Grill Nation - B - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-06T18:25:11.311693+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Hegseth, shadowed by Iran war, tones down his trad'): https://pixabay.com/get/g6ef722b94b649b9672be2b5ccb10aa946d05dc89f21bfcff50857d7a3c8e16c9eb049d8a25a (page: https://pixabay.com/photos/woman-iranian-woman-old-woman-iran-7262808/ | woman, iranian woman, old w - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-06T18:25:11.310183+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Hegseth shadowed Iran war tones'",
-      "created_at": "2026-12-06T18:25:11.307449+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Hegseth shadowed Iran war tones'",
-      "created_at": "2026-12-06T18:25:11.069516+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Hegseth shadowed Iran war tones'",
-      "created_at": "2026-12-06T18:25:10.897956+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Hegseth shadowed Iran war tones'",
-      "created_at": "2026-12-06T18:25:10.846269+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Hegseth, shadowed by Iran war, tones down his trad'): https://c1.staticflickr.com/9/8465/8443602566_65e8b6f87f_b.jpg (page: https://ontheworldmap.com/usa/city/johnson-city/ | Johnson City TN 1992 | Map by JSK / Superior Maps - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-06T18:25:10.688459+00:00",
       "card": ""
     }
   ]
