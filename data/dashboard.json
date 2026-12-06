@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T07:02:28.600351+00:00",
-  "last_run": "2026-12-06T07:01:51.973144+00:00",
-  "runs": 484,
+  "generated_at": "2026-12-06T07:08:55.619921+00:00",
+  "last_run": "2026-12-06T07:08:48.391267+00:00",
+  "runs": 485,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T07:01:51.974587+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T07:08:48.392247+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T07:08:55.475872+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T07:08:55.474572+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T07:08:55.182315+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T07:08:48.392905+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T07:08:48.392254+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #485 started (--only blogger)",
+      "created_at": "2026-12-06T07:08:48.391291+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T07:02:28.601650+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Hegseth's reaction to Hasan execution\", \"GTA VI's Jason and Lucia\", \"Toby Fox's wife and child\", 'Advent calendar day 5', 'Richest 0.01% hold record wealth share']",
+      "created_at": "2026-12-06T07:02:28.593826+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: NO - photo rejected for 'Healthcare, tariffs – but not Trump impeachment: D' (. The photo shows Donald Trump speaking at a podium in 2014, whereas the headline is a recent news report about Democrats charting their political str)",
       "created_at": "2026-12-06T07:02:13.051380+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/gad7c6f5a164822f70ec9e7689dfe7c538094760e4876018660ce4489d3ac123eefae8452127",
-      "created_at": "2026-12-06T07:02:08.196283+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/gad7c6f5a164822f70ec9e7689dfe7c538094760e4876018660ce4489d3ac123eefae845212790868d03b2d38ab7409ca9c26fef3280600e65c7fbc0dba2d9 REJECTED topic_mismatch",
-      "created_at": "2026-12-06T07:02:08.194554+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Healthcare, tariffs – but not Trump impeachment: D' (. The photo shows an anti-Trump pin, not the Democrats charting their legislative or policy agenda for the next two years.)",
-      "created_at": "2026-12-06T07:02:08.192996+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Trump'",
-      "created_at": "2026-12-06T07:02:00.477652+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Trump'",
-      "created_at": "2026-12-06T07:02:00.325742+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Trump'",
-      "created_at": "2026-12-06T07:02:00.219940+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: rejected candidate (bad title): https://pixabay.com/get/g084bc8fb9c281acf8b547629b700e56aeabffe4d9402e1657b2df9b8931db4c83a09e507c68",
-      "created_at": "2026-12-06T07:01:59.566126+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Trump'",
-      "created_at": "2026-12-06T07:01:59.564751+00:00",
       "card": ""
     }
   ]
