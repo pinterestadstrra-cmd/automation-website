@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T22:25:22.794469+00:00",
-  "last_run": "2026-12-06T22:20:15.079796+00:00",
-  "runs": 515,
+  "generated_at": "2026-12-06T22:46:50.718158+00:00",
+  "last_run": "2026-12-06T22:46:45.142465+00:00",
+  "runs": 516,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 22,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T04:36:32.045632+06:00",
         "2026-12-07T04:51:32.045632+06:00",
         "2026-12-07T05:06:32.045632+06:00",
         "2026-12-07T05:21:32.045632+06:00",
-        "2026-12-07T05:36:32.045632+06:00"
+        "2026-12-07T05:36:32.045632+06:00",
+        "2026-12-07T05:51:32.045632+06:00"
       ],
       "next_post_times": [
         "2026-12-07T06:00:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 22,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T04:36:35.564206+06:00",
         "2026-12-07T04:51:35.564206+06:00",
         "2026-12-07T05:06:35.564206+06:00",
         "2026-12-07T05:21:35.564206+06:00",
-        "2026-12-07T05:36:35.564206+06:00"
+        "2026-12-07T05:36:35.564206+06:00",
+        "2026-12-07T05:51:35.564206+06:00"
       ],
       "next_post_times": [
         "2026-12-07T06:10:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 22,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T04:40:22.520483+06:00",
         "2026-12-07T04:55:22.520483+06:00",
         "2026-12-07T05:10:22.520483+06:00",
         "2026-12-07T05:25:22.520483+06:00",
-        "2026-12-07T05:40:22.520483+06:00"
+        "2026-12-07T05:40:22.520483+06:00",
+        "2026-12-07T05:55:22.520483+06:00"
       ],
       "next_post_times": [
         "2026-12-07T08:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-06T22:20:15.081442+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-06T22:46:45.144203+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Kevin Godley dies at 81",
-    "F-16 crash: friendly fire suspected",
-    "Eisenkot government confidence vote",
     "Plume dating pilot for Bluesky",
+    "F-16 crash: friendly fire suspected",
+    "Kennedy questions Lutnick on Nvidia chips",
     "How bad a president you'd be",
+    "Bluesky Wrapped 2026",
+    "Advent calendar day 6",
     "Lesbian bars urge buying drinks",
-    "Rockefeller Center tree lighting",
-    "Fortnite event features Drake concert",
-    "Unseasonably warm December weather",
-    "AI-generated games flood storefronts"
+    "Trump Media faces margin call",
+    "Netflix's Pride and Prejudice series"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-06T22:46:50.502877+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-06T22:46:50.501246+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-06T22:46:50.124072+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-06T22:46:45.145362+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-06T22:46:45.144213+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #516 started (--only blogger)",
+      "created_at": "2026-12-06T22:46:45.142487+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-06T22:25:22.796800+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Kevin Godley dies at 81', 'F-16 crash: friendly fire suspected', 'Eisenkot government confidence vote', 'Plume dating pilot for Bluesky', \"How bad a president you'd be\"]",
+      "created_at": "2026-12-06T22:25:22.791012+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Democrats see new leverage to restrict Trump’s war'): https://pixabay.com/get/g86c8d19244f9776c679ec81b7ff9a913e0bfbac9c5c60cea66931e94e59b531ee01df899696 (page: https://pixabay.com/photos/lake-village-church-hallstatt-8357182/ | lake, village, church, hallstatt - only 0 of 12 key entities in the source page)",
       "created_at": "2026-12-06T22:25:09.768552+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Democrats see leverage restrict Trump'",
-      "created_at": "2026-12-06T22:25:09.765781+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Democrats see leverage restrict Trump'",
-      "created_at": "2026-12-06T22:25:09.468077+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Democrats see leverage restrict Trump'",
-      "created_at": "2026-12-06T22:25:09.247157+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Democrats see leverage restrict Trump'",
-      "created_at": "2026-12-06T22:25:08.473904+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats see new leverage to restrict Trump’s war'): https://feetforum.com/wp-content/uploads/gallery/490688/1/demi-moore-feet-toes-and-soles-302268.jpg (page: https://feetforum.com/pictures/demi-moore-feet-toes-soles/ | Demi Moore Feet - 90s Icon HD Foot Gall - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-06T22:25:08.215908+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats see new leverage to restrict Trump’s war'): https://cdn.feetdatabase.com/photos/Demi-Moore-Feet-9084688.jpg (page: https://feetforum.com/pictures/demi-moore-feet-toes-soles/ | Demi Moore's Feet Photos & Gallery | Fe - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-06T22:25:08.214587+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats see new leverage to restrict Trump’s war'): https://pics.wikifeet.com/Demi-Moore-Feet-4510698.jpg (page: https://feetdatabase.com/demi-moore | Demi Moore's Feet - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-06T22:25:08.213141+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats see new leverage to restrict Trump’s war'): https://pics.wikifeet.com/Demi-Moore-Feet-508952.jpg (page: https://www.wikifeet.com/Demi_Moore | Demi Moore's Feet - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-06T22:25:08.211699+00:00",
       "card": ""
     }
   ]
