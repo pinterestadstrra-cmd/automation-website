@@ -1,6 +1,78 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-06T02:50:27.894242+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-06T02:50:27.893235+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-06T02:50:27.892226+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-06T02:50:27.891268+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-06T02:50:27.890135+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-06T02:50:27.889034+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-06T02:50:27.888061+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-06T02:50:27.886912+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-06T02:50:27.885160+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-06T02:50:27.883598+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-06T02:50:27.575292+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-06T02:50:27.334475+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-06T02:45:12.990723+00:00",
     "card": ""
@@ -2925,78 +2997,6 @@
     "level": "info",
     "message": "worker run #475 started (--only blogger)",
     "created_at": "2026-12-06T01:05:46.599474+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "worker run finished",
-    "created_at": "2026-12-06T00:15:40.261040+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "trending (bluesky): ['Televised firing squad execution', 'ICE officer shoots man in San Antonio', 'Texas vs. Georgia SEC Championship', \"Toby Fox's wife and child\", 'AI-generated games flood storefronts']",
-    "created_at": "2026-12-06T00:15:40.256883+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
-    "created_at": "2026-12-06T00:15:40.172294+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "info",
-    "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
-    "created_at": "2026-12-06T00:15:40.171669+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "warning",
-    "message": "card 'bbk177944': Bluesky account bbk177944.bsky.social looks blocked/suspended - login refused",
-    "created_at": "2026-12-06T00:15:40.170998+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-06T00:15:40.169912+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: published 768x512 (ratio 1.50) - unchanged",
-    "created_at": "2026-12-06T00:15:40.007107+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: original 768x512 (ratio 1.50) - kept, no crop",
-    "created_at": "2026-12-06T00:15:40.006444+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'bbk177944': posted from ready queue - 'Iran war live: IRGC reports tankers ablaze in Hormuz - Al Ja'",
-    "created_at": "2026-12-06T00:15:40.005113+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "info",
-    "message": "card 'bbk177944': settings type=bluesky_post posts/day=6 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=30m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-    "created_at": "2026-12-06T00:15:39.602276+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "info",
-    "message": "card 'bbk177944': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-    "created_at": "2026-12-06T00:15:39.601252+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-06T00:15:39.599955+00:00",
     "card": ""
   }
 ]
