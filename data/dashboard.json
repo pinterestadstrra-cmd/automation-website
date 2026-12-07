@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T10:54:23.643051+00:00",
-  "last_run": "2026-12-07T10:54:17.787165+00:00",
-  "runs": 534,
+  "generated_at": "2026-12-07T11:58:12.855375+00:00",
+  "last_run": "2026-12-07T11:58:03.017283+00:00",
+  "runs": 535,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T17:09:21.857197+06:00",
-        "2026-12-07T17:24:21.857197+06:00",
-        "2026-12-07T17:39:21.857197+06:00",
-        "2026-12-07T17:54:21.857197+06:00",
-        "2026-12-07T18:09:21.857197+06:00"
+        "2026-12-07T18:09:21.857197+06:00",
+        "2026-12-07T18:24:21.857197+06:00",
+        "2026-12-07T18:39:21.857197+06:00",
+        "2026-12-07T18:54:21.857197+06:00",
+        "2026-12-07T19:09:21.857197+06:00"
       ],
       "next_post_times": [
-        "2026-12-07T17:51:00+06:00",
         "2026-12-07T20:04:00+06:00",
         "2026-12-07T22:09:00+06:00",
         "2026-12-07T23:58:00+06:00",
-        "2026-12-08T02:03:00+06:00"
+        "2026-12-08T02:03:00+06:00",
+        "2026-12-08T04:08:00+06:00"
       ],
       "success": 14,
       "fail": 78,
@@ -175,11 +175,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T17:09:22.571077+06:00",
-        "2026-12-07T17:24:22.571077+06:00",
-        "2026-12-07T17:39:22.571077+06:00",
-        "2026-12-07T17:54:22.571077+06:00",
-        "2026-12-07T18:09:22.571077+06:00"
+        "2026-12-07T18:09:22.571077+06:00",
+        "2026-12-07T18:24:22.571077+06:00",
+        "2026-12-07T18:39:22.571077+06:00",
+        "2026-12-07T18:54:22.571077+06:00",
+        "2026-12-07T19:09:22.571077+06:00"
       ],
       "next_post_times": [
         "2026-12-07T18:01:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T17:09:23.618251+06:00",
-        "2026-12-07T17:24:23.618251+06:00",
-        "2026-12-07T17:39:23.618251+06:00",
-        "2026-12-07T17:54:23.618251+06:00",
-        "2026-12-07T18:09:23.618251+06:00"
+        "2026-12-07T18:09:23.618251+06:00",
+        "2026-12-07T18:24:23.618251+06:00",
+        "2026-12-07T18:39:23.618251+06:00",
+        "2026-12-07T18:54:23.618251+06:00",
+        "2026-12-07T19:09:23.618251+06:00"
       ],
       "next_post_times": [
         "2026-12-07T20:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T10:54:17.788866+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T11:58:03.019156+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Beyond the Spider-Verse trailer released",
-    "Kennedy questions Lutnick on Nvidia chips",
     "\"Met my spouse the traditional way\" meme",
-    "NHS plan to end corridor care",
-    "Eärendil-1 satellite to light Earth at night",
+    "Pearl Harbor attack 85th anniversary",
+    "Unseasonably warm December weather",
+    "Kennedy questions Lutnick on Nvidia chips",
+    "Trump arch and TikTok funds",
+    "Winter sunset photos",
+    "Bluesky Wrapped 2026",
     "Kevin Godley dies at 81",
-    "Boreen daily trivia scores",
-    "Home Christmas tree decorating",
-    "Bird photography",
-    "Anthropic's Claude AI"
+    "Eärendil-1 satellite to light Earth at night"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T11:58:12.671758+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T11:58:12.669680+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-07T11:58:12.411182+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T11:58:03.020347+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T11:58:03.019166+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #535 started (--only blogger)",
+      "created_at": "2026-12-07T11:58:03.017308+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-07T10:54:23.645193+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Beyond the Spider-Verse trailer released', 'Kennedy questions Lutnick on Nvidia chips', '\"Met my spouse the traditional way\" meme', 'NHS plan to end corridor care', 'Eärendil-1 satellite to light Earth at night']",
+      "created_at": "2026-12-07T10:54:23.639980+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
       "created_at": "2026-12-07T10:54:17.789989+00:00",
-      "card": ""
-    },
-    {
-      "level": "error",
-      "message": "[health] Blogger refresh token missing - cannot publish",
-      "created_at": "2026-12-07T10:54:17.788875+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #534 started (--only bluesky)",
-      "created_at": "2026-12-07T10:54:17.787185+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-07T10:48:17.571806+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['\"Met my spouse the traditional way\" meme', 'Beyond the Spider-Verse trailer released', 'NHS plan to end corridor care', 'Kevin Godley dies at 81', 'US exchanges begin 23-hour trading']",
-      "created_at": "2026-12-07T10:48:17.566408+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-12-07T10:48:17.443311+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-07T10:48:17.441569+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-12-07T10:48:17.072003+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-07T10:48:11.932996+00:00",
       "card": ""
     }
   ]
