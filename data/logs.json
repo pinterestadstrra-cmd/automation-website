@@ -1,6 +1,78 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-07T02:55:56.120567+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-07T02:55:56.119569+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-07T02:55:56.118642+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-07T02:55:56.117618+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-07T02:55:56.115834+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-07T02:55:56.096768+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-07T02:55:56.095812+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-07T02:55:56.094903+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-07T02:55:56.093930+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-07T02:55:56.092522+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-07T02:55:55.526574+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-07T02:55:54.704041+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-07T02:40:04.609601+00:00",
     "card": ""
@@ -2925,78 +2997,6 @@
     "level": "info",
     "message": "photo search cache hit: openverse 'Iran' (5 result(s))",
     "created_at": "2026-12-07T00:08:56.877110+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Iran'",
-    "created_at": "2026-12-07T00:08:56.875086+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'US says F-16 likely downed by ‘incorrect targeting' - trying entity search 'Iran'",
-    "created_at": "2026-12-07T00:08:56.834410+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock agency in image URL/filename): https://cyware-ent.s3.amazonaws.com/image_bank/iStock_63862281_MEDIUM.jpg",
-    "created_at": "2026-12-07T00:08:56.825044+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://cyware-ent.s3.amazonaws.com/image_bank/iStock_63862281_MEDIUM.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-07T00:08:56.823826+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): https://cdn.mos.cms.futurecdn.net/2tU6QMFtYxP35p2qFB2Uv7-1077-80.jpg (page: https://social.cyware.com/news/how-the-united-states-lost-to-hackers-d9dbbe52 | US Congressional Bud - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.822498+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): https://printable-us-map.com/wp-content/uploads/2019/05/us-map-with-cities-printable-us-political-ma (page: https://www.techradar.com/pro/security/us-congressional-budget-office-hit-by-suspected-cyberattack-h - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.820956+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): http://2.bp.blogspot.com/-ye4t_DY4O8M/TCFE3It_ngI/AAAAAAAAAF0/IuDk3hhFIPU/s1600/usa.jpg (page: https://printable-us-map.com/printable-us-map-with-cities-and-states/ | BUY RARE COINS: ONE US DOLLA - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.819518+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): https://live.staticflickr.com/1612/24235590183_7e086372fe_b.jpg (page: https://www.flickr.com/photos/57527070@N06/24235590183 | Drifter - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.818043+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): https://live.staticflickr.com/79/274990805_ac09fdcc9b.jpg (page: https://www.flickr.com/photos/39735679@N00/274990805 | Public Domain: President John F. Kennedy with - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.816528+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): https://live.staticflickr.com/7258/7062153229_4f49bd4087_b.jpg (page: https://www.flickr.com/photos/29953239@N07/7062153229 | Fuji X-Pro 1, Fujinon 35/1.4, quick indoors  - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.814811+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): https://live.staticflickr.com/7262/6916070198_92d0c00411_b.jpg (page: https://www.flickr.com/photos/29953239@N07/6916070198 | Fuji X-Pro 1, Fujinon 35/1.4, Fuji Velvia fi - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.813326+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'US says F-16 likely downed by ‘incorrect targeting'): https://live.staticflickr.com/7057/6916072740_9d94b7540b_b.jpg (page: https://www.flickr.com/photos/29953239@N07/6916072740 | Fuji X-Pro 1 with Fujinon 35mm f/1.4 lens - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-07T00:08:56.811870+00:00",
     "card": ""
   }
 ]
