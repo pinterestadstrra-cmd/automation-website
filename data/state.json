@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 527,
-  "last_run": "2026-12-07T05:48:10.661714+00:00",
+  "runs": 528,
+  "last_run": "2026-12-07T06:15:11.765946+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 14,
-      "fail": 74,
+      "fail": 75,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T05:00:14.906127+00:00"
+      "last_run": "2026-12-07T06:15:19.481323+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 66,
+      "fail": 67,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T05:00:18.632990+00:00"
+      "last_run": "2026-12-07T06:15:20.163319+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 55,
+      "fail": 56,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T05:03:21.292398+00:00"
+      "last_run": "2026-12-07T06:15:21.623341+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-07T05:00:14.906129+00:00",
+    "Marko XD": "2026-12-07T06:15:19.481325+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-07T05:00:18.632993+00:00",
-    "bbk177944": "2026-12-07T05:03:21.292401+00:00"
+    "Ethan Mendoza": "2026-12-07T06:15:20.163321+00:00",
+    "bbk177944": "2026-12-07T06:15:21.623344+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-07",
-      "count": 5
+      "count": 6
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-07",
-      "count": 5
+      "count": 6
     },
     "bbk177944": {
       "date": "2026-12-07",
-      "count": 5
+      "count": 6
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-07T05:48:10.663309+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-07T06:15:11.766995+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 34,
+      "fails": 35,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 32,
+      "fails": 33,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
@@ -794,24 +794,14 @@
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 4,
-      "failures": 8,
-      "consecutive": 1,
+    "wikimedia": {
+      "success": 6,
+      "failures": 18,
+      "consecutive": 4,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-07T02:55:54.633475+00:00",
-      "last_check": "2026-12-07T05:01:32.642065+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "article_images": {
-      "success": 4,
-      "failures": 218,
-      "consecutive": 9,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-07T02:55:54.704018+00:00",
-      "last_check": "2026-12-07T05:01:32.903658+00:00",
-      "disabled_until": "2026-12-08T03:45:05.426662+00:00",
+      "last_success": "2026-12-05T08:49:57.044946+00:00",
+      "last_check": "2026-12-07T02:55:51.350072+00:00",
+      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
       "status": "down"
     },
     "openverse": {
@@ -824,24 +814,14 @@
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
-      "success": 873,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T05:01:40.745159+00:00",
-      "last_check": "2026-12-07T05:01:40.745177+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 6,
-      "failures": 18,
-      "consecutive": 4,
+    "og_image": {
+      "success": 4,
+      "failures": 8,
+      "consecutive": 1,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-05T08:49:57.044946+00:00",
-      "last_check": "2026-12-07T02:55:51.350072+00:00",
-      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
+      "last_success": "2026-12-07T02:55:54.633475+00:00",
+      "last_check": "2026-12-07T05:01:32.642065+00:00",
+      "disabled_until": "",
       "status": "down"
     },
     "unsplash": {
@@ -854,15 +834,35 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
+    "bing": {
       "success": 873,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T05:01:40.583553+00:00",
-      "last_check": "2026-12-07T05:01:40.583568+00:00",
+      "last_success": "2026-12-07T05:01:40.745159+00:00",
+      "last_check": "2026-12-07T05:01:40.745177+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 4,
+      "failures": 218,
+      "consecutive": 9,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-07T02:55:54.704018+00:00",
+      "last_check": "2026-12-07T05:01:32.903658+00:00",
+      "disabled_until": "2026-12-08T03:45:05.426662+00:00",
+      "status": "down"
     },
     "pixabay": {
       "success": 880,
@@ -874,15 +874,15 @@
       "disabled_until": "2026-12-08T03:44:22.074820+00:00",
       "status": "disabled"
     },
-    "pexels": {
-      "success": 0,
+    "google_images": {
+      "success": 873,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_success": "2026-12-07T05:01:40.583553+00:00",
+      "last_check": "2026-12-07T05:01:40.583568+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     }
   },
   "posted_photo_urls": [
