@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T02:38:04.595264+00:00",
-  "last_run": "2026-12-07T02:36:57.359384+00:00",
-  "runs": 522,
+  "generated_at": "2026-12-07T02:40:04.607904+00:00",
+  "last_run": "2026-12-07T02:40:03.156184+00:00",
+  "runs": 523,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-06T02:50:24.783563+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T02:36:57.360896+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T02:40:03.157661+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Kennedy questions Lutnick on Nvidia chips",
     "Pentagon retires term \"friendly fire\"",
-    "How bad a president you'd be",
     "Baker and Bochy Hall vote",
+    "How bad a president you'd be",
     "Lesbian bars urge buying drinks",
-    "US exchanges begin 23-hour trading",
+    "Kevin Godley dies at 81",
+    "\"Useless facts about me\" meme",
     "AI-generated games flood storefronts",
-    "Plume dating pilot for Bluesky",
-    "GTA VI's Jason and Lucia",
-    "La Monte Young dies"
+    "Toby Fox's wife and child",
+    "Warren Buffett dies at 96"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T02:40:04.278908+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T02:40:04.277295+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-07T02:40:03.922129+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T02:40:03.158642+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T02:40:03.157669+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #523 started (--only blogger)",
+      "created_at": "2026-12-07T02:40:03.156213+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-07T02:38:04.597244+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Kennedy questions Lutnick on Nvidia chips', 'Pentagon retires term \"friendly fire\"', \"How bad a president you'd be\", 'Baker and Bochy Hall vote', 'Lesbian bars urge buying drinks']",
+      "created_at": "2026-12-07T02:38:04.591457+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "worker run finished",
       "created_at": "2026-12-07T01:26:05.499790+00:00",
       "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Trump arch and TikTok funds', 'Pentagon retires term \"friendly fire\"', 'Kevin Godley dies at 81', \"How bad a president you'd be\", 'Lesbian bars urge buying drinks']",
-      "created_at": "2026-12-07T01:26:05.494119+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
-      "created_at": "2026-12-07T01:26:05.319610+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-07T01:26:05.318302+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "card 'bbk177944': Bluesky account bbk177944.bsky.social looks blocked/suspended - login refused",
-      "created_at": "2026-12-07T01:26:05.316927+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-07T01:26:05.315544+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 1280x720 (ratio 1.78) - unchanged",
-      "created_at": "2026-12-07T01:26:05.239437+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 1280x720 (ratio 1.78) - kept, no crop",
-      "created_at": "2026-12-07T01:26:05.238202+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': posted from ready queue - 'Republicans weigh a final act in power: Restricting Iran war'",
-      "created_at": "2026-12-07T01:26:05.235745+00:00",
-      "card": "bbk177944"
     }
   ]
 }
