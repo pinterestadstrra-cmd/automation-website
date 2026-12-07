@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T22:47:41.440896+00:00",
-  "last_run": "2026-12-07T22:40:39.936989+00:00",
-  "runs": 552,
+  "generated_at": "2026-12-07T23:02:36.161588+00:00",
+  "last_run": "2026-12-07T23:02:33.190008+00:00",
+  "runs": 553,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T04:55:47.121919+06:00",
         "2026-12-08T05:10:47.121919+06:00",
         "2026-12-08T05:25:47.121919+06:00",
         "2026-12-08T05:40:47.121919+06:00",
-        "2026-12-08T05:55:47.121919+06:00"
+        "2026-12-08T05:55:47.121919+06:00",
+        "2026-12-08T06:10:47.121919+06:00"
       ],
       "next_post_times": [
         "2026-12-08T05:52:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T04:58:49.513109+06:00",
         "2026-12-08T05:13:49.513109+06:00",
         "2026-12-08T05:28:49.513109+06:00",
         "2026-12-08T05:43:49.513109+06:00",
-        "2026-12-08T05:58:49.513109+06:00"
+        "2026-12-08T05:58:49.513109+06:00",
+        "2026-12-08T06:13:49.513109+06:00"
       ],
       "next_post_times": [
         "2026-12-08T06:01:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T22:40:39.938610+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T23:02:33.191481+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,54 @@
   },
   "trending": [
     "Trump ties troop pullout to shutdown",
-    "Trump arch and TikTok funds",
+    "Observer column on married Darcy",
+    "Supreme Court hears transgender runaway case",
     "NASA releases Roman telescope's first images",
-    "Dolly Parton Harry Potter poster",
     "\"Met my spouse the traditional way\" meme",
-    "Pearl Harbor attack 85th anniversary",
+    "Dolly Parton Harry Potter poster",
     "Dolan gives Trump Knicks ring",
     "AI-generated games flood storefronts",
-    "Observer column on married Darcy",
-    "Bird photography"
+    "Pearl Harbor attack 85th anniversary",
+    "Teen indicted in chef's death"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T23:02:35.888262+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T23:02:35.886352+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-07T23:02:35.623643+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T23:02:33.192580+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T23:02:33.191490+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #553 started (--only blogger)",
+      "created_at": "2026-12-07T23:02:33.190038+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Thomas Begay, Navajo Code Talker from World War II'): https://www.maqio.com/cdn/shop/articles/thomas-01_1100x.jpg?v=1684153750 (page: https://watch.plex.tv/show/thomas-and-friends-all-engines-go/season/1 | Celebrating 78 Years Of Thom - only 1 of 15 key entities in the source page)",
       "created_at": "2026-12-07T22:47:06.381713+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision down, strict check): https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/34250013-53f3-4764-aa7d-e0054531d76b/dfqzn - source page/alt describes a cartoon/clipart",
-      "created_at": "2026-12-07T22:47:06.380320+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/34250013-53f3-4764-aa7d-e0054531d76b/dfqznqx-faebe2b3-982a-4fc5-8d59-4a083c72b0a8.jpg?token= REJECTED source page/alt describes a cartoon/clipart",
-      "created_at": "2026-12-07T22:47:06.379071+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: budget used (6 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-07T22:47:06.364572+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Thomas Begay, Navajo Code Talker from World War II'): https://cdn.iview.abc.net.au/thumbs/3600/zw/ZW4033A_68103aece439b.jpg (page: https://veri-art.net/thomas-and-friends-coloring-pages/ | Thomas and Friends: All Engines Go: S27 Dr - only 1 of 15 key entities in the source page)",
-      "created_at": "2026-12-07T22:47:06.273269+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Thomas Begay, Navajo Code Talker from World War II, has died'",
-      "created_at": "2026-12-07T22:47:06.256358+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Thomas Begay, Navajo Code Talker from World War II, has died'",
-      "created_at": "2026-12-07T22:47:06.060289+00:00",
       "card": ""
     }
   ]
