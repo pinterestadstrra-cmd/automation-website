@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T08:15:13.306368+00:00",
-  "last_run": "2026-12-07T08:03:57.005639+00:00",
-  "runs": 530,
+  "generated_at": "2026-12-07T09:31:08.911179+00:00",
+  "last_run": "2026-12-07T09:30:53.069390+00:00",
+  "runs": 531,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T14:21:07.130460+06:00",
-        "2026-12-07T14:36:07.130460+06:00",
-        "2026-12-07T14:51:07.130460+06:00",
-        "2026-12-07T15:06:07.130460+06:00",
-        "2026-12-07T15:21:07.130460+06:00"
+        "2026-12-07T15:36:07.130460+06:00",
+        "2026-12-07T15:51:07.130460+06:00",
+        "2026-12-07T16:06:07.130460+06:00",
+        "2026-12-07T16:21:07.130460+06:00",
+        "2026-12-07T16:36:07.130460+06:00"
       ],
       "next_post_times": [
         "2026-12-07T15:56:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T14:26:22.408180+06:00",
-        "2026-12-07T14:41:22.408180+06:00",
-        "2026-12-07T14:56:22.408180+06:00",
-        "2026-12-07T15:11:22.408180+06:00",
-        "2026-12-07T15:26:22.408180+06:00"
+        "2026-12-07T15:41:22.408180+06:00",
+        "2026-12-07T15:56:22.408180+06:00",
+        "2026-12-07T16:11:22.408180+06:00",
+        "2026-12-07T16:26:22.408180+06:00",
+        "2026-12-07T16:41:22.408180+06:00"
       ],
       "next_post_times": [
         "2026-12-07T16:06:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T14:30:13.249811+06:00",
-        "2026-12-07T14:45:13.249811+06:00",
-        "2026-12-07T15:00:13.249811+06:00",
-        "2026-12-07T15:15:13.249811+06:00",
-        "2026-12-07T15:30:13.249811+06:00"
+        "2026-12-07T15:45:13.249811+06:00",
+        "2026-12-07T16:00:13.249811+06:00",
+        "2026-12-07T16:15:13.249811+06:00",
+        "2026-12-07T16:30:13.249811+06:00",
+        "2026-12-07T16:45:13.249811+06:00"
       ],
       "next_post_times": [
         "2026-12-07T15:32:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T08:03:57.006985+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T09:30:53.070746+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Eisenkot government confidence vote",
+    "NHS plan to end corridor care",
+    "Beyond the Spider-Verse trailer released",
     "\"Met my spouse the traditional way\" meme",
-    "Bird photography",
-    "Pentagon retires term \"friendly fire\"",
-    "Anthropic's Claude AI",
-    "Advent calendar day 6",
+    "Kennedy questions Lutnick on Nvidia chips",
+    "Parents casually revealing wild pasts",
     "AI-generated games flood storefronts",
-    "NSA urges post-quantum encryption shift",
+    "Home Christmas tree decorating",
+    "US exchanges begin 23-hour trading",
     "Kevin Godley dies at 81",
-    "Boreen daily trivia scores"
+    "Anthropic's Claude AI"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T09:31:08.710703+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T09:31:08.709107+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-07T09:31:08.352673+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T09:30:53.071719+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T09:30:53.070754+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #531 started (--only blogger)",
+      "created_at": "2026-12-07T09:30:53.069413+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/8643/16689952485_65d92f8ba9_b.jpg",
       "created_at": "2026-12-07T08:13:55.480428+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/65535/51771118837_cfd697afca_b.jpg",
-      "created_at": "2026-12-07T08:13:55.478614+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/65535/52251960853_111673b519_b.jpg",
-      "created_at": "2026-12-07T08:13:55.477452+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/65535/52252446685_1d0333f8f7_b.jpg",
-      "created_at": "2026-12-07T08:13:55.476196+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/65535/52251960973_5cc567f796_b.jpg",
-      "created_at": "2026-12-07T08:13:55.474885+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Pete Hegseth'",
-      "created_at": "2026-12-07T08:13:55.472254+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Pete Hegseth'",
-      "created_at": "2026-12-07T08:13:55.294439+00:00",
       "card": ""
     }
   ]
