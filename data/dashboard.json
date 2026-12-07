@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T18:58:59.567744+00:00",
-  "last_run": "2026-12-07T18:51:32.745453+00:00",
-  "runs": 546,
+  "generated_at": "2026-12-07T20:00:48.582532+00:00",
+  "last_run": "2026-12-07T20:00:14.968000+00:00",
+  "runs": 547,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T01:07:51.136592+06:00",
-        "2026-12-08T01:22:51.136592+06:00",
-        "2026-12-08T01:37:51.136592+06:00",
-        "2026-12-08T01:52:51.136592+06:00",
-        "2026-12-08T02:07:51.136592+06:00"
+        "2026-12-08T02:07:51.136592+06:00",
+        "2026-12-08T02:22:51.136592+06:00",
+        "2026-12-08T02:37:51.136592+06:00",
+        "2026-12-08T02:52:51.136592+06:00",
+        "2026-12-08T03:07:51.136592+06:00"
       ],
       "next_post_times": [
         "2026-12-08T02:03:00+06:00",
@@ -175,18 +175,18 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T01:09:33.224348+06:00",
-        "2026-12-08T01:24:33.224348+06:00",
-        "2026-12-08T01:39:33.224348+06:00",
-        "2026-12-08T01:54:33.224348+06:00",
-        "2026-12-08T02:09:33.224348+06:00"
+        "2026-12-08T02:09:33.224348+06:00",
+        "2026-12-08T02:24:33.224348+06:00",
+        "2026-12-08T02:39:33.224348+06:00",
+        "2026-12-08T02:54:33.224348+06:00",
+        "2026-12-08T03:09:33.224348+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T01:51:00+06:00",
         "2026-12-08T03:56:00+06:00",
         "2026-12-08T06:01:00+06:00",
         "2026-12-08T08:06:00+06:00",
-        "2026-12-08T09:50:00+06:00"
+        "2026-12-08T09:50:00+06:00",
+        "2026-12-08T11:55:00+06:00"
       ],
       "success": 17,
       "fail": 77,
@@ -247,11 +247,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T01:13:59.425671+06:00",
-        "2026-12-08T01:28:59.425671+06:00",
-        "2026-12-08T01:43:59.425671+06:00",
-        "2026-12-08T01:58:59.425671+06:00",
-        "2026-12-08T02:13:59.425671+06:00"
+        "2026-12-08T02:13:59.425671+06:00",
+        "2026-12-08T02:28:59.425671+06:00",
+        "2026-12-08T02:43:59.425671+06:00",
+        "2026-12-08T02:58:59.425671+06:00",
+        "2026-12-08T03:13:59.425671+06:00"
       ],
       "next_post_times": [
         "2026-12-08T04:17:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T18:51:32.746819+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T20:00:14.968987+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Dolly Parton Harry Potter poster",
-    "\"Met my spouse the traditional way\" meme",
-    "Petition to deport Elon Musk",
-    "AI-generated games flood storefronts",
-    "Russia's record troop losses in Ukraine",
-    "Bar patrons skipping drinks",
-    "Michael Caine dies",
+    "JD Vance healthcare event",
+    "Israel's military campaign in Gaza",
     "New York Times to buy Letterboxd",
-    "Beyond the Spider-Verse trailer released",
-    "Eärendil-1 satellite to light Earth at night"
+    "\"Met my spouse the traditional way\" meme",
+    "Pearl Harbor attack 85th anniversary",
+    "Dolly Parton Harry Potter poster",
+    "AI-generated games flood storefronts",
+    "FA Cup third round draw",
+    "Michael Caine dies",
+    "Beyond the Spider-Verse trailer released"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T20:00:48.461484+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T20:00:48.460074+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-07T20:00:48.075805+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T20:00:14.969667+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T20:00:14.968994+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #547 started (--only blogger)",
+      "created_at": "2026-12-07T20:00:14.968020+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-07T18:58:59.569239+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Dolly Parton Harry Potter poster', '\"Met my spouse the traditional way\" meme', 'Petition to deport Elon Musk', 'AI-generated games flood storefronts', \"Russia's record troop losses in Ukraine\"]",
+      "created_at": "2026-12-07T18:58:59.564840+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'Thomas H. Begay, Who Used Navajo to Help Win World War II, D'",
       "created_at": "2026-12-07T18:58:19.786179+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Thomas H. Begay, Who Used Navajo to Help Win World War II, D'",
-      "created_at": "2026-12-07T18:58:19.585821+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Thomas H. Begay, Who Used Navajo to Help Win World'): https://i.pinimg.com/originals/ae/9f/94/ae9f94211bc65a38cea8aa3a49f151ed.jpg (page: https://phpmyadmin.muycomputerpro.com/art/practice-exercises/thomas-the-tank-engine-poster.html | TH - only 1 of 13 key entities in the source page)",
-      "created_at": "2026-12-07T18:58:14.521168+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Thomas H. Begay, Who Used Navajo to Help Win World'): https://www.maqio.com/cdn/shop/articles/thomas-01_1100x.jpg?v=1684153750 (page: https://protectotank.com.mx/?w=19943425475 | Celebrating 78 Years Of Thomas The Tank Engine | Maqio  - only 1 of 13 key entities in the source page)",
-      "created_at": "2026-12-07T18:58:14.520013+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Thomas H. Begay, Who Used Navajo to Help Win World'): https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/34250013-53f3-4764-aa7d-e0054531d76b/dfqzn (page: https://www.maqio.com/blogs/latest-toy-news/all-aboard-the-birthday-express-celebrating-78-years-of- - only 1 of 13 key entities in the source page)",
-      "created_at": "2026-12-07T18:58:14.518907+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Thomas H. Begay, Who Used Navajo to Help Win World'): https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/2621/live/f408f7a0-fc35-11f0-a92b-d7b0082c10c4. (page: https://veri-art.net/thomas-and-friends-coloring-pages/ | The son Rev Awdry wrote Thomas and Friends - only 1 of 13 key entities in the source page)",
-      "created_at": "2026-12-07T18:58:14.517697+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Thomas H. Begay, Who Used Navajo to Help Win World War II, D'",
-      "created_at": "2026-12-07T18:58:14.515620+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Thomas H. Begay, Who Used Navajo to Help Win World War II, D'",
-      "created_at": "2026-12-07T18:58:14.239142+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Thomas H. Begay, Who Used Navajo to Help Win World War II, D'",
-      "created_at": "2026-12-07T18:58:14.032140+00:00",
       "card": ""
     }
   ]
