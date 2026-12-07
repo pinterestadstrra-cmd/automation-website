@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 520,
-  "last_run": "2026-12-07T01:09:10.601765+00:00",
+  "runs": 521,
+  "last_run": "2026-12-07T01:21:08.348508+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 14,
-      "fail": 70,
+      "fail": 71,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-07T00:08:07.185416+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-07T01:25:20.728739+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 62,
+      "fail": 63,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T00:13:31.173205+00:00"
+      "last_run": "2026-12-07T01:25:22.588336+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 51,
+      "fail": 52,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T00:13:33.096185+00:00"
+      "last_run": "2026-12-07T01:26:05.319572+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-07T00:08:07.185419+00:00",
+    "Marko XD": "2026-12-07T01:25:20.728743+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-07T00:13:31.173209+00:00",
-    "bbk177944": "2026-12-07T00:13:33.096191+00:00"
+    "Ethan Mendoza": "2026-12-07T01:25:22.588339+00:00",
+    "bbk177944": "2026-12-07T01:26:05.319576+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-07",
-      "count": 1
+      "count": 2
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-07",
-      "count": 1
+      "count": 2
     },
     "bbk177944": {
       "date": "2026-12-07",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-07T01:09:10.602738+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-07T01:21:08.350255+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 30,
+      "fails": 31,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 28,
+      "fails": 29,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -717,42 +717,30 @@
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
-        "photo_url": "https://pixabay.com/get/gb7b99396b451c4e6316875814f83dcd05e5adc2309a1ac1941bf28bcf6fef753347545b4779d0b2eb2e0f84d1639093bd8167830f4bc8f7b66dc0fcf19253a2b_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "iranian architecture, isfahan city, tourism, travel, tourist, iranian, humanism, life, day, lifestyle, window, monument, tourist attractions, amazing, iran, person, human, mustafa meraji, persian, art, architectural, photojournalism, street photography, success, asia, life, life, amazing, success, success, success, success, success, Iran, Isfahan, Isfahan Province",
+        "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
+        "photo_url": "https://i.ytimg.com/vi/8L1YsIsOEvE/maxresdefault.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
-        "hook": "Did he really just say that?! Trump calls the political toll of an",
+        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
+        "hook": "Wait, are outgoing Republicans about to pull the plug on Iran war funding?! 🤯 This is a massive final move.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T22:24:24.418872+00:00"
+        "prepared_at": "2026-12-07T01:25:35.443865+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
-        "photo_url": "https://pixabay.com/get/g83b71c7aea00d5f4a92e24720808ee6d952ee3f80c8c75d11e78d0a38bd35a6a3247e502872c2126bef2025f4d81de46d4191a06f620b820e7757ed7c6138e17_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "trump, political, protest, resistance, dark, resist, donald trump, freedom, liberty, politics, government, usa, authority, country, social, united states, america, revolution, war, state, regime, revolt, movement, democracy, trump, trump, trump, trump, donald trump, donald trump, donald trump, donald trump, donald trump, regime",
+        "headline": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
-        "hook": "Wait, a government shutdown is giving Democrats a shot at blocking Trump on Iran?! This is huge. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
+        "hook": "Trump just called the catastrophic toll of an Iran war a \"small price to pay\"—and hinted full-scale conflict is next. 🤯 This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-06T22:25:18.820264+00:00"
+        "prepared_at": "2026-12-07T01:26:03.132695+00:00"
       }
     ],
     "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Office tower hit in Riyadh; tankers on fire in Hormuz - Al Jazeera",
-        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2026/03/oil_tanker_strait_of_hormuz_oman_hit_projectile-1772386633.jpg?resize=1920%2C1080&quality=80",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Office tower hit in Riyadh; tankers on fire in Hormuz - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
-        "hook": "An office tower just got hit in Riyadh and oil tankers are burning in Hormuz. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-06T21:22:17.582986+00:00"
-      },
       {
         "topic": "war news",
         "headline": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
@@ -764,6 +752,18 @@
         "hook": "He lost his eyes, hands, and most of his face for his country. Now, his wife wants the world to look him in the eyes. This is heartbreaking.",
         "strict_photo": true,
         "prepared_at": "2026-12-07T00:08:02.543016+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz - Al Jazeera",
+        "photo_url": "https://populous.com/uploads/2024/06/Riyadh_shutterstock_1645987459.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Riyadh",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+        "hook": "Riyadh office tower hit. Tankers blazing in Hormuz. The Iran conflict is escalating FAST right now—this is terrifying.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T01:25:17.957873+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -794,56 +794,6 @@
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 813,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T00:11:15.798390+00:00",
-      "last_check": "2026-12-07T00:11:15.798407+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pixabay": {
-      "success": 868,
-      "failures": 73,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-07T00:12:47.727714+00:00",
-      "last_check": "2026-12-07T00:12:47.727723+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 813,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T00:11:16.011984+00:00",
-      "last_check": "2026-12-07T00:11:16.012001+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 3,
-      "failures": 206,
-      "consecutive": 54,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-06T02:50:27.334453+00:00",
-      "last_check": "2026-12-07T00:11:10.138988+00:00",
-      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
-      "status": "down"
-    },
     "og_image": {
       "success": 3,
       "failures": 7,
@@ -854,13 +804,13 @@
       "disabled_until": "",
       "status": "down"
     },
-    "unsplash": {
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
@@ -874,15 +824,65 @@
       "disabled_until": "2026-12-07T13:12:07.334661+00:00",
       "status": "disabled"
     },
-    "openverse": {
-      "success": 813,
+    "google_images": {
+      "success": 826,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T00:11:15.671582+00:00",
-      "last_check": "2026-12-07T00:11:15.671597+00:00",
+      "last_success": "2026-12-07T01:25:36.514228+00:00",
+      "last_check": "2026-12-07T01:25:36.514238+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "openverse": {
+      "success": 826,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T01:25:36.386304+00:00",
+      "last_check": "2026-12-07T01:25:36.386312+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 3,
+      "failures": 209,
+      "consecutive": 57,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-06T02:50:27.334453+00:00",
+      "last_check": "2026-12-07T01:25:36.130217+00:00",
+      "disabled_until": "2026-12-07T04:51:54.243067+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 826,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T01:25:36.666134+00:00",
+      "last_check": "2026-12-07T01:25:36.666178+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 880,
+      "failures": 74,
+      "consecutive": 1,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-07T01:25:25.913500+00:00",
+      "last_check": "2026-12-07T01:25:36.336944+00:00",
+      "disabled_until": "",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
