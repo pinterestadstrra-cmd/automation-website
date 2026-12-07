@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 529,
-  "last_run": "2026-12-07T07:36:38.915521+00:00",
+  "runs": 530,
+  "last_run": "2026-12-07T08:03:57.005639+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 14,
-      "fail": 75,
+      "fail": 76,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T06:15:19.481323+00:00"
+      "last_run": "2026-12-07T08:06:07.130457+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 67,
+      "fail": 68,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T06:15:20.163319+00:00"
+      "last_run": "2026-12-07T08:11:22.408178+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 56,
+      "fail": 57,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T06:15:21.623341+00:00"
+      "last_run": "2026-12-07T08:15:13.249808+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-07T06:15:19.481325+00:00",
+    "Marko XD": "2026-12-07T08:06:07.130460+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-07T06:15:20.163321+00:00",
-    "bbk177944": "2026-12-07T06:15:21.623344+00:00"
+    "Ethan Mendoza": "2026-12-07T08:11:22.408180+00:00",
+    "bbk177944": "2026-12-07T08:15:13.249811+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-07",
-      "count": 6
+      "count": 7
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-07",
-      "count": 6
+      "count": 7
     },
     "bbk177944": {
       "date": "2026-12-07",
-      "count": 6
+      "count": 7
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-07T07:36:38.917202+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-07T08:03:57.006985+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 35,
+      "fails": 36,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 33,
+      "fails": 34,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 10,
+      "fails": 11,
       "next_retry": ""
     }
   },
@@ -717,110 +717,90 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
-        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
-        "hook": "The CIA just dropped a massive update on Iran's oil timeline—and it's coming much sooner than anyone expected. 🚨",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T03:44:44.871238+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft - Al Jazeera",
-        "photo_url": "https://live.staticflickr.com/5124/5301246446_e6587fd1c3.jpg",
+        "headline": "Iran war live: FM Araghchi to visit Iraq for talks with senior officials - Al Jazeera",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Meeting_with_Foreign_Minister_of_Iran_Abbas_Araghchi.png",
         "photo_source": "openverse",
-        "photo_alt": "Strait of Hormuz",
+        "photo_alt": "Meeting with Foreign Minister of Iran Abbas Araghchi",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGtFcDZKSDFwcTM3cmNnTkI5bk4yYnNieVVMMWt5WjZ0d0UzWGRXRGdyRU5DZzA1NElhcGlJTUN6ZFplaUVBYUtqWmkyLXRZMDFVR2FwWS1xM0JrSWNzR0ZZanVJSm5MY2RJSllGMUxtU0FyZVhtRmlubnZjbWFvUzVuN1VlcmdTNG13XzE3ZWZNdnFOZWhjdFMtamxDbDRlT1hRMUlUajR3amdxQm5WOVluWkpkYUItZjJGN2N3WdIBxAFBVV95cUxNNkhXWXR4UElXME95M0xuYnRTaEJZcmpQbjZYOVBJRGEySzlDajZqLThnZ3FpTjZXcVpIMS1DY25TVlQta3NsMUFhSFRpTjdkTExJbXEyQWdWbDVHaTcxUzluYVVrdktiVGJQU2M2TW92TnlpQ09wYVJVcVU1ZFZkaF9xVXB3Z0FPbUU3bWU5amhRTW1wNEVDdTVIYnIteTlORjdjOTVmMlRjbDVQZTMzQzBQVU1EVjhaT19zT2N1UTNvMDkz?oc=5",
-        "hook": "Wait, WHAT?! The US military just confirmed the F-16 downed near Hormuz was actually hit by *another US aircraft*. This changes everything.",
+        "hook": "🚨 Major escalation: Iran's Foreign Minister is rushing to Iraq right now for emergency talks. This is moving FAST.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T05:00:10.212457+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
-        "hook": "Wait, Republicans are trying to tie Biden's hands on Iran BEFORE they lose power?! This is massive.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T05:00:32.006075+00:00"
+        "prepared_at": "2026-12-07T08:04:58.947835+00:00"
       },
       {
         "topic": "war news",
-        "headline": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
-        "photo_url": "https://media.nbcmiami.com/2022/01/Breaking-News-2022.jpg?quality=85&strip=all&resize=1200%2C675",
+        "headline": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
+        "photo_url": "https://media.kgw.com/assets/KGW/images/b09e0cb0-9540-4617-9514-44930ddff275/20260402T004542/b09e0cb0-9540-4617-9514-44930ddff275_1920x1080.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "News",
+        "photo_alt": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
-        "hook": "He lost his eyes, hands, and most of his face. But his wife refuses to let the world look away. This is heartbreaking.",
+        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
+        "hook": "The CIA just dropped a massive update on Iran’s economy—and it’s ticking down faster than anyone expected. 🚨",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T05:03:17.458659+00:00"
+        "prepared_at": "2026-12-07T08:06:05.335418+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
-        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "headline": "Tehran is still bustling, but the cost of war is everywhere - CNN",
+        "photo_url": "https://media.cnn.com/api/v1/images/stellar/prod/cnn-1920x1080-background.jpeg?c=16x9&q=w_800,c_fill",
         "photo_source": "bing-images",
-        "photo_alt": "Trump",
+        "photo_alt": "CNN",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
-        "hook": "Wait, a government shutdown is giving Dems a shot to BLOCK Trump on Iran?! This is huge. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RFlhUU43aVZWdjZid3hNVmVJSm9HUFNRbmJQeE9DUi1ZcUg4VklhMmFCWUV1cUE4NjZqMlpvWUtKYm1YUHh0UEN6cFh0M09WVnFkMEJvUkJJdHVjcUNzNGNKcUNCQUhGb3Q4Wmdfakdyc05OY0t6bzhYTQ?oc=5",
+        "hook": "Streets are still packed in Tehran, but you can feel it—the shadow of war is everywhere. CNN's inside look is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T03:45:03.634450+00:00"
+        "prepared_at": "2026-12-07T08:10:38.263881+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://www.tastefulspace.com/wp-content/uploads/2019/02/Riyadh.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Saudi",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGFESkJCcHZiQ3hvRjVSYUxuOTJsYk9qV0VHSHFyU1VmRU9vTDZvQ2I1T05YVTZfbDRtQ2VvY3VHOERobXU0ZXMtNnY3VlN1UG56Tm9UNnYwQUdwSE1tV19RdGc2RDJLb0VhN2lfS1hQRmgwcTNJUDEzT0d5RThiWWpwX1JkekRPaTZYVm9XaHNFS0trYTF6eFp3THFNb0RYYWhkVWVJWThrbEVpZUdz0gG0AUFVX3lxTE1FTTlLZjk1MklBd3NXWmg2ZGtCdzRvc0hEY25DcnlpU3YxZkFVR2FLbzVramlyOHdKRm1XcTBRRW1FTWxhemwwZ2tDNm9ocDlwdDRHRllFX1oySDFodHRIZlVWdk84Yk8zVDVTazl0UmlPamZ6cDJjd1pqa3dLWjdoUXJFMzM4X2ZYOU5SanhoajFNWG9ZQkFYaGlRZEJJaWR5S1ZidENzSGFBajJCMC05S3NYRw?oc=5",
+        "hook": "A skyscraper in Saudi Arabia's capital just got hit. Regional tensions are officially boiling over.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T08:11:20.968469+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
+        "hook": "Wait, is Hegseth actually changing his tune?! 🤯 \n\nThe bravado is suddenly gone as the shadow of a potential Iran war closes in. This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T08:12:28.646620+00:00"
       },
       {
         "topic": "USA political news",
-        "headline": "Healthcare, tariffs – but not Trump impeachment: Democrats chart next two years of power - The Guardian",
-        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "headline": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+        "photo_url": "https://logos-world.net/wp-content/uploads/2024/01/NBC-News-Logo-2013.png",
         "photo_source": "bing-images",
-        "photo_alt": "Trump",
+        "photo_alt": "NBC News",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmlpSTJYbzQ2dW1ZQWE4N2d4b3NUaTYyMF9VT01NTW9hVHptZkVKQ2RvbDR3bUZmellvUnk3Mm9vR0lDRkItcFdfVVB3YlJtRHZYMnl4UDFhS2IyX1RfUkJYQV9wYjFrbGFfVDZtYmtsRFRTZDJsMTZTeU5sQnZiR1dFY1JqaFNM?oc=5",
-        "hook": "Wait, Democrats are officially skipping Trump impeachment to focus on THIS instead?! 🤯 Healthcare & tariffs take center stage in their new game plan. Total plot twist for the next two years.",
+        "article_url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+        "hook": "Breaking news just dropped and honestly, you need to see this right now. Everything is shifting.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T03:45:21.621346+00:00"
+        "prepared_at": "2026-12-07T08:15:10.975250+00:00"
       }
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 6,
-      "failures": 18,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-05T08:49:57.044946+00:00",
-      "last_check": "2026-12-07T02:55:51.350072+00:00",
-      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 873,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T05:01:40.435076+00:00",
-      "last_check": "2026-12-07T05:01:40.435093+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 4,
-      "failures": 8,
-      "consecutive": 1,
+      "failures": 9,
+      "consecutive": 2,
       "last_error": "HTTP 429",
       "last_success": "2026-12-07T02:55:54.633475+00:00",
-      "last_check": "2026-12-07T05:01:32.642065+00:00",
+      "last_check": "2026-12-07T08:12:30.749395+00:00",
       "disabled_until": "",
       "status": "down"
     },
@@ -835,12 +815,32 @@
       "status": "not_configured"
     },
     "bing": {
-      "success": 873,
+      "success": 934,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T05:01:40.745159+00:00",
-      "last_check": "2026-12-07T05:01:40.745177+00:00",
+      "last_success": "2026-12-07T08:14:07.358293+00:00",
+      "last_check": "2026-12-07T08:14:07.358311+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 934,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T08:14:07.180683+00:00",
+      "last_check": "2026-12-07T08:14:07.180699+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 934,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T08:14:07.046340+00:00",
+      "last_check": "2026-12-07T08:14:07.046378+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -854,16 +854,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 4,
-      "failures": 218,
-      "consecutive": 9,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-07T02:55:54.704018+00:00",
-      "last_check": "2026-12-07T05:01:32.903658+00:00",
-      "disabled_until": "2026-12-08T03:45:05.426662+00:00",
-      "status": "down"
-    },
     "pixabay": {
       "success": 880,
       "failures": 76,
@@ -874,15 +864,25 @@
       "disabled_until": "2026-12-08T03:44:22.074820+00:00",
       "status": "disabled"
     },
-    "google_images": {
-      "success": 873,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T05:01:40.583553+00:00",
-      "last_check": "2026-12-07T05:01:40.583568+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "wikimedia": {
+      "success": 6,
+      "failures": 18,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-05T08:49:57.044946+00:00",
+      "last_check": "2026-12-07T02:55:51.350072+00:00",
+      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
+      "status": "down"
+    },
+    "article_images": {
+      "success": 4,
+      "failures": 245,
+      "consecutive": 36,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-07T02:55:54.704018+00:00",
+      "last_check": "2026-12-07T08:13:57.066394+00:00",
+      "disabled_until": "2026-12-08T03:45:05.426662+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
