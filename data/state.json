@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 545,
-  "last_run": "2026-12-07T18:30:13.817793+00:00",
+  "runs": 546,
+  "last_run": "2026-12-07T18:51:32.745453+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 14,
+      "success": 15,
       "fail": 84,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-07T17:49:26.929852+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-07T18:52:51.136590+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 76,
+      "fail": 77,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-07T17:49:30.150312+00:00"
+      "last_run": "2026-12-07T18:54:33.224346+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 65,
+      "fail": 66,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-07T17:49:33.319724+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-07T18:58:59.425667+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-07T17:49:26.929854+00:00",
+    "Marko XD": "2026-12-07T18:52:51.136592+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-07T17:49:30.150315+00:00",
-    "bbk177944": "2026-12-07T17:49:33.319726+00:00"
+    "Ethan Mendoza": "2026-12-07T18:54:33.224348+00:00",
+    "bbk177944": "2026-12-07T18:58:59.425671+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-07",
-      "count": 14
+      "count": 15
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-07",
-      "count": 14
+      "count": 15
     },
     "bbk177944": {
       "date": "2026-12-07",
-      "count": 14
+      "count": 15
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-07T18:30:13.819302+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-07T18:51:32.746819+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 44,
+      "fails": 45,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 42,
-      "next_retry": ""
-    },
-    "Marko XD": {
-      "fails": 19,
+      "fails": 43,
       "next_retry": ""
     }
   },
@@ -714,116 +710,60 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Iran war live: US must ‘find a way out of quagmire it has created’ - Al Jazeera",
-        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Al_Jazeera_English_Newsroom.jpg/1280px-Al_Jazeera_English_Newsroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "photo_source": "wikimedia",
-        "photo_alt": "File:Al Jazeera English Newsroom.jpg",
+        "headline": "Iran war live: Tanker hit in Hormuz, over 500 Houthi sites struck in Yemen - Al Jazeera",
+        "photo_url": "https://bloximages.chicago2.vip.townnews.com/wvnews.com/content/tncms/assets/v3/editorial/3/d1/3d1c3275-e4b9-5547-b178-1dfce011c775/6b16cefebb11e.image.jpg?resize=1200%2C800",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGtFcDZKSDFwcTM3cmNnTkI5bk4yYnNieVVMMWt5WjZ0d0UzWGRXRGdyRU5DZzA1NElhcGlJTUN6ZFplaUVBYUtqWmkyLXRZMDFVR2FwWS1xM0JrSWNzR0ZZanVJSm5MY2RJSllGMUxtU0FyZVhtRmlubnZjbWFvUzVuN1VlcmdTNG13XzE3ZWZNdnFOZWhjdFMtamxDbDRlT1hRMUlUajR3amdxQm5WOVluWkpkYUItZjJGN2N3WdIBxAFBVV95cUxNNkhXWXR4UElXME95M0xuYnRTaEJZcmpQbjZYOVBJRGEySzlDajZqLThnZ3FpTjZXcVpIMS1DY25TVlQta3NsMUFhSFRpTjdkTExJbXEyQWdWbDVHaTcxUzluYVVrdktiVGJQU2M2TW92TnlpQ09wYVJVcVU1ZFZkaF9xVXB3Z0FPbUU3bWU5amhRTW1wNEVDdTVIYnIteTlORjdjOTVmMlRjbDVQZTMzQzBQVU1EVjhaT19zT2N1UTNvMDkz?oc=5",
-        "hook": "The US is officially stuck. 🚨 Iran just dropped a major warning, telling Washington it needs to find a way out of this massive quagmire NOW.",
+        "hook": "A tanker just got hit in the Strait of Hormuz. At the same time, over 500 Houthi sites were just pummeled in Yemen. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T15:48:00.162836+00:00"
+        "prepared_at": "2026-12-07T18:54:10.923406+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "headline": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe - Al Jazeera",
+        "photo_url": "https://www.chasingthedonkey.com/wp-content/uploads/2018/04/Corvin-Castle_Romania_shutterstock_5948273_6d3Al.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "photo_alt": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdFRKd1ZLVnlUTnF6OTRUMDEwc0NsakFjT252Qk1PQTZpYXllYnRFSVRWc2c5dEpETmpuSkY5ZTllZnl6UUMxNzV0RlVxcFVqYXd6WUJ4cTEwSTJfSVNNOHBTYmFnVlFsYkstc2tqR3R4NnQzZ0sxRUZmeWNRejVNOHFqUQ?oc=5",
-        "hook": "Wait, are Republicans about to pull the rug out from under Iran war funding on their way out the door?! This is huge.",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFY4aW16elBMSUsxTUR5SHNvcnUyMi12M09CVXFwQ0hHTmVXWFJ6ZG9ibzZ5aV80V1duYlVfcVRqX2pNdnpNb2tMRFJNbm90Vmw0WU02V3JmVUhUd3dCdGFtajBxNmtNS1AyOHFxcS1PWDF6VlpCanlmTWlwSTQ5dGw2Ui1HNDFGU3hrV3l1YVg1THZlX3dFRl9HVjhjM3M2LWN5TkF30gGrAUFVX3lxTE1sS21sOW9ZNnhOQmpDTkVDWmFackx1YTc1dkxQODllR0tYczU3ZjhxUXZVTlRSX3p5VFdXOWh0bWdIaEpob29jOFlUa2FvaXVQOFFhZHZGMmZ2MkEwbXNQelF4OEg4eVBvVV9hd3VTUC03LXFxcDI5aV92Z2ZZa3g3eVh0WmZVTTNvV0VsMlUxT0R5TkZUaFhIXzU3WWZMWTNzVU4yektwTzY5OA?oc=5",
+        "hook": "Romania just told",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T15:49:46.404424+00:00"
+        "prepared_at": "2026-12-07T18:54:29.368297+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink - CNBC",
-        "photo_url": "https://bloximages.chicago2.vip.townnews.com/wvnews.com/content/tncms/assets/v3/editorial/d/1d/d1d36eef-f517-50d9-bb3a-8f6d0db972ab/6b12ba743e9c6.image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Putin",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0dWZEWGVuRGxsMnpmQnlLMzhfQ3RpOW5PTHlpQllISTVwb095RE1RUHVnd0RSZE5vRUlqWEVUWmtPM3VQTFNKRS1rNzFlOVRVVjk0UEQ2NDI5YlphdkhDOExNNWhRTWxfOEJfOFhNVHNJcThQRDRCTFpNdWPSAYIBQVVfeXFMUFV3dXRvUUdYSWtkMnlxSEYyMzZXMFV5OTdqWTFkUUxPQzdQRlhxRkUzRFg3ak9mUFpwb0NrdnJUMlRhR0d5WlJ6UVNLQ2lLYTVPOHRzcDJ6S0FVVVFqbGUxemZlUldkM0p5MmF1WXRLQ2IwdXBXeW1OS2EwYjZma1IxUQ?oc=5",
-        "hook": "Putin has NO plans to stop this winter. CIA is sounding the alarm, and Zelenskyy is demanding an urgent U.S. rethink right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T15:52:39.636612+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - MPR News",
-        "photo_url": "https://cdn.theatlantic.com/thumbor/R6dVDYMMk5z0oS4nJN8-rczqTZk=/900x620/media/img/photo/2011/07/world-war-ii-pearl-harbor/w01_20607072/original.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Pearl Harbor",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXd0dDFaeHotUXloeGpEdUFHSFBQQkRZOXBPajFPZENOdEVIWGdTT21VQzFaR2RVY2lJd241NFRBOU1JZUp2SERGelViV0YyQnktS1YwMnJZb2hYcGxvUjQ1bDVYZmJSeVBSaW5OcTl2emQxeENYVm5NRTBqT2R5bUdSMjE4SF9TTk9faVlIWjJTdkR6LWJ3VDBPSUxkTzdncmlaLXJHdGxfZWhDVkRhQUxZNlZCbE5NX2c?oc=5",
-        "hook": "85 years ago today, a surprise attack changed American history forever. Today, the nation pauses to honor the heroes of Pearl Harbor. 🇺🇸",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T15:53:38.119662+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No10 - Sky News",
-        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._%2853993898247%29.jpg/1280px-Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._%2853993898247%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "photo_source": "wikimedia",
-        "photo_alt": "File:Ukraine brings 103 soldiers home in latest prisoner exchange with russia. (53993898247).jpg",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
-        "hook": "Zelenskyy just dropped a bombshell at No. 10: Russia is officially the weakest it's been in years on the battlefield. 🚨 What does this mean for the war?",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T15:50:20.379881+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Thomas Begay, Navajo Code Talker from World War II, has died. There is now one surviving member. - CBS News",
-        "photo_url": "https://static.independent.co.uk/2026/12/07/05/Thomas_Begay_17778.jpg",
+        "photo_url": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/2621/live/f408f7a0-fc35-11f0-a92b-d7b0082c10c4.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Thomas Begay",
+        "photo_alt": "Thomas Begay, Navajo Code Talker from World War II, has died. There is now one surviving member.",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTlacVg2ZlRjbWlRNVBQcGtwMkVjcXlMX2RUSVRURWFEUEJzZ01pMXF3bEFSbk5WalB2dUFrZWRnaGhGU3daQVd2WUE5SHo4d0k1S0RyUmVlU0d0dzJZdzJ3Sm5zNUJ1eWRBRWo1YXNVR09aX0ZvTWxxQ0lxbzhjWWlWMU1sTmprakt0cjRyRjhqMTdCZEln?oc=5",
-        "hook": "An absolute legend is gone. WWII Navajo Code Talker Thomas Begay has passed away, leaving us with just ONE surviving hero from that legendary group. History is slipping through our fingers.",
+        "hook": "Absolute end of an era. Legendary Navajo Code Talker Thomas Begay has passed away, leaving us with just ONE last living hero",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T15:51:05.662899+00:00"
+        "prepared_at": "2026-12-07T18:57:17.293292+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101 - The New York Times",
+        "photo_url": "https://media.cnn.com/api/v1/images/stellar/prod/usatsi-11081338.jpg?c=16x9&q=w_1383,c_fill",
+        "photo_source": "bing-images",
+        "photo_alt": "Thomas H Begay",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXZGlVYmtYa25vTmE4QnVTcG5Ca0F4aTh3YkV3Y2ROQjFma0tzeFN0cHY1WW9WOHBjSWUwNlVPOGpqOXF0RXMzWWZCdHZjbms4bE9Va1NGeW82VTNFbzJQVzBYeGxIMDhxMUx0VlJ3NVdSVG0tODNN?oc=5",
+        "hook": "A true American hero is gone. Thomas H. Begay, one of the legendary Navajo Code Talkers who used his native language to help win WWII, has passed away at 101. An absolute giant of history. 🇺🇸",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T18:58:55.961405+00:00"
       }
     ]
   },
   "photo_sources": {
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "bing": {
-      "success": 1041,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T15:53:18.959703+00:00",
-      "last_check": "2026-12-07T15:53:18.959719+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 17,
-      "failures": 25,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-07T15:50:08.009014+00:00",
-      "last_check": "2026-12-07T15:50:46.450338+00:00",
-      "disabled_until": "2026-12-08T15:50:46.450350+00:00",
-      "status": "disabled"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -834,44 +774,14 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 1041,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T15:53:18.820155+00:00",
-      "last_check": "2026-12-07T15:53:18.820171+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 1040,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-07T15:53:18.675345+00:00",
-      "last_check": "2026-12-07T15:53:18.675362+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "article_images": {
       "success": 4,
-      "failures": 278,
-      "consecutive": 69,
+      "failures": 286,
+      "consecutive": 77,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-07T02:55:54.704018+00:00",
-      "last_check": "2026-12-07T15:53:07.565003+00:00",
+      "last_check": "2026-12-07T18:58:07.919309+00:00",
       "disabled_until": "2026-12-08T03:45:05.426662+00:00",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 4,
-      "failures": 12,
-      "consecutive": 5,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-07T02:55:54.633475+00:00",
-      "last_check": "2026-12-07T15:51:11.200141+00:00",
-      "disabled_until": "2026-12-08T11:56:44.703434+00:00",
       "status": "down"
     },
     "pixabay": {
@@ -883,6 +793,66 @@
       "last_check": "2026-12-07T03:44:22.074803+00:00",
       "disabled_until": "2026-12-08T03:44:22.074820+00:00",
       "status": "disabled"
+    },
+    "openverse": {
+      "success": 1057,
+      "failures": 7,
+      "consecutive": 1,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-07T18:58:26.032437+00:00",
+      "last_check": "2026-12-07T18:58:34.704072+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "wikimedia": {
+      "success": 17,
+      "failures": 25,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-07T15:50:08.009014+00:00",
+      "last_check": "2026-12-07T15:50:46.450338+00:00",
+      "disabled_until": "2026-12-08T15:50:46.450350+00:00",
+      "status": "disabled"
+    },
+    "og_image": {
+      "success": 4,
+      "failures": 12,
+      "consecutive": 5,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-07T02:55:54.633475+00:00",
+      "last_check": "2026-12-07T15:51:11.200141+00:00",
+      "disabled_until": "2026-12-08T11:56:44.703434+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 1064,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T18:58:35.083352+00:00",
+      "last_check": "2026-12-07T18:58:35.083359+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 1064,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T18:58:34.899206+00:00",
+      "last_check": "2026-12-07T18:58:34.899213+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
