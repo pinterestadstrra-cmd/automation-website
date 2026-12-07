@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T03:45:52.538492+00:00",
-  "last_run": "2026-12-07T03:44:16.459508+00:00",
-  "runs": 524,
+  "generated_at": "2026-12-07T04:10:22.932798+00:00",
+  "last_run": "2026-12-07T04:10:15.891106+00:00",
+  "runs": 525,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T09:59:47.720372+06:00",
         "2026-12-07T10:14:47.720372+06:00",
         "2026-12-07T10:29:47.720372+06:00",
         "2026-12-07T10:44:47.720372+06:00",
-        "2026-12-07T10:59:47.720372+06:00"
+        "2026-12-07T10:59:47.720372+06:00",
+        "2026-12-07T11:14:47.720372+06:00"
       ],
       "next_post_times": [
-        "2026-12-07T09:50:00+06:00",
         "2026-12-07T12:06:00+06:00",
         "2026-12-07T14:01:00+06:00",
         "2026-12-07T15:56:00+06:00",
-        "2026-12-07T17:51:00+06:00"
+        "2026-12-07T17:51:00+06:00",
+        "2026-12-07T20:04:00+06:00"
       ],
       "success": 14,
       "fail": 73,
@@ -175,18 +175,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T10:00:50.908305+06:00",
         "2026-12-07T10:15:50.908305+06:00",
         "2026-12-07T10:30:50.908305+06:00",
         "2026-12-07T10:45:50.908305+06:00",
-        "2026-12-07T11:00:50.908305+06:00"
+        "2026-12-07T11:00:50.908305+06:00",
+        "2026-12-07T11:15:50.908305+06:00"
       ],
       "next_post_times": [
-        "2026-12-07T10:00:00+06:00",
         "2026-12-07T11:55:00+06:00",
         "2026-12-07T13:50:00+06:00",
         "2026-12-07T16:06:00+06:00",
-        "2026-12-07T18:01:00+06:00"
+        "2026-12-07T18:01:00+06:00",
+        "2026-12-07T20:08:00+06:00"
       ],
       "success": 17,
       "fail": 65,
@@ -247,11 +247,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T10:00:52.375950+06:00",
         "2026-12-07T10:15:52.375950+06:00",
         "2026-12-07T10:30:52.375950+06:00",
         "2026-12-07T10:45:52.375950+06:00",
-        "2026-12-07T11:00:52.375950+06:00"
+        "2026-12-07T11:00:52.375950+06:00",
+        "2026-12-07T11:15:52.375950+06:00"
       ],
       "next_post_times": [
         "2026-12-07T12:21:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T03:44:16.460881+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T04:10:15.893300+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Baker and Bochy Hall vote",
-    "Trump arch and TikTok funds",
-    "How bad a president you'd be",
-    "Pentagon retires term \"friendly fire\"",
-    "Lesbian bars urge buying drinks",
-    "Kevin Godley dies at 81",
-    "US exchanges begin 23-hour trading",
-    "\"Useless facts about me\" meme",
+    "Kennedy questions Lutnick on Nvidia chips",
+    "Rick Scott criticizes Canadian healthcare",
     "Unseasonably warm December weather",
-    "Anthropic's Claude AI"
+    "Home Christmas tree decorating",
+    "US exchanges begin 23-hour trading",
+    "Baker and Bochy Hall vote",
+    "Plume dating pilot for Bluesky",
+    "Lesbian bars urge buying drinks",
+    "AI-generated games flood storefronts",
+    "Toby Fox's wife and child"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T04:10:22.614117+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T04:10:22.611158+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-07T04:10:22.240162+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T04:10:15.894920+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T04:10:15.893310+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #525 started (--only blogger)",
+      "created_at": "2026-12-07T04:10:15.891151+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-07T03:45:52.539922+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Baker and Bochy Hall vote', 'Trump arch and TikTok funds', \"How bad a president you'd be\", 'Pentagon retires term \"friendly fire\"', 'Lesbian bars urge buying drinks']",
+      "created_at": "2026-12-07T03:45:52.535831+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/5503/14235999738_6aac76417b_b.jpg",
       "created_at": "2026-12-07T03:45:15.741722+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: bing-images 'Trump' (4 result(s))",
-      "created_at": "2026-12-07T03:45:15.740605+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'Trump' (0 result(s))",
-      "created_at": "2026-12-07T03:45:15.739729+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: openverse 'Trump' (5 result(s))",
-      "created_at": "2026-12-07T03:45:15.738795+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Healthcare, tariffs – but not Trump impeachment: D' - trying entity search 'Trump'",
-      "created_at": "2026-12-07T03:45:15.737785+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Healthcare, tariffs – but not Trump impeachment: D'): https://static.vecteezy.com/system/resources/previews/023/740/386/large_2x/medicine-doctor-with-stet (page: https://bttnusa.com/blog/10-ways-to-improve-the-us-healthcare-system/ | Preventative Pediatric Care  - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-07T03:45:15.736637+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Healthcare, tariffs – but not Trump impeachment: D'): https://www.angelo.edu/live/image/gid/315/width/2000/height/1279/crop/1/src_region/0,106,4096,2726/5 (page: https://www.memesita.com/preventative-pediatric-care-and-the-path-to-lifelong-health/ | Hospital and - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-07T03:45:15.735589+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Healthcare, tariffs – but not Trump impeachment: D'): https://www.simbo.ai/blog/wp-content/uploads/2023/08/Untitled-design-10.png (page: https://www.angelo.edu/academics/programs/hospital-and-healthcare-facilities-administration-ms/ | A  - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-07T03:45:15.734484+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Healthcare, tariffs – but not Trump impeachment: D'): https://images.ctfassets.net/4f3rgqwzdznj/3XWxA39EcE3phUwz16tuRG/f99ad1d62691ce0092a6566a7c8ff6be/ho (page: https://www.simbo.ai/blog/a-comprehensive-guide-to-covered-entities-under-hipaa-who-they-are-and-the - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-07T03:45:15.733433+00:00",
       "card": ""
     }
   ]
