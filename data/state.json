@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 523,
-  "last_run": "2026-12-07T02:40:03.156184+00:00",
+  "runs": 524,
+  "last_run": "2026-12-07T03:44:16.459508+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 14,
-      "fail": 72,
+      "fail": 73,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T02:38:01.284140+00:00"
+      "last_run": "2026-12-07T03:44:47.720370+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 64,
+      "fail": 65,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T02:38:02.562320+00:00"
+      "last_run": "2026-12-07T03:45:50.908302+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 53,
+      "fail": 54,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T02:38:04.428890+00:00"
+      "last_run": "2026-12-07T03:45:52.375947+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-07T02:38:01.284144+00:00",
+    "Marko XD": "2026-12-07T03:44:47.720372+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-07T02:38:02.562324+00:00",
-    "bbk177944": "2026-12-07T02:38:04.428895+00:00"
+    "Ethan Mendoza": "2026-12-07T03:45:50.908305+00:00",
+    "bbk177944": "2026-12-07T03:45:52.375950+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-07",
-      "count": 3
+      "count": 4
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-07",
-      "count": 3
+      "count": 4
     },
     "bbk177944": {
       "date": "2026-12-07",
-      "count": 3
+      "count": 4
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-07T02:40:03.157661+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-07T03:44:16.460881+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 32,
+      "fails": 33,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 30,
+      "fails": 31,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 7,
+      "fails": 8,
       "next_retry": ""
     }
   },
@@ -717,18 +717,6 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
-        "photo_url": "https://media.nbcmiami.com/2022/01/Breaking-News-2022.jpg?quality=85&strip=all&resize=1200%2C675",
-        "photo_source": "bing-images",
-        "photo_alt": "News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
-        "hook": "He lost his eyes, hands, and most of his face for his country. Now, his wife wants the world to look him in the eyes. This is heartbreaking.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T00:08:02.543016+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz - Al Jazeera",
         "photo_url": "https://populous.com/uploads/2024/06/Riyadh_shutterstock_1645987459.jpg",
         "photo_source": "bing-images",
@@ -738,32 +726,44 @@
         "hook": "Riyadh office tower hit. Tankers blazing in Hormuz. The Iran conflict is escalating FAST right now—this is terrifying.",
         "strict_photo": true,
         "prepared_at": "2026-12-07T01:25:17.957873+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
+        "hook": "The CIA just dropped a massive update on Iran's oil timeline—and it's coming much sooner than anyone expected. 🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T03:44:44.871238+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
-        "photo_url": "https://azcapitoltimes.com/files/2026/05/Trump-_-Kalshi-875x548.png",
+        "headline": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Trump",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
-        "hook": "The CIA just dropped a massive reality check on Iran. 🚨 Their oil cash is running out by the end of the year, and Trump is holding all the cards. This changes everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
+        "hook": "Wait, a government shutdown is giving Dems a shot to BLOCK Trump on Iran?! This is huge. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T00:08:56.108684+00:00"
+        "prepared_at": "2026-12-07T03:45:03.634450+00:00"
       },
       {
-        "topic": "war news",
-        "headline": "Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’ - The Hill",
-        "photo_url": "https://azcapitoltimes.com/files/2026/05/Trump-_-Kalshi-875x548.png",
+        "topic": "USA political news",
+        "headline": "Healthcare, tariffs – but not Trump impeachment: Democrats chart next two years of power - The Guardian",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Trump",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTlLTjI1dFo2RVBEdjlTb1RDZk9jeFpHNUxLcTNXV1IwTGZjTHVpMnF5UkxwQzRIeTJQOGxGbWQ5aktvcndscWpsN3hwYUNiMlB2OUc2MUFlYzNNNzJNTURzSlpZSHI1WklvWkFoR0tmSHZoUjd4enB5QlJidGFhcFZNeVZKbU3SAYwBQVVfeXFMTUZNcTAzbTluVmU3MHoyQnFpRUozajFHZU54SWIxd01nQV96azZ3eGVwbmdNRDFQVWxfYndRMk9reVJTb2lnQzIwQWRxQjU2MHJoTUVIVjNNYlV4QXhZZHFVV1JpWnZWZUtwc09KU3ZxbXJ0a0dIS2U0UTdJdGFGUXNVU0l4OUZEaTlESG4?oc=5",
-        "hook": "Wait, did Waltz really just call the idea that Trump goes easy on Russia \"ridiculous\"?! 🤯 This interview is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmlpSTJYbzQ2dW1ZQWE4N2d4b3NUaTYyMF9VT01NTW9hVHptZkVKQ2RvbDR3bUZmellvUnk3Mm9vR0lDRkItcFdfVVB3YlJtRHZYMnl4UDFhS2IyX1RfUkJYQV9wYjFrbGFfVDZtYmtsRFRTZDJsMTZTeU5sQnZiR1dFY1JqaFNM?oc=5",
+        "hook": "Wait, Democrats are officially skipping Trump impeachment to focus on THIS instead?! 🤯 Healthcare & tariffs take center stage in their new game plan. Total plot twist for the next two years.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T00:13:28.638350+00:00"
+        "prepared_at": "2026-12-07T03:45:21.621346+00:00"
       }
     ],
     "bbk177944": [
@@ -794,73 +794,33 @@
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 880,
-      "failures": 75,
-      "consecutive": 2,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-07T01:25:25.913500+00:00",
-      "last_check": "2026-12-07T02:55:51.266064+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "bing": {
-      "success": 827,
+    "pexels": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T02:55:53.810238+00:00",
-      "last_check": "2026-12-07T02:55:53.810258+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 6,
-      "failures": 18,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-05T08:49:57.044946+00:00",
-      "last_check": "2026-12-07T02:55:51.350072+00:00",
-      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
-      "status": "down"
+      "status": "not_configured"
     },
     "article_images": {
       "success": 4,
-      "failures": 209,
-      "consecutive": 0,
+      "failures": 213,
+      "consecutive": 4,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-07T02:55:54.704018+00:00",
-      "last_check": "2026-12-07T02:55:54.704036+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 4,
-      "failures": 7,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-07T02:55:54.633475+00:00",
-      "last_check": "2026-12-07T02:55:54.633491+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 827,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T02:55:53.522378+00:00",
-      "last_check": "2026-12-07T02:55:53.522393+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "last_check": "2026-12-07T03:45:10.189281+00:00",
+      "disabled_until": "2026-12-08T03:45:05.426662+00:00",
+      "status": "down"
     },
     "google_images": {
-      "success": 827,
+      "success": 845,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T02:55:53.669982+00:00",
-      "last_check": "2026-12-07T02:55:53.670015+00:00",
+      "last_success": "2026-12-07T03:45:15.502067+00:00",
+      "last_check": "2026-12-07T03:45:15.502072+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -874,15 +834,55 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pexels": {
-      "success": 0,
+    "bing": {
+      "success": 845,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_success": "2026-12-07T03:45:15.728315+00:00",
+      "last_check": "2026-12-07T03:45:15.728321+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
+    },
+    "og_image": {
+      "success": 4,
+      "failures": 7,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-07T02:55:54.633475+00:00",
+      "last_check": "2026-12-07T02:55:54.633491+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 6,
+      "failures": 18,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-05T08:49:57.044946+00:00",
+      "last_check": "2026-12-07T02:55:51.350072+00:00",
+      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 845,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T03:45:15.342546+00:00",
+      "last_check": "2026-12-07T03:45:15.342553+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 880,
+      "failures": 76,
+      "consecutive": 3,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-07T01:25:25.913500+00:00",
+      "last_check": "2026-12-07T03:44:22.074803+00:00",
+      "disabled_until": "2026-12-08T03:44:22.074820+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
