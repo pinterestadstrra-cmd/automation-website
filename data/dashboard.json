@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T06:15:21.668311+00:00",
-  "last_run": "2026-12-07T06:15:11.765946+00:00",
-  "runs": 528,
+  "generated_at": "2026-12-07T07:37:04.063705+00:00",
+  "last_run": "2026-12-07T07:36:38.915521+00:00",
+  "runs": 529,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T12:30:19.481325+06:00",
-        "2026-12-07T12:45:19.481325+06:00",
-        "2026-12-07T13:00:19.481325+06:00",
-        "2026-12-07T13:15:19.481325+06:00",
-        "2026-12-07T13:30:19.481325+06:00"
+        "2026-12-07T13:45:19.481325+06:00",
+        "2026-12-07T14:00:19.481325+06:00",
+        "2026-12-07T14:15:19.481325+06:00",
+        "2026-12-07T14:30:19.481325+06:00",
+        "2026-12-07T14:45:19.481325+06:00"
       ],
       "next_post_times": [
         "2026-12-07T14:01:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T12:30:20.163321+06:00",
-        "2026-12-07T12:45:20.163321+06:00",
-        "2026-12-07T13:00:20.163321+06:00",
-        "2026-12-07T13:15:20.163321+06:00",
-        "2026-12-07T13:30:20.163321+06:00"
+        "2026-12-07T13:45:20.163321+06:00",
+        "2026-12-07T14:00:20.163321+06:00",
+        "2026-12-07T14:15:20.163321+06:00",
+        "2026-12-07T14:30:20.163321+06:00",
+        "2026-12-07T14:45:20.163321+06:00"
       ],
       "next_post_times": [
         "2026-12-07T13:50:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T12:30:21.623344+06:00",
-        "2026-12-07T12:45:21.623344+06:00",
-        "2026-12-07T13:00:21.623344+06:00",
-        "2026-12-07T13:15:21.623344+06:00",
-        "2026-12-07T13:30:21.623344+06:00"
+        "2026-12-07T13:45:21.623344+06:00",
+        "2026-12-07T14:00:21.623344+06:00",
+        "2026-12-07T14:15:21.623344+06:00",
+        "2026-12-07T14:30:21.623344+06:00",
+        "2026-12-07T14:45:21.623344+06:00"
       ],
       "next_post_times": [
-        "2026-12-07T12:21:00+06:00",
         "2026-12-07T15:32:00+06:00",
         "2026-12-07T20:29:00+06:00",
         "2026-12-08T00:13:00+06:00",
-        "2026-12-08T04:17:00+06:00"
+        "2026-12-08T04:17:00+06:00",
+        "2026-12-08T08:05:00+06:00"
       ],
       "success": 27,
       "fail": 56,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T06:15:11.766995+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T07:36:38.917202+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "\"Met my spouse the traditional way\" meme",
-    "Trump arch and TikTok funds",
+    "Kevin Godley dies at 81",
     "Eisenkot government confidence vote",
-    "AI-generated games flood storefronts",
-    "Baker and Bochy Hall vote",
-    "Home Christmas tree decorating",
-    "US exchanges begin 23-hour trading",
-    "Anthropic's Claude AI",
+    "\"Met my spouse the traditional way\" meme",
+    "Unseasonably warm December weather",
+    "Boreen daily trivia scores",
+    "Bird photography",
     "Winter sunset photos",
+    "Russia's record troop losses in Ukraine",
+    "AI-generated games flood storefronts",
     "Warren Buffett dies at 96"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T07:37:03.963097+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T07:37:03.960350+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-07T07:37:03.762731+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T07:36:38.918634+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T07:36:38.917210+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #529 started (--only blogger)",
+      "created_at": "2026-12-07T07:36:38.915544+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-07T06:15:21.669670+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['\"Met my spouse the traditional way\" meme', 'Trump arch and TikTok funds', 'Eisenkot government confidence vote', 'AI-generated games flood storefronts', 'Baker and Bochy Hall vote']",
+      "created_at": "2026-12-07T06:15:21.666248+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "ai health: groq ok (openai/gpt-oss-120b)",
       "created_at": "2026-12-07T05:48:11.954775+00:00",
       "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-      "created_at": "2026-12-07T05:48:11.534596+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-07T05:48:10.664845+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] No Bluesky accounts - posts and replies are skipped",
-      "created_at": "2026-12-07T05:48:10.663318+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #527 started (--only blogger)",
-      "created_at": "2026-12-07T05:48:10.661742+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-07T05:03:21.490032+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['\"Met my spouse the traditional way\" meme', 'Trump arch and TikTok funds', 'F-16 crash: friendly fire suspected', \"How bad a president you'd be\", 'Unseasonably warm December weather']",
-      "created_at": "2026-12-07T05:03:21.485605+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
-      "created_at": "2026-12-07T05:03:21.292433+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-07T05:03:21.291281+00:00",
-      "card": "bbk177944"
     }
   ]
 }
