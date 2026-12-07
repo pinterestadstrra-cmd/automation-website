@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T15:53:44.136012+00:00",
-  "last_run": "2026-12-07T15:46:06.391728+00:00",
-  "runs": 540,
+  "generated_at": "2026-12-07T16:08:24.362354+00:00",
+  "last_run": "2026-12-07T16:08:21.477757+00:00",
+  "runs": 541,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 12,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T22:04:51.039730+06:00",
         "2026-12-07T22:19:51.039730+06:00",
         "2026-12-07T22:34:51.039730+06:00",
         "2026-12-07T22:49:51.039730+06:00",
-        "2026-12-07T23:04:51.039730+06:00"
+        "2026-12-07T23:04:51.039730+06:00",
+        "2026-12-07T23:19:51.039730+06:00"
       ],
       "next_post_times": [
         "2026-12-07T22:09:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 12,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T22:06:10.470491+06:00",
         "2026-12-07T22:21:10.470491+06:00",
         "2026-12-07T22:36:10.470491+06:00",
         "2026-12-07T22:51:10.470491+06:00",
-        "2026-12-07T23:06:10.470491+06:00"
+        "2026-12-07T23:06:10.470491+06:00",
+        "2026-12-07T23:21:10.470491+06:00"
       ],
       "next_post_times": [
         "2026-12-08T00:07:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T15:46:06.392968+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T16:08:21.479102+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,54 @@
   },
   "trending": [
     "Petition to deport Elon Musk",
-    "Parents casually revealing wild pasts",
-    "Schumer won't seek reelection",
-    "Pearl Harbor attack 85th anniversary",
-    "Beyond the Spider-Verse trailer released",
+    "Schumer asks candidates' SAT scores",
     "\"Met my spouse the traditional way\" meme",
     "New York Times to buy Letterboxd",
     "Eärendil-1 satellite to light Earth at night",
+    "Pearl Harbor attack 85th anniversary",
+    "NSA urges post-quantum encryption shift",
     "AI-generated games flood storefronts",
-    "NSA urges post-quantum encryption shift"
+    "Beyond the Spider-Verse trailer released",
+    "Navajo Code Talker Thomas Begay dies"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T16:08:24.270133+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T16:08:24.268514+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-07T16:08:23.856659+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T16:08:21.481454+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T16:08:21.479110+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #541 started (--only blogger)",
+      "created_at": "2026-12-07T16:08:21.477781+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Americans observe the 85th anniversary of Pearl Ha' (. The photo shows the massive explosion of the USS *Arizona* during the attack on Pearl Harbor on December 7, 1941.)",
       "created_at": "2026-12-07T15:53:29.789282+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/132/340924697_be252dab0f.jpg",
-      "created_at": "2026-12-07T15:53:18.968044+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/156/340924767_1fd6ec5e4b.jpg",
-      "created_at": "2026-12-07T15:53:18.967259+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/8488/8280387257_ac7a8e6301_b.jpg",
-      "created_at": "2026-12-07T15:53:18.966450+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/2754/4076850431_37c7f92edf_b.jpg",
-      "created_at": "2026-12-07T15:53:18.965647+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/105/286467034_fb0aeb1ed2.jpg",
-      "created_at": "2026-12-07T15:53:18.964604+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Pearl Harbor'",
-      "created_at": "2026-12-07T15:53:18.962730+00:00",
       "card": ""
     }
   ]
