@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 539,
-  "last_run": "2026-12-07T14:45:18.502928+00:00",
+  "runs": 540,
+  "last_run": "2026-12-07T15:46:06.391728+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 14,
-      "fail": 81,
+      "fail": 82,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T14:35:24.914882+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-07T15:49:51.039727+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 73,
+      "fail": 74,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T14:35:25.860949+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-07T15:51:10.470490+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 62,
+      "fail": 63,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T14:35:26.929337+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-07T15:53:43.942531+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-07T14:35:24.914883+00:00",
+    "Marko XD": "2026-12-07T15:49:51.039730+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-07T14:35:25.860951+00:00",
-    "bbk177944": "2026-12-07T14:35:26.929339+00:00"
+    "Ethan Mendoza": "2026-12-07T15:51:10.470491+00:00",
+    "bbk177944": "2026-12-07T15:53:43.942553+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-07",
-      "count": 11
+      "count": 12
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-07",
-      "count": 11
+      "count": 12
     },
     "bbk177944": {
       "date": "2026-12-07",
-      "count": 11
+      "count": 12
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-07T14:45:18.504369+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-07T15:46:06.392968+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 41,
+      "fails": 42,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 39,
+      "fails": 40,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 16,
+      "fails": 17,
       "next_retry": ""
     }
   },
@@ -714,7 +714,45 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - as he visits No10 - Sky News",
+        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._%2853993898247%29.jpg/1280px-Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._%2853993898247%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "photo_source": "wikimedia",
+        "photo_alt": "File:Ukraine brings 103 soldiers home in latest prisoner exchange with russia. (53993898247).jpg",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
+        "hook": "Zelenskyy just dropped a bombshell at No. 10: Russia is officially the weakest it's been in years on the battlefield. 🚨 What does this mean for the war?",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T15:50:20.379881+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Thomas Begay, Navajo Code Talker from World War II, has died. There is now one surviving member. - CBS News",
+        "photo_url": "https://static.independent.co.uk/2026/12/07/05/Thomas_Begay_17778.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Thomas Begay",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTlacVg2ZlRjbWlRNVBQcGtwMkVjcXlMX2RUSVRURWFEUEJzZ01pMXF3bEFSbk5WalB2dUFrZWRnaGhGU3daQVd2WUE5SHo4d0k1S0RyUmVlU0d0dzJZdzJ3Sm5zNUJ1eWRBRWo1YXNVR09aX0ZvTWxxQ0lxbzhjWWlWMU1sTmprakt0cjRyRjhqMTdCZEln?oc=5",
+        "hook": "An absolute legend is gone. WWII Navajo Code Talker Thomas Begay has passed away, leaving us with just ONE surviving hero from that legendary group. History is slipping through our fingers.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T15:51:05.662899+00:00"
+      }
+    ],
     "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: US must ‘find a way out of quagmire it has created’ - Al Jazeera",
+        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Al_Jazeera_English_Newsroom.jpg/1280px-Al_Jazeera_English_Newsroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "photo_source": "wikimedia",
+        "photo_alt": "File:Al Jazeera English Newsroom.jpg",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGtFcDZKSDFwcTM3cmNnTkI5bk4yYnNieVVMMWt5WjZ0d0UzWGRXRGdyRU5DZzA1NElhcGlJTUN6ZFplaUVBYUtqWmkyLXRZMDFVR2FwWS1xM0JrSWNzR0ZZanVJSm5MY2RJSllGMUxtU0FyZVhtRmlubnZjbWFvUzVuN1VlcmdTNG13XzE3ZWZNdnFOZWhjdFMtamxDbDRlT1hRMUlUajR3amdxQm5WOVluWkpkYUItZjJGN2N3WdIBxAFBVV95cUxNNkhXWXR4UElXME95M0xuYnRTaEJZcmpQbjZYOVBJRGEySzlDajZqLThnZ3FpTjZXcVpIMS1DY25TVlQta3NsMUFhSFRpTjdkTExJbXEyQWdWbDVHaTcxUzluYVVrdktiVGJQU2M2TW92TnlpQ09wYVJVcVU1ZFZkaF9xVXB3Z0FPbUU3bWU5amhRTW1wNEVDdTVIYnIteTlORjdjOTVmMlRjbDVQZTMzQzBQVU1EVjhaT19zT2N1UTNvMDkz?oc=5",
+        "hook": "The US is officially stuck. 🚨 Iran just dropped a major warning, telling Washington it needs to find a way out of this massive quagmire NOW.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T15:48:00.162836+00:00"
+      },
       {
         "topic": "war news",
         "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
@@ -723,124 +761,106 @@
         "photo_alt": "Iran",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdFRKd1ZLVnlUTnF6OTRUMDEwc0NsakFjT252Qk1PQTZpYXllYnRFSVRWc2c5dEpETmpuSkY5ZTllZnl6UUMxNzV0RlVxcFVqYXd6WUJ4cTEwSTJfSVNNOHBTYmFnVlFsYkstc2tqR3R4NnQzZ0sxRUZmeWNRejVNOHFqUQ?oc=5",
-        "hook": "Wait, are Republicans about to pull the rug out from under any future Iran war *on their way out the door*?! 🤯 This is a massive plot twist.",
+        "hook": "Wait, are Republicans about to pull the rug out from under Iran war funding on their way out the door?! This is huge.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T11:56:42.896610+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Does the US have an exit strategy for the Iran war? - Al Jazeera",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGNHNVNweWFIYklDNVJKRWhreEpiRGF4M3BLQnJGUElxYm9vaFVpNUNzc1ZNeUNXdnhSWjlaWHplWEhLNlZMMy1BTVBUMFBlWWZ1WjUyT1ZKZDIzM0JEQ1NTaEgteEk3MmxlUWVBSV85NjZJa3NFVXZxV1BqeFExNVBtVHlUMzBoMVBkSm4za2VlVV9UdXfSAZsBQVVfeXFMUHBSZXNXZVNERlZYaHEtUmxUV19leUVyNEFEV2ZNMG9mNV9sZVFrM241cXotWDBNdzBXTlNObVZGdEMwdm9MeFpuaDRPUk1iQ0Y5cUdVM1dQX2JpZGxSc3BzUlBiRXFaTmY1Nm1qM2EzUzNnWERHZlU5Qmo2NnhGS0VYVkdwTkJhMDFBWXJNa1dCbEVoS0c1YzRzbTA?oc=5",
-        "hook": "Wait, does Washington actually have a plan for how this ends?! 😳 This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T11:58:16.070388+00:00"
+        "prepared_at": "2026-12-07T15:49:46.404424+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - Sky News",
-        "photo_url": "http://i.huffpost.com/gen/4977388/images/o-UKRAINE-facebook.jpg",
+        "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink - CNBC",
+        "photo_url": "https://bloximages.chicago2.vip.townnews.com/wvnews.com/content/tncms/assets/v3/editorial/d/1d/d1d36eef-f517-50d9-bb3a-8f6d0db972ab/6b12ba743e9c6.image.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - Sky News",
+        "photo_alt": "Putin",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
-        "hook": "Zelenskyy just dropped a bombshell: Russia is the weakest it’s been on the battlefield in years. Is a major turning point finally here? 🤯📉",
+        "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0dWZEWGVuRGxsMnpmQnlLMzhfQ3RpOW5PTHlpQllISTVwb095RE1RUHVnd0RSZE5vRUlqWEVUWmtPM3VQTFNKRS1rNzFlOVRVVjk0UEQ2NDI5YlphdkhDOExNNWhRTWxfOEJfOFhNVHNJcThQRDRCTFpNdWPSAYIBQVVfeXFMUFV3dXRvUUdYSWtkMnlxSEYyMzZXMFV5OTdqWTFkUUxPQzdQRlhxRkUzRFg3ak9mUFpwb0NrdnJUMlRhR0d5WlJ6UVNLQ2lLYTVPOHRzcDJ6S0FVVVFqbGUxemZlUldkM0p5MmF1WXRLQ2IwdXBXeW1OS2EwYjZma1IxUQ?oc=5",
+        "hook": "Putin has NO plans to stop this winter. CIA is sounding the alarm, and Zelenskyy is demanding an urgent U.S. rethink right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T11:59:42.353655+00:00"
+        "prepared_at": "2026-12-07T15:52:39.636612+00:00"
       },
       {
         "topic": "war news",
-        "headline": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
-        "photo_url": "https://i.ytimg.com/vi/nsu0wvS_8RQ/maxresdefault.jpg",
+        "headline": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - MPR News",
+        "photo_url": "https://cdn.theatlantic.com/thumbor/R6dVDYMMk5z0oS4nJN8-rczqTZk=/900x620/media/img/photo/2011/07/world-war-ii-pearl-harbor/w01_20607072/original.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "News",
+        "photo_alt": "Pearl Harbor",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
-        "hook": "War leaves invisible scars, but his are devastatingly real. He lost his eyes, hands, and face—and his wife wants the entire world to look.",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXd0dDFaeHotUXloeGpEdUFHSFBQQkRZOXBPajFPZENOdEVIWGdTT21VQzFaR2RVY2lJd241NFRBOU1JZUp2SERGelViV0YyQnktS1YwMnJZb2hYcGxvUjQ1bDVYZmJSeVBSaW5OcTl2emQxeENYVm5NRTBqT2R5bUdSMjE4SF9TTk9faVlIWjJTdkR6LWJ3VDBPSUxkTzdncmlaLXJHdGxfZWhDVkRhQUxZNlZCbE5NX2c?oc=5",
+        "hook": "85 years ago today, a surprise attack changed American history forever. Today, the nation pauses to honor the heroes of Pearl Harbor. 🇺🇸",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T12:00:52.282557+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
-        "photo_url": "https://i.pinimg.com/originals/05/db/21/05db215a0ed486530b2abb4b22143a36.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Navajo",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGRFTmFSaFd1bXg0Q3BFUUJQZDd3MlBIbGlEZmFTV2FOMGcxMDNaSndMdU92WVA4RThSTW8xbXpuczZBd3UzSE4xQkNsQXp2RUdXNHh6Unh2dnRnMmhkNGJGV3lnOFdjeDF4djh3MmdydDNPZjFJYWtTUVZ1SHhOR1gyYTRaS2pKdThSdy00MUtNci1WTGd0NUJ5TzdLbUpMdkE?oc=5",
-        "hook": "A true American hero is gone. 💔 One of the very last surviving WWII Navajo Code Talkers has passed away at 101. Their unbreakable secret language literally won the war. Rest in power, legend.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T11:58:41.729466+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
-        "photo_url": "https://www.channelstv.com/wp-content/uploads/2026/03/Russia_Map_HD.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
-        "hook": "The CIA just dropped a bombshell: Putin won't even *talk* about ending the war until spring. Winter is going to be brutal.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T11:59:07.198798+00:00"
+        "prepared_at": "2026-12-07T15:53:38.119662+00:00"
       }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 981,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T12:00:46.111002+00:00",
-      "last_check": "2026-12-07T12:00:46.111014+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 981,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T12:00:45.994100+00:00",
-      "last_check": "2026-12-07T12:00:45.994108+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 981,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-07T12:00:46.331568+00:00",
-      "last_check": "2026-12-07T12:00:46.331587+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "article_images": {
       "success": 4,
-      "failures": 263,
-      "consecutive": 54,
+      "failures": 278,
+      "consecutive": 69,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-07T02:55:54.704018+00:00",
-      "last_check": "2026-12-07T12:00:44.437129+00:00",
+      "last_check": "2026-12-07T15:53:07.565003+00:00",
       "disabled_until": "2026-12-08T03:45:05.426662+00:00",
       "status": "down"
     },
-    "wikimedia": {
-      "success": 6,
-      "failures": 18,
+    "bing": {
+      "success": 1041,
+      "failures": 0,
       "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T15:53:18.959703+00:00",
+      "last_check": "2026-12-07T15:53:18.959719+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 17,
+      "failures": 25,
+      "consecutive": 3,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-05T08:49:57.044946+00:00",
-      "last_check": "2026-12-07T02:55:51.350072+00:00",
+      "last_success": "2026-12-07T15:50:08.009014+00:00",
+      "last_check": "2026-12-07T15:50:46.450338+00:00",
+      "disabled_until": "2026-12-08T15:50:46.450350+00:00",
+      "status": "disabled"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 1040,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-07T15:53:18.675345+00:00",
+      "last_check": "2026-12-07T15:53:18.675362+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 1041,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-07T15:53:18.820155+00:00",
+      "last_check": "2026-12-07T15:53:18.820171+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -856,33 +876,13 @@
     },
     "og_image": {
       "success": 4,
-      "failures": 10,
-      "consecutive": 3,
+      "failures": 12,
+      "consecutive": 5,
       "last_error": "HTTP 429",
       "last_success": "2026-12-07T02:55:54.633475+00:00",
-      "last_check": "2026-12-07T11:56:44.703417+00:00",
+      "last_check": "2026-12-07T15:51:11.200141+00:00",
       "disabled_until": "2026-12-08T11:56:44.703434+00:00",
-      "status": "disabled"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+      "status": "down"
     }
   },
   "posted_photo_urls": [
