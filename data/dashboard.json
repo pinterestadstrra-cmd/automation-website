@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T05:03:21.488477+00:00",
-  "last_run": "2026-12-07T04:58:25.924215+00:00",
-  "runs": 526,
+  "generated_at": "2026-12-07T05:48:12.048654+00:00",
+  "last_run": "2026-12-07T05:48:10.661714+00:00",
+  "runs": 527,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T11:15:14.906129+06:00",
-        "2026-12-07T11:30:14.906129+06:00",
-        "2026-12-07T11:45:14.906129+06:00",
         "2026-12-07T12:00:14.906129+06:00",
-        "2026-12-07T12:15:14.906129+06:00"
+        "2026-12-07T12:15:14.906129+06:00",
+        "2026-12-07T12:30:14.906129+06:00",
+        "2026-12-07T12:45:14.906129+06:00",
+        "2026-12-07T13:00:14.906129+06:00"
       ],
       "next_post_times": [
         "2026-12-07T12:06:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T11:15:18.632993+06:00",
-        "2026-12-07T11:30:18.632993+06:00",
-        "2026-12-07T11:45:18.632993+06:00",
         "2026-12-07T12:00:18.632993+06:00",
-        "2026-12-07T12:15:18.632993+06:00"
+        "2026-12-07T12:15:18.632993+06:00",
+        "2026-12-07T12:30:18.632993+06:00",
+        "2026-12-07T12:45:18.632993+06:00",
+        "2026-12-07T13:00:18.632993+06:00"
       ],
       "next_post_times": [
         "2026-12-07T11:55:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-07T11:18:21.292401+06:00",
-        "2026-12-07T11:33:21.292401+06:00",
         "2026-12-07T11:48:21.292401+06:00",
         "2026-12-07T12:03:21.292401+06:00",
-        "2026-12-07T12:18:21.292401+06:00"
+        "2026-12-07T12:18:21.292401+06:00",
+        "2026-12-07T12:33:21.292401+06:00",
+        "2026-12-07T12:48:21.292401+06:00"
       ],
       "next_post_times": [
         "2026-12-07T12:21:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-07T04:58:25.925634+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-07T05:48:10.663309+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "\"Met my spouse the traditional way\" meme",
-    "Trump arch and TikTok funds",
-    "F-16 crash: friendly fire suspected",
-    "How bad a president you'd be",
-    "Unseasonably warm December weather",
-    "GTA VI's Jason and Lucia",
-    "AI-generated games flood storefronts",
-    "Baker and Bochy Hall vote",
+    "Pentagon retires term \"friendly fire\"",
+    "Kennedy questions Lutnick on Nvidia chips",
     "Kevin Godley dies at 81",
-    "US exchanges begin 23-hour trading"
+    "Memorable professor outfits",
+    "US loses 6,000 jobs in November",
+    "Netflix's Pride and Prejudice series",
+    "Trump Media faces margin call",
+    "Unseasonably warm December weather",
+    "Lesbian bars urge buying drinks"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-07T05:48:11.956440+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-07T05:48:11.954775+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-07T05:48:11.534596+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-07T05:48:10.664845+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-07T05:48:10.663318+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #527 started (--only blogger)",
+      "created_at": "2026-12-07T05:48:10.661742+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-07T05:03:21.490032+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['\"Met my spouse the traditional way\" meme', 'Trump arch and TikTok funds', 'F-16 crash: friendly fire suspected', \"How bad a president you'd be\", 'Unseasonably warm December weather']",
+      "created_at": "2026-12-07T05:03:21.485605+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/5056/5419825086_859fd68d60_b.jpg",
       "created_at": "2026-12-07T05:01:38.871402+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'A Ukrainian soldier lost his eyes, hands and much '): https://live.staticflickr.com/112/253010287_759dbb840d.jpg (page: https://www.flickr.com/photos/17425845@N00/253010287 | HI!.jpg - page does not name the entity (His))",
-      "created_at": "2026-12-07T05:01:38.870330+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'A Ukrainian soldier lost his eyes, hands and much '): https://live.staticflickr.com/2510/4015102979_704f2efc11_b.jpg (page: https://www.flickr.com/photos/39348621@N00/4015102979 | Vintage Hi Fi - page does not name the entity (His))",
-      "created_at": "2026-12-07T05:01:38.869264+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/4001/5133499207_151ff199c2_b.jpg",
-      "created_at": "2026-12-07T05:01:38.868253+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/8357/8405954250_b389c295c1_b.jpg",
-      "created_at": "2026-12-07T05:01:38.867108+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'His'",
-      "created_at": "2026-12-07T05:01:38.865023+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'His'",
-      "created_at": "2026-12-07T05:01:38.731739+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'His'",
-      "created_at": "2026-12-07T05:01:38.589228+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'A Ukrainian soldier lost his eyes, hands and much ' - trying entity search 'His'",
-      "created_at": "2026-12-07T05:01:36.893978+00:00",
       "card": ""
     }
   ]
