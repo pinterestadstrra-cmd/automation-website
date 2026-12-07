@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 535,
-  "last_run": "2026-12-07T11:58:03.017283+00:00",
+  "last_run": "2026-12-07T11:54:44.865926+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 14,
-      "fail": 78,
+      "fail": 79,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T10:54:21.857194+00:00"
+      "last_run": "2026-12-07T11:58:18.187304+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 70,
+      "fail": 71,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T10:54:22.571074+00:00"
+      "last_run": "2026-12-07T11:59:08.278279+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 59,
+      "fail": 60,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-07T10:54:23.618248+00:00"
+      "last_run": "2026-12-07T12:00:53.805768+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-07T10:54:21.857197+00:00",
+    "Marko XD": "2026-12-07T11:58:18.187307+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-07T10:54:22.571077+00:00",
-    "bbk177944": "2026-12-07T10:54:23.618251+00:00"
+    "Ethan Mendoza": "2026-12-07T11:59:08.278281+00:00",
+    "bbk177944": "2026-12-07T12:00:53.805770+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-07T11:58:03.019156+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-07T11:54:44.866871+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 38,
+      "fails": 39,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 36,
+      "fails": 37,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 13,
+      "fails": 14,
       "next_retry": ""
     }
   },
@@ -714,125 +714,105 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Hegseth, shadowed by Iran war, tones down his trademark bravado - Politico",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY2xZZWZlVGcyRGFVTTBKQ1IzZUtPTlFqbktocVJ2U1hPN3Fqc3Npcm5JZkZCbHk4ZGxrUU9WVjdhOHFDMG1lMThPZVRtbTBHZi04cFpmOFJodXAwV3hUbklBMWNVU01rUUJhVVFMcU1RS0k3Vy1IekNBTlNCcGZsSXRDZw?oc=5",
-        "hook": "Wait, is Hegseth actually changing his tune?! 🤯 \n\nThe bravado is suddenly gone as the shadow of a potential Iran war closes in. This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T08:12:28.646620+00:00"
-      },
-      {
-        "topic": "USA political news",
-        "headline": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
-        "photo_url": "https://logos-world.net/wp-content/uploads/2024/01/NBC-News-Logo-2013.png",
-        "photo_source": "bing-images",
-        "photo_alt": "NBC News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-        "hook": "Breaking news just dropped and honestly, you need to see this right now. Everything is shifting.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-07T08:15:10.975250+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Tehran is still bustling, but the cost of war is everywhere - CNN",
-        "photo_url": "https://media.cnn.com/api/v1/images/stellar/prod/cnn-1920x1080-background.jpeg?c=16x9&q=w_800,c_fill",
+        "headline": "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
+        "photo_url": "https://i.pinimg.com/originals/05/db/21/05db215a0ed486530b2abb4b22143a36.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "CNN",
+        "photo_alt": "Navajo",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RFlhUU43aVZWdjZid3hNVmVJSm9HUFNRbmJQeE9DUi1ZcUg4VklhMmFCWUV1cUE4NjZqMlpvWUtKYm1YUHh0UEN6cFh0M09WVnFkMEJvUkJJdHVjcUNzNGNKcUNCQUhGb3Q4Wmdfakdyc05OY0t6bzhYTQ?oc=5",
-        "hook": "Streets are still packed in Tehran, but you can feel it—the shadow of war is everywhere. CNN's inside look is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGRFTmFSaFd1bXg0Q3BFUUJQZDd3MlBIbGlEZmFTV2FOMGcxMDNaSndMdU92WVA4RThSTW8xbXpuczZBd3UzSE4xQkNsQXp2RUdXNHh6Unh2dnRnMmhkNGJGV3lnOFdjeDF4djh3MmdydDNPZjFJYWtTUVZ1SHhOR1gyYTRaS2pKdThSdy00MUtNci1WTGd0NUJ5TzdLbUpMdkE?oc=5",
+        "hook": "A true American hero is gone. 💔 One of the very last surviving WWII Navajo Code Talkers has passed away at 101. Their unbreakable secret language literally won the war. Rest in power, legend.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T08:10:38.263881+00:00"
+        "prepared_at": "2026-12-07T11:58:41.729466+00:00"
       },
       {
         "topic": "war news",
-        "headline": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "https://www.tastefulspace.com/wp-content/uploads/2019/02/Riyadh.jpg",
+        "headline": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+        "photo_url": "https://www.channelstv.com/wp-content/uploads/2026/03/Russia_Map_HD.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Saudi",
+        "photo_alt": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGFESkJCcHZiQ3hvRjVSYUxuOTJsYk9qV0VHSHFyU1VmRU9vTDZvQ2I1T05YVTZfbDRtQ2VvY3VHOERobXU0ZXMtNnY3VlN1UG56Tm9UNnYwQUdwSE1tV19RdGc2RDJLb0VhN2lfS1hQRmgwcTNJUDEzT0d5RThiWWpwX1JkekRPaTZYVm9XaHNFS0trYTF6eFp3THFNb0RYYWhkVWVJWThrbEVpZUdz0gG0AUFVX3lxTE1FTTlLZjk1MklBd3NXWmg2ZGtCdzRvc0hEY25DcnlpU3YxZkFVR2FLbzVramlyOHdKRm1XcTBRRW1FTWxhemwwZ2tDNm9ocDlwdDRHRllFX1oySDFodHRIZlVWdk84Yk8zVDVTazl0UmlPamZ6cDJjd1pqa3dLWjdoUXJFMzM4X2ZYOU5SanhoajFNWG9ZQkFYaGlRZEJJaWR5S1ZidENzSGFBajJCMC05S3NYRw?oc=5",
-        "hook": "A skyscraper in Saudi Arabia's capital just got hit. Regional tensions are officially boiling over.",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+        "hook": "The CIA just dropped a bombshell: Putin won't even *talk* about ending the war until spring. Winter is going to be brutal.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T08:11:20.968469+00:00"
+        "prepared_at": "2026-12-07T11:59:07.198798+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - Sky News",
+        "photo_url": "http://i.huffpost.com/gen/4977388/images/o-UKRAINE-facebook.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war latest: Russia 'weakest it's been in years' on the battlefield, Zelenskyy says - Sky News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
+        "hook": "Zelenskyy just dropped a bombshell: Russia is the weakest it’s been on the battlefield in years. Is a major turning point finally here? 🤯📉",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T11:59:42.353655+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
+        "photo_url": "https://i.ytimg.com/vi/nsu0wvS_8RQ/maxresdefault.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
+        "hook": "War leaves invisible scars, but his are devastatingly real. He lost his eyes, hands, and face—and his wife wants the entire world to look.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-07T12:00:52.282557+00:00"
       }
     ],
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: FM Araghchi to visit Iraq for talks with senior officials - Al Jazeera",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Meeting_with_Foreign_Minister_of_Iran_Abbas_Araghchi.png",
-        "photo_source": "openverse",
-        "photo_alt": "Meeting with Foreign Minister of Iran Abbas Araghchi",
+        "headline": "Republicans weigh a final act in power: Restricting Iran war funding - CNN",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGtFcDZKSDFwcTM3cmNnTkI5bk4yYnNieVVMMWt5WjZ0d0UzWGRXRGdyRU5DZzA1NElhcGlJTUN6ZFplaUVBYUtqWmkyLXRZMDFVR2FwWS1xM0JrSWNzR0ZZanVJSm5MY2RJSllGMUxtU0FyZVhtRmlubnZjbWFvUzVuN1VlcmdTNG13XzE3ZWZNdnFOZWhjdFMtamxDbDRlT1hRMUlUajR3amdxQm5WOVluWkpkYUItZjJGN2N3WdIBxAFBVV95cUxNNkhXWXR4UElXME95M0xuYnRTaEJZcmpQbjZYOVBJRGEySzlDajZqLThnZ3FpTjZXcVpIMS1DY25TVlQta3NsMUFhSFRpTjdkTExJbXEyQWdWbDVHaTcxUzluYVVrdktiVGJQU2M2TW92TnlpQ09wYVJVcVU1ZFZkaF9xVXB3Z0FPbUU3bWU5amhRTW1wNEVDdTVIYnIteTlORjdjOTVmMlRjbDVQZTMzQzBQVU1EVjhaT19zT2N1UTNvMDkz?oc=5",
-        "hook": "🚨 Major escalation: Iran's Foreign Minister is rushing to Iraq right now for emergency talks. This is moving FAST.",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdFRKd1ZLVnlUTnF6OTRUMDEwc0NsakFjT252Qk1PQTZpYXllYnRFSVRWc2c5dEpETmpuSkY5ZTllZnl6UUMxNzV0RlVxcFVqYXd6WUJ4cTEwSTJfSVNNOHBTYmFnVlFsYkstc2tqR3R4NnQzZ0sxRUZmeWNRejVNOHFqUQ?oc=5",
+        "hook": "Wait, are Republicans about to pull the rug out from under any future Iran war *on their way out the door*?! 🤯 This is a massive plot twist.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T08:04:58.947835+00:00"
+        "prepared_at": "2026-12-07T11:56:42.896610+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
-        "photo_url": "https://media.kgw.com/assets/KGW/images/b09e0cb0-9540-4617-9514-44930ddff275/20260402T004542/b09e0cb0-9540-4617-9514-44930ddff275_1920x1080.jpg",
+        "headline": "Does the US have an exit strategy for the Iran war? - Al Jazeera",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says - CBS News",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
-        "hook": "The CIA just dropped a massive update on Iran’s economy—and it’s ticking down faster than anyone expected. 🚨",
+        "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGNHNVNweWFIYklDNVJKRWhreEpiRGF4M3BLQnJGUElxYm9vaFVpNUNzc1ZNeUNXdnhSWjlaWHplWEhLNlZMMy1BTVBUMFBlWWZ1WjUyT1ZKZDIzM0JEQ1NTaEgteEk3MmxlUWVBSV85NjZJa3NFVXZxV1BqeFExNVBtVHlUMzBoMVBkSm4za2VlVV9UdXfSAZsBQVVfeXFMUHBSZXNXZVNERlZYaHEtUmxUV19leUVyNEFEV2ZNMG9mNV9sZVFrM241cXotWDBNdzBXTlNObVZGdEMwdm9MeFpuaDRPUk1iQ0Y5cUdVM1dQX2JpZGxSc3BzUlBiRXFaTmY1Nm1qM2EzUzNnWERHZlU5Qmo2NnhGS0VYVkdwTkJhMDFBWXJNa1dCbEVoS0c1YzRzbTA?oc=5",
+        "hook": "Wait, does Washington actually have a plan for how this ends?! 😳 This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-07T08:06:05.335418+00:00"
+        "prepared_at": "2026-12-07T11:58:16.070388+00:00"
       }
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 880,
-      "failures": 76,
-      "consecutive": 3,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-07T01:25:25.913500+00:00",
-      "last_check": "2026-12-07T03:44:22.074803+00:00",
-      "disabled_until": "2026-12-08T03:44:22.074820+00:00",
-      "status": "disabled"
+    "article_images": {
+      "success": 4,
+      "failures": 263,
+      "consecutive": 54,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-07T02:55:54.704018+00:00",
+      "last_check": "2026-12-07T12:00:44.437129+00:00",
+      "disabled_until": "2026-12-08T03:45:05.426662+00:00",
+      "status": "down"
     },
     "google_images": {
-      "success": 934,
+      "success": 981,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T08:14:07.180683+00:00",
-      "last_check": "2026-12-07T08:14:07.180699+00:00",
+      "last_success": "2026-12-07T12:00:46.111002+00:00",
+      "last_check": "2026-12-07T12:00:46.111014+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "wikimedia": {
-      "success": 6,
-      "failures": 18,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-05T08:49:57.044946+00:00",
-      "last_check": "2026-12-07T02:55:51.350072+00:00",
-      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 4,
-      "failures": 9,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-07T02:55:54.633475+00:00",
-      "last_check": "2026-12-07T08:12:30.749395+00:00",
-      "disabled_until": "",
-      "status": "down"
     },
     "pexels": {
       "success": 0,
@@ -845,24 +825,14 @@
       "status": "not_configured"
     },
     "openverse": {
-      "success": 934,
+      "success": 981,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T08:14:07.046340+00:00",
-      "last_check": "2026-12-07T08:14:07.046378+00:00",
+      "last_success": "2026-12-07T12:00:45.994100+00:00",
+      "last_check": "2026-12-07T12:00:45.994108+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "article_images": {
-      "success": 4,
-      "failures": 245,
-      "consecutive": 36,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-07T02:55:54.704018+00:00",
-      "last_check": "2026-12-07T08:13:57.066394+00:00",
-      "disabled_until": "2026-12-08T03:45:05.426662+00:00",
-      "status": "down"
     },
     "unsplash": {
       "success": 0,
@@ -874,15 +844,45 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "pixabay": {
+      "success": 880,
+      "failures": 76,
+      "consecutive": 3,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-07T01:25:25.913500+00:00",
+      "last_check": "2026-12-07T03:44:22.074803+00:00",
+      "disabled_until": "2026-12-08T03:44:22.074820+00:00",
+      "status": "disabled"
+    },
+    "wikimedia": {
+      "success": 6,
+      "failures": 18,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-05T08:49:57.044946+00:00",
+      "last_check": "2026-12-07T02:55:51.350072+00:00",
+      "disabled_until": "2026-12-07T13:12:07.334661+00:00",
+      "status": "down"
+    },
     "bing": {
-      "success": 934,
+      "success": 981,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-07T08:14:07.358293+00:00",
-      "last_check": "2026-12-07T08:14:07.358311+00:00",
+      "last_success": "2026-12-07T12:00:46.331568+00:00",
+      "last_check": "2026-12-07T12:00:46.331587+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "og_image": {
+      "success": 4,
+      "failures": 10,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-07T02:55:54.633475+00:00",
+      "last_check": "2026-12-07T11:56:44.703417+00:00",
+      "disabled_until": "2026-12-08T11:56:44.703434+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
