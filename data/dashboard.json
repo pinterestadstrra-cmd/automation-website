@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T06:45:30.505366+00:00",
-  "last_run": "2026-12-08T06:41:13.003261+00:00",
-  "runs": 566,
+  "generated_at": "2026-12-08T07:57:13.852400+00:00",
+  "last_run": "2026-12-08T07:57:08.681395+00:00",
+  "runs": 567,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T13:00:24.721597+06:00",
-        "2026-12-08T13:15:24.721597+06:00",
-        "2026-12-08T13:30:24.721597+06:00",
-        "2026-12-08T13:45:24.721597+06:00",
-        "2026-12-08T14:00:24.721597+06:00"
+        "2026-12-08T14:00:24.721597+06:00",
+        "2026-12-08T14:15:24.721597+06:00",
+        "2026-12-08T14:30:24.721597+06:00",
+        "2026-12-08T14:45:24.721597+06:00",
+        "2026-12-08T15:00:24.721597+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T13:51:00+06:00",
         "2026-12-08T16:00:00+06:00",
         "2026-12-08T18:05:00+06:00",
         "2026-12-08T19:59:00+06:00",
-        "2026-12-08T21:54:00+06:00"
+        "2026-12-08T21:54:00+06:00",
+        "2026-12-08T23:52:00+06:00"
       ],
       "success": 15,
       "fail": 94,
@@ -175,11 +175,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T13:00:27.383638+06:00",
-        "2026-12-08T13:15:27.383638+06:00",
-        "2026-12-08T13:30:27.383638+06:00",
-        "2026-12-08T13:45:27.383638+06:00",
-        "2026-12-08T14:00:27.383638+06:00"
+        "2026-12-08T14:00:27.383638+06:00",
+        "2026-12-08T14:15:27.383638+06:00",
+        "2026-12-08T14:30:27.383638+06:00",
+        "2026-12-08T14:45:27.383638+06:00",
+        "2026-12-08T15:00:27.383638+06:00"
       ],
       "next_post_times": [
         "2026-12-08T14:00:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T13:00:30.170028+06:00",
-        "2026-12-08T13:15:30.170028+06:00",
-        "2026-12-08T13:30:30.170028+06:00",
-        "2026-12-08T13:45:30.170028+06:00",
-        "2026-12-08T14:00:30.170028+06:00"
+        "2026-12-08T14:00:30.170028+06:00",
+        "2026-12-08T14:15:30.170028+06:00",
+        "2026-12-08T14:30:30.170028+06:00",
+        "2026-12-08T14:45:30.170028+06:00",
+        "2026-12-08T15:00:30.170028+06:00"
       ],
       "next_post_times": [
         "2026-12-08T15:57:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-08T02:53:48.594814+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T06:41:13.004959+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-08T07:57:08.682623+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "UK sets date for under-16s social media ban",
     "Universal's Harry Potter park ad",
     "Trump ties troop pullout to shutdown",
-    "Canada holds six federal byelections",
-    "Anthropic's Claude AI",
-    "\"Met my spouse the traditional way\" meme",
     "Advent calendar day 7",
-    "Bluesky Wrapped 2026",
     "NASA releases Roman telescope's first images",
-    "Avengers: Doomsday UK fan event",
-    "Boreen daily trivia scores"
+    "Bird photography",
+    "Lesbian bars urge buying drinks",
+    "Anthropic's Claude AI",
+    "NSA urges post-quantum encryption shift",
+    "Avengers: Doomsday UK fan event"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-08T07:57:13.589863+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-08T07:57:13.588577+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-08T07:57:13.171329+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-08T07:57:08.683631+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-08T07:57:08.682628+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #567 started (--only blogger)",
+      "created_at": "2026-12-08T07:57:08.681416+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-08T06:45:30.507691+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Universal's Harry Potter park ad\", 'Trump ties troop pullout to shutdown', 'Canada holds six federal byelections', \"Anthropic's Claude AI\", '\"Met my spouse the traditional way\" meme']",
+      "created_at": "2026-12-08T06:45:30.501336+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: budget used (6 checks) - keyword check decides this candidate",
       "created_at": "2026-12-08T06:45:14.457343+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host upload.wikimedia.org failed recently): https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CNBC_logo.svg/3840px-CNBC_logo.svg.png",
-      "created_at": "2026-12-08T06:45:14.235816+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CNBC_logo.svg/1280px-CNBC_logo.svg.png",
-      "created_at": "2026-12-08T06:45:14.234545+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CNBC_logo.svg/1280px-CNBC_logo.svg.png REJECTED download_failed",
-      "created_at": "2026-12-08T06:45:14.232742+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'CNBC'",
-      "created_at": "2026-12-08T06:45:10.999779+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'CNBC'",
-      "created_at": "2026-12-08T06:45:10.821851+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'CNBC'",
-      "created_at": "2026-12-08T06:45:10.678386+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'U.S. Navy reports 14 suicides among service member' - trying entity search 'CNBC'",
-      "created_at": "2026-12-08T06:45:10.489940+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
-      "created_at": "2026-12-08T06:45:10.488696+00:00",
       "card": ""
     }
   ]
