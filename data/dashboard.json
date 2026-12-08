@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T10:46:24.610077+00:00",
-  "last_run": "2026-12-08T10:40:11.211371+00:00",
-  "runs": 572,
+  "generated_at": "2026-12-08T11:35:26.585341+00:00",
+  "last_run": "2026-12-08T11:35:07.812612+00:00",
+  "runs": 573,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T17:01:21.899467+06:00",
-        "2026-12-08T17:16:21.899467+06:00",
-        "2026-12-08T17:31:21.899467+06:00",
         "2026-12-08T17:46:21.899467+06:00",
-        "2026-12-08T18:01:21.899467+06:00"
+        "2026-12-08T18:01:21.899467+06:00",
+        "2026-12-08T18:16:21.899467+06:00",
+        "2026-12-08T18:31:21.899467+06:00",
+        "2026-12-08T18:46:21.899467+06:00"
       ],
       "next_post_times": [
         "2026-12-08T18:05:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T17:01:23.218867+06:00",
-        "2026-12-08T17:16:23.218867+06:00",
-        "2026-12-08T17:31:23.218867+06:00",
         "2026-12-08T17:46:23.218867+06:00",
-        "2026-12-08T18:01:23.218867+06:00"
+        "2026-12-08T18:01:23.218867+06:00",
+        "2026-12-08T18:16:23.218867+06:00",
+        "2026-12-08T18:31:23.218867+06:00",
+        "2026-12-08T18:46:23.218867+06:00"
       ],
       "next_post_times": [
         "2026-12-08T17:53:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T17:01:24.497469+06:00",
-        "2026-12-08T17:16:24.497469+06:00",
-        "2026-12-08T17:31:24.497469+06:00",
         "2026-12-08T17:46:24.497469+06:00",
-        "2026-12-08T18:01:24.497469+06:00"
+        "2026-12-08T18:01:24.497469+06:00",
+        "2026-12-08T18:16:24.497469+06:00",
+        "2026-12-08T18:31:24.497469+06:00",
+        "2026-12-08T18:46:24.497469+06:00"
       ],
       "next_post_times": [
         "2026-12-08T20:01:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-08T02:53:48.594814+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T10:40:11.212359+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-08T11:35:07.814106+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "UK sets date for under-16s social media ban",
-    "Universal's Harry Potter park ad",
+    "Zelensky visits London",
     "Trump ties troop pullout to shutdown",
-    "Avengers: Doomsday UK fan event",
+    "Universal's Harry Potter park ad",
     "NASA releases Roman telescope's first images",
-    "AI-generated games flood storefronts",
-    "Unseasonably warm December weather",
-    "Bird photography",
-    "Embarrassing work holiday party stories",
-    "Richest 0.01% hold record wealth share"
+    "Teen indicted in chef's death",
+    "Avengers: Doomsday UK fan event",
+    "NSA urges post-quantum encryption shift",
+    "NSA weighs limits on AI cryptography",
+    "Advent calendar day 7",
+    "Bird photography"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-08T11:35:26.231050+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-08T11:35:26.228653+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-08T11:35:26.025158+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-08T11:35:07.815157+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-08T11:35:07.814116+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #573 started (--only blogger)",
+      "created_at": "2026-12-08T11:35:07.812636+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-08T10:46:24.611496+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['UK sets date for under-16s social media ban', \"Universal's Harry Potter park ad\", 'Trump ties troop pullout to shutdown', 'Avengers: Doomsday UK fan event', \"NASA releases Roman telescope's first images\"]",
+      "created_at": "2026-12-08T10:46:24.606279+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-08T10:46:20.305667+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-08T10:46:20.146256+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-08T10:46:19.993240+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-08T10:46:18.596843+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'UK to provide more Storm Shadow missiles to Ukraine as Zelen' for card 'Marko XD' (queue now 2)",
-      "created_at": "2026-12-08T10:46:18.595206+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'UK to provide more Storm Shadow missiles to Ukraine as Zelen' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-08T10:46:14.235380+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-08T10:46:14.234650+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'UK to provide more Storm Shadow missiles to Ukraine as Zelen': https://cdn.segaamerica.com/img/fearless/about/shadow-about.png (from bing-images, query 'Shadow', page: https://wallpapers.com/shadow-background | FEARLESS – YEAR OF SHADOW - Sonic the Hedgehog - page names the entity (Shadow))",
-      "created_at": "2026-12-08T10:46:14.233734+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://cdn.segaamerica.com/img/fearless/about/shadow-about.png ACCEPTED vision_ok",
-      "created_at": "2026-12-08T10:46:14.232978+00:00",
       "card": ""
     }
   ]
