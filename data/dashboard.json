@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T03:16:05.355090+00:00",
-  "last_run": "2026-12-08T03:15:27.547360+00:00",
-  "runs": 560,
+  "generated_at": "2026-12-08T04:03:44.784580+00:00",
+  "last_run": "2026-12-08T04:03:34.578511+00:00",
+  "runs": 561,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T09:31:00.494541+06:00",
-        "2026-12-08T09:46:00.494541+06:00",
-        "2026-12-08T10:01:00.494541+06:00",
         "2026-12-08T10:16:00.494541+06:00",
-        "2026-12-08T10:31:00.494541+06:00"
+        "2026-12-08T10:31:00.494541+06:00",
+        "2026-12-08T10:46:00.494541+06:00",
+        "2026-12-08T11:01:00.494541+06:00",
+        "2026-12-08T11:16:00.494541+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T10:02:00+06:00",
         "2026-12-08T12:07:00+06:00",
         "2026-12-08T13:51:00+06:00",
         "2026-12-08T16:00:00+06:00",
-        "2026-12-08T18:05:00+06:00"
+        "2026-12-08T18:05:00+06:00",
+        "2026-12-08T19:59:00+06:00"
       ],
       "success": 15,
       "fail": 91,
@@ -175,18 +175,18 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T09:31:02.556256+06:00",
-        "2026-12-08T09:46:02.556256+06:00",
-        "2026-12-08T10:01:02.556256+06:00",
         "2026-12-08T10:16:02.556256+06:00",
-        "2026-12-08T10:31:02.556256+06:00"
+        "2026-12-08T10:31:02.556256+06:00",
+        "2026-12-08T10:46:02.556256+06:00",
+        "2026-12-08T11:01:02.556256+06:00",
+        "2026-12-08T11:16:02.556256+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T09:50:00+06:00",
         "2026-12-08T11:55:00+06:00",
         "2026-12-08T14:00:00+06:00",
         "2026-12-08T16:09:00+06:00",
-        "2026-12-08T17:53:00+06:00"
+        "2026-12-08T17:53:00+06:00",
+        "2026-12-08T20:00:00+06:00"
       ],
       "success": 17,
       "fail": 84,
@@ -247,11 +247,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T09:31:05.277015+06:00",
-        "2026-12-08T09:46:05.277015+06:00",
-        "2026-12-08T10:01:05.277015+06:00",
         "2026-12-08T10:16:05.277015+06:00",
-        "2026-12-08T10:31:05.277015+06:00"
+        "2026-12-08T10:31:05.277015+06:00",
+        "2026-12-08T10:46:05.277015+06:00",
+        "2026-12-08T11:01:05.277015+06:00",
+        "2026-12-08T11:16:05.277015+06:00"
       ],
       "next_post_times": [
         "2026-12-08T12:09:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -373,12 +350,12 @@
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "disabled",
+      "status": "up",
       "success": 880,
       "failures": 77,
       "last_error": "HTTP 400",
       "last_success": "2026-12-07T01:25:25.913500+00:00",
-      "disabled_until": "2026-12-08T03:44:22.074820+00:00"
+      "disabled_until": ""
     },
     {
       "name": "pexels",
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-08T02:53:48.594814+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T03:15:27.548867+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-08T04:03:34.580002+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,72 @@
   },
   "trending": [
     "Universal's Harry Potter park ad",
+    "Canada holds six federal byelections",
     "Hegseth stalls military assault prevention",
-    "Trump ties troop pullout to shutdown",
-    "NASA releases Roman telescope's first images",
     "Avengers: Doomsday UK fan event",
+    "NASA releases Roman telescope's first images",
     "Observer column on married Darcy",
     "\"Met my spouse the traditional way\" meme",
-    "Home Christmas tree decorating",
-    "AI-generated games flood storefronts",
-    "Navajo Code Talker Thomas Begay dies"
+    "Newborns die of congenital measles",
+    "Unseasonably warm December weather",
+    "Pearl Harbor attack 85th anniversary"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-08T04:03:44.528435+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: pixabay - 24h cooldown over, retrying",
+      "created_at": "2026-12-08T04:03:44.527191+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-08T04:03:44.524854+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-08T04:03:44.135942+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-08T04:03:34.581209+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-08T04:03:34.580010+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #561 started (--only blogger)",
+      "created_at": "2026-12-08T04:03:34.578541+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-08T03:16:05.357082+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Universal's Harry Potter park ad\", 'Hegseth stalls military assault prevention', 'Trump ties troop pullout to shutdown', \"NASA releases Roman telescope's first images\", 'Avengers: Doomsday UK fan event']",
+      "created_at": "2026-12-08T03:16:05.351848+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -724,60 +755,6 @@
       "level": "info",
       "message": "prepare_bsky_image: published 1245x700 (ratio 1.78) - unchanged",
       "created_at": "2026-12-08T03:16:00.315299+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 1245x700 (ratio 1.78) - kept, no crop",
-      "created_at": "2026-12-08T03:16:00.314047+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'Iran war live: Trump says US ‘doesn’t need to deal with’ Teh'",
-      "created_at": "2026-12-08T03:16:00.298484+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-08T03:16:00.262730+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-08T03:16:00.245036+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-08T03:16:00.235097+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-08T03:15:59.957002+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-08T03:15:59.414177+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-08T03:15:59.242755+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-08T03:15:59.069632+00:00",
       "card": ""
     }
   ]
