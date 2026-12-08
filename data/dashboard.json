@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T02:12:13.787084+00:00",
-  "last_run": "2026-12-08T02:10:05.467765+00:00",
-  "runs": 558,
+  "generated_at": "2026-12-08T02:40:14.127242+00:00",
+  "last_run": "2026-12-08T02:40:12.509248+00:00",
+  "runs": 559,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T08:25:17.981229+06:00",
         "2026-12-08T08:40:17.981229+06:00",
         "2026-12-08T08:55:17.981229+06:00",
         "2026-12-08T09:10:17.981229+06:00",
-        "2026-12-08T09:25:17.981229+06:00"
+        "2026-12-08T09:25:17.981229+06:00",
+        "2026-12-08T09:40:17.981229+06:00"
       ],
       "next_post_times": [
         "2026-12-08T10:02:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T08:26:35.782928+06:00",
         "2026-12-08T08:41:35.782928+06:00",
         "2026-12-08T08:56:35.782928+06:00",
         "2026-12-08T09:11:35.782928+06:00",
-        "2026-12-08T09:26:35.782928+06:00"
+        "2026-12-08T09:26:35.782928+06:00",
+        "2026-12-08T09:41:35.782928+06:00"
       ],
       "next_post_times": [
         "2026-12-08T09:50:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T08:27:13.658629+06:00",
         "2026-12-08T08:42:13.658629+06:00",
         "2026-12-08T08:57:13.658629+06:00",
         "2026-12-08T09:12:13.658629+06:00",
-        "2026-12-08T09:27:13.658629+06:00"
+        "2026-12-08T09:27:13.658629+06:00",
+        "2026-12-08T09:42:13.658629+06:00"
       ],
       "next_post_times": [
         "2026-12-08T12:09:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-07T02:55:51.070843+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T02:10:05.469309+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-08T02:40:12.510619+00:00"
     }
   ],
   "dry_run": false,
@@ -470,16 +447,64 @@
     "Hegseth stalls military assault prevention",
     "Observer column on married Darcy",
     "Trump arch and TikTok funds",
-    "Pearl Harbor attack 85th anniversary",
+    "Home Christmas tree decorating",
     "NASA releases Roman telescope's first images",
-    "\"Met my spouse the traditional way\" meme",
     "Avengers: Doomsday UK fan event",
-    "AI-generated games flood storefronts",
-    "Anthropic's Claude AI",
-    "Beyond the Spider-Verse trailer released"
+    "Pearl Harbor attack 85th anniversary",
+    "\"Met my spouse the traditional way\" meme",
+    "New York Times to buy Letterboxd",
+    "AI-generated games flood storefronts"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-08T02:40:13.865609+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-08T02:40:13.856079+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-08T02:40:13.585881+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-08T02:40:12.511599+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-08T02:40:12.510628+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #559 started (--only blogger)",
+      "created_at": "2026-12-08T02:40:12.509268+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-08T02:12:13.789486+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Hegseth stalls military assault prevention', 'Observer column on married Darcy', 'Trump arch and TikTok funds', 'Pearl Harbor attack 85th anniversary', \"NASA releases Roman telescope's first images\"]",
+      "created_at": "2026-12-08T02:12:13.783165+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Araghchi says Iran wants a ‘real peace’ deal; miss'): https://i.etsystatic.com/43152122/r/il/8961c9/5428404280/il_fullxfull.5428404280_g9yd.jpg (page: https://www.vecteezy.com/vector-art/9640097-dog-breeds-collection | Dog Breeds Poster | Popular Dogs - only 0 of 10 key entities in the source page)",
       "created_at": "2026-12-08T02:12:00.850916+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Araghchi says Iran wants a ‘real peace’ deal; miss'): https://englishilm.com/wp-content/uploads/2025/06/Breeds-of-dogs.png (page: https://www.etsy.com/listing/1593629539/dog-breeds-poster-popular-dogs | Dog Breeds with Pictures |  - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-08T02:12:00.849341+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Araghchi says Iran wants real'",
-      "created_at": "2026-12-08T02:12:00.846297+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Araghchi says Iran wants real'",
-      "created_at": "2026-12-08T02:12:00.596968+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Araghchi says Iran wants a ‘real peace’ deal; miss'): https://i5.walmartimages.com/seo/HCTSHG-Handmade-Bamboo-Steamer-Basket-Lid-Traditional-Dumpling-Food (page: https://www.walmart.com/ip/2-Pcs-4-inch-Bamboo-Steamer-Basket-Traditional-Chinese-Food-Steamer-Baske - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-08T02:12:00.422115+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Araghchi says Iran wants a ‘real peace’ deal; miss'): https://i5.walmartimages.com/seo/HCTSHG-Handmade-Bamboo-Steamer-Basket-Lid-Traditional-Dumpling-Food (page: https://www.walmart.com/ip/HCTSHG-Handmade-Bamboo-Steamer-Basket-Lid-Traditional-Dumpling-Food-Cooki - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-08T02:12:00.420532+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Araghchi says Iran wants a ‘real peace’ deal; miss'): https://i5.walmartimages.com/seo/Handmade-Bamboo-Steamer-Basket-7-08-Inches-Multi-use-Traditional-Du (page: https://www.walmart.com/ip/HCTSHG-Handmade-Bamboo-Steamer-Basket-Lid-Traditional-Dumpling-Food-Steam - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-08T02:12:00.418406+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Araghchi says Iran wants a ‘real peace’ deal; miss'): https://i5.walmartimages.com/seo/Handmade-Bamboo-Steamer-Basket-7-08-Inches-Multi-use-Traditional-Du (page: https://www.walmart.com/ip/Handmade-Bamboo-Steamer-Basket-7-08-Inches-Multi-use-Traditional-Dumpling - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-08T02:12:00.416876+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Araghchi says Iran wants a ‘real peace’ deal; missile downed'",
-      "created_at": "2026-12-08T02:12:00.413530+00:00",
       "card": ""
     }
   ]
