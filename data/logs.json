@@ -1,6 +1,84 @@
 [
   {
     "level": "info",
+    "message": "health check done: 4/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-08T02:53:58.770681+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-08T02:53:58.769478+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-08T02:53:58.768504+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-08T02:53:58.767573+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-08T02:53:58.766541+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse down (HTTP 504)",
+    "created_at": "2026-12-08T02:53:58.765545+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-08T02:53:58.764347+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-08T02:53:58.763078+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-08T02:53:58.761992+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-08T02:53:58.760584+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-08T02:53:58.237118+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-08T02:53:58.034379+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-08T02:53:57.973837+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-08T02:40:14.128899+00:00",
     "card": ""
@@ -2919,84 +2997,6 @@
     "level": "warning",
     "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
     "created_at": "2026-12-07T23:48:58.263622+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:58.109720+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:57.941288+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:57.787905+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:57.619031+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:57.452396+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:57.287633+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:57.135533+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-07T23:48:56.881559+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-    "created_at": "2026-12-07T23:48:56.562487+00:00",
-    "card": "Ethan Mendoza"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD' ran (skipped: Bluesky login failed - check account / app password)",
-    "created_at": "2026-12-07T23:48:56.561657+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-    "created_at": "2026-12-07T23:48:56.560816+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-    "created_at": "2026-12-07T23:48:56.559938+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-07T23:48:56.558370+00:00",
     "card": ""
   }
 ]
