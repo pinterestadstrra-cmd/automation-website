@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T23:44:19.564922+00:00",
-  "last_run": "2026-12-08T23:40:30.291471+00:00",
-  "runs": 594,
+  "generated_at": "2026-12-08T23:59:02.393382+00:00",
+  "last_run": "2026-12-08T23:59:00.777588+00:00",
+  "runs": 595,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 21,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T05:55:36.299872+06:00",
         "2026-12-09T06:10:36.299872+06:00",
         "2026-12-09T06:25:36.299872+06:00",
         "2026-12-09T06:40:36.299872+06:00",
-        "2026-12-09T06:55:36.299872+06:00"
+        "2026-12-09T06:55:36.299872+06:00",
+        "2026-12-09T07:10:36.299872+06:00"
       ],
       "next_post_times": [
-        "2026-12-09T05:57:00+06:00",
         "2026-12-09T07:51:00+06:00",
         "2026-12-09T10:07:00+06:00",
         "2026-12-09T12:01:00+06:00",
-        "2026-12-09T13:56:00+06:00"
+        "2026-12-09T13:56:00+06:00",
+        "2026-12-09T15:50:00+06:00"
       ],
       "success": 17,
       "fail": 107,
@@ -182,11 +182,11 @@
         "2026-12-09T06:59:17.756291+06:00"
       ],
       "next_post_times": [
-        "2026-12-09T05:50:00+06:00",
         "2026-12-09T08:05:00+06:00",
         "2026-12-09T10:00:00+06:00",
         "2026-12-09T11:54:00+06:00",
-        "2026-12-09T14:10:00+06:00"
+        "2026-12-09T14:10:00+06:00",
+        "2026-12-09T16:04:00+06:00"
       ],
       "success": 17,
       "fail": 102,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -403,12 +380,12 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
+      "status": "up",
       "success": 1121,
       "failures": 24,
       "last_error": "HTTP 504",
       "last_success": "2026-12-07T23:47:13.871475+00:00",
-      "disabled_until": "2026-12-08T23:47:39.864069+00:00"
+      "disabled_until": ""
     },
     {
       "name": "bing",
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-08T02:53:48.594814+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T23:40:30.293497+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-08T23:59:00.779262+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,72 @@
   },
   "trending": [
     "White House ballroom lacks bathrooms",
+    "Pride and Prejudice gets new ending",
     "Anthropic's Claude AI",
-    "Nicky Hilton's nanny lobster salad story",
-    "Unhinged job advice prompt",
     "Frank Miller reportedly dies",
-    "Steven Cheung leaves White House",
+    "Fetterman on AOC Senate run",
+    "Unhinged job advice prompt",
+    "Twitch 2026 recap",
     "Jim Cramer's on-air meltdown over Nvidia",
-    "NSA weighs limits on AI cryptography",
-    "Official Lord of the Rings smart ring",
-    "Pride and Prejudice gets new ending"
+    "UnitedHealth reports $4.1 billion profit",
+    "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-08T23:59:02.248843+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - 24h cooldown over, retrying",
+      "created_at": "2026-12-08T23:59:02.247442+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-08T23:59:02.237202+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-08T23:59:01.800948+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-08T23:59:00.780703+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-08T23:59:00.779269+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #595 started (--only blogger)",
+      "created_at": "2026-12-08T23:59:00.777615+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-08T23:44:19.567278+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['White House ballroom lacks bathrooms', \"Anthropic's Claude AI\", \"Nicky Hilton's nanny lobster salad story\", 'Unhinged job advice prompt', 'Frank Miller reportedly dies']",
+      "created_at": "2026-12-08T23:44:19.561458+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -724,60 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'Pentagon'",
       "created_at": "2026-12-08T23:43:37.758463+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Fourteen US sailors took their lives during Iran w' - trying entity search 'Pentagon'",
-      "created_at": "2026-12-08T23:43:37.589369+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview): https://hrwf.eu/wp-content/uploads/2025/02/Map-Iran.jpg",
-      "created_at": "2026-12-08T23:43:37.588219+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://hrwf.eu/wp-content/uploads/2025/02/Map-Iran.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-08T23:43:37.586523+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Fourteen US sailors took their lives during Iran w' (STOCK - A stock-agency watermark is clearly visible across the center of the image (\"shutterstock\" tiled overlay), and the photo shows a map of Iran r)",
-      "created_at": "2026-12-08T23:43:37.585370+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: STOCK - stock branding flagged for 'Fourteen US sailors took their lives during Iran w' (STOCK - A stock-agency watermark is clearly visible across the center of the image (\"shutterstock\" tiled overlay), and the photo shows a map of Iran r)",
-      "created_at": "2026-12-08T23:43:37.583713+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg",
-      "created_at": "2026-12-08T23:43:03.850856+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.eurasiareview.com/wp-content/uploads/2015/08/Flag-of-Iran-e1683564792641.jpg REJECTED download_failed",
-      "created_at": "2026-12-08T23:43:03.849366+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
-      "created_at": "2026-12-08T23:43:03.743767+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-08T23:43:03.742572+00:00",
       "card": ""
     }
   ]
