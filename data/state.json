@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 587,
-  "last_run": "2026-12-08T19:44:38.084976+00:00",
+  "runs": 588,
+  "last_run": "2026-12-08T20:37:44.208616+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 17,
-      "fail": 103,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-08T19:44:44.095904+00:00"
+      "fail": 104,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-08T20:37:48.405563+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 98,
+      "fail": 99,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-08T19:47:32.117935+00:00"
+      "last_run": "2026-12-08T20:37:50.519812+00:00"
     },
     "bbk177944": {
-      "success": 29,
+      "success": 30,
       "fail": 85,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-08T19:47:32.898591+00:00"
+      "last_run": "2026-12-08T20:37:51.751953+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-08T19:44:44.095907+00:00",
+    "Marko XD": "2026-12-08T20:37:48.405567+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-08T19:47:32.117938+00:00",
-    "bbk177944": "2026-12-08T19:47:32.898600+00:00"
+    "Ethan Mendoza": "2026-12-08T20:37:50.519814+00:00",
+    "bbk177944": "2026-12-08T20:37:51.751956+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-08",
-      "count": 17
+      "count": 18
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,11 +371,11 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-08",
-      "count": 17
+      "count": 18
     },
     "bbk177944": {
       "date": "2026-12-08",
-      "count": 17
+      "count": 18
     }
   },
   "consecutive_failures": 0,
@@ -384,7 +384,7 @@
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T19:44:38.086738+00:00"
+      "time": "2026-12-08T20:37:44.209845+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,8 +646,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 66,
+      "fails": 67,
       "next_retry": ""
+    },
+    "Marko XD": {
+      "fails": 1,
+      "next_retry": "2026-12-08T21:07:48.404504+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -706,32 +710,6 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDZEcGxJSjdSdDE3cTJFb3FKREFRVDM5cGQ4M0ZGNzl6SVBhb3FMMnZCRTdGRWtUbjg2MFpTbzZrSHNkX3RqZFowclA5OUhWTzhRNDVQT3FQaDN4SWk0dm5hUVRmVmRYb0x3WXZuQVozOXNpbXpMTTl3VHRwOEYzTi1GM2tPQmc0VVU1X2M0TmJ5c1VFWG1QREw4MTd0dUNYTm5ORVZkOTk0dkFYQVR1WmdhUloxb0hXOEMw0gHAAUFVX3lxTE9ZVTRBSlk1eGlmVUgtZ2dyQVN2ZU56NUNNRUg5YlBBYkhTM3h3cHNsMm5LQlVDeG9GQXFKYkJxeGdOU2llbnAzSUFkX1B1bnFhNXNFeGphbV9OVk1VcHpZQm5DRGQxQnVTcHBoRDRSZkFnQWprZm9sWXBZY0ViR29abUFSQ055dk90QTU4U1dxZTlaQm12Q2hNcndEUnM3UU5pQzhMS01TX2dGMTBpSVlGd2FYUGdFVUIwUUY1VlBCQQ?oc=5",
-        "hook": "US just dropped massive new sanctions on Iran live. Things are escalating FAST. You need to see this right now:",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T19:45:15.942464+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Did Trump Just Sign Away His War on Offshore Wind? - Heatmap News",
-        "photo_url": "https://static.the-independent.com/2026/12/07/05/Trump_167_1.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIWW94SktDNS1neWtDTFpOakhxRXZkU3N6aTQyM3ZjRV9abW81RFdleTM1UnBJX1NNZnR4UTZSSW9lZGFmM2hDRVJESXlUc09vWndsM2paWXM1OVk?oc=5",
-        "hook": "Wait, did Trump actually just surrender on offshore wind?! 🤯 This completely changes the game.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T19:47:29.347342+00:00"
-      }
-    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -757,29 +735,35 @@
         "strict_photo": true,
         "prepared_at": "2026-12-08T17:44:20.645625+00:00"
       }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDZEcGxJSjdSdDE3cTJFb3FKREFRVDM5cGQ4M0ZGNzl6SVBhb3FMMnZCRTdGRWtUbjg2MFpTbzZrSHNkX3RqZFowclA5OUhWTzhRNDVQT3FQaDN4SWk0dm5hUVRmVmRYb0x3WXZuQVozOXNpbXpMTTl3VHRwOEYzTi1GM2tPQmc0VVU1X2M0TmJ5c1VFWG1QREw4MTd0dUNYTm5ORVZkOTk0dkFYQVR1WmdhUloxb0hXOEMw0gHAAUFVX3lxTE9ZVTRBSlk1eGlmVUgtZ2dyQVN2ZU56NUNNRUg5YlBBYkhTM3h3cHNsMm5LQlVDeG9GQXFKYkJxeGdOU2llbnAzSUFkX1B1bnFhNXNFeGphbV9OVk1VcHpZQm5DRGQxQnVTcHBoRDRSZkFnQWprZm9sWXBZY0ViR29abUFSQ055dk90QTU4U1dxZTlaQm12Q2hNcndEUnM3UU5pQzhMS01TX2dGMTBpSVlGd2FYUGdFVUIwUUY1VlBCQQ?oc=5",
+        "hook": "US just dropped massive new sanctions on Iran live. Things are escalating FAST. You need to see this right now:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T19:45:15.942464+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Did Trump Just Sign Away His War on Offshore Wind? - Heatmap News",
+        "photo_url": "https://static.the-independent.com/2026/12/07/05/Trump_167_1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIWW94SktDNS1neWtDTFpOakhxRXZkU3N6aTQyM3ZjRV9abW81RFdleTM1UnBJX1NNZnR4UTZSSW9lZGFmM2hDRVJESXlUc09vWndsM2paWXM1OVk?oc=5",
+        "hook": "Wait, did Trump actually just surrender on offshore wind?! 🤯 This completely changes the game.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T19:47:29.347342+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "openverse": {
-      "success": 1121,
-      "failures": 24,
-      "consecutive": 4,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-07T23:47:13.871475+00:00",
-      "last_check": "2026-12-08T02:53:57.307568+00:00",
-      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "bing": {
       "success": 1339,
       "failures": 0,
@@ -790,6 +774,16 @@
       "disabled_until": "",
       "status": "up"
     },
+    "og_image": {
+      "success": 5,
+      "failures": 17,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-08T02:53:57.973821+00:00",
+      "last_check": "2026-12-08T09:40:56.132205+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
     "wikimedia": {
       "success": 25,
       "failures": 29,
@@ -799,26 +793,6 @@
       "last_check": "2026-12-08T16:41:35.438212+00:00",
       "disabled_until": "2026-12-09T16:41:35.438222+00:00",
       "status": "disabled"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "article_images": {
-      "success": 5,
-      "failures": 359,
-      "consecutive": 42,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-08T02:53:58.034364+00:00",
-      "last_check": "2026-12-08T19:45:16.433195+00:00",
-      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
-      "status": "down"
     },
     "pixabay": {
       "success": 1059,
@@ -840,15 +814,45 @@
       "disabled_until": "",
       "status": "up"
     },
-    "og_image": {
-      "success": 5,
-      "failures": 17,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-08T02:53:57.973821+00:00",
-      "last_check": "2026-12-08T09:40:56.132205+00:00",
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 1121,
+      "failures": 24,
+      "consecutive": 4,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-07T23:47:13.871475+00:00",
+      "last_check": "2026-12-08T02:53:57.307568+00:00",
+      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
       "status": "down"
+    },
+    "article_images": {
+      "success": 5,
+      "failures": 359,
+      "consecutive": 42,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-08T02:53:58.034364+00:00",
+      "last_check": "2026-12-08T19:45:16.433195+00:00",
+      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
+      "status": "down"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
