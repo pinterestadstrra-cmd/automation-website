@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 593,
-  "last_run": "2026-12-08T22:58:40.802755+00:00",
+  "runs": 594,
+  "last_run": "2026-12-08T23:40:30.291471+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 17,
-      "fail": 106,
+      "fail": 107,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T22:36:57.813972+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-08T23:40:36.299867+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 101,
+      "fail": 102,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T22:36:59.788453+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-08T23:44:17.756285+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 87,
+      "fail": 88,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T22:41:21.617760+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-08T23:44:19.355273+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-08T22:36:57.813975+00:00",
+    "Marko XD": "2026-12-08T23:40:36.299872+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-08T22:36:59.788459+00:00",
-    "bbk177944": "2026-12-08T22:41:21.617766+00:00"
+    "Ethan Mendoza": "2026-12-08T23:44:17.756291+00:00",
+    "bbk177944": "2026-12-08T23:44:19.355278+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-08",
-      "count": 20
+      "count": 21
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-08",
-      "count": 20
+      "count": 21
     },
     "bbk177944": {
       "date": "2026-12-08",
-      "count": 20
+      "count": 21
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-08T22:58:40.804368+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-08T23:40:30.293497+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 69,
+      "fails": 70,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 2,
-      "next_retry": "2026-12-08T23:11:21.616572+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Far right takes power in German state for first time since World War Two - BBC",
-        "photo_url": "https://i.pinimg.com/originals/55/d6/e2/55d6e24fb15dfc81e4e183c8aaa687b5.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "German",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
-        "hook": "History just changed in Germany. For the first time since WWII, the far-right has officially taken power in a German state. This is massive.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T22:39:02.891498+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Thomas Begay, Navajo Code Talker from World War II, has died. There is now one surviving member. - CBS News",
-        "photo_url": "https://www.pressdemocrat.com/wp-content/uploads/2026/12/Thomas_Begay_96_11.jpg?w=620",
-        "photo_source": "bing-images",
-        "photo_alt": "Thomas Begay",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTlacVg2ZlRjbWlRNVBQcGtwMkVjcXlMX2RUSVRURWFEUEJzZ01pMXF3bEFSbk5WalB2dUFrZWRnaGhGU3daQVd2WUE5SHo4d0k1S0RyUmVlU0d0dzJZdzJ3Sm5zNUJ1eWRBRWo1YXNVR09aX0ZvTWxxQ0lxbzhjWWlWMU1sTmprakt0cjRyRjhqMTdCZEln?oc=5",
-        "hook": "An absolute legend has left us. Rest in peace to Thomas Begay, one of the incredible WWII Navajo Code Talkers. \n\nJust ONE hero from that legendary group remains. 💔",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T22:41:18.920906+00:00"
-      }
-    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -766,64 +740,60 @@
         "prepared_at": "2026-12-08T21:36:31.735116+00:00"
       }
     ],
-    "Ethan Mendoza": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "headline": "Far right takes power in German state for first time since World War Two - BBC",
+        "photo_url": "https://i.pinimg.com/originals/55/d6/e2/55d6e24fb15dfc81e4e183c8aaa687b5.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
+        "photo_alt": "German",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDZEcGxJSjdSdDE3cTJFb3FKREFRVDM5cGQ4M0ZGNzl6SVBhb3FMMnZCRTdGRWtUbjg2MFpTbzZrSHNkX3RqZFowclA5OUhWTzhRNDVQT3FQaDN4SWk0dm5hUVRmVmRYb0x3WXZuQVozOXNpbXpMTTl3VHRwOEYzTi1GM2tPQmc0VVU1X2M0TmJ5c1VFWG1QREw4MTd0dUNYTm5ORVZkOTk0dkFYQVR1WmdhUloxb0hXOEMw0gHAAUFVX3lxTE9ZVTRBSlk1eGlmVUgtZ2dyQVN2ZU56NUNNRUg5YlBBYkhTM3h3cHNsMm5LQlVDeG9GQXFKYkJxeGdOU2llbnAzSUFkX1B1bnFhNXNFeGphbV9OVk1VcHpZQm5DRGQxQnVTcHBoRDRSZkFnQWprZm9sWXBZY0ViR29abUFSQ055dk90QTU4U1dxZTlaQm12Q2hNcndEUnM3UU5pQzhMS01TX2dGMTBpSVlGd2FYUGdFVUIwUUY1VlBCQQ?oc=5",
-        "hook": "US just dropped massive new sanctions on Iran live. Things are escalating FAST. You need to see this right now:",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+        "hook": "History just changed in Germany. For the first time since WWII, the far-right has officially taken power in a German state. This is massive.",
         "strict_photo": true,
-        "prepared_at": "2026-12-08T19:45:15.942464+00:00"
+        "prepared_at": "2026-12-08T22:39:02.891498+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Did Trump Just Sign Away His War on Offshore Wind? - Heatmap News",
-        "photo_url": "https://static.the-independent.com/2026/12/07/05/Trump_167_1.jpg",
+        "headline": "Thomas Begay, Navajo Code Talker from World War II, has died. There is now one surviving member. - CBS News",
+        "photo_url": "https://www.pressdemocrat.com/wp-content/uploads/2026/12/Thomas_Begay_96_11.jpg?w=620",
         "photo_source": "bing-images",
-        "photo_alt": "Trump",
+        "photo_alt": "Thomas Begay",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIWW94SktDNS1neWtDTFpOakhxRXZkU3N6aTQyM3ZjRV9abW81RFdleTM1UnBJX1NNZnR4UTZSSW9lZGFmM2hDRVJESXlUc09vWndsM2paWXM1OVk?oc=5",
-        "hook": "Wait, did Trump actually just surrender on offshore wind?! 🤯 This completely changes the game.",
+        "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTlacVg2ZlRjbWlRNVBQcGtwMkVjcXlMX2RUSVRURWFEUEJzZ01pMXF3bEFSbk5WalB2dUFrZWRnaGhGU3daQVd2WUE5SHo4d0k1S0RyUmVlU0d0dzJZdzJ3Sm5zNUJ1eWRBRWo1YXNVR09aX0ZvTWxxQ0lxbzhjWWlWMU1sTmprakt0cjRyRjhqMTdCZEln?oc=5",
+        "hook": "An absolute legend has left us. Rest in peace to Thomas Begay, one of the incredible WWII Navajo Code Talkers. \n\nJust ONE hero from that legendary group remains. 💔",
         "strict_photo": true,
-        "prepared_at": "2026-12-08T19:47:29.347342+00:00"
+        "prepared_at": "2026-12-08T22:41:18.920906+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: US unveils new sanctions on Iran - Al Jazeera",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: US unveils new sanctions on Iran - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDZEcGxJSjdSdDE3cTJFb3FKREFRVDM5cGQ4M0ZGNzl6SVBhb3FMMnZCRTdGRWtUbjg2MFpTbzZrSHNkX3RqZFowclA5OUhWTzhRNDVQT3FQaDN4SWk0dm5hUVRmVmRYb0x3WXZuQVozOXNpbXpMTTl3VHRwOEYzTi1GM2tPQmc0VVU1X2M0TmJ5c1VFWG1QREw4MTd0dUNYTm5ORVZkOTk0dkFYQVR1WmdhUloxb0hXOEMw0gHAAUFVX3lxTE9ZVTRBSlk1eGlmVUgtZ2dyQVN2ZU56NUNNRUg5YlBBYkhTM3h3cHNsMm5LQlVDeG9GQXFKYkJxeGdOU2llbnAzSUFkX1B1bnFhNXNFeGphbV9OVk1VcHpZQm5DRGQxQnVTcHBoRDRSZkFnQWprZm9sWXBZY0ViR29abUFSQ055dk90QTU4U1dxZTlaQm12Q2hNcndEUnM3UU5pQzhMS01TX2dGMTBpSVlGd2FYUGdFVUIwUUY1VlBCQQ?oc=5",
+        "hook": "The US just dropped a massive new round of sanctions on Iran. Things are escalating FAST. Full updates here:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T23:42:10.425062+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Fourteen US sailors took their lives during Iran war, Pentagon confirms - The Guardian",
+        "photo_url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/08/931/523/pentagon.jpg?ve=1&tl=1",
+        "photo_source": "bing-images",
+        "photo_alt": "Pentagon",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wc1YzWTJvaXh0dERvVDRHOUxVdEJ4YXRHOGRwN2NGci1NMEp2Z1E2bmNqRHZ3dDRkRFJJNFQzcGhTYzRzcVR6RWVrS3hwOXdkODRrY1VPZFJhcEtKdE5qUEJNNm5CR2Z3RDRCbk1Bd1NMaUJaVF9lZ2ln?oc=5",
+        "hook": "14 US sailors died by suicide during the Iran war. The Pentagon just confirmed the devastating numbers. We need to talk about this.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T23:44:15.022996+00:00"
       }
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 1093,
-      "failures": 97,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-08T22:41:06.863971+00:00",
-      "last_check": "2026-12-08T22:41:06.863983+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 1121,
-      "failures": 24,
-      "consecutive": 4,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-07T23:47:13.871475+00:00",
-      "last_check": "2026-12-08T02:53:57.307568+00:00",
-      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 5,
-      "failures": 17,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-08T02:53:57.973821+00:00",
-      "last_check": "2026-12-08T09:40:56.132205+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -834,13 +804,33 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "article_images": {
+      "success": 5,
+      "failures": 368,
+      "consecutive": 51,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-08T02:53:58.034364+00:00",
+      "last_check": "2026-12-08T23:42:11.274777+00:00",
+      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
+      "status": "down"
+    },
     "google_images": {
-      "success": 1370,
+      "success": 1377,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-08T22:41:06.966663+00:00",
-      "last_check": "2026-12-08T22:41:06.966677+00:00",
+      "last_success": "2026-12-08T23:43:37.882633+00:00",
+      "last_check": "2026-12-08T23:43:37.882642+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1377,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-08T23:43:38.077704+00:00",
+      "last_check": "2026-12-08T23:43:38.077715+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -854,25 +844,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 5,
-      "failures": 366,
-      "consecutive": 49,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-08T02:53:58.034364+00:00",
-      "last_check": "2026-12-08T22:41:04.592982+00:00",
-      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
+    "openverse": {
+      "success": 1121,
+      "failures": 24,
+      "consecutive": 4,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-07T23:47:13.871475+00:00",
+      "last_check": "2026-12-08T02:53:57.307568+00:00",
+      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
       "status": "down"
-    },
-    "bing": {
-      "success": 1370,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-08T22:41:07.098965+00:00",
-      "last_check": "2026-12-08T22:41:07.098981+00:00",
-      "disabled_until": "",
-      "status": "up"
     },
     "wikimedia": {
       "success": 25,
@@ -883,6 +863,26 @@
       "last_check": "2026-12-08T16:41:35.438212+00:00",
       "disabled_until": "2026-12-09T16:41:35.438222+00:00",
       "status": "disabled"
+    },
+    "pixabay": {
+      "success": 1100,
+      "failures": 97,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-08T23:43:37.758394+00:00",
+      "last_check": "2026-12-08T23:43:37.758407+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 5,
+      "failures": 17,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-08T02:53:57.973821+00:00",
+      "last_check": "2026-12-08T09:40:56.132205+00:00",
+      "disabled_until": "",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
