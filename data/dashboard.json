@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T09:45:38.991606+00:00",
-  "last_run": "2026-12-08T09:37:32.922078+00:00",
-  "runs": 570,
+  "generated_at": "2026-12-08T10:34:10.635851+00:00",
+  "last_run": "2026-12-08T10:34:07.778433+00:00",
+  "runs": 571,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T15:52:41.733482+06:00",
-        "2026-12-08T16:07:41.733482+06:00",
-        "2026-12-08T16:22:41.733482+06:00",
         "2026-12-08T16:37:41.733482+06:00",
-        "2026-12-08T16:52:41.733482+06:00"
+        "2026-12-08T16:52:41.733482+06:00",
+        "2026-12-08T17:07:41.733482+06:00",
+        "2026-12-08T17:22:41.733482+06:00",
+        "2026-12-08T17:37:41.733482+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T16:00:00+06:00",
         "2026-12-08T18:05:00+06:00",
         "2026-12-08T19:59:00+06:00",
         "2026-12-08T21:54:00+06:00",
-        "2026-12-08T23:52:00+06:00"
+        "2026-12-08T23:52:00+06:00",
+        "2026-12-09T02:08:00+06:00"
       ],
       "success": 15,
       "fail": 96,
@@ -175,18 +175,18 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T15:55:54.965085+06:00",
-        "2026-12-08T16:10:54.965085+06:00",
-        "2026-12-08T16:25:54.965085+06:00",
         "2026-12-08T16:40:54.965085+06:00",
-        "2026-12-08T16:55:54.965085+06:00"
+        "2026-12-08T16:55:54.965085+06:00",
+        "2026-12-08T17:10:54.965085+06:00",
+        "2026-12-08T17:25:54.965085+06:00",
+        "2026-12-08T17:40:54.965085+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T16:09:00+06:00",
         "2026-12-08T17:53:00+06:00",
         "2026-12-08T20:00:00+06:00",
         "2026-12-08T21:55:00+06:00",
-        "2026-12-09T00:06:00+06:00"
+        "2026-12-09T00:06:00+06:00",
+        "2026-12-09T02:01:00+06:00"
       ],
       "success": 17,
       "fail": 89,
@@ -247,18 +247,18 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T16:00:38.885375+06:00",
-        "2026-12-08T16:15:38.885375+06:00",
-        "2026-12-08T16:30:38.885375+06:00",
         "2026-12-08T16:45:38.885375+06:00",
-        "2026-12-08T17:00:38.885375+06:00"
+        "2026-12-08T17:00:38.885375+06:00",
+        "2026-12-08T17:15:38.885375+06:00",
+        "2026-12-08T17:30:38.885375+06:00",
+        "2026-12-08T17:45:38.885375+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T15:57:00+06:00",
         "2026-12-08T20:01:00+06:00",
         "2026-12-08T23:36:00+06:00",
         "2026-12-09T03:32:00+06:00",
-        "2026-12-09T08:29:00+06:00"
+        "2026-12-09T08:29:00+06:00",
+        "2026-12-09T12:25:00+06:00"
       ],
       "success": 27,
       "fail": 78,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-08T02:53:48.594814+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T09:37:32.923132+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-08T10:34:07.780300+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Universal's Harry Potter park ad",
-    "NASA releases Roman telescope's first images",
     "UK sets date for under-16s social media ban",
+    "Universal's Harry Potter park ad",
     "Trump ties troop pullout to shutdown",
-    "Bird photography",
-    "Boreen daily trivia scores",
+    "NASA releases Roman telescope's first images",
+    "Unseasonably warm December weather",
+    "\"Met my spouse the traditional way\" meme",
     "Avengers: Doomsday UK fan event",
-    "Home Christmas tree decorating",
-    "Winter sunset photos",
-    "New York Times to buy Letterboxd"
+    "Michael Caine dies",
+    "Bird photography",
+    "Anthropic's Claude AI"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-08T10:34:10.268243+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-08T10:34:10.266501+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-08T10:34:09.497767+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-08T10:34:07.781468+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-08T10:34:07.780309+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #571 started (--only blogger)",
+      "created_at": "2026-12-08T10:34:07.778454+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo search cache hit: bing-images 'Iran war live' (4 result(s))",
       "created_at": "2026-12-08T09:44:25.164526+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'Iran war live' (0 result(s))",
-      "created_at": "2026-12-08T09:44:25.163634+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Iran war live'",
-      "created_at": "2026-12-08T09:44:25.161236+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Qatari vessel hit in Hormuz; air st'): https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg (page: https://www.tiktok.com/@travelingpersia/video/7716679061325581590 | One Hundred Days of the US Econo - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-08T09:44:24.952291+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (duplicate_photo - already posted): https://s.yimg.com/lo/mysterio/api/4096f6a99ee37cb44840d516bf3c16e426f4016e2610d27c532ddd313e36c363/",
-      "created_at": "2026-12-08T09:44:24.951483+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://s.yimg.com/lo/mysterio/api/4096f6a99ee37cb44840d516bf3c16e426f4016e2610d27c532ddd313e36c363/lightyear_networkapi/resizefill_w1200%3Bquality_80 REJECTED duplicate_photo",
-      "created_at": "2026-12-08T09:44:24.950712+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Qatari vessel hit in Hormuz; air st'): https://wallpapertag.com/wallpaper/full/e/f/1/10220450-iranian-wallpaper-1920x1080.jpg (page: https://www.msn.com/en-gb/weather/climate-change/tehran-iran-s-15-million-person-megacity-and-the-fo - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-08T09:44:24.949734+00:00",
       "card": ""
     }
   ]
