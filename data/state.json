@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 584,
-  "last_run": "2026-12-08T18:22:10.246502+00:00",
+  "runs": 585,
+  "last_run": "2026-12-08T18:34:05.471478+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 15,
+      "success": 16,
       "fail": 103,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T17:44:27.703704+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-08T18:34:36.047277+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 96,
+      "fail": 97,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T17:44:32.393875+00:00"
+      "last_run": "2026-12-08T18:34:42.795667+00:00"
     },
     "bbk177944": {
-      "success": 27,
+      "success": 28,
       "fail": 85,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T17:44:39.582265+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-08T18:34:49.049216+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-08T17:44:27.703707+00:00",
+    "Marko XD": "2026-12-08T18:34:36.047280+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-08T17:44:32.393878+00:00",
-    "bbk177944": "2026-12-08T17:44:39.582269+00:00"
+    "Ethan Mendoza": "2026-12-08T18:34:42.795670+00:00",
+    "bbk177944": "2026-12-08T18:34:49.049219+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-08",
-      "count": 15
+      "count": 16
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-08",
-      "count": 15
+      "count": 16
     },
     "bbk177944": {
       "date": "2026-12-08",
-      "count": 15
+      "count": 16
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-08T18:22:10.248357+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-08T18:34:05.472819+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,7 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 64,
-      "next_retry": ""
-    },
-    "bbk177944": {
-      "fails": 62,
-      "next_retry": ""
-    },
-    "Marko XD": {
-      "fails": 19,
+      "fails": 65,
       "next_retry": ""
     }
   },
@@ -714,6 +706,32 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDZEcGxJSjdSdDE3cTJFb3FKREFRVDM5cGQ4M0ZGNzl6SVBhb3FMMnZCRTdGRWtUbjg2MFpTbzZrSHNkX3RqZFowclA5OUhWTzhRNDVQT3FQaDN4SWk0dm5hUVRmVmRYb0x3WXZuQVozOXNpbXpMTTl3VHRwOEYzTi1GM2tPQmc0VVU1X2M0TmJ5c1VFWG1QREw4MTd0dUNYTm5ORVZkOTk0dkFYQVR1WmdhUloxb0hXOEMw0gHAAUFVX3lxTE9ZVTRBSlk1eGlmVUgtZ2dyQVN2ZU56NUNNRUg5YlBBYkhTM3h3cHNsMm5LQlVDeG9GQXFKYkJxeGdOU2llbnAzSUFkX1B1bnFhNXNFeGphbV9OVk1VcHpZQm5DRGQxQnVTcHBoRDRSZkFnQWprZm9sWXBZY0ViR29abUFSQ055dk90QTU4U1dxZTlaQm12Q2hNcndEUnM3UU5pQzhMS01TX2dGMTBpSVlGd2FYUGdFVUIwUUY1VlBCQQ?oc=5",
+        "hook": "🚨 The US just dropped a massive new wave of sanctions on Tehran live as tensions explode. This changes EVERYTHING.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T16:39:52.861265+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Navy discloses 14 suicides across carrier strike groups since Iran war began - CBS News",
+        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/NHL-on-CBS-Title-Card.jpg/1280px-NHL-on-CBS-Title-Card.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "photo_source": "wikimedia",
+        "photo_alt": "File:NHL-on-CBS-Title-Card.jpg",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTndKbm5MUkVQelBvakh4cVdCR09zU0lRYnNnT0lqOFVtWjBQdnU5WlRXSldoeC01VkdFQ0x5MVMzZW5MS0JsMlhkTlY2NjlONEpncWhCaUVwWGdTMWZtWWtGeEI5aEZNcXM0NW9iLXpGMUhWVldNek0wb256cjFWeGdabw?oc=5",
+        "hook": "14 suicides. That is the devastating toll hidden inside our carrier strike groups since the Iran war started. The Navy just released the numbers. Absolutely heartbreaking.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T16:41:08.093367+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -753,85 +771,9 @@
         "strict_photo": true,
         "prepared_at": "2026-12-08T16:44:40.479305+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: US unveils new sanctions against Tehran - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDZEcGxJSjdSdDE3cTJFb3FKREFRVDM5cGQ4M0ZGNzl6SVBhb3FMMnZCRTdGRWtUbjg2MFpTbzZrSHNkX3RqZFowclA5OUhWTzhRNDVQT3FQaDN4SWk0dm5hUVRmVmRYb0x3WXZuQVozOXNpbXpMTTl3VHRwOEYzTi1GM2tPQmc0VVU1X2M0TmJ5c1VFWG1QREw4MTd0dUNYTm5ORVZkOTk0dkFYQVR1WmdhUloxb0hXOEMw0gHAAUFVX3lxTE9ZVTRBSlk1eGlmVUgtZ2dyQVN2ZU56NUNNRUg5YlBBYkhTM3h3cHNsMm5LQlVDeG9GQXFKYkJxeGdOU2llbnAzSUFkX1B1bnFhNXNFeGphbV9OVk1VcHpZQm5DRGQxQnVTcHBoRDRSZkFnQWprZm9sWXBZY0ViR29abUFSQ055dk90QTU4U1dxZTlaQm12Q2hNcndEUnM3UU5pQzhMS01TX2dGMTBpSVlGd2FYUGdFVUIwUUY1VlBCQQ?oc=5",
-        "hook": "🚨 The US just dropped a massive new wave of sanctions on Tehran live as tensions explode. This changes EVERYTHING.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T16:39:52.861265+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Navy discloses 14 suicides across carrier strike groups since Iran war began - CBS News",
-        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/NHL-on-CBS-Title-Card.jpg/1280px-NHL-on-CBS-Title-Card.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "photo_source": "wikimedia",
-        "photo_alt": "File:NHL-on-CBS-Title-Card.jpg",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTndKbm5MUkVQelBvakh4cVdCR09zU0lRYnNnT0lqOFVtWjBQdnU5WlRXSldoeC01VkdFQ0x5MVMzZW5MS0JsMlhkTlY2NjlONEpncWhCaUVwWGdTMWZtWWtGeEI5aEZNcXM0NW9iLXpGMUhWVldNek0wb256cjFWeGdabw?oc=5",
-        "hook": "14 suicides. That is the devastating toll hidden inside our carrier strike groups since the Iran war started. The Navy just released the numbers. Absolutely heartbreaking.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T16:41:08.093367+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "og_image": {
-      "success": 5,
-      "failures": 17,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-08T02:53:57.973821+00:00",
-      "last_check": "2026-12-08T09:40:56.132205+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "article_images": {
-      "success": 5,
-      "failures": 357,
-      "consecutive": 40,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-08T02:53:58.034364+00:00",
-      "last_check": "2026-12-08T17:42:45.392765+00:00",
-      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
-      "status": "down"
-    },
-    "wikimedia": {
-      "success": 25,
-      "failures": 29,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-08T16:41:18.366987+00:00",
-      "last_check": "2026-12-08T16:41:35.438212+00:00",
-      "disabled_until": "2026-12-09T16:41:35.438222+00:00",
-      "status": "disabled"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "openverse": {
       "success": 1121,
       "failures": 24,
@@ -842,15 +784,15 @@
       "disabled_until": "2026-12-08T23:47:39.864069+00:00",
       "status": "down"
     },
-    "pixabay": {
-      "success": 1053,
-      "failures": 92,
+    "pexels": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-08T17:42:47.818981+00:00",
-      "last_check": "2026-12-08T17:42:47.818990+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "bing": {
       "success": 1333,
@@ -871,6 +813,56 @@
       "last_check": "2026-12-08T17:42:48.008506+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "og_image": {
+      "success": 5,
+      "failures": 17,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-08T02:53:57.973821+00:00",
+      "last_check": "2026-12-08T09:40:56.132205+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "pixabay": {
+      "success": 1053,
+      "failures": 92,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-08T17:42:47.818981+00:00",
+      "last_check": "2026-12-08T17:42:47.818990+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 25,
+      "failures": 29,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-08T16:41:18.366987+00:00",
+      "last_check": "2026-12-08T16:41:35.438212+00:00",
+      "disabled_until": "2026-12-09T16:41:35.438222+00:00",
+      "status": "disabled"
+    },
+    "article_images": {
+      "success": 5,
+      "failures": 357,
+      "consecutive": 40,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-08T02:53:58.034364+00:00",
+      "last_check": "2026-12-08T17:42:45.392765+00:00",
+      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
