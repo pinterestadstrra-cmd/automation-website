@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T11:42:38.908333+00:00",
-  "last_run": "2026-12-08T11:42:22.234870+00:00",
-  "runs": 574,
+  "generated_at": "2026-12-08T12:41:50.309244+00:00",
+  "last_run": "2026-12-08T12:41:35.899902+00:00",
+  "runs": 575,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T17:57:36.461023+06:00",
-        "2026-12-08T18:12:36.461023+06:00",
-        "2026-12-08T18:27:36.461023+06:00",
         "2026-12-08T18:42:36.461023+06:00",
-        "2026-12-08T18:57:36.461023+06:00"
+        "2026-12-08T18:57:36.461023+06:00",
+        "2026-12-08T19:12:36.461023+06:00",
+        "2026-12-08T19:27:36.461023+06:00",
+        "2026-12-08T19:42:36.461023+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T18:05:00+06:00",
         "2026-12-08T19:59:00+06:00",
         "2026-12-08T21:54:00+06:00",
         "2026-12-08T23:52:00+06:00",
-        "2026-12-09T02:08:00+06:00"
+        "2026-12-09T02:08:00+06:00",
+        "2026-12-09T04:02:00+06:00"
       ],
       "success": 15,
       "fail": 98,
@@ -175,18 +175,18 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T17:57:37.669638+06:00",
-        "2026-12-08T18:12:37.669638+06:00",
-        "2026-12-08T18:27:37.669638+06:00",
         "2026-12-08T18:42:37.669638+06:00",
-        "2026-12-08T18:57:37.669638+06:00"
+        "2026-12-08T18:57:37.669638+06:00",
+        "2026-12-08T19:12:37.669638+06:00",
+        "2026-12-08T19:27:37.669638+06:00",
+        "2026-12-08T19:42:37.669638+06:00"
       ],
       "next_post_times": [
-        "2026-12-08T17:53:00+06:00",
         "2026-12-08T20:00:00+06:00",
         "2026-12-08T21:55:00+06:00",
         "2026-12-09T00:06:00+06:00",
-        "2026-12-09T02:01:00+06:00"
+        "2026-12-09T02:01:00+06:00",
+        "2026-12-09T03:55:00+06:00"
       ],
       "success": 17,
       "fail": 91,
@@ -247,11 +247,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-08T17:57:38.801744+06:00",
-        "2026-12-08T18:12:38.801744+06:00",
-        "2026-12-08T18:27:38.801744+06:00",
         "2026-12-08T18:42:38.801744+06:00",
-        "2026-12-08T18:57:38.801744+06:00"
+        "2026-12-08T18:57:38.801744+06:00",
+        "2026-12-08T19:12:38.801744+06:00",
+        "2026-12-08T19:27:38.801744+06:00",
+        "2026-12-08T19:42:38.801744+06:00"
       ],
       "next_post_times": [
         "2026-12-08T20:01:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-08T02:53:48.594814+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-08T11:42:22.236053+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-08T12:41:35.901795+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Zelensky visits London",
-    "Trump ties troop pullout to shutdown",
+    "US government plane lands in Moscow",
+    "Saxony-Anhalt premier vote",
     "Universal's Harry Potter park ad",
     "NASA releases Roman telescope's first images",
     "Jun Maeda dies at 51",
+    "AI-generated games flood storefronts",
+    "\"Met my spouse the traditional way\" meme",
+    "Advent calendar day 7",
     "Home Christmas tree decorating",
-    "Bird photography",
-    "Navajo Code Talker Thomas Begay dies",
-    "Observer column on married Darcy",
-    "Record super El Niño impacts"
+    "Anthropic's Claude AI"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-08T12:41:50.020676+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-08T12:41:50.017592+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-08T12:41:49.799387+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-08T12:41:35.903145+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-08T12:41:35.901806+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #575 started (--only blogger)",
+      "created_at": "2026-12-08T12:41:35.899927+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-08T11:42:38.909756+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Zelensky visits London', 'Trump ties troop pullout to shutdown', \"Universal's Harry Potter park ad\", \"NASA releases Roman telescope's first images\", 'Jun Maeda dies at 51']",
+      "created_at": "2026-12-08T11:42:38.905390+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-12-08T11:42:33.321470+00:00",
       "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-08T11:42:33.319380+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-12-08T11:42:33.089998+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-08T11:42:22.236680+00:00",
-      "card": ""
-    },
-    {
-      "level": "error",
-      "message": "[health] Blogger refresh token missing - cannot publish",
-      "created_at": "2026-12-08T11:42:22.236060+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #574 started (--only bluesky)",
-      "created_at": "2026-12-08T11:42:22.234889+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-08T11:35:26.586854+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Zelensky visits London', 'Trump ties troop pullout to shutdown', \"Universal's Harry Potter park ad\", \"NASA releases Roman telescope's first images\", \"Teen indicted in chef's death\"]",
-      "created_at": "2026-12-08T11:35:26.577715+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-12-08T11:35:26.231050+00:00",
-      "card": ""
     }
   ]
 }
