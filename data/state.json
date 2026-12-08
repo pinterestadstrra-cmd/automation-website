@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 575,
-  "last_run": "2026-12-08T12:41:35.899902+00:00",
+  "runs": 576,
+  "last_run": "2026-12-08T12:52:58.251268+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 15,
-      "fail": 98,
+      "fail": 99,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-08T11:42:36.461021+00:00"
+      "last_run": "2026-12-08T12:53:16.710674+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 91,
+      "fail": 92,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-08T11:42:37.669637+00:00"
+      "last_run": "2026-12-08T12:58:31.922551+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 80,
+      "fail": 81,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-08T11:42:38.801742+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-08T13:06:11.296139+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-08T11:42:36.461023+00:00",
+    "Marko XD": "2026-12-08T12:53:16.710677+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-08T11:42:37.669638+00:00",
-    "bbk177944": "2026-12-08T11:42:38.801744+00:00"
+    "Ethan Mendoza": "2026-12-08T12:58:31.922553+00:00",
+    "bbk177944": "2026-12-08T13:06:11.296142+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-08",
-      "count": 10
+      "count": 11
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-08",
-      "count": 10
+      "count": 11
     },
     "bbk177944": {
       "date": "2026-12-08",
-      "count": 10
+      "count": 11
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-08T12:41:35.901795+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-08T12:52:58.252739+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 59,
+      "fails": 60,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 57,
+      "fails": 58,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 14,
+      "fails": 15,
       "next_retry": ""
     }
   },
@@ -717,27 +717,53 @@
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Ukraine war latest: Hegseth 'drafts order to halt aid' after Trump threat over US government shutdown - Sky News",
-        "photo_url": "https://pixabay.com/get/g4ac5ebf257b05d628305ccabf75739329d17fbadac26f22dfb413f88ebd0b04077eee164866da33a41d1007ac6752cb2048e8eb4c870dc5389584b60e6d1860e_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "headline": "Navy discloses 14 suicides across carrier strike groups since Iran war began - CBS News",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2RzMVNwQVZvVjFDYVBYYnlIQ2ExaEFZdjdmT19xZExvRTNvOWxoR1RFeFB3TDA5T2I2SEdhOExKNUp3Sk9MU2RuOFJRUUwya3JQbncwWV84ZWxsT0ZtcFN3Slc0N24xaUVfY2xiQjAyQ2RDS0MwcG00R1o5ZVI4bWNpb3BIS3I0?oc=5",
-        "hook": "WHOA. Hegseth reportedly drafted an order to HALT all Ukraine aid right after Trump’s shutdown threat?! This is a massive escalation.",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTndKbm5MUkVQelBvakh4cVdCR09zU0lRYnNnT0lqOFVtWjBQdnU5WlRXSldoeC01VkdFQ0x5MVMzZW5MS0JsMlhkTlY2NjlONEpncWhCaUVwWGdTMWZtWWtGeEI5aEZNcXM0NW9iLXpGMUhWVldNek0wb256cjFWeGdabw?oc=5",
+        "hook": "14 suicides across carrier strike groups since the Iran war started. This is the devastating human cost the Navy is finally admitting. We need to talk about this NOW.",
         "strict_photo": true,
-        "prepared_at": "2026-12-08T09:44:23.416846+00:00"
+        "prepared_at": "2026-12-08T13:02:48.402165+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Iran war live: Qatari vessel hit in Hormuz; air strikes hit Yemeni ports - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g0a37801f5fad205264a8ab94c8d9e0d5f3d4c30ab768ef728a1bc50f91209f30eb67c4b5d6db5855cfabe822e43feae68a6ab80b3d500c362e897037c4af0c01_1280.jpg",
+        "headline": "German state elects first far-right premier since World War II - NBC News",
+        "photo_url": "https://img.magnific.com/premium-photo/map-world-with-map-world-it_956920-103108.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "World",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHJOTU5JVnNyVXpUMVlnZ3pOS2RPSXNTTG5mOGdpY1JVSVlpLXQ0MFdJSzlOanNCZHM1NFBnbFlobFJFdVZvZEdUX205LVBMa2k2b0hlZjBDY3hOWGJZQW51dWhyQkpfRWV6bDZYVDg5RkVwT2tZdUZma01HRkRpQ2E1ekN4cmdINm9nRS0tUDRlaUFMdXMzWDI2QVM1eDBoWFdiaVRSS0E2SDVkRldYR1Jn?oc=5",
+        "hook": "History just shattered in Germany. For the first time since WWII, a far-right premier has been elected. I did NOT think I'd see this happen today. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T13:06:03.496494+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’ - The Guardian",
+        "photo_url": "http://i.huffpost.com/gen/4977388/images/o-UKRAINE-facebook.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’ - The Guardian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
+        "hook": "Zelenskyy just dropped a bombshell: Russia is officially at its weakest on the battlefield in years. Is the tide finally turning?",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T12:57:04.510683+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Qatari vessel hit in Hormuz; air strikes target Yemeni ports - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/gbf1582d4405bfa0a239dfa9ae39579acb019a520b217ee38ad97d6726a56deea524aa5324df5cd08eb027d83f87be3fe86cf99027468d59a9cb6e4053748a676_1280.jpg",
         "photo_source": "pixabay",
         "photo_alt": "hormuz island, beach, iran, hormozgan province, sea, nature, tourist attraction",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDZEcGxJSjdSdDE3cTJFb3FKREFRVDM5cGQ4M0ZGNzl6SVBhb3FMMnZCRTdGRWtUbjg2MFpTbzZrSHNkX3RqZFowclA5OUhWTzhRNDVQT3FQaDN4SWk0dm5hUVRmVmRYb0x3WXZuQVozOXNpbXpMTTl3VHRwOEYzTi1GM2tPQmc0VVU1X2M0TmJ5c1VFWG1QREw4MTd0dUNYTm5ORVZkOTk0dkFYQVR1WmdhUloxb0hXOEMw0gHAAUFVX3lxTE9ZVTRBSlk1eGlmVUgtZ2dyQVN2ZU56NUNNRUg5YlBBYkhTM3h3cHNsMm5LQlVDeG9GQXFKYkJxeGdOU2llbnAzSUFkX1B1bnFhNXNFeGphbV9OVk1VcHpZQm5DRGQxQnVTcHBoRDRSZkFnQWprZm9sWXBZY0ViR29abUFSQ055dk90QTU4U1dxZTlaQm12Q2hNcndEUnM3UU5pQzhMS01TX2dGMTBpSVlGd2FYUGdFVUIwUUY1VlBCQQ?oc=5",
-        "hook": "This is escalating fast. A Qatari vessel just got hit in the Strait of Hormuz and massive airstrikes are pounding Yemeni ports right now.",
+        "hook": "WHOA. This is escalating fast. A Qatari vessel just got hit in the Hormuz strait and air strikes are hammering Yemeni ports right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-08T09:45:37.060200+00:00"
+        "prepared_at": "2026-12-08T12:58:27.282121+00:00"
       }
     ],
     "Marko XD": [
@@ -765,42 +791,36 @@
         "strict_photo": true,
         "prepared_at": "2026-12-08T10:46:18.595189+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’ - The Guardian",
-        "photo_url": "http://i.huffpost.com/gen/4977388/images/o-UKRAINE-facebook.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’ - The Guardian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
-        "hook": "Zelenskyy just dropped a massive claim: Russia is currently at its weakest on the battlefield in years. Is this the turning point we've been waiting for?",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T09:39:18.725296+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits - AP News",
-        "photo_url": "https://pixabay.com/get/gdf2957bace23536d5cfd46d1deee4f777515e0c25560ac8ef58e49a330473e8d6d78668120d7f0189c734169468e9207_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "aircraft, supersonic fighter, flying, flight, jet aircraft, fighter jet, bomber, long range bomber, rockwell b 1 lancer, air force, united states air force, aircraft, aircraft, aircraft, aircraft, flight, flight, fighter jet, fighter jet, fighter jet, fighter jet, fighter jet, bomber, air force, air force, air force",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-        "hook": "Major shift! Andy Burnham says Britain is about to send MORE long-range missiles to Ukraine as Zelenskyy visits London. This changes everything on the frontline.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T09:40:52.889800+00:00"
-      }
     ]
   },
   "photo_sources": {
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "pixabay": {
-      "success": 972,
-      "failures": 87,
+      "success": 1006,
+      "failures": 88,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-08T10:46:13.270236+00:00",
-      "last_check": "2026-12-08T10:46:13.270252+00:00",
+      "last_success": "2026-12-08T13:05:06.596050+00:00",
+      "last_check": "2026-12-08T13:05:06.596061+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 1282,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-08T13:05:06.397505+00:00",
+      "last_check": "2026-12-08T13:05:06.397519+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -814,15 +834,15 @@
       "disabled_until": "",
       "status": "down"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+    "wikimedia": {
+      "success": 17,
+      "failures": 26,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-07T15:50:08.009014+00:00",
+      "last_check": "2026-12-08T02:53:48.878165+00:00",
+      "disabled_until": "2026-12-08T15:50:46.450350+00:00",
+      "status": "down"
     },
     "openverse": {
       "success": 1121,
@@ -834,53 +854,33 @@
       "disabled_until": "2026-12-08T23:47:39.864069+00:00",
       "status": "down"
     },
-    "unsplash": {
+    "article_images": {
+      "success": 5,
+      "failures": 347,
+      "consecutive": 30,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-08T02:53:58.034364+00:00",
+      "last_check": "2026-12-08T13:05:03.647150+00:00",
+      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
+      "status": "down"
+    },
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
     "bing": {
-      "success": 1259,
+      "success": 1282,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-08T10:46:13.568455+00:00",
-      "last_check": "2026-12-08T10:46:13.568482+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 5,
-      "failures": 340,
-      "consecutive": 23,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-08T02:53:58.034364+00:00",
-      "last_check": "2026-12-08T10:44:36.099709+00:00",
-      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
-      "status": "down"
-    },
-    "wikimedia": {
-      "success": 17,
-      "failures": 26,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-07T15:50:08.009014+00:00",
-      "last_check": "2026-12-08T02:53:48.878165+00:00",
-      "disabled_until": "2026-12-08T15:50:46.450350+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 1259,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-08T10:46:13.404445+00:00",
-      "last_check": "2026-12-08T10:46:13.404460+00:00",
+      "last_success": "2026-12-08T13:05:06.541556+00:00",
+      "last_check": "2026-12-08T13:05:06.541574+00:00",
       "disabled_until": "",
       "status": "up"
     }
