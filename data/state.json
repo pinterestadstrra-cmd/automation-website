@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 567,
-  "last_run": "2026-12-08T07:57:08.681395+00:00",
+  "runs": 568,
+  "last_run": "2026-12-08T08:15:35.930054+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 15,
-      "fail": 94,
+      "fail": 95,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-08T06:45:24.721591+00:00"
+      "last_run": "2026-12-08T08:15:52.622339+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 87,
+      "fail": 88,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-08T06:45:27.383632+00:00"
+      "last_run": "2026-12-08T08:15:54.046248+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 76,
+      "fail": 77,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-08T06:45:30.170022+00:00"
+      "last_run": "2026-12-08T08:15:55.497353+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-08T06:45:24.721597+00:00",
+    "Marko XD": "2026-12-08T08:15:52.622342+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-08T06:45:27.383638+00:00",
-    "bbk177944": "2026-12-08T06:45:30.170028+00:00"
+    "Ethan Mendoza": "2026-12-08T08:15:54.046251+00:00",
+    "bbk177944": "2026-12-08T08:15:55.497357+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-08",
-      "count": 6
+      "count": 7
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-08",
-      "count": 6
+      "count": 7
     },
     "bbk177944": {
       "date": "2026-12-08",
-      "count": 6
+      "count": 7
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-08T07:57:08.682623+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-08T08:15:35.931514+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 55,
+      "fails": 56,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 53,
+      "fails": 54,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 10,
+      "fails": 11,
       "next_retry": ""
     }
   },
@@ -794,53 +794,13 @@
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 1223,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-08T06:45:10.995461+00:00",
-      "last_check": "2026-12-08T06:45:10.995477+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "article_images": {
+    "og_image": {
       "success": 5,
-      "failures": 327,
-      "consecutive": 10,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-08T02:53:58.034364+00:00",
-      "last_check": "2026-12-08T06:43:13.884597+00:00",
-      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 1121,
-      "failures": 24,
-      "consecutive": 4,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-07T23:47:13.871475+00:00",
-      "last_check": "2026-12-08T02:53:57.307568+00:00",
-      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 1223,
-      "failures": 0,
+      "failures": 16,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-08T06:45:10.819183+00:00",
-      "last_check": "2026-12-08T06:45:10.819196+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-08T02:53:57.973821+00:00",
+      "last_check": "2026-12-08T02:53:57.973832+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -854,13 +814,33 @@
       "disabled_until": "2026-12-08T15:50:46.450350+00:00",
       "status": "down"
     },
-    "og_image": {
-      "success": 5,
-      "failures": 16,
+    "bing": {
+      "success": 1223,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-08T02:53:57.973821+00:00",
-      "last_check": "2026-12-08T02:53:57.973832+00:00",
+      "last_error": "",
+      "last_success": "2026-12-08T06:45:10.995461+00:00",
+      "last_check": "2026-12-08T06:45:10.995477+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 911,
+      "failures": 82,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-08T06:45:10.678353+00:00",
+      "last_check": "2026-12-08T06:45:10.678366+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 1223,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-08T06:45:10.819183+00:00",
+      "last_check": "2026-12-08T06:45:10.819196+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -874,15 +854,35 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 911,
-      "failures": 82,
+    "openverse": {
+      "success": 1121,
+      "failures": 24,
+      "consecutive": 4,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-07T23:47:13.871475+00:00",
+      "last_check": "2026-12-08T02:53:57.307568+00:00",
+      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
+      "status": "down"
+    },
+    "article_images": {
+      "success": 5,
+      "failures": 327,
+      "consecutive": 10,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-08T02:53:58.034364+00:00",
+      "last_check": "2026-12-08T06:43:13.884597+00:00",
+      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
+      "status": "down"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-08T06:45:10.678353+00:00",
-      "last_check": "2026-12-08T06:45:10.678366+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
