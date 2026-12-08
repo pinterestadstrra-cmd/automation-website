@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 582,
-  "last_run": "2026-12-08T17:10:16.369389+00:00",
+  "runs": 583,
+  "last_run": "2026-12-08T17:37:47.277760+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 15,
-      "fail": 102,
+      "fail": 103,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T16:39:39.268245+00:00"
+      "last_run": "2026-12-08T17:44:27.703704+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 95,
+      "fail": 96,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T16:41:12.160239+00:00"
+      "last_run": "2026-12-08T17:44:32.393875+00:00"
     },
     "bbk177944": {
       "success": 27,
-      "fail": 84,
+      "fail": 85,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-08T16:44:44.433695+00:00"
+      "last_run": "2026-12-08T17:44:39.582265+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-08T16:39:39.268251+00:00",
+    "Marko XD": "2026-12-08T17:44:27.703707+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-08T16:41:12.160242+00:00",
-    "bbk177944": "2026-12-08T16:44:44.433701+00:00"
+    "Ethan Mendoza": "2026-12-08T17:44:32.393878+00:00",
+    "bbk177944": "2026-12-08T17:44:39.582269+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-08",
-      "count": 14
+      "count": 15
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-08",
-      "count": 14
+      "count": 15
     },
     "bbk177944": {
       "date": "2026-12-08",
-      "count": 14
+      "count": 15
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-08T17:10:16.370454+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-08T17:37:47.283711+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 63,
+      "fails": 64,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 61,
+      "fails": 62,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 18,
+      "fails": 19,
       "next_retry": ""
     }
   },
@@ -717,27 +717,41 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William - BBC",
-        "photo_url": "https://wallpapers.com/images/hd/shadow-the-hedgehog-poster-oxhfh4grxexhctw1.jpg",
+        "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began - CNBC",
+        "photo_url": "https://media.sailthru.com/composer/images/sailthru-prod-5r8/editor_images/adac8c98-8ad8-4ca8-90f2-f772d208caab.png",
         "photo_source": "bing-images",
-        "photo_alt": "Shadow",
+        "photo_alt": "CNBC",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jbWxJbXNLcG8yc3JEWVNkdjZtelpSLXNFRlZxZDJMdjgyUUJRdFNzbnZoSHpiY3NDMVNaQlFraUhiU3hsLThIbXFTSWx1SVJPLWNWY0M0eGpmdGc?oc=5",
-        "hook": "UK is sending MORE Storm Shadow missiles to Ukraine as Zelensky just met with the PM and Prince William! 🚀🇬🇧",
+        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeWM0cGh4NzU3dTZWal9lSDZ5TU10MXc2RjV4RkdQSDBrUTlEcDZROTM1SXZ5ajAzLUZxbmg0akFidUhMZFJJRXM4V2ppMkVjV0M0N1ItSndpekdhekxRTWhJa1FiMnpvZ3dQZVVOV2lYNGZFVFV6Nks1aHRBUdIBgwFBVV95cUxOaHJVV25NZDFRU1ZjY2pTNkxId1BjdzdkTnpuaUh5bUd4Slc4bnJNTHgwSlpTZ2NNUTB4U1BpN2FoNDdCM2s0SzVEU090LWZiYk84SFduQnNWckpsNS1KSUdzTHFjQWlkSDNFRW5zTVJnNm8td2dUR2dWY2pMcDIxOUNWbw?oc=5",
+        "hook": "14 suicides. That’s the devastating toll on Navy service members deployed on aircraft carriers since the Iran war started. The numbers are finally out, and they are heartbreaking.",
         "strict_photo": true,
-        "prepared_at": "2026-12-08T14:19:25.058417+00:00"
+        "prepared_at": "2026-12-08T17:41:35.853796+00:00"
       },
       {
         "topic": "war news",
-        "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began - CNBC",
-        "photo_url": "https://hrwf.eu/wp-content/uploads/2025/02/Map-Iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "headline": "Far Right Party to Lead a German Eastern State for First Time Since World War II - Bloomberg",
+        "photo_url": "https://pixabay.com/get/gd236b737d87ae03d38864c59d0c0d958d10a2d6bf98735de0cac0b1dc548a896492232a8a8e59233dc018d5ba8359e2e3a04483408ddeee08a5cf990c8673421_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "arrows, barren, nature, direction, road, road sign, street, left, right, desert, landscape, arid, dry, land, rural, countryside",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeWM0cGh4NzU3dTZWal9lSDZ5TU10MXc2RjV4RkdQSDBrUTlEcDZROTM1SXZ5ajAzLUZxbmg0akFidUhMZFJJRXM4V2ppMkVjV0M0N1ItSndpekdhekxRTWhJa1FiMnpvZ3dQZVVOV2lYNGZFVFV6Nks1aHRBUdIBgwFBVV95cUxOaHJVV25NZDFRU1ZjY2pTNkxId1BjdzdkTnpuaUh5bUd4Slc4bnJNTHgwSlpTZ2NNUTB4U1BpN2FoNDdCM2s0SzVEU090LWZiYk84SFduQnNWckpsNS1KSUdzTHFjQWlkSDNFRW5zTVJnNm8td2dUR2dWY2pMcDIxOUNWbw?oc=5",
-        "hook": "14 suicides on U.S. aircraft carriers since the Iran war started. This is a devastating crisis the Navy is desperately trying to address.",
+        "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWTRHeTZzOHp0eTYtVjNaaTdBNmFuS0NaQzdiYk1IN3Y3NEwwNnRXbUZLVEZPcG1WTHVkQWZCTWhGMG1UZVE2blBzZW1rWW9VY29aU0tNVTJQUW9OTHlRSU1yQmd3b0JsOHUycDl1Wm1zVm11YjdydG8zM21YenlxWER3VkpKSkoxeVVHRWVyY0o5aDBXdE5ZcER3eGpxclp3bGRuLW15ZFFIZ0tkb0hmY0JUNGFFVGxnc3pDdWE5bHQxRmhkMGw0N2l2dWNnQms?oc=5",
+        "hook": "History just shattered in Germany. A far-right party is about to lead an eastern state for the first time since WWII. I did NOT see this coming.",
         "strict_photo": true,
-        "prepared_at": "2026-12-08T14:20:25.199036+00:00"
+        "prepared_at": "2026-12-08T17:44:20.645625+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "'It's time to switch off something in Russia,' Zelenskyy says in response - Sky News",
+        "photo_url": "https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
+        "hook": "Zelenskyy just dropped a massive warning: \"It's time to switch off something in Russia.\" 🚨 This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-08T16:44:40.479305+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -765,52 +779,16 @@
         "strict_photo": true,
         "prepared_at": "2026-12-08T16:41:08.093367+00:00"
       }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Watch live: Senate Dems take aim at Iran war funding as shutdown deadline looms - The Hill",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/111th_US_Senate_class_photo.jpg/500px-111th_US_Senate_class_photo.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Senate",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnhHX3ZGOGFzSnQtdk9PbnhpN19rbTJLZUZQcUQwN0JkcWdkZmVVSVpUN1RVTEsza1Y1TW9wX012V2lfdGZIUVhsek9pS0Z0YlhOWFoxNHRSQ0RhVHhIa20tTm11ZjFwQ0hUWDYtNkdJVERpa3c3SmpobFpVemtBdTFRaktQTE5naHVtLU9lS3NNcFB1TFh1S0FtdEpqVjNxOHVuemJIWWNwZGtNYzFDY0UyTkxSRWlOeHd5NGN3Y1kyeHPSAcgBQVVfeXFMT2xXMXpPSlI2U3l2MFFIdElhaFptSERhZ2pNZmw3Sm8ta0ZBOHBsSFZJSEYzbTZkZ1NaV2JpMUZnNjFQM3ptZlNncEhyLWVNRGV2dm1PbGM4cTJiaHk5OHd1OXhQMXRRM0liS3J1dmJrZzhuVjdtSjB6OEwxWEpjRURKX2lJdk5KOGVkNXFOWm1Bb0Vqb28xRTNFQkN2RGhoZ3l3cWdHNDVPRGtHQmpBaWtsWWtEUHhZRU91Zm9LeGlZNC04VmhvNEc?oc=5",
-        "hook": "Senate Dems are moving to BLOCK Iran",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T16:42:13.422246+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "'It's time to switch off something in Russia,' Zelenskyy says in response - Sky News",
-        "photo_url": "https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFJuU3hUQXdSbzZOSjB1UWk4d2xqMFB4TnNHaVpnVXNPUjBuelBCQVhVWVN6UHN0OU5ReTdDaGVSYTQzZnBDZjlsSUFocnlhbkZheUlBRTRMbDBYUlE4Y2YwcWdvaFowNXMxSXhSZUNxY1ZqbHl5ZVB1dlNtUVJrbXJEU3hVYmx4bHdYNWRydVd3bWRpa0xNV3hQNHg0Z0pWSUdNRHZkZ0pxZ0M2UnAwTUhWajdWYS1IUlFn?oc=5",
-        "hook": "Zelenskyy just dropped a massive warning: \"It's time to switch off something in Russia.\" 🚨 This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-08T16:44:40.479305+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 1316,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-08T16:42:28.426305+00:00",
-      "last_check": "2026-12-08T16:42:28.426316+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
@@ -824,25 +802,15 @@
       "disabled_until": "",
       "status": "down"
     },
-    "openverse": {
-      "success": 1121,
-      "failures": 24,
-      "consecutive": 4,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-07T23:47:13.871475+00:00",
-      "last_check": "2026-12-08T02:53:57.307568+00:00",
-      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
+    "article_images": {
+      "success": 5,
+      "failures": 357,
+      "consecutive": 40,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-08T02:53:58.034364+00:00",
+      "last_check": "2026-12-08T17:42:45.392765+00:00",
+      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
       "status": "down"
-    },
-    "bing": {
-      "success": 1316,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-08T16:42:28.754185+00:00",
-      "last_check": "2026-12-08T16:42:28.754198+00:00",
-      "disabled_until": "",
-      "status": "up"
     },
     "wikimedia": {
       "success": 25,
@@ -854,33 +822,53 @@
       "disabled_until": "2026-12-09T16:41:35.438222+00:00",
       "status": "disabled"
     },
-    "article_images": {
-      "success": 5,
-      "failures": 354,
-      "consecutive": 37,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-08T02:53:58.034364+00:00",
-      "last_check": "2026-12-08T16:42:14.551776+00:00",
-      "disabled_until": "2026-12-09T03:15:50.475704+00:00",
-      "status": "down"
-    },
-    "pexels": {
+    "unsplash": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
+    "openverse": {
+      "success": 1121,
+      "failures": 24,
+      "consecutive": 4,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-07T23:47:13.871475+00:00",
+      "last_check": "2026-12-08T02:53:57.307568+00:00",
+      "disabled_until": "2026-12-08T23:47:39.864069+00:00",
+      "status": "down"
+    },
     "pixabay": {
-      "success": 1038,
-      "failures": 90,
+      "success": 1053,
+      "failures": 92,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-08T16:42:28.261325+00:00",
-      "last_check": "2026-12-08T16:42:28.261338+00:00",
+      "last_success": "2026-12-08T17:42:47.818981+00:00",
+      "last_check": "2026-12-08T17:42:47.818990+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1333,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-08T17:42:48.349652+00:00",
+      "last_check": "2026-12-08T17:42:48.349670+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 1333,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-08T17:42:48.008495+00:00",
+      "last_check": "2026-12-08T17:42:48.008506+00:00",
       "disabled_until": "",
       "status": "up"
     }
