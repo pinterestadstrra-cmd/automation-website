@@ -1,6 +1,84 @@
 [
   {
     "level": "info",
+    "message": "health check done: 6/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-09T03:04:12.252579+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-09T03:04:12.251389+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-09T03:04:12.250426+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-09T03:04:12.249419+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-09T03:04:12.248367+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-09T03:04:12.247314+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia up (ok)",
+    "created_at": "2026-12-09T03:04:12.246235+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-09T03:04:12.245174+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-09T03:04:12.244022+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-09T03:04:12.242535+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-09T03:04:11.585962+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-09T03:04:11.340737+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: wikimedia - answering again",
+    "created_at": "2026-12-09T03:04:09.254927+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-09T02:45:01.430749+00:00",
     "card": ""
@@ -2919,84 +2997,6 @@
     "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-08T22:58:44.119447+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "trending (bluesky): [\"Shows to watch instead of HBO's Harry Potter\", \"Israel's treatment of Palestinians\", 'Fetterman on AOC Senate run', 'Frank Miller reportedly dies', 'Avengers: Doomsday teaser']",
-    "created_at": "2026-12-08T22:58:44.114416+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "no card due - nothing published this run",
-    "created_at": "2026-12-08T22:58:44.031350+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "ai health: groq ok (openai/gpt-oss-120b)",
-    "created_at": "2026-12-08T22:58:44.029210+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-    "created_at": "2026-12-08T22:58:43.584886+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-    "created_at": "2026-12-08T22:58:40.805337+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "[health] No Bluesky accounts - posts and replies are skipped",
-    "created_at": "2026-12-08T22:58:40.804378+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "worker run #593 started (--only blogger)",
-    "created_at": "2026-12-08T22:58:40.802779+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "worker run finished",
-    "created_at": "2026-12-08T22:41:21.649376+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "trending (bluesky): ['Avengers: Doomsday teaser', \"Shows to watch instead of HBO's Harry Potter\", 'Frank Miller reportedly dies', 'Trump ties troop pullout to shutdown', 'Fetterman on AOC Senate run']",
-    "created_at": "2026-12-08T22:41:21.643351+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
-    "created_at": "2026-12-08T22:41:21.617794+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "info",
-    "message": "card 'bbk177944': run failed (2/2 retries) - next retry at 05:11 Dhaka",
-    "created_at": "2026-12-08T22:41:21.616614+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "warning",
-    "message": "card 'bbk177944': Bluesky login failed for bbk177944.bsky.social - check the app password",
-    "created_at": "2026-12-08T22:41:21.615372+00:00",
-    "card": "bbk177944"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for bbk177944.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-08T22:41:21.613452+00:00",
     "card": ""
   }
 ]

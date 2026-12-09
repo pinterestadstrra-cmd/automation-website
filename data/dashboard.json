@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:45:01.428670+00:00",
+  "generated_at": "2026-12-09T03:04:12.601154+00:00",
   "last_run": "2026-12-09T02:44:57.859227+00:00",
   "runs": 599,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T08:56:15.184050+06:00",
         "2026-12-09T09:11:15.184050+06:00",
         "2026-12-09T09:26:15.184050+06:00",
         "2026-12-09T09:41:15.184050+06:00",
-        "2026-12-09T09:56:15.184050+06:00"
+        "2026-12-09T09:56:15.184050+06:00",
+        "2026-12-09T10:11:15.184050+06:00"
       ],
       "next_post_times": [
         "2026-12-09T10:07:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T08:56:18.899912+06:00",
         "2026-12-09T09:11:18.899912+06:00",
         "2026-12-09T09:26:18.899912+06:00",
         "2026-12-09T09:41:18.899912+06:00",
-        "2026-12-09T09:56:18.899912+06:00"
+        "2026-12-09T09:56:18.899912+06:00",
+        "2026-12-09T10:11:18.899912+06:00"
       ],
       "next_post_times": [
         "2026-12-09T10:00:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T08:59:22.144321+06:00",
         "2026-12-09T09:14:22.144321+06:00",
         "2026-12-09T09:29:22.144321+06:00",
         "2026-12-09T09:44:22.144321+06:00",
-        "2026-12-09T09:59:22.144321+06:00"
+        "2026-12-09T09:59:22.144321+06:00",
+        "2026-12-09T10:14:22.144321+06:00"
       ],
       "next_post_times": [
         "2026-12-09T12:25:00+06:00",
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,11 +363,11 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 5,
+      "status": "up",
+      "success": 6,
       "failures": 17,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-08T02:53:57.973821+00:00",
+      "last_success": "2026-12-09T03:04:11.288834+00:00",
       "disabled_until": ""
     },
     {
@@ -352,7 +375,7 @@
       "label": "Pixabay",
       "status": "down",
       "success": 1113,
-      "failures": 100,
+      "failures": 101,
       "last_error": "HTTP 400",
       "last_success": "2026-12-09T02:11:29.318955+00:00",
       "disabled_until": ""
@@ -370,41 +393,41 @@
     {
       "name": "wikimedia",
       "label": "Wikimedia Commons",
-      "status": "disabled",
-      "success": 25,
+      "status": "up",
+      "success": 26,
       "failures": 29,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-08T16:41:18.366987+00:00",
-      "disabled_until": "2026-12-09T16:41:35.438222+00:00"
+      "last_success": "2026-12-09T03:04:09.254915+00:00",
+      "disabled_until": ""
     },
     {
       "name": "openverse",
       "label": "Openverse",
       "status": "up",
-      "success": 1136,
+      "success": 1137,
       "failures": 24,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-09T02:13:08.498022+00:00",
+      "last_success": "2026-12-09T03:04:10.247277+00:00",
       "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 1392,
+      "success": 1393,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-09T02:13:08.815683+00:00",
+      "last_success": "2026-12-09T03:04:10.675316+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 1392,
+      "success": 1393,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-09T02:13:08.692879+00:00",
+      "last_success": "2026-12-09T03:04:10.391293+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 5,
+      "status": "up",
+      "success": 6,
       "failures": 372,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-08T02:53:58.034364+00:00",
-      "disabled_until": "2026-12-09T03:15:50.475704+00:00"
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-08T02:53:48.594814+00:00",
+  "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2026-12-09T02:44:57.860818+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-09T03:04:12.602415+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-09T03:04:12.603700+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,109 @@
     "open": false
   },
   "trending": [
-    "Nancy Pelosi gives farewell address",
     "White House ballroom lacks bathrooms",
-    "Shows to watch instead of HBO's Harry Potter",
     "Frank Miller reportedly dies",
-    "Avengers: Doomsday teaser",
+    "Fetterman on AOC Senate run",
+    "Obama's favorite books of 2026",
+    "Shows to watch instead of HBO's Harry Potter",
     "Jim Cramer's on-air meltdown over Nvidia",
+    "Unhinged job advice prompt",
     "Home Christmas tree decorating",
-    "Unseasonably warm December weather",
-    "UnitedHealth reports $4.1 billion profit",
-    "NASA releases Roman telescope's first images"
+    "NASA releases Roman telescope's first images",
+    "Teen indicted in chef's death"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 6/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-09T03:04:12.252579+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-09T03:04:12.251389+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-09T03:04:12.250426+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-09T03:04:12.249419+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-09T03:04:12.248367+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-09T03:04:12.247314+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia up (ok)",
+      "created_at": "2026-12-09T03:04:12.246235+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-09T03:04:12.245174+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-09T03:04:12.244022+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-09T03:04:12.242535+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-09T03:04:11.585962+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-09T03:04:11.340737+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: wikimedia - answering again",
+      "created_at": "2026-12-09T03:04:09.254927+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T02:45:01.430749+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Nancy Pelosi gives farewell address', 'White House ballroom lacks bathrooms', \"Shows to watch instead of HBO's Harry Potter\", 'Frank Miller reportedly dies', 'Avengers: Doomsday teaser']",
+      "created_at": "2026-12-09T02:45:01.425571+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -665,96 +790,6 @@
       "level": "info",
       "message": "prepared ready post: 'Ukraine war briefing: Zelenskyy frets about public morale as' for card 'bbk177944' (queue now 2)",
       "created_at": "2026-12-09T02:14:15.137116+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Zelenskyy frets about public morale as' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-09T02:14:11.959682+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-09T02:14:11.949741+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Ukraine war briefing: Zelenskyy frets about public morale as': https://media-storage.informat.ro/6b1506c319d32_shutterstock_2479560345.jpg (from bing-images, query 'Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian', page: https://www.khaama.com/us-europe-ukraine-russia-peace-talks/ | Ukraine needs funds worth €82.4 billi - matches 2 key entities (russia, ukraine))",
-      "created_at": "2026-12-09T02:14:11.948481+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://media-storage.informat.ro/6b1506c319d32_shutterstock_2479560345.jpg ACCEPTED vision_ok",
-      "created_at": "2026-12-09T02:14:11.947188+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Ukraine war briefing: Zelenskyy frets about public' (. The photo shows the flag of Ukraine, which directly represents the country mentioned in the news headline about the war in Ukraine.)",
-      "created_at": "2026-12-09T02:14:11.942033+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: Zelenskyy frets about public morale as'",
-      "created_at": "2026-12-09T02:13:08.819390+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: Zelenskyy frets about public morale as'",
-      "created_at": "2026-12-09T02:13:08.695089+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Ukraine war briefing: Zelenskyy frets about public morale as'",
-      "created_at": "2026-12-09T02:13:08.498059+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: search HTTP 400 for 'Ukraine war briefing: Zelenskyy frets about public morale as'",
-      "created_at": "2026-12-09T02:13:07.993396+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmZ0QWgwUzc1SXpxOEN2QmI2aUkwcmVXc01YVkFrSDZCOU5 (Google News page did not resolve)",
-      "created_at": "2026-12-09T02:13:07.866331+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Zelenskyy frets about public morale as' - rejected (no og:image)",
-      "created_at": "2026-12-09T02:13:07.722821+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmZ0QWgwUzc1SXpxOEN2QmI2aUkwcmVXc01YVkFrSDZCOU5uR1FSUWZIWW5oclE2aFh) - skipping, og:image would be the logo",
-      "created_at": "2026-12-09T02:13:07.720200+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Here's how much Trump's Iran war has cost American household' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-09T02:13:07.440098+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Navy discloses 14 suicides by service members since start of' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-09T02:13:07.438819+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'U.S. Navy reports 14 suicides among service members deployed' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-09T02:13:07.437421+00:00",
       "card": ""
     }
   ]
