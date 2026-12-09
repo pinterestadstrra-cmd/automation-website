@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T05:18:14.055128+00:00",
-  "last_run": "2026-12-09T05:12:17.990300+00:00",
-  "runs": 602,
+  "generated_at": "2026-12-09T06:11:34.379736+00:00",
+  "last_run": "2026-12-09T06:11:32.543186+00:00",
+  "runs": 603,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T11:31:55.048838+06:00",
-        "2026-12-09T11:46:55.048838+06:00",
-        "2026-12-09T12:01:55.048838+06:00",
         "2026-12-09T12:16:55.048838+06:00",
-        "2026-12-09T12:31:55.048838+06:00"
+        "2026-12-09T12:31:55.048838+06:00",
+        "2026-12-09T12:46:55.048838+06:00",
+        "2026-12-09T13:01:55.048838+06:00",
+        "2026-12-09T13:16:55.048838+06:00"
       ],
       "next_post_times": [
-        "2026-12-09T12:01:00+06:00",
         "2026-12-09T13:56:00+06:00",
         "2026-12-09T15:50:00+06:00",
         "2026-12-09T18:06:00+06:00",
-        "2026-12-09T20:03:00+06:00"
+        "2026-12-09T20:03:00+06:00",
+        "2026-12-09T22:08:00+06:00"
       ],
       "success": 17,
       "fail": 111,
@@ -175,18 +175,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T11:31:55.793541+06:00",
-        "2026-12-09T11:46:55.793541+06:00",
-        "2026-12-09T12:01:55.793541+06:00",
         "2026-12-09T12:16:55.793541+06:00",
-        "2026-12-09T12:31:55.793541+06:00"
+        "2026-12-09T12:31:55.793541+06:00",
+        "2026-12-09T12:46:55.793541+06:00",
+        "2026-12-09T13:01:55.793541+06:00",
+        "2026-12-09T13:16:55.793541+06:00"
       ],
       "next_post_times": [
-        "2026-12-09T11:54:00+06:00",
         "2026-12-09T14:10:00+06:00",
         "2026-12-09T16:04:00+06:00",
         "2026-12-09T17:59:00+06:00",
-        "2026-12-09T20:07:00+06:00"
+        "2026-12-09T20:07:00+06:00",
+        "2026-12-09T21:51:00+06:00"
       ],
       "success": 17,
       "fail": 106,
@@ -247,11 +247,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T11:33:13.938716+06:00",
-        "2026-12-09T11:48:13.938716+06:00",
-        "2026-12-09T12:03:13.938716+06:00",
         "2026-12-09T12:18:13.938716+06:00",
-        "2026-12-09T12:33:13.938716+06:00"
+        "2026-12-09T12:33:13.938716+06:00",
+        "2026-12-09T12:48:13.938716+06:00",
+        "2026-12-09T13:03:13.938716+06:00",
+        "2026-12-09T13:18:13.938716+06:00"
       ],
       "next_post_times": [
         "2026-12-09T12:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-09T05:12:17.992132+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-09T06:11:32.545589+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Trump aide emails Fed on rate cuts",
-    "Frank Miller reportedly dies",
+    "Kodak resurrects microfilm",
     "White House ballroom lacks bathrooms",
     "Shows to watch instead of HBO's Harry Potter",
-    "Godzilla x Kong: Supernova teaser trailer",
-    "Pride and Prejudice gets new ending",
-    "Advent calendar day 8",
+    "Fetterman on AOC Senate run",
+    "Anthropic's Claude AI",
+    "Frank Miller reportedly dies",
+    "Unhinged job advice prompt",
+    "Home Christmas tree decorating",
     "Woolworths shuts website after breach",
-    "Reddit rolls out age verification",
-    "Australia Post data breach"
+    "NSA weighs limits on AI cryptography"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-09T06:11:34.205001+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-09T06:11:34.203419+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-09T06:11:33.864250+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-09T06:11:32.547216+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-09T06:11:32.545605+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #603 started (--only blogger)",
+      "created_at": "2026-12-09T06:11:32.543211+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T05:18:14.057649+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump aide emails Fed on rate cuts', 'Frank Miller reportedly dies', 'White House ballroom lacks bathrooms', \"Shows to watch instead of HBO's Harry Potter\", 'Godzilla x Kong: Supernova teaser trailer']",
+      "created_at": "2026-12-09T05:18:14.050796+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Duckworth says Senate ‘very close’ to deal on Iran'): https://pixabay.com/get/g05423e02121c8bb382c289c77f65e2050ff40fe70dd0fce3e1d2cba6816a00509e95461894a (page: https://pixabay.com/photos/paris-france-palais-du-luxembourgh-112439/ | paris, france, palais du lux - page does not name the entity (Senate))",
       "created_at": "2026-12-09T05:18:00.051399+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 0 candidate(s) for 'Senate'",
-      "created_at": "2026-12-09T05:18:00.047875+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Senate'",
-      "created_at": "2026-12-09T05:17:59.915594+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Senate'",
-      "created_at": "2026-12-09T05:17:59.794835+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Senate'",
-      "created_at": "2026-12-09T05:17:59.526845+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Duckworth says Senate ‘very close’ to deal on Iran' - trying entity search 'Senate'",
-      "created_at": "2026-12-09T05:17:59.450122+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Duckworth says Senate ‘very close’ to deal on Iran'): https://duyt4h9nfnj50.cloudfront.net/resized/3335a0a3e2f76dc5645389bd432a2dee-w2880-28.jpg (page: https://singleparentfoodbank.org/closest-chinese-restaurant-delivery/ | 24 Hours Food delivery near  - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-09T05:17:59.448640+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Duckworth says Senate ‘very close’ to deal on Iran'): https://tb-static.uber.com/prod/image-proc/processed_images/87e9d8a8048aa58d13cdd46d00a80677/fb86662 (page: https://www.ubereats.com/gb/near-me/24-hours | Late Night Food Delivery Near Me | Uber Eats - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-09T05:17:59.437707+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Duckworth says Senate ‘very close’ to deal on Iran'): https://tb-static.uber.com/prod/image-proc/processed_images/191eb88427245cdfd66ec72407035a30/fb86662 (page: https://www.ubereats.com/near-me/late-night | 24 Hours Food Delivery Near Me | Uber Eats - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-09T05:17:59.436179+00:00",
       "card": ""
     }
   ]
