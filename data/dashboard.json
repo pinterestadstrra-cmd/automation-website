@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T11:03:47.627173+00:00",
-  "last_run": "2026-12-09T11:00:38.892814+00:00",
-  "runs": 608,
+  "generated_at": "2026-12-09T12:37:04.062205+00:00",
+  "last_run": "2026-12-09T12:36:47.604747+00:00",
+  "runs": 609,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T17:15:49.661937+06:00",
-        "2026-12-09T17:30:49.661937+06:00",
-        "2026-12-09T17:45:49.661937+06:00",
-        "2026-12-09T18:00:49.661937+06:00",
-        "2026-12-09T18:15:49.661937+06:00"
+        "2026-12-09T18:45:49.661937+06:00",
+        "2026-12-09T19:00:49.661937+06:00",
+        "2026-12-09T19:15:49.661937+06:00",
+        "2026-12-09T19:30:49.661937+06:00",
+        "2026-12-09T19:45:49.661937+06:00"
       ],
       "next_post_times": [
-        "2026-12-09T18:06:00+06:00",
         "2026-12-09T20:03:00+06:00",
         "2026-12-09T22:08:00+06:00",
         "2026-12-09T23:52:00+06:00",
-        "2026-12-10T02:08:00+06:00"
+        "2026-12-10T02:08:00+06:00",
+        "2026-12-10T04:03:00+06:00"
       ],
       "success": 17,
       "fail": 114,
@@ -175,18 +175,18 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T17:18:45.889320+06:00",
-        "2026-12-09T17:33:45.889320+06:00",
-        "2026-12-09T17:48:45.889320+06:00",
-        "2026-12-09T18:03:45.889320+06:00",
-        "2026-12-09T18:18:45.889320+06:00"
+        "2026-12-09T18:48:45.889320+06:00",
+        "2026-12-09T19:03:45.889320+06:00",
+        "2026-12-09T19:18:45.889320+06:00",
+        "2026-12-09T19:33:45.889320+06:00",
+        "2026-12-09T19:48:45.889320+06:00"
       ],
       "next_post_times": [
-        "2026-12-09T17:59:00+06:00",
         "2026-12-09T20:07:00+06:00",
         "2026-12-09T21:51:00+06:00",
         "2026-12-10T00:09:00+06:00",
-        "2026-12-10T02:04:00+06:00"
+        "2026-12-10T02:04:00+06:00",
+        "2026-12-10T03:59:00+06:00"
       ],
       "success": 17,
       "fail": 109,
@@ -247,11 +247,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T17:18:47.415710+06:00",
-        "2026-12-09T17:33:47.415710+06:00",
-        "2026-12-09T17:48:47.415710+06:00",
-        "2026-12-09T18:03:47.415710+06:00",
-        "2026-12-09T18:18:47.415710+06:00"
+        "2026-12-09T18:48:47.415710+06:00",
+        "2026-12-09T19:03:47.415710+06:00",
+        "2026-12-09T19:18:47.415710+06:00",
+        "2026-12-09T19:33:47.415710+06:00",
+        "2026-12-09T19:48:47.415710+06:00"
       ],
       "next_post_times": [
         "2026-12-09T20:17:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-09T11:00:38.894551+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-09T12:36:47.606078+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "MPs vote on Parliament restoration plan",
-    "Frank Miller reportedly dies",
-    "English universities at risk of closure",
-    "Shows to watch instead of HBO's Harry Potter",
+    "Avengers: Doomsday X-Men clip",
+    "Trump aide emails Fed on rate cuts",
     "Kodak resurrects microfilm",
+    "Earliest sunset of the year",
+    "Advent calendar day 8",
     "Anthropic's Claude AI",
-    "Game Awards reveals and rumors",
+    "Unhinged job advice prompt",
     "Pride and Prejudice gets new ending",
-    "Woolworths shuts website after breach",
-    "New York City's worst speeder identified"
+    "Obama's favorite books of 2026"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-09T12:37:03.885535+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-09T12:37:03.882926+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-09T12:37:03.530157+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-09T12:36:47.607000+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-09T12:36:47.606085+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #609 started (--only blogger)",
+      "created_at": "2026-12-09T12:36:47.604770+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T11:03:47.629495+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['MPs vote on Parliament restoration plan', 'Frank Miller reportedly dies', 'English universities at risk of closure', \"Shows to watch instead of HBO's Harry Potter\", 'Kodak resurrects microfilm']",
+      "created_at": "2026-12-09T11:03:47.623537+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo candidate: 'White House does not want Ukraine to win war, suggests Zelen' - ACCEPTED real photo (from pixabay)",
       "created_at": "2026-12-09T11:01:53.929648+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-09T11:01:53.928270+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'White House does not want Ukraine to win war, suggests Zelen': https://pixabay.com/get/g76c9cad7866b3576ec538e6d0a5dae00771a3af7b0fcd9e682f31a2ed009a5ab4e8cfbb8295 (from pixabay, query 'Ukraine', page: https://pixabay.com/photos/buildings-houses-ukraine-flag-kiev-7120297/ | buildings, houses, ukraine, - page names the entity (Ukraine))",
-      "created_at": "2026-12-09T11:01:53.926481+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g76c9cad7866b3576ec538e6d0a5dae00771a3af7b0fcd9e682f31a2ed009a5ab4e8cfbb8295cd451a38b6561c8fb525d4e7d5cb813a37fd02153a660454de ACCEPTED vision_ok",
-      "created_at": "2026-12-09T11:01:53.925336+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: budget used (6 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-09T11:01:53.923716+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine'",
-      "created_at": "2026-12-09T11:01:53.713211+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine'",
-      "created_at": "2026-12-09T11:01:53.544882+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Ukraine'",
-      "created_at": "2026-12-09T11:01:53.419400+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Ukraine'",
-      "created_at": "2026-12-09T11:01:53.382241+00:00",
       "card": ""
     }
   ]
