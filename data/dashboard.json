@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T20:23:41.892952+00:00",
-  "last_run": "2026-12-09T20:15:37.327264+00:00",
-  "runs": 619,
+  "generated_at": "2026-12-09T21:10:21.546991+00:00",
+  "last_run": "2026-12-09T21:10:15.183071+00:00",
+  "runs": 620,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T02:35:22.453554+06:00",
-        "2026-12-10T02:50:22.453554+06:00",
-        "2026-12-10T03:05:22.453554+06:00",
         "2026-12-10T03:20:22.453554+06:00",
-        "2026-12-10T03:35:22.453554+06:00"
+        "2026-12-10T03:35:22.453554+06:00",
+        "2026-12-10T03:50:22.453554+06:00",
+        "2026-12-10T04:05:22.453554+06:00",
+        "2026-12-10T04:20:22.453554+06:00"
       ],
       "next_post_times": [
         "2026-12-10T04:03:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T02:35:23.340461+06:00",
-        "2026-12-10T02:50:23.340461+06:00",
-        "2026-12-10T03:05:23.340461+06:00",
         "2026-12-10T03:20:23.340461+06:00",
-        "2026-12-10T03:35:23.340461+06:00"
+        "2026-12-10T03:35:23.340461+06:00",
+        "2026-12-10T03:50:23.340461+06:00",
+        "2026-12-10T04:05:23.340461+06:00",
+        "2026-12-10T04:20:23.340461+06:00"
       ],
       "next_post_times": [
         "2026-12-10T03:59:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T02:38:41.783436+06:00",
-        "2026-12-10T02:53:41.783436+06:00",
-        "2026-12-10T03:08:41.783436+06:00",
         "2026-12-10T03:23:41.783436+06:00",
-        "2026-12-10T03:38:41.783436+06:00"
+        "2026-12-10T03:38:41.783436+06:00",
+        "2026-12-10T03:53:41.783436+06:00",
+        "2026-12-10T04:08:41.783436+06:00",
+        "2026-12-10T04:23:41.783436+06:00"
       ],
       "next_post_times": [
         "2026-12-10T04:17:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-09T20:15:37.329476+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-09T21:10:15.184461+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Spaceballs: The New One trailer",
-    "Rubio says he works for Trump",
+    "Zelensky criticizes Trump's G20 snub",
+    "Dune: Part Three London premiere fashion",
+    "Rubio's chemotherapy ride remark",
     "Central banks raise interest rates",
-    "Rubio demands Zelenskyy gratitude",
     "Twin Peaks video game announced",
     "Shows to watch instead of HBO's Harry Potter",
-    "HorrorWritersChat countryside horror prompt",
-    "Diana's revenge dress auctioned",
+    "Andrew Tate charged in UK",
     "Kodak resurrects microfilm",
-    "Andrew Tate charged in UK"
+    "Home Christmas tree decorating",
+    "DOJ charges three in Megaspeed case"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-09T21:10:21.020859+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-09T21:10:21.018625+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-09T21:10:20.712238+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-09T21:10:15.185465+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-09T21:10:15.184469+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #620 started (--only blogger)",
+      "created_at": "2026-12-09T21:10:15.183093+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T20:23:41.895309+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Spaceballs: The New One trailer', 'Rubio says he works for Trump', 'Central banks raise interest rates', 'Rubio demands Zelenskyy gratitude', 'Twin Peaks video game announced']",
+      "created_at": "2026-12-09T20:23:41.889640+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'U S Navy'",
       "created_at": "2026-12-09T20:23:23.406891+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://www.readingvine.com/wp-content/uploads/2023/02/Straight-Block-Capital-Letter-U-Image.jpg (page: https://staging-copilot.complianceweek.com/printable/letter-u-template-printable.html | Letter U Wor - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.298689+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://i.pinimg.com/originals/d9/50/fb/d950fb6e4eb36928efa029a0d8f29657.png (page: https://www.readingvine.com/collections/letter-u-worksheets/ | Letter U Black And White at Benjamin  - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.296920+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://wallpapers.com/images/hd/black-letter-u-c5gg55quyode3yj2.jpg (page: https://storage.googleapis.com/dfdbyehgbvfmre/letter-u-black-and-white.html | [100+] Letter U Pictur - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.295481+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://static.vecteezy.com/system/resources/previews/019/776/127/original/alphabet-letter-u-green-3 (page: https://wallpapers.com/letter-u-pictures | Alphabet letter u green 3d render 19776127 PNG - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.294086+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://live.staticflickr.com/7235/7187355891_21fba18542_b.jpg (page: https://www.flickr.com/photos/55244200@N05/7187355891 | 120614-N-SO729-005 - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.292717+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://live.staticflickr.com/8141/7187355795_2ebba9a8ac_b.jpg (page: https://www.flickr.com/photos/55244200@N05/7187355795 | 120614-N-SO729-022 - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.291168+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://live.staticflickr.com/7242/7372586842_70b8b62eb9_b.jpg (page: https://www.flickr.com/photos/55244200@N05/7372586842 | 120614-N-SO729-025 - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.289636+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. Navy reports 14 suicides among service member'): https://live.staticflickr.com/7234/7187357453_96d1437dbd_b.jpg (page: https://www.flickr.com/photos/55244200@N05/7187357453 | 120614-N-SO729-030 - only 0 of 14 key entities in the source page)",
-      "created_at": "2026-12-09T20:23:23.288155+00:00",
       "card": ""
     }
   ]
