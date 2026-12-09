@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 620,
-  "last_run": "2026-12-09T21:10:15.183071+00:00",
+  "runs": 621,
+  "last_run": "2026-12-09T21:29:16.913848+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 18,
-      "fail": 119,
+      "fail": 120,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T20:20:22.453551+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T21:29:26.547974+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 115,
+      "fail": 116,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T20:20:23.340457+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T21:31:37.187705+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 101,
+      "fail": 102,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T20:23:41.783430+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T21:31:40.428976+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-09T20:20:22.453554+00:00",
+    "Marko XD": "2026-12-09T21:29:26.547977+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-09T20:20:23.340461+00:00",
-    "bbk177944": "2026-12-09T20:23:41.783436+00:00"
+    "Ethan Mendoza": "2026-12-09T21:31:37.187707+00:00",
+    "bbk177944": "2026-12-09T21:31:40.428978+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-09",
-      "count": 13
+      "count": 14
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-09",
-      "count": 13
+      "count": 14
     },
     "bbk177944": {
       "date": "2026-12-09",
-      "count": 13
+      "count": 14
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-09T21:10:15.184461+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-09T21:29:16.915400+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 83,
+      "fails": 84,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 16,
+      "fails": 17,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 1,
-      "next_retry": "2026-12-09T20:50:22.452074+00:00"
+      "fails": 2,
+      "next_retry": "2026-12-09T21:59:26.546915+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -749,9 +749,9 @@
         "photo_alt": "Trump doesn’t want Ukraine to win the war, Zelensky says - CNN",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3ZCNlBSMGJXZTU3Q3VjVTZvNVd2Q29FODVzUC1vd3d3TTI0ZjdTQ2I0NXQySFlNU0otcjZuVzFkUXBGbVFOQldFR3NSY2RpQVdzZ200NVZ5RGc?oc=5",
-        "hook": "Zelensky just dropped a bombshell: Trump doesn’t actually want Ukraine to win.",
+        "hook": "Zelensky just dropped a bombshell: he says Trump actually doesn't want Ukraine to win. \n\nThis changes EVERYTHING. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T17:55:35.195669+00:00"
+        "prepared_at": "2026-12-09T21:30:31.424969+00:00"
       },
       {
         "topic": "war news",
@@ -761,9 +761,9 @@
         "photo_alt": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war - NBC News",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2tCdFJMN3F1S3RpY2hBeXlJZ1NuQWZlZUNreTRrTHRkUndZbHpsNzIyaGI4RXVXLVNYNFdMd0N6Nm1YaGYwTVlueDRTTEM3U290ZjZNUVQ3TUNxMHZST3M0XzhMVllJYjJ2aHdKbEJ6REpfY1FyaVZaYk1MckV1LUtkam42QUdsSXdOVktOa25YRWlmaFhOX0dOckZpMjFjWmczVTlhZzJ5Z0dxd3U0UUo3bEw?oc=5",
-        "hook": "Moscow just announced plans to storm the Zaporizhzhia nuclear plant region. This is a massive, terrifying escalation in the war.",
+        "hook": "Moscow just announced plans to storm Zaporizhzhia. This is a massive, terrifying escalation for a critical target.",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T17:56:01.738493+00:00"
+        "prepared_at": "2026-12-09T21:31:32.359156+00:00"
       }
     ],
     "bbk177944": [
@@ -794,6 +794,26 @@
     ]
   },
   "photo_sources": {
+    "bing": {
+      "success": 1510,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-09T21:31:26.496437+00:00",
+      "last_check": "2026-12-09T21:31:26.496460+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 6,
+      "failures": 412,
+      "consecutive": 40,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "last_check": "2026-12-09T21:31:25.540418+00:00",
+      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
+      "status": "down"
+    },
     "og_image": {
       "success": 6,
       "failures": 19,
@@ -802,46 +822,6 @@
       "last_success": "2026-12-09T03:04:11.288834+00:00",
       "last_check": "2026-12-09T16:21:58.601693+00:00",
       "disabled_until": "",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 1502,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-09T20:23:30.264688+00:00",
-      "last_check": "2026-12-09T20:23:30.264703+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "wikimedia": {
-      "success": 26,
-      "failures": 32,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:09.254915+00:00",
-      "last_check": "2026-12-09T03:44:35.800911+00:00",
-      "disabled_until": "2026-12-10T03:44:35.800926+00:00",
-      "status": "disabled"
-    },
-    "article_images": {
-      "success": 6,
-      "failures": 408,
-      "consecutive": 36,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-09T20:21:47.319726+00:00",
-      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
       "status": "down"
     },
     "pexels": {
@@ -854,33 +834,53 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 1219,
-      "failures": 112,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-09T20:23:30.123718+00:00",
-      "last_check": "2026-12-09T20:23:30.123731+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1502,
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-09T20:23:30.378072+00:00",
-      "last_check": "2026-12-09T20:23:30.378086+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 1229,
+      "failures": 116,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-09T21:31:25.707857+00:00",
+      "last_check": "2026-12-09T21:31:25.707876+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 26,
+      "failures": 32,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-09T03:04:09.254915+00:00",
+      "last_check": "2026-12-09T03:44:35.800911+00:00",
+      "disabled_until": "2026-12-10T03:44:35.800926+00:00",
+      "status": "disabled"
+    },
+    "google_images": {
+      "success": 1510,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-09T21:31:26.273728+00:00",
+      "last_check": "2026-12-09T21:31:26.273749+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "openverse": {
-      "success": 1246,
+      "success": 1254,
       "failures": 24,
       "consecutive": 0,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-09T20:23:30.157199+00:00",
-      "last_check": "2026-12-09T20:23:30.157211+00:00",
+      "last_success": "2026-12-09T21:31:26.063694+00:00",
+      "last_check": "2026-12-09T21:31:26.063714+00:00",
       "disabled_until": "",
       "status": "up"
     }
