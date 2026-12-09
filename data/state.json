@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 616,
-  "last_run": "2026-12-09T18:19:41.913787+00:00",
+  "runs": 617,
+  "last_run": "2026-12-09T18:56:31.535482+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 17,
+      "success": 18,
       "fail": 118,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T17:54:17.996472+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-09T18:56:38.194195+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 113,
+      "fail": 114,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T17:56:12.884279+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T18:56:40.000056+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 99,
+      "fail": 100,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T17:56:17.255278+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T18:56:43.394036+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-09T17:54:17.996475+00:00",
+    "Marko XD": "2026-12-09T18:56:38.194199+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-09T17:56:12.884282+00:00",
-    "bbk177944": "2026-12-09T17:56:17.255281+00:00"
+    "Ethan Mendoza": "2026-12-09T18:56:40.000063+00:00",
+    "bbk177944": "2026-12-09T18:56:43.394040+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-09",
-      "count": 11
+      "count": 12
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-09",
-      "count": 11
+      "count": 12
     },
     "bbk177944": {
       "date": "2026-12-09",
-      "count": 11
+      "count": 12
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-09T18:19:41.915345+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-09T18:56:31.537604+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 81,
-      "next_retry": ""
-    },
-    "Marko XD": {
-      "fails": 15,
+      "fails": 82,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 14,
+      "fails": 15,
       "next_retry": ""
     }
   },
@@ -714,32 +710,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Supreme leader warns of US-Israeli attempts ‘to sow discord’ among Iranians - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/ga9a1e643c44a65475c3008acccba1b56dfb55eb318196290919d28588bd768c37c844cd58b5b3a5f46b8bf576cd85e7378427d0d98c4b3620cfce25acc7f1a90_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "novruz, nowruz, persian new year's table, sofre haft, iranian new year, persian new year festival, festive table, still life, greeting card, nowruz, nowruz, nowruz, nowruz, nowruz",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln?oc=5",
-        "hook": "🚨 BREAKING: The Supreme Leader just dropped a fiery warning, accusing the US and Israel of a secret plot to tear Iranians apart. This changes everything on the ground.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T16:20:04.805499+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
-        "hook": "Iran just hit",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T16:20:29.475601+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,19 +761,35 @@
         "strict_photo": true,
         "prepared_at": "2026-12-09T16:22:28.251421+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Supreme leader warns of US-Israeli attempts ‘to sow discord’ among Iranians - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/ga9a1e643c44a65475c3008acccba1b56dfb55eb318196290919d28588bd768c37c844cd58b5b3a5f46b8bf576cd85e7378427d0d98c4b3620cfce25acc7f1a90_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "novruz, nowruz, persian new year's table, sofre haft, iranian new year, persian new year festival, festive table, still life, greeting card, nowruz, nowruz, nowruz, nowruz, nowruz",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln?oc=5",
+        "hook": "🚨 BREAKING: The Supreme Leader just dropped a fiery warning, accusing the US and Israel of a secret plot to tear Iranians apart. This changes everything on the ground.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T16:20:04.805499+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
+        "hook": "Iran just hit",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T16:20:29.475601+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 1196,
-      "failures": 109,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-09T17:55:36.675809+00:00",
-      "last_check": "2026-12-09T17:55:36.675825+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "google_images": {
       "success": 1476,
       "failures": 0,
@@ -811,6 +797,16 @@
       "last_error": "",
       "last_success": "2026-12-09T17:55:37.551236+00:00",
       "last_check": "2026-12-09T17:55:37.551252+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1476,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-09T17:55:38.009923+00:00",
+      "last_check": "2026-12-09T17:55:38.009945+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -824,36 +820,6 @@
       "disabled_until": "2026-12-10T03:44:35.800926+00:00",
       "status": "disabled"
     },
-    "bing": {
-      "success": 1476,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-09T17:55:38.009923+00:00",
-      "last_check": "2026-12-09T17:55:38.009945+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 1220,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-09T17:55:37.362668+00:00",
-      "last_check": "2026-12-09T17:55:37.362685+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 6,
-      "failures": 402,
-      "consecutive": 30,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-09T17:55:36.495200+00:00",
-      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
-      "status": "down"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -861,16 +827,6 @@
       "last_error": "",
       "last_success": "",
       "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
@@ -883,6 +839,46 @@
       "last_check": "2026-12-09T16:21:58.601693+00:00",
       "disabled_until": "",
       "status": "down"
+    },
+    "article_images": {
+      "success": 6,
+      "failures": 402,
+      "consecutive": 30,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "last_check": "2026-12-09T17:55:36.495200+00:00",
+      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 1220,
+      "failures": 24,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-09T17:55:37.362668+00:00",
+      "last_check": "2026-12-09T17:55:37.362685+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 1196,
+      "failures": 109,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-09T17:55:36.675809+00:00",
+      "last_check": "2026-12-09T17:55:36.675825+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
