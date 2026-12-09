@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 599,
-  "last_run": "2026-12-09T02:44:57.859227+00:00",
+  "runs": 600,
+  "last_run": "2026-12-09T03:43:52.745981+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 17,
-      "fail": 109,
+      "fail": 110,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T02:11:15.184048+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T03:43:58.595734+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 104,
+      "fail": 105,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T02:11:18.899908+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T03:45:37.695677+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 90,
+      "fail": 91,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T02:14:22.144315+00:00"
+      "last_run": "2026-12-09T03:45:40.144309+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-09T02:11:15.184050+00:00",
+    "Marko XD": "2026-12-09T03:43:58.595737+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-09T02:11:18.899912+00:00",
-    "bbk177944": "2026-12-09T02:14:22.144321+00:00"
+    "Ethan Mendoza": "2026-12-09T03:45:37.695680+00:00",
+    "bbk177944": "2026-12-09T03:45:40.144312+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-09",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-09",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-09",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-09T02:44:57.860818+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-09T03:43:52.747726+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 72,
+      "fails": 73,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -740,6 +740,32 @@
         "prepared_at": "2026-12-09T00:47:33.720653+00:00"
       }
     ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh - Al Jazeera",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln0gHDAUFVX3lxTFAtdW5obFpvNTRjLWRSZm9hbDE3MVM5SERyb0JuczVPbzk2TmJHVmRrS0F0Q0dMcFJINGIyM3ZjTkpSYTlDSmdkRkFDQWxYV1MxOGMzWkpoa0VpdjhFaVdFZ1A5Qm9WSHZ0LWlNMWNfMW1YYlVwdHRWdF9ZWHdlbWlwTmluNTBMUGo0WnBaREpKaEY0STM1TFVkSzUxUmZVMU9kaFZ4SnhkcnA3RFlxMWJjaWI1WDhEc2ZsSDE3T19RQkdYcw?oc=5",
+        "hook": "This is escalating fast. US just dropped massive new sanctions AND a Houthi missile just slammed into a Riyadh tower. 🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T03:44:22.507442+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Fourteen US sailors took their lives during Iran war, Pentagon confirms - The Guardian",
+        "photo_url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/08/931/523/pentagon.jpg?ve=1&tl=1",
+        "photo_source": "bing-images",
+        "photo_alt": "Pentagon",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wc1YzWTJvaXh0dERvVDRHOUxVdEJ4YXRHOGRwN2NGci1NMEp2Z1E2bmNqRHZ3dDRkRFJJNFQzcGhTYzRzcVR6RWVrS3hwOXdkODRrY1VPZFJhcEtKdE5qUEJNNm5CR2Z3RDRCbk1Bd1NMaUJaVF9lZ2ln?oc=5",
+        "hook": "14 US sailors lost their lives during the Iran war, the Pentagon finally confirms. The devastating human toll is staggering.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T03:45:34.207315+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -768,23 +794,43 @@
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 1393,
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-09T03:04:10.675316+00:00",
-      "last_check": "2026-12-09T03:04:10.675324+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 6,
+      "failures": 374,
+      "consecutive": 2,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "last_check": "2026-12-09T03:44:23.408623+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 1144,
+      "failures": 24,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-09T03:45:13.703244+00:00",
+      "last_check": "2026-12-09T03:45:13.703261+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "og_image": {
-      "success": 6,
-      "failures": 17,
+    "pixabay": {
+      "success": 1120,
+      "failures": 101,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:11.288834+00:00",
-      "last_check": "2026-12-09T03:04:11.288841+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-09T03:45:13.347014+00:00",
+      "last_check": "2026-12-09T03:45:13.347030+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -798,63 +844,43 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 1113,
-      "failures": 101,
-      "consecutive": 2,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-09T02:11:29.318955+00:00",
-      "last_check": "2026-12-09T03:04:08.635546+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 1137,
-      "failures": 24,
+    "bing": {
+      "success": 1400,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-09T03:04:10.247277+00:00",
-      "last_check": "2026-12-09T03:04:10.247290+00:00",
+      "last_error": "",
+      "last_success": "2026-12-09T03:45:14.118024+00:00",
+      "last_check": "2026-12-09T03:45:14.118044+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
+    "og_image": {
+      "success": 6,
+      "failures": 17,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 1393,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-09T03:04:10.391293+00:00",
-      "last_check": "2026-12-09T03:04:10.391300+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-09T03:04:11.288834+00:00",
+      "last_check": "2026-12-09T03:04:11.288841+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "wikimedia": {
       "success": 26,
-      "failures": 29,
-      "consecutive": 0,
+      "failures": 32,
+      "consecutive": 3,
       "last_error": "HTTP 429",
       "last_success": "2026-12-09T03:04:09.254915+00:00",
-      "last_check": "2026-12-09T03:04:09.254923+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "last_check": "2026-12-09T03:44:35.800911+00:00",
+      "disabled_until": "2026-12-10T03:44:35.800926+00:00",
+      "status": "disabled"
     },
-    "article_images": {
-      "success": 6,
-      "failures": 372,
+    "google_images": {
+      "success": 1400,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-09T03:04:11.340733+00:00",
+      "last_error": "",
+      "last_success": "2026-12-09T03:45:13.900493+00:00",
+      "last_check": "2026-12-09T03:45:13.900511+00:00",
       "disabled_until": "",
       "status": "up"
     }
