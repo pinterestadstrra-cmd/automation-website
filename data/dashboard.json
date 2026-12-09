@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T17:56:17.397431+00:00",
-  "last_run": "2026-12-09T17:53:57.315571+00:00",
-  "runs": 615,
+  "generated_at": "2026-12-09T18:21:17.073001+00:00",
+  "last_run": "2026-12-09T18:19:41.913787+00:00",
+  "runs": 616,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T00:09:17.996475+06:00",
         "2026-12-10T00:24:17.996475+06:00",
         "2026-12-10T00:39:17.996475+06:00",
         "2026-12-10T00:54:17.996475+06:00",
-        "2026-12-10T01:09:17.996475+06:00"
+        "2026-12-10T01:09:17.996475+06:00",
+        "2026-12-10T01:24:17.996475+06:00"
       ],
       "next_post_times": [
         "2026-12-10T02:08:00+06:00",
@@ -175,18 +175,18 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T00:11:12.884282+06:00",
         "2026-12-10T00:26:12.884282+06:00",
         "2026-12-10T00:41:12.884282+06:00",
         "2026-12-10T00:56:12.884282+06:00",
-        "2026-12-10T01:11:12.884282+06:00"
+        "2026-12-10T01:11:12.884282+06:00",
+        "2026-12-10T01:26:12.884282+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T00:09:00+06:00",
         "2026-12-10T02:04:00+06:00",
         "2026-12-10T03:59:00+06:00",
         "2026-12-10T05:54:00+06:00",
-        "2026-12-10T08:08:00+06:00"
+        "2026-12-10T08:08:00+06:00",
+        "2026-12-10T10:03:00+06:00"
       ],
       "success": 17,
       "fail": 113,
@@ -247,18 +247,18 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T00:11:17.255281+06:00",
         "2026-12-10T00:26:17.255281+06:00",
         "2026-12-10T00:41:17.255281+06:00",
         "2026-12-10T00:56:17.255281+06:00",
-        "2026-12-10T01:11:17.255281+06:00"
+        "2026-12-10T01:11:17.255281+06:00",
+        "2026-12-10T01:26:17.255281+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T00:21:00+06:00",
         "2026-12-10T04:17:00+06:00",
         "2026-12-10T08:29:00+06:00",
         "2026-12-10T12:25:00+06:00",
-        "2026-12-10T15:36:00+06:00"
+        "2026-12-10T15:36:00+06:00",
+        "2026-12-10T19:32:00+06:00"
       ],
       "success": 30,
       "fail": 99,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-09T17:53:57.317495+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-09T18:19:41.915345+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Trump's third-country deportations",
+    "Rubio renames AI chips \"SI chips\"",
+    "McConnell gives Senate farewell speech",
+    "ChatGPT and Tumbler Ridge shooting",
     "Spaceballs: The New One trailer",
-    "US-Israel security plan, defense bill",
-    "Twin Peaks video game announced",
+    "Shows to watch instead of HBO's Harry Potter",
     "Andrew Tate charged in UK",
     "DOJ charges three in Megaspeed case",
-    "ChatGPT and Tumbler Ridge shooting",
+    "Twin Peaks video game announced",
     "Kodak resurrects microfilm",
-    "Anthropic's Claude AI",
-    "Nicky Hilton's nanny lobster salad story"
+    "Diana's revenge dress auctioned"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-09T18:21:16.742365+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-09T18:21:16.740791+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-09T18:21:16.305997+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-09T18:19:41.916520+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-09T18:19:41.915354+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #616 started (--only blogger)",
+      "created_at": "2026-12-09T18:19:41.913810+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T17:56:17.399262+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Trump's third-country deportations\", 'Spaceballs: The New One trailer', 'US-Israel security plan, defense bill', 'Twin Peaks video game announced', 'Andrew Tate charged in UK']",
+      "created_at": "2026-12-09T17:56:17.393589+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo candidate: 'Russia says it is planning to storm Ukraine’s Zaporizhzhia, ' - ACCEPTED real photo (from bing-images)",
       "created_at": "2026-12-09T17:55:54.198134+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-09T17:55:54.196748+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Russia says it is planning to storm Ukraine’s Zaporizhzhia, ': https://ichef.bbci.co.uk/news/800/cpsprodpb/5E93/production/_126911242_ukraine_southern_regions_29_0 (from bing-images, query 'Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war - NBC News', page: https://www.wsj.com/video/whats-next-in-the-ukraine-war-as-putin-threatens-nuclear-response/38200115 - matches 4 key entities (news, putin, ukraine, war))",
-      "created_at": "2026-12-09T17:55:54.195160+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://ichef.bbci.co.uk/news/800/cpsprodpb/5E93/production/_126911242_ukraine_southern_regions_29_0922-nc.png ACCEPTED vision_ok",
-      "created_at": "2026-12-09T17:55:54.193430+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Russia says it is planning to storm Ukraine’s Zapo' (The map clearly shows the region of Zaporizhzhia in Ukraine, which is the key location mentioned in the headline regarding the Russian military confli)",
-      "created_at": "2026-12-09T17:55:54.191098+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Russia says it is planning to storm Ukraine’s Zaporizhzhia, '",
-      "created_at": "2026-12-09T17:55:38.017642+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Russia says it is planning to storm Ukraine’s Zaporizhzhia, '",
-      "created_at": "2026-12-09T17:55:37.552984+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Russia says it is planning to storm Ukraine’s Zaporizhzhia, '",
-      "created_at": "2026-12-09T17:55:37.362711+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Russia says it is planning to storm Ukraine’s Zaporizhzhia, '",
-      "created_at": "2026-12-09T17:55:36.675853+00:00",
       "card": ""
     }
   ]
