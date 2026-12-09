@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T16:22:32.061849+00:00",
-  "last_run": "2026-12-09T16:19:26.219248+00:00",
-  "runs": 613,
+  "generated_at": "2026-12-09T16:47:01.405862+00:00",
+  "last_run": "2026-12-09T16:46:01.780926+00:00",
+  "runs": 614,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T22:35:32.625954+06:00",
         "2026-12-09T22:50:32.625954+06:00",
         "2026-12-09T23:05:32.625954+06:00",
         "2026-12-09T23:20:32.625954+06:00",
-        "2026-12-09T23:35:32.625954+06:00"
+        "2026-12-09T23:35:32.625954+06:00",
+        "2026-12-09T23:50:32.625954+06:00"
       ],
       "next_post_times": [
         "2026-12-09T23:52:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T22:35:34.495212+06:00",
         "2026-12-09T22:50:34.495212+06:00",
         "2026-12-09T23:05:34.495212+06:00",
         "2026-12-09T23:20:34.495212+06:00",
-        "2026-12-09T23:35:34.495212+06:00"
+        "2026-12-09T23:35:34.495212+06:00",
+        "2026-12-09T23:50:34.495212+06:00"
       ],
       "next_post_times": [
         "2026-12-10T00:09:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T22:37:31.848606+06:00",
         "2026-12-09T22:52:31.848606+06:00",
         "2026-12-09T23:07:31.848606+06:00",
         "2026-12-09T23:22:31.848606+06:00",
-        "2026-12-09T23:37:31.848606+06:00"
+        "2026-12-09T23:37:31.848606+06:00",
+        "2026-12-09T23:52:31.848606+06:00"
       ],
       "next_post_times": [
         "2026-12-10T00:21:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-09T16:19:26.220972+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-09T16:46:01.782342+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Trump's third-country deportations",
     "Andrew Tate charged in UK",
-    "Immigration judges describe DOJ pressure",
+    "2028 Democratic primary field",
+    "Israel's treatment of Palestinians",
     "ChatGPT and Tumbler Ridge shooting",
-    "Paramount releases Sonic 4 trailer",
-    "Frank Miller reportedly dies",
-    "DOJ charges three in Megaspeed case",
     "Kodak resurrects microfilm",
+    "Avengers: Doomsday X-Men clip",
+    "Frank Miller reportedly dies",
+    "Home Christmas tree decorating",
     "Shows to watch instead of HBO's Harry Potter",
-    "Home Christmas tree decorating"
+    "DOJ charges three in Megaspeed case"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-09T16:47:01.149811+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-09T16:47:01.147505+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-09T16:47:00.829169+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-09T16:46:01.783381+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-09T16:46:01.782350+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #614 started (--only blogger)",
+      "created_at": "2026-12-09T16:46:01.780949+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T16:22:32.064225+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Trump's third-country deportations\", 'Andrew Tate charged in UK', 'Immigration judges describe DOJ pressure', 'ChatGPT and Tumbler Ridge shooting', 'Paramount releases Sonic 4 trailer']",
+      "created_at": "2026-12-09T16:22:32.057738+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "promo: story 1/12 tried: 'UK Presses JCB on Report Diggers Shipped to Russia for War U' - no usable photo, trying the next story",
       "created_at": "2026-12-09T16:21:58.070674+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'UK Presses JCB on Report Diggers Shipped to Russia for War U' - rejected (no real photo found for this story)",
-      "created_at": "2026-12-09T16:21:58.069433+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: no real photo found for 'UK Presses JCB on Report Diggers Shipped to Russia for War Use - Bloomberg.com' (4 download(s) tried)",
-      "created_at": "2026-12-09T16:21:58.068116+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://assets-global.website-files.com/5e6bef9160e290b99b7644b5/64c9faec6227c163995d58d5_4_Ic3kghUA",
-      "created_at": "2026-12-09T16:21:58.066641+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://assets-global.website-files.com/5e6bef9160e290b99b7644b5/64c9faec6227c163995d58d5_4_Ic3kghUAKoDOj4OCykTpt_qiktysPhATsUKr0dyG8LI2zhoI4sEjztN-kU REJECTED topic_mismatch",
-      "created_at": "2026-12-09T16:21:58.065199+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'UK Presses JCB on Report Diggers Shipped to Russia' (The image is a generic infographic about report writing format, not anything related to the UK, JCB diggers, or Russia)",
-      "created_at": "2026-12-09T16:21:58.061560+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://image.slidesharecdn.com/sampletemplateofreportwriting-190925090000/85/sample-template-of-rep",
-      "created_at": "2026-12-09T16:21:54.175016+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://image.slidesharecdn.com/sampletemplateofreportwriting-190925090000/85/sample-template-of-report-writing-1-638.jpg?cb=1665764253 REJECTED topic_mismatch",
-      "created_at": "2026-12-09T16:21:54.173545+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'UK Presses JCB on Report Diggers Shipped to Russia' (. The image is an academic handout about report writing, not people, places, or events related to JCB or the reported shipment of diggers to Russia.)",
-      "created_at": "2026-12-09T16:21:54.171599+00:00",
       "card": ""
     }
   ]
