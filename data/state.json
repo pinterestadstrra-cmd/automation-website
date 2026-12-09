@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 601,
-  "last_run": "2026-12-09T04:30:38.483886+00:00",
+  "runs": 602,
+  "last_run": "2026-12-09T05:12:17.990300+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 17,
-      "fail": 110,
+      "fail": 111,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T03:43:58.595734+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T05:16:55.048835+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 105,
+      "fail": 106,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T03:45:37.695677+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T05:16:55.793537+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 91,
+      "fail": 92,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T03:45:40.144309+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T05:18:13.938710+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-09T03:43:58.595737+00:00",
+    "Marko XD": "2026-12-09T05:16:55.048838+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-09T03:45:37.695680+00:00",
-    "bbk177944": "2026-12-09T03:45:40.144312+00:00"
+    "Ethan Mendoza": "2026-12-09T05:16:55.793541+00:00",
+    "bbk177944": "2026-12-09T05:18:13.938716+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-09",
-      "count": 3
+      "count": 4
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-09",
-      "count": 3
+      "count": 4
     },
     "bbk177944": {
       "date": "2026-12-09",
-      "count": 3
+      "count": 4
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-09T04:30:38.485378+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-09T05:12:17.992132+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 73,
+      "fails": 74,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 7,
+      "fails": 8,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -718,26 +718,52 @@
       {
         "topic": "war news",
         "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began - CNBC",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0c68e8a414-1795975400.jpg?resize=770%2C513&quality=80",
         "photo_source": "bing-images",
         "photo_alt": "Iran",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeWM0cGh4NzU3dTZWal9lSDZ5TU10MXc2RjV4RkdQSDBrUTlEcDZROTM1SXZ5ajAzLUZxbmg0akFidUhMZFJJRXM4V2ppMkVjV0M0N1ItSndpekdhekxRTWhJa1FiMnpvZ3dQZVVOV2lYNGZFVFV6Nks1aHRBUdIBgwFBVV95cUxOaHJVV25NZDFRU1ZjY2pTNkxId1BjdzdkTnpuaUh5bUd4Slc4bnJNTHgwSlpTZ2NNUTB4U1BpN2FoNDdCM2s0SzVEU090LWZiYk84SFduQnNWckpsNS1KSUdzTHFjQWlkSDNFRW5zTVJnNm8td2dUR2dWY2pMcDIxOUNWbw?oc=5",
-        "hook": "14 suicides on US aircraft carriers since the Iran war started. This is heartbreaking and completely devastating. We need to talk about this NOW.",
+        "hook": "14 suicides in just a few months on deployed US aircraft carriers since the Iran war started. The Navy is finally",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T00:47:12.755919+00:00"
+        "prepared_at": "2026-12-09T05:13:43.138951+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Navy discloses 14 suicides across carrier strike groups since Iran war began - CBS News",
+        "headline": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5",
+        "hook": "Planes just flew an extra 73 MILLION kilometers because of Iran war airspace closures?! 🤯 The scale of this detour is absolutely mind-blowing.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T05:16:52.338381+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g203b6c9f3d3cf0fe27dcab94af1bcf745237a4c74bdfec1cc11876670554758d4a759af8805b5c8d6d33289de25b3d41ce3a0cf910b73551b9f69717f7ac3a2c_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "city, bridge, night, river, lights, city lights, skyscrapers, buildings, skyline, downtown, urban, evening, night view, hongya cave, chongqing, china, chongqing, china, china, china, china, china, China, Chongqing",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
+        "hook": "The EU is actually building a trade war \"kill switch.\" 😳 \n\nThis is massive.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T05:17:52.400896+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Duckworth says Senate ‘very close’ to deal on Iran war language to avoid shutdown - The Hill",
         "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTndKbm5MUkVQelBvakh4cVdCR09zU0lRYnNnT0lqOFVtWjBQdnU5WlRXSldoeC01VkdFQ0x5MVMzZW5MS0JsMlhkTlY2NjlONEpncWhCaUVwWGdTMWZtWWtGeEI5aEZNcXM0NW9iLXpGMUhWVldNek0wb256cjFWeGdabw?oc=5",
-        "hook": "14 suicides reported across US carrier strike groups since the Iran conflict began. The Navy just released the heartbreaking numbers.",
+        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFlMR2FZTktYXy1PVWYzcGswRnRNR2hTcXdzdUoxYVMwRzQwWE1VOGhfV2R0X2s2MlNyME1nM092aXNhOWZHOUMzZnFBejI2RG1taGhLRmJ3TlFzRDVuTE9MbXUyZUtBam5MNWliZGlVNEIyc2Q5akk5c3F0eHl2Y2diaU16a0dQUUE4ZHpZZllPUdIBlwFBVV95cUxQcTVJbVp6d3J0VVBZeEh1Rl9yYmZpa1g5ZEYxb3FlRUtNWVBPcFBoYkVjbWVlNjVJRVRGQW10bmZYOFlfRGhsYXlLOF82MkVLVmdmOUoxdlpxTjM4bFNPel9EUWhrSkNaeXdweFpiRV9LVDZwX0R5a2NZbzdwb1llUGZUSlhDWXZ1QUxOdUd3SHZVQ2V5bWlJ?oc=5",
+        "hook": "Wait, are we actually about to avoid a shutdown?! Duckworth says a deal on Iran war powers is suddenly \"very close.\" This could change everything. 👀",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T00:47:33.720653+00:00"
+        "prepared_at": "2026-12-09T05:18:11.554115+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -765,95 +791,9 @@
         "strict_photo": true,
         "prepared_at": "2026-12-09T03:45:34.207315+00:00"
       }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Here's how much Trump's Iran war has cost American households - CBS News",
-        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzNDTUY1NGNhY2hyaDVZcVJ2Ql81VEE3RE8tVjVfY0ZTSDlTTW9QQlJDeGMteDNHZXU1Q0U5ci14eXR4WGd5RG9na1l3MklMMU42Ukk1Qndydk9FU0dYZTFNQzlzZmpzc2FrYXlWdktZX0hrMElFY3BsTFN1NF9Kakk3Wko1S24tZG5OZVRFbnVTZEly?oc=5",
-        "hook": "The price tag on Trump's Iran war is finally out, and the numbers hitting American households are staggering. You won't believe what this is actually costing us.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T02:13:07.306662+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian",
-        "photo_url": "https://media-storage.informat.ro/6b1506c319d32_shutterstock_2479560345.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmZ0QWgwUzc1SXpxOEN2QmI2aUkwcmVXc01YVkFrSDZCOU5uR1FSUWZIWW5oclE2aFhxeUhUeTZKYk1SQkc2d2tzNFNsS0ROeFVISFVFWFNjZmRrWFdtc0I3SzkwaUJlMU0yYjVfNmMxWjNfTHhhRk9xRE9EMWpsU2dCMi1wVlhqcDRfWnVFMjlYblZTalJnREVHbUJ1VXY4N3dRcg?oc=5",
-        "hook": "Zelenskyy just dropped a hard",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T02:14:15.137102+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "article_images": {
-      "success": 6,
-      "failures": 374,
-      "consecutive": 2,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-09T03:44:23.408623+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 1144,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-09T03:45:13.703244+00:00",
-      "last_check": "2026-12-09T03:45:13.703261+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 1120,
-      "failures": 101,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-09T03:45:13.347014+00:00",
-      "last_check": "2026-12-09T03:45:13.347030+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "bing": {
-      "success": 1400,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-09T03:45:14.118024+00:00",
-      "last_check": "2026-12-09T03:45:14.118044+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 6,
       "failures": 17,
@@ -874,15 +814,75 @@
       "disabled_until": "2026-12-10T03:44:35.800926+00:00",
       "status": "disabled"
     },
-    "google_images": {
-      "success": 1400,
+    "pexels": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-09T03:45:13.900493+00:00",
-      "last_check": "2026-12-09T03:45:13.900511+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 6,
+      "failures": 379,
+      "consecutive": 7,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "last_check": "2026-12-09T05:17:53.427040+00:00",
+      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 1421,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-09T05:18:00.042006+00:00",
+      "last_check": "2026-12-09T05:18:00.042024+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "pixabay": {
+      "success": 1141,
+      "failures": 103,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-09T05:18:00.602276+00:00",
+      "last_check": "2026-12-09T05:18:00.602291+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 1165,
+      "failures": 24,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-09T05:17:59.794643+00:00",
+      "last_check": "2026-12-09T05:17:59.794656+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 1421,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-09T05:17:59.911656+00:00",
+      "last_check": "2026-12-09T05:17:59.911673+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
