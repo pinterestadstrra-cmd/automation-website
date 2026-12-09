@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T14:38:12.514979+00:00",
-  "last_run": "2026-12-09T14:37:11.564311+00:00",
-  "runs": 611,
+  "generated_at": "2026-12-09T14:57:32.618569+00:00",
+  "last_run": "2026-12-09T14:57:11.578078+00:00",
+  "runs": 612,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T20:52:21.145398+06:00",
         "2026-12-09T21:07:21.145398+06:00",
         "2026-12-09T21:22:21.145398+06:00",
         "2026-12-09T21:37:21.145398+06:00",
-        "2026-12-09T21:52:21.145398+06:00"
+        "2026-12-09T21:52:21.145398+06:00",
+        "2026-12-09T22:07:21.145398+06:00"
       ],
       "next_post_times": [
         "2026-12-09T22:08:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T20:53:11.194314+06:00",
         "2026-12-09T21:08:11.194314+06:00",
         "2026-12-09T21:23:11.194314+06:00",
         "2026-12-09T21:38:11.194314+06:00",
-        "2026-12-09T21:53:11.194314+06:00"
+        "2026-12-09T21:53:11.194314+06:00",
+        "2026-12-09T22:08:11.194314+06:00"
       ],
       "next_post_times": [
         "2026-12-09T21:51:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-09T20:53:12.420019+06:00",
         "2026-12-09T21:08:12.420019+06:00",
         "2026-12-09T21:23:12.420019+06:00",
         "2026-12-09T21:38:12.420019+06:00",
-        "2026-12-09T21:53:12.420019+06:00"
+        "2026-12-09T21:53:12.420019+06:00",
+        "2026-12-09T22:08:12.420019+06:00"
       ],
       "next_post_times": [
         "2026-12-10T00:21:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-09T14:37:11.565933+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-09T14:57:11.579398+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Paramount releases Sonic 4 trailer",
     "Documents missing from Epstein files",
-    "Bird photography",
-    "Fetterman on AOC Senate run",
+    "US-Israel security plan, defense bill",
     "Anthropic's Claude AI",
-    "Nicky Hilton's nanny lobster salad story",
     "Kodak resurrects microfilm",
+    "Frank Miller reportedly dies",
+    "Bird photography",
     "Shows to watch instead of HBO's Harry Potter",
-    "Pride and Prejudice gets new ending",
-    "Unseasonably warm December weather"
+    "OpenAI sued over Tumbler Ridge",
+    "Pride and Prejudice gets new ending"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-09T14:57:32.385630+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-09T14:57:32.383254+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-09T14:57:32.065190+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-09T14:57:11.580435+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-09T14:57:11.579406+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #612 started (--only blogger)",
+      "created_at": "2026-12-09T14:57:11.578101+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T14:38:12.516928+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Paramount releases Sonic 4 trailer', 'Documents missing from Epstein files', 'Bird photography', 'Fetterman on AOC Senate run', \"Anthropic's Claude AI\"]",
+      "created_at": "2026-12-09T14:38:12.511601+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: ACCEPTED relevant photo for 'White House does not want Ukraine to win war, suggests Zelen': https://pixabay.com/get/g23eec5e50a153c8c521b829faebd07bfdb464ae7a2c5c4da727fab35dc2df0bbecc693e23e6 (from pixabay, query 'Ukraine', page: https://pixabay.com/photos/buildings-houses-ukraine-flag-kiev-7120297/ | buildings, houses, ukraine, - page names the entity (Ukraine))",
       "created_at": "2026-12-09T14:38:06.132307+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g23eec5e50a153c8c521b829faebd07bfdb464ae7a2c5c4da727fab35dc2df0bbecc693e23e6de0cee39b4820f597455f96f07f58ff75012c08668dbd8b868 ACCEPTED vision_ok",
-      "created_at": "2026-12-09T14:38:06.131172+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'White House does not want Ukraine to win war, sugg' (. The photo shows Independence Square in Kyiv, Ukraine, which is the capital city referenced in the headline about Ukraine.)",
-      "created_at": "2026-12-09T14:38:06.129511+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine'",
-      "created_at": "2026-12-09T14:37:58.473522+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine'",
-      "created_at": "2026-12-09T14:37:58.351020+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Ukraine'",
-      "created_at": "2026-12-09T14:37:58.218619+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Ukraine'",
-      "created_at": "2026-12-09T14:37:58.164224+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'White House does not want Ukraine to win war, sugg' - trying entity search 'Ukraine'",
-      "created_at": "2026-12-09T14:37:57.962085+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'White House does not want Ukraine to win war, sugg'): https://i.natgeofe.com/k/dfc7bec2-0657-4887-81a7-6d024a8c3f70/WH-XmasTree_4x3.jpg (page: https://www.vecteezy.com/free-photos/beautiful-christmas | Vote for Your Favorite holiday - Swipit - page does not name the entity (House))",
-      "created_at": "2026-12-09T14:37:57.960982+00:00",
       "card": ""
     }
   ]
