@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 612,
-  "last_run": "2026-12-09T14:57:11.578078+00:00",
+  "runs": 613,
+  "last_run": "2026-12-09T16:19:26.219248+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 17,
-      "fail": 116,
+      "fail": 117,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T14:37:21.145395+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T16:20:32.625951+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 111,
+      "fail": 112,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T14:38:11.194312+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T16:20:34.495205+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 97,
+      "fail": 98,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-09T14:38:12.420015+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-09T16:22:31.848603+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-09T14:37:21.145398+00:00",
+    "Marko XD": "2026-12-09T16:20:32.625954+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-09T14:38:11.194314+00:00",
-    "bbk177944": "2026-12-09T14:38:12.420019+00:00"
+    "Ethan Mendoza": "2026-12-09T16:20:34.495212+00:00",
+    "bbk177944": "2026-12-09T16:22:31.848606+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-09",
-      "count": 9
+      "count": 10
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-09",
-      "count": 9
+      "count": 10
     },
     "bbk177944": {
       "date": "2026-12-09",
-      "count": 9
+      "count": 10
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-09T14:57:11.579398+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-09T16:19:26.220972+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 79,
+      "fails": 80,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 13,
+      "fails": 14,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     }
   },
@@ -743,84 +743,74 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Mojtaba warns of US attempts ‘to sow discord’ among Iranians - Al Jazeera",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Mojtaba warns of US attempts ‘to sow discord’ among Iranians - Al Jazeera",
+        "headline": "Supreme leader warns of US-Israeli attempts ‘to sow discord’ among Iranians - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/ga9a1e643c44a65475c3008acccba1b56dfb55eb318196290919d28588bd768c37c844cd58b5b3a5f46b8bf576cd85e7378427d0d98c4b3620cfce25acc7f1a90_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "novruz, nowruz, persian new year's table, sofre haft, iranian new year, persian new year festival, festive table, still life, greeting card, nowruz, nowruz, nowruz, nowruz, nowruz",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln0gHDAUFVX3lxTFAtdW5obFpvNTRjLWRSZm9hbDE3MVM5SERyb0JuczVPbzk2TmJHVmRrS0F0Q0dMcFJINGIyM3ZjTkpSYTlDSmdkRkFDQWxYV1MxOGMzWkpoa0VpdjhFaVdFZ1A5Qm9WSHZ0LWlNMWNfMW1YYlVwdHRWdF9ZWHdlbWlwTmluNTBMUGo0WnBaREpKaEY0STM1TFVkSzUxUmZVMU9kaFZ4SnhkcnA3RFlxMWJjaWI1WDhEc2ZsSDE3T19RQkdYcw?oc=5",
-        "hook": "Mojtaba just dropped a massive warning about secret US plots inside Iran. The tension is reaching a boiling point right now—you need to see this.",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln?oc=5",
+        "hook": "🚨 BREAKING: The Supreme Leader just dropped a fiery warning, accusing the US and Israel of a secret plot to tear Iranians apart. This changes everything on the ground.",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T12:44:49.219404+00:00"
+        "prepared_at": "2026-12-09T16:20:04.805499+00:00"
       },
       {
         "topic": "war news",
         "headline": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
-        "hook": "Iran just ordered a total NATIONWIDE shutdown?! 🚨 Energy crisis, soaring flu cases, and crushing sanctions have pushed things to the absolute brink. This is massive.",
+        "hook": "Iran just hit",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T12:45:12.888929+00:00"
+        "prepared_at": "2026-12-09T16:20:29.475601+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Ukraine war latest: Putin's forces preparing to storm key Ukrainian city of Zaporizhzhia, Russian military chief claims - Sky News",
-        "photo_url": "https://e3.365dm.com/26/12/1600x900/skynews-ukraine-kyiv-re_7426813.jpg?20261207090022",
+        "headline": "Ukraine war latest: Russia's claims of storming key Ukrainian city 'Kremlin choreography' - Sky News",
+        "photo_url": "https://www.khaama.com/wp-content/uploads/2022/09/US-Ukraine-1068x712.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Ukraine war latest: Putin's forces preparing to storm key Ukrainian city of Zaporizhzhia, Russian military chief claims - Sky News",
+        "photo_alt": "Ukraine war latest: Russia's claims of storming key Ukrainian city 'Kremlin choreography' - Sky News",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
-        "hook": "Putin’s forces are reportedly gearing up to storm Zaporizhzhia. This could be a massive turning point in the war.",
+        "hook": "Wait, are Russia's claims of taking that key Ukrainian city actually just total fake news?! 🤯 Sky News is exposing the wild Kremlin choreography behind the frontlines right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T12:45:44.039617+00:00"
+        "prepared_at": "2026-12-09T16:21:24.077933+00:00"
       },
       {
         "topic": "war news",
-        "headline": "JCB boss faces questioning by MPs over Russian war equipment claims - The Guardian",
-        "photo_url": "https://i.ytimg.com/vi/ZMJfpjnONxQ/maxresdefault.jpg",
+        "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill - The Washington Post",
+        "photo_url": "https://www.newbedfordguide.com/wp-content/uploads/2026/12/congress-780x470.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "JCB boss faces questioning MPs",
+        "photo_alt": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill - The Washington Post",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTdJYVZEaTdyMHZyVS1jNXJjZkhIMkl1dmlmNjE5SGl6RklHTFBTVU5fTHVMUkkwam5hY1NxOFplVERsV1JYN0dmZU9YUXU2NXJZN1llSmhZVlFwQU1odGdNd3ZhU0tDeGhwOVBZZXZLRFFuYlpZQTVqYW1zMkdFU0RITmJJQUVDU24wdDB0dkppcXRwLTF1eTdmcnNpQ3g3YXdOSWdTTjB1ZmFI?oc=5",
-        "hook": "Wait, what?! The head of JCB is actually being hauled in front of MPs over claims their heavy machinery ended up on the Russian frontline?! This is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
+        "hook": "Congress just flat-out said NO to Trump’s wild Pentagon rebrand! 🛑🏛️ You won't believe how this showdown went down in the new policy bill.",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T12:47:29.832391+00:00"
+        "prepared_at": "2026-12-09T16:22:28.251421+00:00"
       }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 6,
-      "failures": 18,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:11.288834+00:00",
-      "last_check": "2026-12-09T14:37:32.061027+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "bing": {
-      "success": 1459,
+    "google_images": {
+      "success": 1474,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-09T14:37:58.469857+00:00",
-      "last_check": "2026-12-09T14:37:58.469875+00:00",
+      "last_success": "2026-12-09T16:21:59.512126+00:00",
+      "last_check": "2026-12-09T16:21:59.512140+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "openverse": {
-      "success": 1203,
-      "failures": 24,
+    "pixabay": {
+      "success": 1194,
+      "failures": 109,
       "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-09T14:37:58.218536+00:00",
-      "last_check": "2026-12-09T14:37:58.218551+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-09T16:21:59.070706+00:00",
+      "last_check": "2026-12-09T16:21:59.070721+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -834,15 +824,25 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pexels": {
-      "success": 0,
+    "bing": {
+      "success": 1474,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_success": "2026-12-09T16:21:59.629713+00:00",
+      "last_check": "2026-12-09T16:21:59.629729+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
+    },
+    "og_image": {
+      "success": 6,
+      "failures": 19,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-09T03:04:11.288834+00:00",
+      "last_check": "2026-12-09T16:21:58.601693+00:00",
+      "disabled_until": "",
+      "status": "down"
     },
     "wikimedia": {
       "success": 26,
@@ -854,35 +854,35 @@
       "disabled_until": "2026-12-10T03:44:35.800926+00:00",
       "status": "disabled"
     },
-    "google_images": {
-      "success": 1459,
+    "article_images": {
+      "success": 6,
+      "failures": 400,
+      "consecutive": 28,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "last_check": "2026-12-09T16:21:58.920910+00:00",
+      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-09T14:37:58.348756+00:00",
-      "last_check": "2026-12-09T14:37:58.348773+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
-    "pixabay": {
-      "success": 1174,
-      "failures": 108,
+    "openverse": {
+      "success": 1218,
+      "failures": 24,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-09T14:37:58.164155+00:00",
-      "last_check": "2026-12-09T14:37:58.164170+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-09T16:21:59.336390+00:00",
+      "last_check": "2026-12-09T16:21:59.336403+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "article_images": {
-      "success": 6,
-      "failures": 394,
-      "consecutive": 22,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-09T14:37:32.609988+00:00",
-      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
-      "status": "down"
     }
   },
   "posted_photo_urls": [
