@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 622,
-  "last_run": "2026-12-09T22:41:14.222552+00:00",
+  "runs": 623,
+  "last_run": "2026-12-09T22:42:32.619284+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 18,
-      "fail": 120,
+      "fail": 121,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T21:29:26.547974+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T22:42:41.416254+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 116,
+      "fail": 117,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T21:31:37.187705+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T22:42:42.252403+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 102,
+      "fail": 103,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-09T21:31:40.428976+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-09T22:42:43.523753+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-09T21:29:26.547977+00:00",
+    "Marko XD": "2026-12-09T22:42:41.416259+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-09T21:31:37.187707+00:00",
-    "bbk177944": "2026-12-09T21:31:40.428978+00:00"
+    "Ethan Mendoza": "2026-12-09T22:42:42.252407+00:00",
+    "bbk177944": "2026-12-09T22:42:43.523756+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-09",
-      "count": 14
+      "count": 15
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-09",
-      "count": 14
+      "count": 15
     },
     "bbk177944": {
       "date": "2026-12-09",
-      "count": 14
+      "count": 15
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-09T22:41:14.224115+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-09T22:42:32.621597+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 84,
+      "fails": 85,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 2,
-      "next_retry": "2026-12-09T21:59:26.546915+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Tehran warns Eisenkot to avoid ‘failure’ of Trump, Netanyahu - Al Jazeera",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Tehran warns Eisenkot to avoid ‘failure’ of Trump, Netanyahu - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln0gHDAUFVX3lxTFAtdW5obFpvNTRjLWRSZm9hbDE3MVM5SERyb0JuczVPbzk2TmJHVmRrS0F0Q0dMcFJINGIyM3ZjTkpSYTlDSmdkRkFDQWxYV1MxOGMzWkpoa0VpdjhFaVdFZ1A5Qm9WSHZ0LWlNMWNfMW1YYlVwdHRWdF9ZWHdlbWlwTmluNTBMUGo0WnBaREpKaEY0STM1TFVkSzUxUmZVMU9kaFZ4SnhkcnA3RFlxMWJjaWI1WDhEc2ZsSDE3T19RQkdYcw?oc=5",
-        "hook": "Tehran just fired a direct warning shot at Israel's Eisenkot, telling him not to repeat the \"failures\" of Trump and Netanyahu! 🚨 This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T20:17:26.538631+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill - The Washington Post",
-        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2024/09/AP24250625149572-1725653328.jpg?resize=770%2C513&quality=80",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
-        "hook": "Congress just straight-up said NO to Trump’s wild Pentagon rebrand! 🛑🏛️ You won't believe how this showdown ended in the new defense bill.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T20:20:19.486182+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -764,6 +738,32 @@
         "hook": "Moscow just announced plans to storm Zaporizhzhia. This is a massive, terrifying escalation for a critical target.",
         "strict_photo": true,
         "prepared_at": "2026-12-09T21:31:32.359156+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Tehran warns Eisenkot to avoid ‘failure’ of Trump, Netanyahu - Al Jazeera",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Tehran warns Eisenkot to avoid ‘failure’ of Trump, Netanyahu - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln0gHDAUFVX3lxTFAtdW5obFpvNTRjLWRSZm9hbDE3MVM5SERyb0JuczVPbzk2TmJHVmRrS0F0Q0dMcFJINGIyM3ZjTkpSYTlDSmdkRkFDQWxYV1MxOGMzWkpoa0VpdjhFaVdFZ1A5Qm9WSHZ0LWlNMWNfMW1YYlVwdHRWdF9ZWHdlbWlwTmluNTBMUGo0WnBaREpKaEY0STM1TFVkSzUxUmZVMU9kaFZ4SnhkcnA3RFlxMWJjaWI1WDhEc2ZsSDE3T19RQkdYcw?oc=5",
+        "hook": "Tehran just fired a direct warning shot at Israel's Eisenkot, telling him not to repeat the \"failures\" of Trump and Netanyahu! 🚨 This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T20:17:26.538631+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill - The Washington Post",
+        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2024/09/AP24250625149572-1725653328.jpg?resize=770%2C513&quality=80",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
+        "hook": "Congress just straight-up said NO to Trump’s wild Pentagon rebrand! 🛑🏛️ You won't believe how this showdown ended in the new defense bill.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-09T20:20:19.486182+00:00"
       }
     ],
     "bbk177944": [
@@ -794,6 +794,16 @@
     ]
   },
   "photo_sources": {
+    "article_images": {
+      "success": 6,
+      "failures": 412,
+      "consecutive": 40,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "last_check": "2026-12-09T21:31:25.540418+00:00",
+      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
+      "status": "down"
+    },
     "bing": {
       "success": 1510,
       "failures": 0,
@@ -804,15 +814,35 @@
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 6,
-      "failures": 412,
-      "consecutive": 40,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-09T21:31:25.540418+00:00",
-      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
-      "status": "down"
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 1510,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-09T21:31:26.273728+00:00",
+      "last_check": "2026-12-09T21:31:26.273749+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 26,
+      "failures": 32,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-09T03:04:09.254915+00:00",
+      "last_check": "2026-12-09T03:44:35.800911+00:00",
+      "disabled_until": "2026-12-10T03:44:35.800926+00:00",
+      "status": "disabled"
     },
     "og_image": {
       "success": 6,
@@ -834,15 +864,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
+    "openverse": {
+      "success": 1254,
+      "failures": 24,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-09T21:31:26.063694+00:00",
+      "last_check": "2026-12-09T21:31:26.063714+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     },
     "pixabay": {
       "success": 1229,
@@ -851,36 +881,6 @@
       "last_error": "HTTP 400",
       "last_success": "2026-12-09T21:31:25.707857+00:00",
       "last_check": "2026-12-09T21:31:25.707876+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 26,
-      "failures": 32,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:09.254915+00:00",
-      "last_check": "2026-12-09T03:44:35.800911+00:00",
-      "disabled_until": "2026-12-10T03:44:35.800926+00:00",
-      "status": "disabled"
-    },
-    "google_images": {
-      "success": 1510,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-09T21:31:26.273728+00:00",
-      "last_check": "2026-12-09T21:31:26.273749+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 1254,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-09T21:31:26.063694+00:00",
-      "last_check": "2026-12-09T21:31:26.063714+00:00",
       "disabled_until": "",
       "status": "up"
     }
