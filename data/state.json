@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 641,
-  "last_run": "2026-12-10T15:44:14.298253+00:00",
+  "runs": 642,
+  "last_run": "2026-12-10T16:11:45.083685+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 18,
-      "fail": 130,
+      "fail": 131,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T14:28:58.363742+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-10T16:12:12.187256+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 126,
+      "fail": 127,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T14:28:59.466537+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-10T16:12:44.000520+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 112,
+      "fail": 113,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T14:29:37.196209+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-10T16:12:46.125118+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-10T14:28:58.363746+00:00",
+    "Marko XD": "2026-12-10T16:12:12.187259+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-10T14:28:59.466543+00:00",
-    "bbk177944": "2026-12-10T14:29:37.196213+00:00"
+    "Ethan Mendoza": "2026-12-10T16:12:44.000523+00:00",
+    "bbk177944": "2026-12-10T16:12:46.125121+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-10",
-      "count": 8
+      "count": 9
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-10",
-      "count": 8
+      "count": 9
     },
     "bbk177944": {
       "date": "2026-12-10",
-      "count": 8
+      "count": 9
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-10T15:44:14.299656+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-10T16:11:45.085348+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 94,
+      "fails": 95,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 27,
+      "fails": 28,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     }
   },
@@ -714,58 +714,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war latest: Putin sends message to UK citizens in response to Sky News question at TV event - Sky News",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Location_UK-Crimea-RU.PNG/500px-Location_UK-Crimea-RU.PNG",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war latest: Putin sends message to UK citizens in response to Sky News question at TV event - Sky News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
-        "hook": "Wait, Putin actually just addressed UK citizens directly?? 🤯 This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T14:28:41.594410+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "A plan for a war on terrorism memorial is reworked to reflect Trump’s tastes - The Washington Post",
-        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkpwdTd5dHBwcWowY0RmUWF5dzg0dWJ3NzlYVmlSNktGdGM2ZE9DTmFicmpaZC1FOFloaFBMelVNT1JzdUVadlBlZ21sOGpNTHRTQmVTZWZFUENrVmNFSGJ6YVNCajNrLWtsVENybkxFS2dteFlmSkhpNmNlRVlfbXpOLXdtWVdTQU1ibldBbk81TGlabUJFUFZ1MUpva29QekMxWFJ2UTZIY0Vv?oc=5",
-        "hook": "Wait, they just redesigned the entire War on Terrorism memorial to match Trump's personal taste?! 😳 This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T14:28:55.757571+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Tehran says US strengthening military presence in the region - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/ge5c21e077034aaf63fb997d3339795139dd722b6033679dfe197b7b1b8a9a7d2179b34bbe63ce9c82a3ba621c1922e181c60221d6216617c0d8198dd96c5cc3a_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
-        "hook": "🚨 Wait, are we looking at the edge of something huge right now? Tehran just dropped a massive warning about US troop movements piling up in the region. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T12:23:01.693823+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
-        "photo_url": "https://www.thediaryofanomad.com/wp-content/uploads/2020/07/most-beautiful-places-in-iran-itinerary-ali-qapu-palace-isfahan-1024x683.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
-        "hook": "Just leaked: Hours before the Iran war, a top commander sent a frantic secret message demanding MORE planning. You will NOT believe what they knew.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T12:23:25.674735+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -791,29 +739,49 @@
         "strict_photo": true,
         "prepared_at": "2026-12-10T14:29:34.654299+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "A plan for a war on terrorism memorial is reworked to reflect Trump’s tastes - The Washington Post",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkpwdTd5dHBwcWowY0RmUWF5dzg0dWJ3NzlYVmlSNktGdGM2ZE9DTmFicmpaZC1FOFloaFBMelVNT1JzdUVadlBlZ21sOGpNTHRTQmVTZWZFUENrVmNFSGJ6YVNCajNrLWtsVENybkxFS2dteFlmSkhpNmNlRVlfbXpOLXdtWVdTQU1ibldBbk81TGlabUJFUFZ1MUpva29QekMxWFJ2UTZIY0Vv?oc=5",
+        "hook": "Wait, they just redesigned the entire War on Terrorism memorial to match Trump's personal taste?! 😳 This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T14:28:55.757571+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
+        "photo_url": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-iran-planning-top-mtjb/09dc-iran-planning-top-mtjb-videoSixteenByNine3000.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
+        "hook": "Secret message reveals the truth: Just before the Iran war, a top commander secretly begged for MORE planning. Wow.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T16:12:23.743849+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Tehran says US strengthening military presence in region - Al Jazeera",
+        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2026/02/INTERACTIVE-US-Military-presence-in-the-Middle-East-June-2026-FEB24-2026-1772272732.png?quality=80",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war updates: Tehran says US strengthening military presence in region - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
+        "hook": "Whoa, this is escalating fast. Tehran is officially sounding the alarm over a massive US military buildup in the region right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T16:12:40.781917+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 7,
-      "failures": 449,
-      "consecutive": 21,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-10T03:38:27.820427+00:00",
-      "last_check": "2026-12-10T14:29:24.820351+00:00",
-      "disabled_until": "2026-12-11T06:35:23.010102+00:00",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 1350,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-10T14:29:26.242964+00:00",
-      "last_check": "2026-12-10T14:29:26.242978+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 7,
       "failures": 19,
@@ -821,6 +789,76 @@
       "last_error": "HTTP 429",
       "last_success": "2026-12-10T03:38:27.763645+00:00",
       "last_check": "2026-12-10T03:38:27.763658+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 1352,
+      "failures": 24,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-10T16:12:26.841617+00:00",
+      "last_check": "2026-12-10T16:12:26.841630+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 71,
+      "failures": 35,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T10:49:51.904444+00:00",
+      "last_check": "2026-12-10T12:22:55.670707+00:00",
+      "disabled_until": "2026-12-11T12:22:55.670718+00:00",
+      "status": "disabled"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 1352,
+      "failures": 127,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-10T16:12:24.448291+00:00",
+      "last_check": "2026-12-10T16:12:24.448304+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 7,
+      "failures": 451,
+      "consecutive": 23,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-10T03:38:27.820427+00:00",
+      "last_check": "2026-12-10T16:12:24.370263+00:00",
+      "disabled_until": "2026-12-11T06:35:23.010102+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 1608,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-10T16:12:26.989834+00:00",
+      "last_check": "2026-12-10T16:12:26.989848+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1608,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-10T16:12:27.355256+00:00",
+      "last_check": "2026-12-10T16:12:27.355272+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -833,56 +871,6 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
-    },
-    "google_images": {
-      "success": 1606,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T14:29:26.378712+00:00",
-      "last_check": "2026-12-10T14:29:26.378726+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "wikimedia": {
-      "success": 71,
-      "failures": 35,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T10:49:51.904444+00:00",
-      "last_check": "2026-12-10T12:22:55.670707+00:00",
-      "disabled_until": "2026-12-11T12:22:55.670718+00:00",
-      "status": "disabled"
-    },
-    "bing": {
-      "success": 1606,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T14:29:26.515328+00:00",
-      "last_check": "2026-12-10T14:29:26.515345+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 1350,
-      "failures": 127,
-      "consecutive": 2,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-10T14:28:47.251002+00:00",
-      "last_check": "2026-12-10T14:29:24.914358+00:00",
-      "disabled_until": "",
-      "status": "down"
     }
   },
   "posted_photo_urls": [
