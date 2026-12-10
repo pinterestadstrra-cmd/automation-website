@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T22:03:59.304438+00:00",
-  "last_run": "2026-12-10T22:00:31.195342+00:00",
-  "runs": 650,
+  "generated_at": "2026-12-10T23:20:27.405719+00:00",
+  "last_run": "2026-12-10T23:20:20.388150+00:00",
+  "runs": 651,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T04:17:59.334074+06:00",
-        "2026-12-11T04:32:59.334074+06:00",
-        "2026-12-11T04:47:59.334074+06:00",
-        "2026-12-11T05:02:59.334074+06:00",
-        "2026-12-11T05:17:59.334074+06:00"
+        "2026-12-11T05:32:59.334074+06:00",
+        "2026-12-11T05:47:59.334074+06:00",
+        "2026-12-11T06:02:59.334074+06:00",
+        "2026-12-11T06:17:59.334074+06:00",
+        "2026-12-11T06:32:59.334074+06:00"
       ],
       "next_post_times": [
-        "2026-12-11T04:08:00+06:00",
         "2026-12-11T05:52:00+06:00",
         "2026-12-11T07:56:00+06:00",
         "2026-12-11T10:01:00+06:00",
-        "2026-12-11T12:07:00+06:00"
+        "2026-12-11T12:07:00+06:00",
+        "2026-12-11T13:51:00+06:00"
       ],
       "success": 19,
       "fail": 134,
@@ -175,18 +175,18 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T04:18:01.171525+06:00",
-        "2026-12-11T04:33:01.171525+06:00",
-        "2026-12-11T04:48:01.171525+06:00",
-        "2026-12-11T05:03:01.171525+06:00",
-        "2026-12-11T05:18:01.171525+06:00"
+        "2026-12-11T05:33:01.171525+06:00",
+        "2026-12-11T05:48:01.171525+06:00",
+        "2026-12-11T06:03:01.171525+06:00",
+        "2026-12-11T06:18:01.171525+06:00",
+        "2026-12-11T06:33:01.171525+06:00"
       ],
       "next_post_times": [
-        "2026-12-11T04:04:00+06:00",
         "2026-12-11T06:09:00+06:00",
         "2026-12-11T07:52:00+06:00",
         "2026-12-11T09:57:00+06:00",
-        "2026-12-11T12:03:00+06:00"
+        "2026-12-11T12:03:00+06:00",
+        "2026-12-11T14:08:00+06:00"
       ],
       "success": 18,
       "fail": 130,
@@ -247,11 +247,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T04:18:59.163555+06:00",
-        "2026-12-11T04:33:59.163555+06:00",
-        "2026-12-11T04:48:59.163555+06:00",
-        "2026-12-11T05:03:59.163555+06:00",
-        "2026-12-11T05:18:59.163555+06:00"
+        "2026-12-11T05:33:59.163555+06:00",
+        "2026-12-11T05:48:59.163555+06:00",
+        "2026-12-11T06:03:59.163555+06:00",
+        "2026-12-11T06:18:59.163555+06:00",
+        "2026-12-11T06:33:59.163555+06:00"
       ],
       "next_post_times": [
         "2026-12-11T08:01:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T22:00:31.197290+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T23:20:20.389534+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Don McLean dies at 81",
     "Game Awards reveals and rumors",
-    "Israeli government formation",
-    "Kash Patel names Trump FBI agent",
+    "US Cyber Command networks reportedly hacked",
+    "House stock trading ban vote",
+    "Home Christmas tree decorating",
+    "Don McLean dies",
     "Kelsey Grammer's second job advice",
+    "Brookline may have caught wrong owl",
     "Nvidia cuts Jensen Huang's pay to $1",
     "Dow falls below 50,000",
-    "Home Christmas tree decorating",
-    "Brookline may have caught wrong owl",
-    "Michigan pursues Wake Forest coach"
+    "Unseasonably warm December weather"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T23:20:27.231480+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T23:20:27.229863+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-10T23:20:26.903927+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T23:20:20.390597+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T23:20:20.389541+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #651 started (--only blogger)",
+      "created_at": "2026-12-10T23:20:20.388172+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-10T22:03:59.306535+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Don McLean dies at 81', 'Game Awards reveals and rumors', 'Israeli government formation', 'Kash Patel names Trump FBI agent', \"Kelsey Grammer's second job advice\"]",
+      "created_at": "2026-12-10T22:03:59.300554+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Plan for memorial to war on terrorism is reworked '): https://images.examples.com/wp-content/uploads/2018/08/School-Board-Operational-Plan-Example-01.jpg (page: https://www.picpedia.org/lever-arch/p/plan.html | 11+ School Operational Plan Examples to Download | - only 1 of 10 key entities in the source page)",
       "created_at": "2026-12-10T22:03:10.902968+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Plan for memorial to war on terrorism is reworked '): https://templatelab.com/wp-content/uploads/2017/02/Strategic-Plan-Template-10.jpg (page: https://www.examples.com/business/school-operational-plan-examples.html | 32 Great Strategic Plan Te - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-10T22:03:10.901300+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Plan for memorial to war on terrorism is reworked '): https://images.template.net/wp-content/uploads/2019/09/How-to-Write-a-Development-Plan.jpg (page: http://templatelab.com/strategic-plan-templates/ | FREE Development Plan Templates & Examples - Edit - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-10T22:03:10.899470+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Plan for memorial to war on terrorism is reworked to reflect'",
-      "created_at": "2026-12-10T22:03:10.896277+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Plan for memorial to war on terrorism is reworked to reflect'",
-      "created_at": "2026-12-10T22:03:10.524305+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Plan for memorial to war on terrorism is reworked to reflect'",
-      "created_at": "2026-12-10T22:03:10.297589+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Plan for memorial to war on terrorism is reworked to reflect'",
-      "created_at": "2026-12-10T22:03:02.717318+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkpwdTd5dHBwcWowY0RmUWF5dzg0dWJ3NzlYVmlSNktGdGM (Google News page did not resolve)",
-      "created_at": "2026-12-10T22:03:02.563298+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Plan for memorial to war on terrorism is reworked to reflect' - rejected (no og:image)",
-      "created_at": "2026-12-10T22:03:02.349708+00:00",
       "card": ""
     }
   ]
