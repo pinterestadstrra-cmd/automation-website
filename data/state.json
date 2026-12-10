@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 647,
-  "last_run": "2026-12-10T20:28:39.221593+00:00",
+  "runs": 648,
+  "last_run": "2026-12-10T20:45:28.961674+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 132,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-10T19:18:29.691307+00:00"
+      "fail": 133,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-10T20:45:36.065448+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 128,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-10T19:18:30.517908+00:00"
+      "fail": 129,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-10T20:50:37.061499+00:00"
     },
     "bbk177944": {
-      "success": 32,
+      "success": 33,
       "fail": 113,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-10T19:18:31.472342+00:00"
+      "last_run": "2026-12-10T20:50:38.070204+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-10T19:18:29.691310+00:00",
+    "Marko XD": "2026-12-10T20:45:36.065451+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-10T19:18:30.517910+00:00",
-    "bbk177944": "2026-12-10T19:18:31.472344+00:00"
+    "Ethan Mendoza": "2026-12-10T20:50:37.061503+00:00",
+    "bbk177944": "2026-12-10T20:50:38.070208+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-10",
-      "count": 11
+      "count": 12
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-10",
-      "count": 11
+      "count": 12
     },
     "bbk177944": {
       "date": "2026-12-10",
-      "count": 11
+      "count": 12
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-10T20:28:39.223029+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-10T20:45:28.963197+00:00"
     }
   ],
   "posted_urls": [],
@@ -644,6 +644,14 @@
     "Marko XD (copy)": {
       "fails": 1,
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
+    },
+    "Marko XD": {
+      "fails": 1,
+      "next_retry": "2026-12-10T21:15:36.064295+00:00"
+    },
+    "Ethan Mendoza": {
+      "fails": 1,
+      "next_retry": "2026-12-10T21:20:37.060099+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -702,6 +710,32 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Thune readies vote on House funding patch amid Iran stalemate - Politico",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1hIM0x6VGlDXzBZNkRlOVg4WHZzQ0V0ZjRlczVOcEpPajF5VEt6c0loYzd4bU1ybVBBNFRsMW0ySWZzam1NUnJZWmVuUkJLc1BVcElWVklZdVE0TnN1azBCTlBUM0p0NXU5bDc0eXZac3dNa281MFRfd1lTNnNqcUYyd0ZBNUU?oc=5",
+        "hook": "Wait, is Congress actually about to push this through?! Thune just made his move on the funding patch while the Iran standoff is boiling over. This is moving FAST.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T17:59:03.010506+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
+        "photo_url": "https://wallpapers.com/images/hd/vladimir-putin-pointing-to-his-left-vpnoo5uql151npyw.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVEdvOHlfLXRqZEtrcHlITHppMlRBQ1JGNlJ3bERnWXVhVy1KaEwzdlZmVHRKanFKUFRNWXhQYlRxbFdrX1I4SEVIdG1nLTRydDZBOHdlZ0NyNFE?oc=5",
+        "hook": "Putin just admitted the inevitable? Despite crawling progress",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T17:59:19.921687+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -728,81 +762,41 @@
         "prepared_at": "2026-12-10T18:01:54.658113+00:00"
       }
     ],
-    "Marko XD": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Thune readies vote on House funding patch amid Iran stalemate - Politico",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "headline": "Iran war updates: Tehran says US strengthening military presence in region - Al Jazeera",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "photo_alt": "Iran war updates: Tehran says US strengthening military presence in region - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1hIM0x6VGlDXzBZNkRlOVg4WHZzQ0V0ZjRlczVOcEpPajF5VEt6c0loYzd4bU1ybVBBNFRsMW0ySWZzam1NUnJZWmVuUkJLc1BVcElWVklZdVE0TnN1azBCTlBUM0p0NXU5bDc0eXZac3dNa281MFRfd1lTNnNqcUYyd0ZBNUU?oc=5",
-        "hook": "Wait, is Congress actually about to push this through?! Thune just made his move on the funding patch while the Iran standoff is boiling over. This is moving FAST.",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
+        "hook": "Wait, are we actually on the brink?! Tehran just dropped a massive warning that the US is heavily beefing up its military presence in the region right now. This is escalating FAST.",
         "strict_photo": true,
-        "prepared_at": "2026-12-10T17:59:03.010506+00:00"
+        "prepared_at": "2026-12-10T20:46:10.507653+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
-        "photo_url": "https://wallpapers.com/images/hd/vladimir-putin-pointing-to-his-left-vpnoo5uql151npyw.jpg",
+        "headline": "How the U.S. Economic War Broke Iran’s Once-Praised Health System - The New York Times",
+        "photo_url": "https://s.abcnews.com/images/International/war-one-y_hpMain_20230221-151418.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
+        "photo_alt": "War",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVEdvOHlfLXRqZEtrcHlITHppMlRBQ1JGNlJ3bERnWXVhVy1KaEwzdlZmVHRKanFKUFRNWXhQYlRxbFdrX1I4SEVIdG1nLTRydDZBOHdlZ0NyNFE?oc=5",
-        "hook": "Putin just admitted the inevitable? Despite crawling progress",
+        "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
+        "hook": "Iran’s healthcare system was once praised worldwide. How did U.S. economic warfare completely break it? This is staggering.",
         "strict_photo": true,
-        "prepared_at": "2026-12-10T17:59:19.921687+00:00"
+        "prepared_at": "2026-12-10T20:50:33.423309+00:00"
       }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 7,
-      "failures": 455,
-      "consecutive": 27,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-10T03:38:27.820427+00:00",
-      "last_check": "2026-12-10T18:00:59.376247+00:00",
-      "disabled_until": "2026-12-11T06:35:23.010102+00:00",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 1368,
-      "failures": 128,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-10T18:01:38.411534+00:00",
-      "last_check": "2026-12-10T18:01:38.411550+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 1367,
-      "failures": 25,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-10T18:01:35.248105+00:00",
-      "last_check": "2026-12-10T18:01:35.248123+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 7,
-      "failures": 19,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T03:38:27.763645+00:00",
-      "last_check": "2026-12-10T03:38:27.763658+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1624,
+    "google_images": {
+      "success": 1631,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-10T18:01:35.655717+00:00",
-      "last_check": "2026-12-10T18:01:35.655736+00:00",
+      "last_success": "2026-12-10T20:48:34.560080+00:00",
+      "last_check": "2026-12-10T20:48:34.560091+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -816,6 +810,46 @@
       "disabled_until": "2026-12-11T12:22:55.670718+00:00",
       "status": "disabled"
     },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 1373,
+      "failures": 26,
+      "consecutive": 1,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-10T20:46:41.730659+00:00",
+      "last_check": "2026-12-10T20:48:34.373296+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "bing": {
+      "success": 1631,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-10T20:48:34.745442+00:00",
+      "last_check": "2026-12-10T20:48:34.745457+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 7,
+      "failures": 457,
+      "consecutive": 29,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-10T03:38:27.820427+00:00",
+      "last_check": "2026-12-10T20:46:11.516656+00:00",
+      "disabled_until": "2026-12-11T06:35:23.010102+00:00",
+      "status": "down"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -826,25 +860,25 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 1624,
-      "failures": 0,
+    "pixabay": {
+      "success": 1375,
+      "failures": 128,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T18:01:35.432585+00:00",
-      "last_check": "2026-12-10T18:01:35.432603+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-10T20:48:26.189124+00:00",
+      "last_check": "2026-12-10T20:48:26.189137+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
+    "og_image": {
+      "success": 7,
+      "failures": 19,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T03:38:27.763645+00:00",
+      "last_check": "2026-12-10T03:38:27.763658+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     }
   },
   "posted_photo_urls": [
