@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T00:59:02.920385+00:00",
-  "last_run": "2026-12-10T00:57:13.976005+00:00",
-  "runs": 626,
+  "generated_at": "2026-12-10T01:42:09.499813+00:00",
+  "last_run": "2026-12-10T01:42:02.896185+00:00",
+  "runs": 627,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T07:12:19.297860+06:00",
-        "2026-12-10T07:27:19.297860+06:00",
         "2026-12-10T07:42:19.297860+06:00",
         "2026-12-10T07:57:19.297860+06:00",
-        "2026-12-10T08:12:19.297860+06:00"
+        "2026-12-10T08:12:19.297860+06:00",
+        "2026-12-10T08:27:19.297860+06:00",
+        "2026-12-10T08:42:19.297860+06:00"
       ],
       "next_post_times": [
         "2026-12-10T07:51:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T07:14:02.109754+06:00",
-        "2026-12-10T07:29:02.109754+06:00",
         "2026-12-10T07:44:02.109754+06:00",
         "2026-12-10T07:59:02.109754+06:00",
-        "2026-12-10T08:14:02.109754+06:00"
+        "2026-12-10T08:14:02.109754+06:00",
+        "2026-12-10T08:29:02.109754+06:00",
+        "2026-12-10T08:44:02.109754+06:00"
       ],
       "next_post_times": [
         "2026-12-10T08:08:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T07:14:02.820202+06:00",
-        "2026-12-10T07:29:02.820202+06:00",
         "2026-12-10T07:44:02.820202+06:00",
         "2026-12-10T07:59:02.820202+06:00",
-        "2026-12-10T08:14:02.820202+06:00"
+        "2026-12-10T08:14:02.820202+06:00",
+        "2026-12-10T08:29:02.820202+06:00",
+        "2026-12-10T08:44:02.820202+06:00"
       ],
       "next_post_times": [
         "2026-12-10T08:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T00:57:13.977749+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T01:42:02.898134+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Education Department strips ABA accreditation",
     "US-Israel war with Iran",
-    "Documents missing from Epstein files",
     "Central banks raise interest rates",
     "DOJ charges three in Megaspeed case",
-    "Nicky Hilton's nanny lobster salad story",
     "Dune: Part Three reviews",
     "Spaceballs: The New One trailer",
     "Home Christmas tree decorating",
     "Sports betting legalization chart",
-    "NASA releases Roman telescope's first images"
+    "Shows to watch instead of HBO's Harry Potter",
+    "Andrew Tate charged in UK"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T01:42:09.416008+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T01:42:09.414412+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-10T01:42:08.944049+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T01:42:02.899280+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T01:42:02.898145+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #627 started (--only blogger)",
+      "created_at": "2026-12-10T01:42:02.896211+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-10T00:59:02.922722+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['US-Israel war with Iran', 'Documents missing from Epstein files', 'Central banks raise interest rates', 'DOJ charges three in Megaspeed case', \"Nicky Hilton's nanny lobster salad story\"]",
+      "created_at": "2026-12-10T00:59:02.916264+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3Z) - skipping, og:image would be the logo",
       "created_at": "2026-12-10T00:58:44.783416+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Congress rejects Trump’s ‘Department of War’ rebrand in Pent' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-10T00:58:44.492397+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Rubio says economic pressure against Iran wil' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-10T00:58:44.490940+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: story 1/12 tried: 'Top Commander Pushed for More Planning in Secret Message Bef' - no usable photo, trying the next story",
-      "created_at": "2026-12-10T00:58:44.489460+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Top Commander Pushed for More Planning in Secret Message Bef' - rejected (no real photo found for this story)",
-      "created_at": "2026-12-10T00:58:44.488430+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: no real photo found for 'Top Commander Pushed for More Planning in Secret Message Before War - The New York Times' (4 download(s) tried)",
-      "created_at": "2026-12-10T00:58:44.487299+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Top Commander Pushed for More Planning in Secret M'): https://cdn.dotmed.com/images/listingpics2/4/4/6/1/4461990_11.jpg (page: Used BIOTRONIK Reocor D External Pacemaker with PK-175 patient cable ... - page does not name the entity (Pushed))",
-      "created_at": "2026-12-10T00:58:44.486238+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/33/91950886_e3b5ae7e84.jpg",
-      "created_at": "2026-12-10T00:58:44.485087+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3526/3241023636_d14f797b26_b.jpg",
-      "created_at": "2026-12-10T00:58:44.483880+00:00",
       "card": ""
     }
   ]
