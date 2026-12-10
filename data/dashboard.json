@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T04:46:01.635857+00:00",
-  "last_run": "2026-12-10T04:44:34.047645+00:00",
-  "runs": 630,
+  "generated_at": "2026-12-10T05:45:35.280018+00:00",
+  "last_run": "2026-12-10T05:45:31.078548+00:00",
+  "runs": 631,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T10:59:45.872696+06:00",
-        "2026-12-10T11:14:45.872696+06:00",
-        "2026-12-10T11:29:45.872696+06:00",
-        "2026-12-10T11:44:45.872696+06:00",
-        "2026-12-10T11:59:45.872696+06:00"
+        "2026-12-10T11:59:45.872696+06:00",
+        "2026-12-10T12:14:45.872696+06:00",
+        "2026-12-10T12:29:45.872696+06:00",
+        "2026-12-10T12:44:45.872696+06:00",
+        "2026-12-10T12:59:45.872696+06:00"
       ],
       "next_post_times": [
         "2026-12-10T12:02:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T11:00:56.317868+06:00",
-        "2026-12-10T11:15:56.317868+06:00",
-        "2026-12-10T11:30:56.317868+06:00",
         "2026-12-10T11:45:56.317868+06:00",
-        "2026-12-10T12:00:56.317868+06:00"
+        "2026-12-10T12:00:56.317868+06:00",
+        "2026-12-10T12:15:56.317868+06:00",
+        "2026-12-10T12:30:56.317868+06:00",
+        "2026-12-10T12:45:56.317868+06:00"
       ],
       "next_post_times": [
         "2026-12-10T11:58:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T11:01:01.352021+06:00",
-        "2026-12-10T11:16:01.352021+06:00",
-        "2026-12-10T11:31:01.352021+06:00",
         "2026-12-10T11:46:01.352021+06:00",
-        "2026-12-10T12:01:01.352021+06:00"
+        "2026-12-10T12:01:01.352021+06:00",
+        "2026-12-10T12:16:01.352021+06:00",
+        "2026-12-10T12:31:01.352021+06:00",
+        "2026-12-10T12:46:01.352021+06:00"
       ],
       "next_post_times": [
         "2026-12-10T12:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T04:44:34.049483+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T05:45:31.079912+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Russia's record troop losses in Ukraine",
     "House stock trading ban vote",
-    "Kash Patel's visit to Russia",
-    "Central banks raise interest rates",
-    "DOJ charges three in Megaspeed case",
-    "Dune: Part Three reviews",
-    "Twin Peaks video game announced",
-    "Avengers: Doomsday spoiler plea",
-    "NASA releases Roman telescope's first images",
     "Andrew Tate charged in UK",
-    "Sports betting legalization chart"
+    "Twin Peaks video game announced",
+    "Dune: Part Three London premiere fashion",
+    "Boreen daily trivia scores",
+    "UnitedHealth reports $4.1 billion profit",
+    "Central banks raise interest rates",
+    "Home Christmas tree decorating",
+    "Advent calendar day 9"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T05:45:35.051374+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T05:45:35.045785+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-10T05:45:34.652549+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T05:45:31.080837+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T05:45:31.079919+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #631 started (--only blogger)",
+      "created_at": "2026-12-10T05:45:31.078572+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-10T04:46:01.638209+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['House stock trading ban vote', \"Kash Patel's visit to Russia\", 'Central banks raise interest rates', 'DOJ charges three in Megaspeed case', 'Dune: Part Three reviews']",
+      "created_at": "2026-12-10T04:46:01.632352+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-10T04:45:52.851965+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-10T04:45:52.709322+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-10T04:45:52.530342+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-10T04:45:52.209863+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-10T04:45:50.561250+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'U.S. cannot bring troops back home as Iran must not have a n' for card 'Ethan Mendoza' (queue now 2)",
-      "created_at": "2026-12-10T04:45:50.559554+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'U.S. cannot bring troops back home as Iran must not have a n' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-10T04:45:44.251624+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-10T04:45:44.250361+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'U.S. cannot bring troops back home as Iran must not have a n': https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (from bing-images, query 'Iran', page: https://inspiredbymaps.com/things-to-do-in-tehran-iran/ | 50 Facts About Iran - OhMyFacts - page names the entity (Iran))",
-      "created_at": "2026-12-10T04:45:44.249096+00:00",
       "card": ""
     }
   ]
