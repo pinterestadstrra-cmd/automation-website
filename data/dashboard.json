@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T03:38:28.851379+00:00",
-  "last_run": "2026-12-10T02:54:28.143208+00:00",
-  "runs": 628,
+  "generated_at": "2026-12-10T03:44:13.313820+00:00",
+  "last_run": "2026-12-10T03:44:09.995438+00:00",
+  "runs": 629,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,48 +303,25 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": false,
-      "detail": "no GEMINI_API_KEYS secret"
+      "ok": true,
+      "detail": "10 key(s) configured"
     },
     "groq": {
-      "ok": false,
-      "detail": "no GROQ_API_KEYS secret"
+      "ok": true,
+      "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,16 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T02:54:28.144482+00:00"
-    },
-    {
-      "level": "error",
-      "code": "health",
-      "message": "Gemini keys missing - articles cannot be written",
-      "time": "2026-12-10T03:38:28.852820+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T03:44:09.996896+00:00"
     }
   ],
   "dry_run": false,
@@ -474,18 +445,54 @@
   },
   "trending": [
     "House stock trading ban vote",
-    "Rubio's Venezuelan oil \"piggybank\" remark",
+    "Education Department strips ABA accreditation",
     "DOJ charges three in Megaspeed case",
-    "Home Christmas tree decorating",
     "Central banks raise interest rates",
+    "Advent calendar day 9",
+    "Avengers: Doomsday spoiler plea",
     "Unseasonably warm December weather",
-    "Twin Peaks video game announced",
-    "NASA releases Roman telescope's first images",
-    "Game Awards reveals and rumors",
-    "Bird photography"
+    "Shows to watch instead of HBO's Harry Potter",
+    "Apple services hit by outage",
+    "NSA weighs limits on AI cryptography"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T03:44:13.127216+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T03:44:13.125529+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-10T03:44:12.734450+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T03:44:09.997969+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T03:44:09.996904+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #629 started (--only blogger)",
+      "created_at": "2026-12-10T03:44:09.995461+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "health check done: 6/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
@@ -748,42 +755,6 @@
       "level": "info",
       "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/1625/25534811843_605e7c7a57_b.jpg",
       "created_at": "2026-12-10T03:06:07.781261+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/1362/568404659_7f665537dd_b.jpg",
-      "created_at": "2026-12-10T03:06:07.780234+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/1519/26111520776_18263eca6c_b.jpg",
-      "created_at": "2026-12-10T03:06:07.779218+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3851/14550194826_d8d71cbf19_b.jpg",
-      "created_at": "2026-12-10T03:06:07.778186+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Inside India newsletter: Modi is turning Trump’s t'): https://pixabay.com/get/gdf3aaaf32fc47f19561ce99605491d4779e4901fc847f2a3c9f3983ab48fa8cae69122a9c97 (page: https://pixabay.com/photos/cultural-tourism-taj-mahal-garden-5264542/ | cultural tourism, taj mahal, - page does not name the entity (India))",
-      "created_at": "2026-12-10T03:06:07.776902+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'India'",
-      "created_at": "2026-12-10T03:06:07.773067+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'India'",
-      "created_at": "2026-12-10T03:06:07.588534+00:00",
       "card": ""
     }
   ]
