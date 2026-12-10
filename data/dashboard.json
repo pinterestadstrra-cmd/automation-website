@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T08:56:28.108437+00:00",
-  "last_run": "2026-12-10T08:55:44.507330+00:00",
-  "runs": 634,
+  "generated_at": "2026-12-10T10:05:05.344180+00:00",
+  "last_run": "2026-12-10T10:05:03.480157+00:00",
+  "runs": 635,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T15:10:51.996855+06:00",
-        "2026-12-10T15:25:51.996855+06:00",
-        "2026-12-10T15:40:51.996855+06:00",
-        "2026-12-10T15:55:51.996855+06:00",
-        "2026-12-10T16:10:51.996855+06:00"
+        "2026-12-10T16:10:51.996855+06:00",
+        "2026-12-10T16:25:51.996855+06:00",
+        "2026-12-10T16:40:51.996855+06:00",
+        "2026-12-10T16:55:51.996855+06:00",
+        "2026-12-10T17:10:51.996855+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T15:54:00+06:00",
         "2026-12-10T18:10:00+06:00",
         "2026-12-10T20:04:00+06:00",
         "2026-12-10T22:09:00+06:00",
-        "2026-12-10T23:57:00+06:00"
+        "2026-12-10T23:57:00+06:00",
+        "2026-12-11T02:02:00+06:00"
       ],
       "success": 18,
       "fail": 127,
@@ -175,18 +175,18 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T15:11:24.798718+06:00",
-        "2026-12-10T15:26:24.798718+06:00",
-        "2026-12-10T15:41:24.798718+06:00",
-        "2026-12-10T15:56:24.798718+06:00",
-        "2026-12-10T16:11:24.798718+06:00"
+        "2026-12-10T16:11:24.798718+06:00",
+        "2026-12-10T16:26:24.798718+06:00",
+        "2026-12-10T16:41:24.798718+06:00",
+        "2026-12-10T16:56:24.798718+06:00",
+        "2026-12-10T17:11:24.798718+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T15:50:00+06:00",
         "2026-12-10T18:06:00+06:00",
         "2026-12-10T20:06:00+06:00",
         "2026-12-10T21:50:00+06:00",
-        "2026-12-10T23:53:00+06:00"
+        "2026-12-10T23:53:00+06:00",
+        "2026-12-11T01:58:00+06:00"
       ],
       "success": 17,
       "fail": 123,
@@ -247,18 +247,18 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T15:11:27.837945+06:00",
-        "2026-12-10T15:26:27.837945+06:00",
-        "2026-12-10T15:41:27.837945+06:00",
-        "2026-12-10T15:56:27.837945+06:00",
-        "2026-12-10T16:11:27.837945+06:00"
+        "2026-12-10T16:11:27.837945+06:00",
+        "2026-12-10T16:26:27.837945+06:00",
+        "2026-12-10T16:41:27.837945+06:00",
+        "2026-12-10T16:56:27.837945+06:00",
+        "2026-12-10T17:11:27.837945+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T15:36:00+06:00",
         "2026-12-10T19:32:00+06:00",
         "2026-12-10T23:53:00+06:00",
         "2026-12-11T03:57:00+06:00",
-        "2026-12-11T08:01:00+06:00"
+        "2026-12-11T08:01:00+06:00",
+        "2026-12-11T12:05:00+06:00"
       ],
       "success": 30,
       "fail": 109,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T08:55:44.509073+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T10:05:03.481561+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "BBC licence fee funding debate",
     "Advent calendar day 9",
-    "Kash Patel's visit to Russia",
-    "Avengers: Doomsday spoiler plea",
-    "Mbappé in Arsenal vs. Real Madrid",
+    "BBC licence fee funding debate",
     "DOJ charges three in Megaspeed case",
+    "UK sets date for under-16s social media ban",
+    "Spaceballs: The New One trailer",
+    "Mbappé in Arsenal vs. Real Madrid",
+    "NSA weighs limits on AI cryptography",
     "Game Awards reveals and rumors",
-    "Shows to watch instead of HBO's Harry Potter",
-    "Central banks raise interest rates",
-    "Bird photography"
+    "Twin Peaks video game announced",
+    "Global temperature tops 2C in November"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T10:05:05.165710+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T10:05:05.164146+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-10T10:05:04.928398+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T10:05:03.482592+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T10:05:03.481570+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #635 started (--only blogger)",
+      "created_at": "2026-12-10T10:05:03.480182+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-10T08:56:28.110995+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['BBC licence fee funding debate', 'Advent calendar day 9', \"Kash Patel's visit to Russia\", 'Avengers: Doomsday spoiler plea', 'Mbappé in Arsenal vs. Real Madrid']",
+      "created_at": "2026-12-10T08:56:28.103816+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo candidate: 'Rubio calls Ukraine's Zelensky 'ungrateful' for questioning ' - rejected (no og:image)",
       "created_at": "2026-12-10T08:56:10.288902+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGdjdJMEdicWtIeDlKR3dIVElrV09YRnVHZm9pNTBqWlZwakMwZkJzTjlRNlhhdE56Ukh) - skipping, og:image would be the logo",
-      "created_at": "2026-12-10T08:56:10.286483+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-10T08:56:09.678424+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Top Commander Pushed for More Planning in Secret Message Bef' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-10T08:56:09.676695+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-10T08:56:09.674579+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful' for card 'Ethan Mendoza' (queue now 1)",
-      "created_at": "2026-12-10T08:56:09.453195+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-10T08:56:08.444192+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-10T08:56:08.442958+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful': https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/1200/675/zelenskyy-tr (from bing-images, query 'Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US - The Guardian', page: https://www.newindianexpress.com/world/2026/Dec/09/rubio-says-zelensky-ungrateful-for-questioning-us - matches 5 key entities (rubio, trump, ukraine, ungrateful))",
-      "created_at": "2026-12-10T08:56:08.441815+00:00",
       "card": ""
     }
   ]
