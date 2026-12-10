@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 627,
-  "last_run": "2026-12-10T01:42:02.896185+00:00",
+  "runs": 628,
+  "last_run": "2026-12-10T02:54:28.143208+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 18,
-      "fail": 123,
+      "fail": 124,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T00:57:19.297853+00:00"
+      "last_run": "2026-12-10T03:04:23.694278+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 119,
+      "fail": 120,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T00:59:02.109747+00:00"
+      "last_run": "2026-12-10T03:04:25.623775+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 105,
+      "fail": 106,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T00:59:02.820198+00:00"
+      "last_run": "2026-12-10T03:06:49.824589+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-10T00:57:19.297860+00:00",
+    "Marko XD": "2026-12-10T03:04:23.694279+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-10T00:59:02.109754+00:00",
-    "bbk177944": "2026-12-10T00:59:02.820202+00:00"
+    "Ethan Mendoza": "2026-12-10T03:04:25.623777+00:00",
+    "bbk177944": "2026-12-10T03:06:49.824591+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-10",
-      "count": 1
+      "count": 2
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-10",
-      "count": 1
+      "count": 2
     },
     "bbk177944": {
       "date": "2026-12-10",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-10T01:42:02.898134+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-10T02:54:28.144482+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 87,
+      "fails": 88,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 20,
+      "fails": 21,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran - Al Jazeera",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
+        "hook": "Trump just declared the US is \"winning\" and flat-out refuses to quit the war with Iran. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T03:05:28.305249+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
+        "photo_url": "https://www.holidify.com/images/bgImages/INDIA.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "India",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
+        "hook": "Modi is actually pulling it off?! 🤯 While everyone else panics over Trump's trade war, India is quietly flipping it into massive new deals. The inside story is wild:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T03:06:46.704643+00:00"
+      }
+    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -740,69 +766,43 @@
         "prepared_at": "2026-12-10T00:58:58.871682+00:00"
       }
     ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill - The Washington Post",
-        "photo_url": "https://wtop.com/wp-content/uploads/2026/11/Trump_5147_-scaled.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
-        "hook": "Congress just officially blocked Trump's wild push to rename the Pentagon the \"Department of War.\" Wow. You will not believe the details on this.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T23:47:25.383995+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian",
-        "photo_url": "https://pixabay.com/get/g76ce00e051b4babb8fc7961ecfdc2216f145617c495d4c793bced9616843996ea203694d4bb5c2fc0bbb5f09e1581dcc97551352865bf5baa60cef53a6a14624_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmZ0QWgwUzc1SXpxOEN2QmI2aUkwcmVXc01YVkFrSDZCOU5uR1FSUWZIWW5oclE2aFhxeUhUeTZKYk1SQkc2d2tzNFNsS0ROeFVISFVFWFNjZmRrWFdtc0I3SzkwaUJlMU0yYjVfNmMxWjNfTHhhRk9xRE9EMWpsU2dCMi1wVlhqcDRfWnVFMjlYblZTalJnREVHbUJ1VXY4N3dRcg?oc=5",
-        "hook": "Zelenskyy just dropped a massive warning about public morale as Russia relentlessly hammers Ukraine with winter strikes. This is critical.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-09T23:47:58.499648+00:00"
-      }
-    ],
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Tehran warns Eisenkot to avoid ‘failure’ of Trump, Netanyahu - Al Jazeera",
+        "headline": "Iran war updates: Iran warns Eisenkot to avoid failure of Trump, Netanyahu | US-Israel war on Iran News - Al Jazeera",
         "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Tehran warns Eisenkot to avoid ‘failure’ of Trump, Netanyahu - Al Jazeera",
+        "photo_alt": "Iran war updates: Iran warns Eisenkot to avoid failure of Trump, Netanyahu | US-Israel war on Iran News - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln0gHDAUFVX3lxTFAtdW5obFpvNTRjLWRSZm9hbDE3MVM5SERyb0JuczVPbzk2TmJHVmRrS0F0Q0dMcFJINGIyM3ZjTkpSYTlDSmdkRkFDQWxYV1MxOGMzWkpoa0VpdjhFaVdFZ1A5Qm9WSHZ0LWlNMWNfMW1YYlVwdHRWdF9ZWHdlbWlwTmluNTBMUGo0WnBaREpKaEY0STM1TFVkSzUxUmZVMU9kaFZ4SnhkcnA3RFlxMWJjaWI1WDhEc2ZsSDE3T19RQkdYcw?oc=5",
-        "hook": "Tehran just sent a direct warning to Israel's Eisenkot, dragging Trump and Netanyahu into the crosshairs as tensions explode. This is moving fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln?oc=5",
+        "hook": "The threats are escalating FAST. Iran just sent a direct warning to Eisenkot, telling them not to repeat Trump and Netanyahu's mistakes. This changes everything on the ground.",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T23:45:45.384513+00:00"
+        "prepared_at": "2026-12-10T03:01:49.161996+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Is World War III Closer Than We Think? - The New York Times",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/World_War_III_Possible_Alliances.png",
-        "photo_source": "openverse",
-        "photo_alt": "World War III Possible Alliances",
+        "headline": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://thewhistler.ng/wp-content/uploads/2019/01/House-of-Representatives-Congress.-1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM1hMdE8yVGxJdnNVTXlVeWlMVTF0ZVppLVF5S09MaHMzaHhiVGlBNFFvaFhUWkFFZWJmaU9RUkh4Uk5RcHI0dXhNa0FJNjR5OXRSaUN3NWVKaWswVHpGb3FmNkU3YTFjbjZBOEh4LVhaSEtpR2xLMFdFWC10elU?oc=5",
-        "hook": "Is WWIII actually closer than we think? 🤯 The New York Times just dropped a terrifyingly honest reality check. We need to talk about this NOW.",
+        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEx0dmF0VWRPWWIxTU9ndkFhTy1qVTJ1VEZaWk9WbWlTTDZuNHFYQnJJUFktcUFIN3c5S2Y1NTdaeEZuNDFmWldtd1Q5ZVV3bTUycU5nVTZuck1EZ1N2Mld1a0JMR052RVZkVmxvSVJUVlNyT1ZSZ05TT0QtSzUtc1JiaXZKN3JVd19MalNjNzNraGUtSzU3adIBngFBVV95cUxQVWtSaUFYYU8ycld3emVGYnhzODJwQXlWUDlLY2FjSlV6cnpVRVpYMUVmTk5FeDBMdWV6THlJMFVDNXRNa1VicjhabExjR2hkLTU3cFZSRmJxUnJwU1oxT1NmbU5uNzdOd3dRc3NBVzh4bDhndGNxc3EzNFhBUFBDZnJLNER1djVqb09JWC15UFN3RkUtN2lVTDh5UjVoUQ?oc=5",
+        "hook": "Congress just officially shut down Trump’s \"Department of War\" rebrand! 🛑🏛️ You won't believe how this showdown just went down.",
         "strict_photo": true,
-        "prepared_at": "2026-12-09T23:46:22.039857+00:00"
+        "prepared_at": "2026-12-10T03:04:20.088534+00:00"
       }
     ]
   },
   "photo_sources": {
-    "openverse": {
-      "success": 1275,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-10T00:58:45.120295+00:00",
-      "last_check": "2026-12-10T00:58:45.120310+00:00",
+    "og_image": {
+      "success": 6,
+      "failures": 19,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-09T03:04:11.288834+00:00",
+      "last_check": "2026-12-09T16:21:58.601693+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "down"
     },
     "wikimedia": {
       "success": 26,
@@ -824,44 +824,44 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 1531,
-      "failures": 0,
+    "openverse": {
+      "success": 1289,
+      "failures": 24,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T00:58:45.225219+00:00",
-      "last_check": "2026-12-10T00:58:45.225234+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-10T03:06:07.471187+00:00",
+      "last_check": "2026-12-10T03:06:07.471193+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "bing": {
-      "success": 1531,
+      "success": 1545,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-10T00:58:45.364957+00:00",
-      "last_check": "2026-12-10T00:58:45.364972+00:00",
+      "last_success": "2026-12-10T03:06:07.770830+00:00",
+      "last_check": "2026-12-10T03:06:07.770836+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "pixabay": {
-      "success": 1255,
-      "failures": 117,
+      "success": 1285,
+      "failures": 119,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-10T00:58:45.087447+00:00",
-      "last_check": "2026-12-10T00:58:45.087462+00:00",
+      "last_success": "2026-12-10T03:06:06.880011+00:00",
+      "last_check": "2026-12-10T03:06:06.880016+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "og_image": {
+    "article_images": {
       "success": 6,
-      "failures": 19,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:11.288834+00:00",
-      "last_check": "2026-12-09T16:21:58.601693+00:00",
-      "disabled_until": "",
+      "failures": 428,
+      "consecutive": 56,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-09T03:04:11.340726+00:00",
+      "last_check": "2026-12-10T03:06:04.035178+00:00",
+      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
       "status": "down"
     },
     "pexels": {
@@ -874,15 +874,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 6,
-      "failures": 420,
-      "consecutive": 48,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-10T00:58:44.931206+00:00",
-      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
-      "status": "down"
+    "google_images": {
+      "success": 1545,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-10T03:06:07.587233+00:00",
+      "last_check": "2026-12-10T03:06:07.587239+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
