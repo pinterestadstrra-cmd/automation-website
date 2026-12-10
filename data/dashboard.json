@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T10:50:51.046466+00:00",
-  "last_run": "2026-12-10T10:43:52.082260+00:00",
-  "runs": 636,
+  "generated_at": "2026-12-10T11:49:19.929235+00:00",
+  "last_run": "2026-12-10T11:49:11.198867+00:00",
+  "runs": 637,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T17:02:37.838284+06:00",
-        "2026-12-10T17:17:37.838284+06:00",
-        "2026-12-10T17:32:37.838284+06:00",
-        "2026-12-10T17:47:37.838284+06:00",
-        "2026-12-10T18:02:37.838284+06:00"
+        "2026-12-10T18:02:37.838284+06:00",
+        "2026-12-10T18:17:37.838284+06:00",
+        "2026-12-10T18:32:37.838284+06:00",
+        "2026-12-10T18:47:37.838284+06:00",
+        "2026-12-10T19:02:37.838284+06:00"
       ],
       "next_post_times": [
         "2026-12-10T18:10:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T17:02:39.575791+06:00",
-        "2026-12-10T17:17:39.575791+06:00",
-        "2026-12-10T17:32:39.575791+06:00",
-        "2026-12-10T17:47:39.575791+06:00",
-        "2026-12-10T18:02:39.575791+06:00"
+        "2026-12-10T18:02:39.575791+06:00",
+        "2026-12-10T18:17:39.575791+06:00",
+        "2026-12-10T18:32:39.575791+06:00",
+        "2026-12-10T18:47:39.575791+06:00",
+        "2026-12-10T19:02:39.575791+06:00"
       ],
       "next_post_times": [
         "2026-12-10T18:06:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T17:05:50.957989+06:00",
-        "2026-12-10T17:20:50.957989+06:00",
-        "2026-12-10T17:35:50.957989+06:00",
         "2026-12-10T17:50:50.957989+06:00",
-        "2026-12-10T18:05:50.957989+06:00"
+        "2026-12-10T18:05:50.957989+06:00",
+        "2026-12-10T18:20:50.957989+06:00",
+        "2026-12-10T18:35:50.957989+06:00",
+        "2026-12-10T18:50:50.957989+06:00"
       ],
       "next_post_times": [
         "2026-12-10T19:32:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T10:43:52.083262+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T11:49:11.200257+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Rubio's Venezuelan oil \"piggybank\" remark",
     "Human Rights Day",
-    "Game Awards reveals and rumors",
+    "Rubio's Venezuelan oil \"piggybank\" remark",
     "Boreen daily trivia scores",
-    "Global temperature tops 2C in November",
+    "Home Christmas tree decorating",
     "DOJ charges three in Megaspeed case",
-    "Central banks raise interest rates",
-    "Anthropic bans Claude encryption cracking",
-    "Mbappé in Arsenal vs. Real Madrid",
-    "Avengers: Doomsday spoiler plea"
+    "Universal's Harry Potter park ad",
+    "AI attacks hit state unemployment systems",
+    "Advent calendar day 9",
+    "Dune: Part Three reviews",
+    "Central banks raise interest rates"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T11:49:19.664953+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T11:49:19.662880+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-10T11:49:19.328245+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T11:49:11.201617+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T11:49:11.200263+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #637 started (--only blogger)",
+      "created_at": "2026-12-10T11:49:11.198896+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (watermarked_stock_preview - stock agency named in title): https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Bat",
       "created_at": "2026-12-10T10:48:40.406394+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=wikimedia url=https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jp REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-10T10:48:40.405661+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The U.S.’s Economic War Is Driving a Medical Care '): https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_ (page: https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Ar - page does not name the entity (War))",
-      "created_at": "2026-12-10T10:48:40.404845+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The U.S.’s Economic War Is Driving a Medical Care '): https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kurz_%26_Allison_-_Assault_on_Fort_Sanders. (page: https://commons.wikimedia.org/wiki/File:Kurz_%26_Allison_-_Assault_on_Fort_Sanders.jpg | File:Kurz & - page does not name the entity (War))",
-      "created_at": "2026-12-10T10:48:40.403947+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The U.S.’s Economic War Is Driving a Medical Care '): https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gaza_envelope_after_coordinated_surprise_of (page: https://commons.wikimedia.org/wiki/File:Gaza_envelope_after_coordinated_surprise_offensive_on_Israel - page does not name the entity (War))",
-      "created_at": "2026-12-10T10:48:40.403086+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The U.S.’s Economic War Is Driving a Medical Care '): https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Damage_in_Gaza_Strip_during_the_October_202 (page: https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg | File - page does not name the entity (War))",
-      "created_at": "2026-12-10T10:48:40.402126+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The U.S.’s Economic War Is Driving a Medical Care '): https://live.staticflickr.com/7145/6820693745_0ce83fbece_b.jpg (page: https://www.flickr.com/photos/58820009@N05/6820693745 | Star Wars Episode 1 - page does not name the entity (War))",
-      "created_at": "2026-12-10T10:48:40.401283+00:00",
       "card": ""
     }
   ]
