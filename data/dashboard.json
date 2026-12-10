@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T18:01:59.606914+00:00",
-  "last_run": "2026-12-10T17:55:32.837631+00:00",
-  "runs": 644,
+  "generated_at": "2026-12-10T18:55:33.086032+00:00",
+  "last_run": "2026-12-10T18:54:56.631570+00:00",
+  "runs": 645,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T00:14:26.036010+06:00",
-        "2026-12-11T00:29:26.036010+06:00",
-        "2026-12-11T00:44:26.036010+06:00",
         "2026-12-11T00:59:26.036010+06:00",
-        "2026-12-11T01:14:26.036010+06:00"
+        "2026-12-11T01:14:26.036010+06:00",
+        "2026-12-11T01:29:26.036010+06:00",
+        "2026-12-11T01:44:26.036010+06:00",
+        "2026-12-11T01:59:26.036010+06:00"
       ],
       "next_post_times": [
         "2026-12-11T02:02:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T00:14:31.304693+06:00",
-        "2026-12-11T00:29:31.304693+06:00",
-        "2026-12-11T00:44:31.304693+06:00",
         "2026-12-11T00:59:31.304693+06:00",
-        "2026-12-11T01:14:31.304693+06:00"
+        "2026-12-11T01:14:31.304693+06:00",
+        "2026-12-11T01:29:31.304693+06:00",
+        "2026-12-11T01:44:31.304693+06:00",
+        "2026-12-11T01:59:31.304693+06:00"
       ],
       "next_post_times": [
         "2026-12-11T01:58:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T00:16:59.321852+06:00",
-        "2026-12-11T00:31:59.321852+06:00",
-        "2026-12-11T00:46:59.321852+06:00",
         "2026-12-11T01:01:59.321852+06:00",
-        "2026-12-11T01:16:59.321852+06:00"
+        "2026-12-11T01:16:59.321852+06:00",
+        "2026-12-11T01:31:59.321852+06:00",
+        "2026-12-11T01:46:59.321852+06:00",
+        "2026-12-11T02:01:59.321852+06:00"
       ],
       "next_post_times": [
         "2026-12-11T03:57:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T17:55:32.839341+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T18:54:56.632590+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Trump's genetics remarks at Quantico",
+    "Kelsey Grammer's second job advice",
     "Game Awards reveals and rumors",
-    "ICE detention and enforcement",
-    "Russia's record troop losses in Ukraine",
+    "Kash Patel names Trump FBI agent",
     "Nvidia cuts Jensen Huang's pay to $1",
+    "Home Christmas tree decorating",
     "TIME names Dario Amodei Person of the Year",
-    "Eamonn Holmes dies at 67",
     "Avengers: Doomsday spoiler plea",
-    "AI attacks hit state unemployment systems",
-    "ChatGPT and Tumbler Ridge shooting",
-    "Diana's revenge dress auctioned"
+    "NSA weighs limits on AI cryptography",
+    "ChatGPT and Tumbler Ridge shooting"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T18:55:32.982587+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T18:55:32.981266+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-10T18:55:32.762618+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T18:54:56.633278+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T18:54:56.632599+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #645 started (--only blogger)",
+      "created_at": "2026-12-10T18:54:56.631595+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-10T18:01:59.609359+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Game Awards reveals and rumors', 'ICE detention and enforcement', \"Russia's record troop losses in Ukraine\", \"Nvidia cuts Jensen Huang's pay to $1\", 'TIME names Dario Amodei Person of the Year']",
+      "created_at": "2026-12-10T18:01:59.603227+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: rejected candidate (bad title): https://pixabay.com/get/gace7a6ddfd06e7bf175b3f2f9b8f2e70c7036873f2baa533db913835a1230a6c752c0ab5ec9",
       "created_at": "2026-12-10T18:01:21.061806+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Congress rejects Trump'",
-      "created_at": "2026-12-10T18:01:21.060203+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Congress rejects Trump’s Department of War name ch'): https://i.stack.imgur.com/Qii4G.png (page: https://www.transyncai.com/blog/translator-to-real-time/ | Eng Tag Google Translate at Dominic Johns - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-10T18:01:20.857728+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Congress rejects Trump’s Department of War name ch'): https://logos-world.net/wp-content/uploads/2022/05/Google-Translate-Symbol.png (page: https://storage.googleapis.com/dpdcdnvwgpjace/eng-tag-google-translate.html | Template Meaning Googl - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-10T18:01:20.856613+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Congress rejects Trump’s Department of War name ch'): https://www.wikihow.com/images/7/72/Use-Google-Translate-Step-22-Version-2.jpg (page: https://storage.googleapis.com/dqoxuczexarbie/template-meaning-google-translate.html | Translation O - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-10T18:01:20.855311+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Congress rejects Trump’s Department of War name ch'): https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Google_Translate_logo.svg/1280px-Google_Tr (page: https://translate.google.co.uk/about/index.html | File:Google Translate logo.svg - Wikipedia - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-10T18:01:20.854245+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Congress rejects Trump’s Department of War name ch'): https://pixabay.com/get/g7fae35bce5b6bd26f994c9f1f9dee36c4b513b39bcc765669f946a18d981b6165ce4ddf819c (page: https://pixabay.com/photos/escalator-stairs-metal-segments-283448/ | escalator, stairs, metal segmen - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-10T18:01:20.853005+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Congress rejects Trump s Department'",
-      "created_at": "2026-12-10T18:01:20.850219+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Congress rejects Trump s Department'",
-      "created_at": "2026-12-10T18:01:20.634562+00:00",
       "card": ""
     }
   ]
