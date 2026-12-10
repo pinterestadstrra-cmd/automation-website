@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T23:48:00.507134+00:00",
-  "last_run": "2026-12-09T23:45:19.681147+00:00",
-  "runs": 624,
+  "generated_at": "2026-12-10T00:03:34.386639+00:00",
+  "last_run": "2026-12-10T00:03:31.606809+00:00",
+  "runs": 625,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -100,21 +100,21 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-09T23:46:25.683300+00:00",
-      "runs_today": 16,
+      "runs_today": 0,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T06:01:25.683300+06:00",
         "2026-12-10T06:16:25.683300+06:00",
         "2026-12-10T06:31:25.683300+06:00",
         "2026-12-10T06:46:25.683300+06:00",
-        "2026-12-10T07:01:25.683300+06:00"
+        "2026-12-10T07:01:25.683300+06:00",
+        "2026-12-10T07:16:25.683300+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T05:58:00+06:00",
         "2026-12-10T07:51:00+06:00",
         "2026-12-10T10:07:00+06:00",
         "2026-12-10T12:02:00+06:00",
-        "2026-12-10T13:57:00+06:00"
+        "2026-12-10T13:57:00+06:00",
+        "2026-12-10T15:54:00+06:00"
       ],
       "success": 18,
       "fail": 122,
@@ -172,21 +172,21 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-09T23:46:27.713245+00:00",
-      "runs_today": 16,
+      "runs_today": 0,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T06:01:27.713245+06:00",
         "2026-12-10T06:16:27.713245+06:00",
         "2026-12-10T06:31:27.713245+06:00",
         "2026-12-10T06:46:27.713245+06:00",
-        "2026-12-10T07:01:27.713245+06:00"
+        "2026-12-10T07:01:27.713245+06:00",
+        "2026-12-10T07:16:27.713245+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T05:54:00+06:00",
         "2026-12-10T08:08:00+06:00",
         "2026-12-10T10:03:00+06:00",
         "2026-12-10T11:58:00+06:00",
-        "2026-12-10T13:53:00+06:00"
+        "2026-12-10T13:53:00+06:00",
+        "2026-12-10T15:50:00+06:00"
       ],
       "success": 17,
       "fail": 118,
@@ -244,14 +244,14 @@
       "posts_per_day": 6,
       "schedule_times": [],
       "last_run": "2026-12-09T23:48:00.450991+00:00",
-      "runs_today": 16,
+      "runs_today": 0,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T06:03:00.450991+06:00",
         "2026-12-10T06:18:00.450991+06:00",
         "2026-12-10T06:33:00.450991+06:00",
         "2026-12-10T06:48:00.450991+06:00",
-        "2026-12-10T07:03:00.450991+06:00"
+        "2026-12-10T07:03:00.450991+06:00",
+        "2026-12-10T07:18:00.450991+06:00"
       ],
       "next_post_times": [
         "2026-12-10T08:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-09T23:45:19.682799+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T00:03:31.608723+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Education Department strips ABA accreditation",
     "Kash Patel's visit to Russia",
-    "DOJ charges three in Megaspeed case",
     "Central banks raise interest rates",
-    "Spaceballs: The New One trailer",
-    "Dune: Part Three reviews",
+    "DOJ charges three in Megaspeed case",
     "Twin Peaks video game announced",
+    "Dune: Part Three reviews",
     "Home Christmas tree decorating",
-    "Andrew Tate charged in UK",
+    "Spaceballs: The New One trailer",
+    "Denver apartment boom lowers rents",
     "Anthropic bans Claude encryption cracking"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T00:03:34.338675+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T00:03:34.336985+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-10T00:03:34.107190+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T00:03:31.609954+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T00:03:31.608732+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #625 started (--only blogger)",
+      "created_at": "2026-12-10T00:03:31.606827+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-09T23:48:00.508889+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Education Department strips ABA accreditation', \"Kash Patel's visit to Russia\", 'DOJ charges three in Megaspeed case', 'Central banks raise interest rates', 'Spaceballs: The New One trailer']",
+      "created_at": "2026-12-09T23:48:00.504388+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Ukraine war briefing: Zelenskyy frets about public' (STOCK - The image is a map illustrating the Russia-Ukraine war context, matching the general conflict referenced in the headline, and it contains stoc)",
       "created_at": "2026-12-09T23:47:35.044229+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: STOCK - stock branding flagged for 'Ukraine war briefing: Zelenskyy frets about public' (STOCK - The image is a map illustrating the Russia-Ukraine war context, matching the general conflict referenced in the headline, and it contains stoc)",
-      "created_at": "2026-12-09T23:47:35.042100+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock host (media.istockphoto.com)): https://media.istockphoto.com/id/1428668967/vector/map-of-ukraine.jpg?s=1024x1024&w=is&k=20&c=iX1Wib",
-      "created_at": "2026-12-09T23:47:28.012849+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://media.istockphoto.com/id/1428668967/vector/map-of-ukraine.jpg?s=1024x1024&w=is&k=20&c=iX1WibZaJakGAx6Cggxp7dBGRegVSWFTOxXxL7Jdc7c= REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-09T23:47:28.011712+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock page host (www.istockphoto.com)): https://cdn.britannica.com/15/4815-050-F533DB64/Ukraine.jpg",
-      "created_at": "2026-12-09T23:47:28.010473+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://cdn.britannica.com/15/4815-050-F533DB64/Ukraine.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-09T23:47:28.009135+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: Zelenskyy frets about public morale as'",
-      "created_at": "2026-12-09T23:47:28.006850+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: Zelenskyy frets about public morale as'",
-      "created_at": "2026-12-09T23:47:27.844562+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Ukraine war briefing: Zelenskyy frets about public morale as'",
-      "created_at": "2026-12-09T23:47:27.655542+00:00",
       "card": ""
     }
   ]
