@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 635,
-  "last_run": "2026-12-10T10:05:03.480157+00:00",
+  "runs": 636,
+  "last_run": "2026-12-10T10:43:52.082260+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 18,
-      "fail": 127,
+      "fail": 128,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T08:55:51.996852+00:00"
+      "last_run": "2026-12-10T10:47:37.838281+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 123,
+      "fail": 124,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T08:56:24.798712+00:00"
+      "last_run": "2026-12-10T10:47:39.575790+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 109,
+      "fail": 110,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T08:56:27.837942+00:00"
+      "last_run": "2026-12-10T10:50:50.957987+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-10T08:55:51.996855+00:00",
+    "Marko XD": "2026-12-10T10:47:37.838284+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-10T08:56:24.798718+00:00",
-    "bbk177944": "2026-12-10T08:56:27.837945+00:00"
+    "Ethan Mendoza": "2026-12-10T10:47:39.575791+00:00",
+    "bbk177944": "2026-12-10T10:50:50.957989+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-10",
-      "count": 5
+      "count": 6
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-10",
-      "count": 5
+      "count": 6
     },
     "bbk177944": {
       "date": "2026-12-10",
-      "count": 5
+      "count": 6
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-10T10:05:03.481561+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-10T10:43:52.083262+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 91,
+      "fails": 92,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 24,
+      "fails": 25,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
@@ -714,6 +714,58 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran - Al Jazeera",
+        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/No_War_With_Iran_Portland_Oregon_2020_%2849374570221%29.jpg/1280px-No_War_With_Iran_Portland_Oregon_2020_%2849374570221%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "photo_source": "wikimedia",
+        "photo_alt": "File:No War With Iran Portland Oregon 2020 (49374570221).jpg",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
+        "hook": "Trump just dropped a",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T10:45:44.671425+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
+        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/CBS-Program-Book-1942-03.jpg/1280px-CBS-Program-Book-1942-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "photo_source": "wikimedia",
+        "photo_alt": "File:CBS-Program-Book-1942-03.jpg",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
+        "hook": "Iran just ordered a total nationwide shutdown?! 🤯 Between crippling sanctions and a massive flu wave amid the ongoing stalemate, things are reaching a boiling point.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T10:47:35.002392+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Putin faces Russian public as questions mount over the Ukraine war - NBC News",
+        "photo_url": "https://pixabay.com/get/gc5754a3a0864708dd73fd5a7a517793904f039d28c4f789e7f64374ed1e219466f052bb1c52a88cc9e1fde9da3be575ea16ca39c462bc9db86e2b7a984ecc8f1_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "cat, nature, russian blue, russian blue cat, feline, pet, animal, kitten",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+        "hook": "Putin is finally facing the Russian public as the pressure over Ukraine hits a boiling point. You won't believe the questions he's being forced to answer right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T10:48:27.648361+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://thewhistler.ng/wp-content/uploads/2019/01/House-of-Representatives-Congress.-1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEx0dmF0VWRPWWIxTU9ndkFhTy1qVTJ1VEZaWk9WbWlTTDZuNHFYQnJJUFktcUFIN3c5S2Y1NTdaeEZuNDFmWldtd1Q5ZVV3bTUycU5nVTZuck1EZ1N2Mld1a0JMR052RVZkVmxvSVJUVlNyT1ZSZ05TT0QtSzUtc1JiaXZKN3JVd19MalNjNzNraGUtSzU3adIBngFBVV95cUxQVWtSaUFYYU8ycld3emVGYnhzODJwQXlWUDlLY2FjSlV6cnpVRVpYMUVmTk5FeDBMdWV6THlJMFVDNXRNa1VicjhabExjR2hkLTU3cFZSRmJxUnJwU1oxT1NmbU5uNzdOd3dRc3NBVzh4bDhndGNxc3EzNFhBUFBDZnJLNER1djVqb09JWC15UFN3RkUtN2lVTDh5UjVoUQ?oc=5",
+        "hook": "Congress just officially blocked Trump's Department of War rebrand! Did NOT see this coming.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T10:50:49.059796+00:00"
+      }
+    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -739,88 +791,16 @@
         "strict_photo": true,
         "prepared_at": "2026-12-10T08:56:20.929526+00:00"
       }
-    ],
-    "bbk177944": [
-      {
-        "topic": "USA political news",
-        "headline": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
-        "photo_url": "https://pixabay.com/get/gb9420853d5d7beca5c9191ce153a6760b7a0cd55ad0fc615aa9666b2ca64186620f6a814a8dde0e211b39a581e723fece5ee3606059daecf618b699274cb0312_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "national congress, brasilia, building, architecture, facade, exterior, modern, pond, senate, chamber of deputies, brazil, brasilia, brasilia, brasilia, brasilia, brasilia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-        "hook": "The 2026 battle for Congress has officially begun! 🚨 New polls and data just dropped and the shifting maps are wild. Everything you thought you knew about the midterms is changing right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T06:39:43.943416+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Dead_8644%2B8660_pushed_with_9325_2016-05-31_4.jpg/1280px-Dead_8644%2B8660_pushed_with_9325_2016-05-31_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "photo_source": "wikimedia",
-        "photo_alt": "File:Dead 8644+8660 pushed with 9325 2016-05-31 4.jpg",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
-        "hook": "Wait, a top commander actually sent a secret warning demanding more planning BEFORE the war started?! 🤯 The NYT just got the receipts.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T06:43:20.119410+00:00"
-      }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran - Al Jazeera",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
-        "hook": "Trump just dropped a bombshell on the Iran war live updates: he claims the US is \"winning\" and refuses to back down. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T06:35:33.175393+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
-        "hook": "Iran just ordered a total nationwide shutdown! 🚨 Between brutal U.S. sanctions and a massive flu spike amid the war stalemate, the country has ground to a halt.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T06:35:57.153608+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 50,
-      "failures": 32,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T08:56:11.667336+00:00",
-      "last_check": "2026-12-10T08:56:11.667351+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "google_images": {
-      "success": 1569,
+      "success": 1590,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-10T08:56:11.849389+00:00",
-      "last_check": "2026-12-10T08:56:11.849402+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1569,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T08:56:12.288856+00:00",
-      "last_check": "2026-12-10T08:56:12.288871+00:00",
+      "last_success": "2026-12-10T10:49:52.055094+00:00",
+      "last_check": "2026-12-10T10:49:52.055106+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -834,6 +814,16 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "article_images": {
+      "success": 7,
+      "failures": 443,
+      "consecutive": 15,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-10T03:38:27.820427+00:00",
+      "last_check": "2026-12-10T10:49:50.531662+00:00",
+      "disabled_until": "2026-12-11T06:35:23.010102+00:00",
+      "status": "down"
+    },
     "og_image": {
       "success": 7,
       "failures": 19,
@@ -844,25 +834,25 @@
       "disabled_until": "",
       "status": "up"
     },
-    "openverse": {
-      "success": 1313,
-      "failures": 24,
+    "wikimedia": {
+      "success": 71,
+      "failures": 32,
       "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-10T08:56:11.258347+00:00",
-      "last_check": "2026-12-10T08:56:11.258361+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T10:49:51.904444+00:00",
+      "last_check": "2026-12-10T10:49:51.904457+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 7,
-      "failures": 436,
-      "consecutive": 8,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-10T03:38:27.820427+00:00",
-      "last_check": "2026-12-10T08:56:10.561111+00:00",
-      "disabled_until": "2026-12-11T06:35:23.010102+00:00",
-      "status": "down"
+    "openverse": {
+      "success": 1334,
+      "failures": 24,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-10T10:49:51.467627+00:00",
+      "last_check": "2026-12-10T10:49:51.467642+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "pexels": {
       "success": 0,
@@ -874,15 +864,25 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 1307,
-      "failures": 121,
+    "bing": {
+      "success": 1590,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-10T08:56:10.935459+00:00",
-      "last_check": "2026-12-10T08:56:10.935472+00:00",
+      "last_error": "",
+      "last_success": "2026-12-10T10:49:52.186287+00:00",
+      "last_check": "2026-12-10T10:49:52.186301+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "pixabay": {
+      "success": 1337,
+      "failures": 124,
+      "consecutive": 1,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-10T10:48:32.032386+00:00",
+      "last_check": "2026-12-10T10:49:50.841534+00:00",
+      "disabled_until": "",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
