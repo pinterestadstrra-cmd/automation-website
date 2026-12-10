@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 643,
-  "last_run": "2026-12-10T17:33:42.335085+00:00",
+  "runs": 644,
+  "last_run": "2026-12-10T17:55:32.837631+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 18,
-      "fail": 131,
+      "fail": 132,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-10T16:12:12.187256+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-10T17:59:26.036006+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 127,
+      "fail": 128,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-10T16:12:44.000520+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-10T17:59:31.304688+00:00"
     },
     "bbk177944": {
-      "success": 30,
+      "success": 31,
       "fail": 113,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-10T16:12:46.125118+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-10T18:01:59.321847+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-10T16:12:12.187259+00:00",
+    "Marko XD": "2026-12-10T17:59:26.036010+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-10T16:12:44.000523+00:00",
-    "bbk177944": "2026-12-10T16:12:46.125121+00:00"
+    "Ethan Mendoza": "2026-12-10T17:59:31.304693+00:00",
+    "bbk177944": "2026-12-10T18:01:59.321852+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-10",
-      "count": 9
+      "count": 10
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-10",
-      "count": 9
+      "count": 10
     },
     "bbk177944": {
       "date": "2026-12-10",
-      "count": 9
+      "count": 10
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-10T17:33:42.338328+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-10T17:55:32.839341+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 95,
-      "next_retry": ""
-    },
-    "bbk177944": {
-      "fails": 28,
+      "fails": 96,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 13,
+      "fails": 14,
       "next_retry": ""
     }
   },
@@ -714,46 +710,6 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "https://thewhistler.ng/wp-content/uploads/2019/01/House-of-Representatives-Congress.-1.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEx0dmF0VWRPWWIxTU9ndkFhTy1qVTJ1VEZaWk9WbWlTTDZuNHFYQnJJUFktcUFIN3c5S2Y1NTdaeEZuNDFmWldtd1Q5ZVV3bTUycU5nVTZuck1EZ1N2Mld1a0JMR052RVZkVmxvSVJUVlNyT1ZSZ05TT0QtSzUtc1JiaXZKN3JVd19MalNjNzNraGUtSzU3adIBngFBVV95cUxQVWtSaUFYYU8ycld3emVGYnhzODJwQXlWUDlLY2FjSlV6cnpVRVpYMUVmTk5FeDBMdWV6THlJMFVDNXRNa1VicjhabExjR2hkLTU3cFZSRmJxUnJwU1oxT1NmbU5uNzdOd3dRc3NBVzh4bDhndGNxc3EzNFhBUFBDZnJLNER1djVqb09JWC15UFN3RkUtN2lVTDh5UjVoUQ?oc=5",
-        "hook": "Congress just slammed the brakes on Trump’s wild plan to rename the military! You will NOT believe how this vote just went down. 🤯👇",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T14:29:24.079154+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war - CNBC",
-        "photo_url": "https://i.abcnewsfe.com/a/415be428-5b5b-40c1-84ee-3708075b43d2/marco-rubio-8-ap-gmh-250115_1736958815187_hpMain.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war - CNBC",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHNyYmFIcVQxcXJHbXRKT3dnV1FDUG1nbTRxajJ1RGtpVUVzRmp6djdjZlc4YTJJdHJBc19FSHVzWE0xQ2E5RHVEREUzeGltc3VMYWVxbENkLVp2QmVMRm5TTnBQbTEtVVJkMVdLR3IwazRzblc1YVRUYVRqcWRKSy130gGHAUFVX3lxTE1JbU9KVXpCZHJSYnZYbmtnR1RPSGVKdTJ6d0NEMjdPakN4dWpJRXZfV0tQbnh2T1lOaVQ1bVlGM2RTMFZNUmctczBIOTBKVVRHNTgyNTZDN3BnV2lCUFRkOUd3NVZFT3JqUWlfbnNkSUwxdGdhZUU5QUEwUTdrT1NYZ0U0UjRMcw?oc=5",
-        "hook": "Rubio just dropped a massive reality check on Ukraine. Calling Zelenskyy \"ungrateful\" and painting a brutally grim picture for peace talks? This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T14:29:34.654299+00:00"
-      }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "A plan for a war on terrorism memorial is reworked to reflect Trump’s tastes - The Washington Post",
-        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkpwdTd5dHBwcWowY0RmUWF5dzg0dWJ3NzlYVmlSNktGdGM2ZE9DTmFicmpaZC1FOFloaFBMelVNT1JzdUVadlBlZ21sOGpNTHRTQmVTZWZFUENrVmNFSGJ6YVNCajNrLWtsVENybkxFS2dteFlmSkhpNmNlRVlfbXpOLXdtWVdTQU1ibldBbk81TGlabUJFUFZ1MUpva29QekMxWFJ2UTZIY0Vv?oc=5",
-        "hook": "Wait, they just redesigned the entire War on Terrorism memorial to match Trump's personal taste?! 😳 This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-10T14:28:55.757571+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -779,28 +735,70 @@
         "strict_photo": true,
         "prepared_at": "2026-12-10T16:12:40.781917+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Plan for memorial to war on terrorism is reworked to reflect Trump’s tastes - The Washington Post",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkpwdTd5dHBwcWowY0RmUWF5dzg0dWJ3NzlYVmlSNktGdGM2ZE9DTmFicmpaZC1FOFloaFBMelVNT1JzdUVadlBlZ21sOGpNTHRTQmVTZWZFUENrVmNFSGJ6YVNCajNrLWtsVENybkxFS2dteFlmSkhpNmNlRVlfbXpOLXdtWVdTQU1ibldBbk81TGlabUJFUFZ1MUpva29QekMxWFJ2UTZIY0Vv?oc=5",
+        "hook": "They actually redesigned the entire Global War on Terrorism memorial just to match Trump's personal taste. You cannot",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T18:00:58.045425+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Congress rejects Trump’s Department of War name change - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://truthout.org/app/uploads/2026/11/2026-1130-trump-2048x1365.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEx0dmF0VWRPWWIxTU9ndkFhTy1qVTJ1VEZaWk9WbWlTTDZuNHFYQnJJUFktcUFIN3c5S2Y1NTdaeEZuNDFmWldtd1Q5ZVV3bTUycU5nVTZuck1EZ1N2Mld1a0JMR052RVZkVmxvSVJUVlNyT1ZSZ05TT0QtSzUtc1JiaXZKN3JVd19MalNjNzNraGUtSzU3adIBngFBVV95cUxQVWtSaUFYYU8ycld3emVGYnhzODJwQXlWUDlLY2FjSlV6cnpVRVpYMUVmTk5FeDBMdWV6THlJMFVDNXRNa1VicjhabExjR2hkLTU3cFZSRmJxUnJwU1oxT1NmbU5uNzdOd3dRc3NBVzh4bDhndGNxc3EzNFhBUFBDZnJLNER1djVqb09JWC15UFN3RkUtN2lVTDh5UjVoUQ?oc=5",
+        "hook": "Congress just officially blocked Trump's Department of War name change! Wow, did NOT see that coming. 👀",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T18:01:54.658113+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Thune readies vote on House funding patch amid Iran stalemate - Politico",
+        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1hIM0x6VGlDXzBZNkRlOVg4WHZzQ0V0ZjRlczVOcEpPajF5VEt6c0loYzd4bU1ybVBBNFRsMW0ySWZzam1NUnJZWmVuUkJLc1BVcElWVklZdVE0TnN1azBCTlBUM0p0NXU5bDc0eXZac3dNa281MFRfd1lTNnNqcUYyd0ZBNUU?oc=5",
+        "hook": "Wait, is Congress actually about to push this through?! Thune just made his move on the funding patch while the Iran standoff is boiling over. This is moving FAST.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T17:59:03.010506+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
+        "photo_url": "https://wallpapers.com/images/hd/vladimir-putin-pointing-to-his-left-vpnoo5uql151npyw.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVEdvOHlfLXRqZEtrcHlITHppMlRBQ1JGNlJ3bERnWXVhVy1KaEwzdlZmVHRKanFKUFRNWXhQYlRxbFdrX1I4SEVIdG1nLTRydDZBOHdlZ0NyNFE?oc=5",
+        "hook": "Putin just admitted the inevitable? Despite crawling progress",
+        "strict_photo": true,
+        "prepared_at": "2026-12-10T17:59:19.921687+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 7,
-      "failures": 19,
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T03:38:27.763645+00:00",
-      "last_check": "2026-12-10T03:38:27.763658+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 1352,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-10T16:12:26.841617+00:00",
-      "last_check": "2026-12-10T16:12:26.841630+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "wikimedia": {
       "success": 71,
@@ -812,6 +810,16 @@
       "disabled_until": "2026-12-11T12:22:55.670718+00:00",
       "status": "disabled"
     },
+    "og_image": {
+      "success": 7,
+      "failures": 19,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T03:38:27.763645+00:00",
+      "last_check": "2026-12-10T03:38:27.763658+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -822,55 +830,55 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 1352,
-      "failures": 127,
+    "bing": {
+      "success": 1624,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-10T16:12:24.448291+00:00",
-      "last_check": "2026-12-10T16:12:24.448304+00:00",
+      "last_error": "",
+      "last_success": "2026-12-10T18:01:35.655717+00:00",
+      "last_check": "2026-12-10T18:01:35.655736+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "article_images": {
       "success": 7,
-      "failures": 451,
-      "consecutive": 23,
+      "failures": 455,
+      "consecutive": 27,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-10T03:38:27.820427+00:00",
-      "last_check": "2026-12-10T16:12:24.370263+00:00",
+      "last_check": "2026-12-10T18:00:59.376247+00:00",
       "disabled_until": "2026-12-11T06:35:23.010102+00:00",
       "status": "down"
     },
     "google_images": {
-      "success": 1608,
+      "success": 1624,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-10T16:12:26.989834+00:00",
-      "last_check": "2026-12-10T16:12:26.989848+00:00",
+      "last_success": "2026-12-10T18:01:35.432585+00:00",
+      "last_check": "2026-12-10T18:01:35.432603+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
-      "success": 1608,
-      "failures": 0,
+    "openverse": {
+      "success": 1367,
+      "failures": 25,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T16:12:27.355256+00:00",
-      "last_check": "2026-12-10T16:12:27.355272+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-10T18:01:35.248105+00:00",
+      "last_check": "2026-12-10T18:01:35.248123+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
+    "pixabay": {
+      "success": 1368,
+      "failures": 128,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-10T18:01:38.411534+00:00",
+      "last_check": "2026-12-10T18:01:38.411550+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     }
   },
   "posted_photo_urls": [
