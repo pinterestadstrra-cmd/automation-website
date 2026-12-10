@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 629,
-  "last_run": "2026-12-10T03:44:09.995438+00:00",
+  "runs": 630,
+  "last_run": "2026-12-10T04:44:34.047645+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 18,
-      "fail": 124,
+      "fail": 125,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T03:04:23.694278+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-10T04:44:45.872690+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 17,
-      "fail": 120,
+      "fail": 121,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T03:04:25.623775+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-10T04:45:56.317865+00:00"
     },
     "bbk177944": {
       "success": 30,
-      "fail": 106,
+      "fail": 107,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-10T03:06:49.824589+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-10T04:46:01.352017+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-10T03:04:23.694279+00:00",
+    "Marko XD": "2026-12-10T04:44:45.872696+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-10T03:04:25.623777+00:00",
-    "bbk177944": "2026-12-10T03:06:49.824591+00:00"
+    "Ethan Mendoza": "2026-12-10T04:45:56.317868+00:00",
+    "bbk177944": "2026-12-10T04:46:01.352021+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-10",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-10",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-10",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-10T03:44:09.996896+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-10T04:44:34.049483+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 88,
+      "fails": 89,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -743,27 +743,27 @@
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Rubio says economic pressure against Iran will continue - Al Jazeera",
-        "photo_url": "https://euro-times.com/wp-content/uploads/2026/10/Tehran-Iran-Governance-Analysis-October-2026.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Rubio says economic pressure against Iran will continue - Al Jazeera",
+        "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies - The Guardian",
+        "photo_url": "https://pixabay.com/get/g44f455117c3febac42a24680f5f65b074bd3e78bc80a51522c119167c4615fd6fa7fd76f96a25fe1cb983ccb0129112fae0eabbf5fcddc1c29bea31d931d05ff_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flame, gas, gas flame, blue, hot, ring, burner, danger, fire, propane, kitchen, cook, cooking, burning, butane, energy, heat, power, stove, warm, oven, domestic, fossil fuel, gas, gas, gas, gas, gas",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
-        "hook": "Senator Rubio just dropped a massive warning on Iran—and the economic squeeze is only getting tighter. Things are escalating fast. You need to read this right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEtqMlhheURWMnZSaVEtZ3lKNHloQmVDUjJYSnNKQjB6SXZPT0JsWDE0a1hLdldYTGtPRG40UGVtcjF4TXJvQlp4Z2o3bTk1MGNSUzVJUndZWmdnOEgzSTM3UUJxRlllLTVWNksyWWs2SUVfdHBIMmttZUk3X2pPQy1pVGZpNlZQaDVvdHdYSURtRms2YUtoN1dNVFB3bEk0TTkwUVY3U3hXWDdUM3RCZDNLLW9KTXZ3WUhMTzZuSTNlMlRzdFY4blFkMlB4TGJBdDM2Zi11U2lobFJw?oc=5",
+        "hook": "Iran just completely shut down all government offices and businesses. No joke. The war is officially crippling their energy grid. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-10T00:58:18.035726+00:00"
+        "prepared_at": "2026-12-10T04:45:01.168855+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Trump doesn’t want Ukraine to win the war, Zelensky says - CNN",
-        "photo_url": "https://www.coloradopolitics.com/wp-content/uploads/2026/12/Trump_fa594f.jpg",
+        "headline": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
+        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump doesn’t want Ukraine to win the war, Zelensky says - CNN",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3ZCNlBSMGJXZTU3Q3VjVTZvNVd2Q29FODVzUC1vd3d3TTI0ZjdTQ2I0NXQySFlNU0otcjZuVzFkUXBGbVFOQldFR3NSY2RpQVdzZ200NVZ5RGc?oc=5",
-        "hook": "Zelensky just dropped a bombshell: he says Trump actually doesn't want Ukraine to win. Wait, WHAT?! 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5",
+        "hook": "Whoa. Trump just dropped a massive shift on troop deployments—and it’s all about Iran’s nukes.",
         "strict_photo": true,
-        "prepared_at": "2026-12-10T00:58:58.871682+00:00"
+        "prepared_at": "2026-12-10T04:45:50.559539+00:00"
       }
     ],
     "Marko XD": [
@@ -804,15 +804,25 @@
       "disabled_until": "",
       "status": "up"
     },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
+    "pixabay": {
+      "success": 1292,
+      "failures": 120,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-10T04:45:09.788433+00:00",
+      "last_check": "2026-12-10T04:45:09.788446+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
+    },
+    "openverse": {
+      "success": 1297,
+      "failures": 24,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-10T04:45:10.418136+00:00",
+      "last_check": "2026-12-10T04:45:10.418151+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "pexels": {
       "success": 0,
@@ -824,65 +834,55 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 1546,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T03:38:27.306825+00:00",
-      "last_check": "2026-12-10T03:38:27.306840+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 1290,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-10T03:38:27.160120+00:00",
-      "last_check": "2026-12-10T03:38:27.160135+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "wikimedia": {
-      "success": 27,
+      "success": 34,
       "failures": 32,
       "consecutive": 0,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-10T03:38:26.938345+00:00",
-      "last_check": "2026-12-10T03:38:26.938358+00:00",
+      "last_success": "2026-12-10T04:45:10.853336+00:00",
+      "last_check": "2026-12-10T04:45:10.853349+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 1553,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-10T04:45:11.038397+00:00",
+      "last_check": "2026-12-10T04:45:11.038411+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "article_images": {
       "success": 7,
-      "failures": 428,
-      "consecutive": 0,
+      "failures": 430,
+      "consecutive": 2,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-10T03:38:27.820427+00:00",
-      "last_check": "2026-12-10T03:38:27.820442+00:00",
+      "last_check": "2026-12-10T04:45:02.013594+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "down"
     },
     "bing": {
-      "success": 1546,
+      "success": 1553,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-10T03:38:27.429445+00:00",
-      "last_check": "2026-12-10T03:38:27.429462+00:00",
+      "last_success": "2026-12-10T04:45:11.261318+00:00",
+      "last_check": "2026-12-10T04:45:11.261334+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "pixabay": {
-      "success": 1285,
-      "failures": 120,
-      "consecutive": 1,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-10T03:06:06.880011+00:00",
-      "last_check": "2026-12-10T03:38:26.304993+00:00",
-      "disabled_until": "",
-      "status": "down"
     }
   },
   "posted_photo_urls": [
