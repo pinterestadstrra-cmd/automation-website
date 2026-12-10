@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T12:23:29.256625+00:00",
-  "last_run": "2026-12-10T12:22:28.984498+00:00",
-  "runs": 638,
+  "generated_at": "2026-12-10T13:45:58.736613+00:00",
+  "last_run": "2026-12-10T13:45:54.034002+00:00",
+  "runs": 639,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T18:37:35.964607+06:00",
-        "2026-12-10T18:52:35.964607+06:00",
-        "2026-12-10T19:07:35.964607+06:00",
-        "2026-12-10T19:22:35.964607+06:00",
-        "2026-12-10T19:37:35.964607+06:00"
+        "2026-12-10T19:52:35.964607+06:00",
+        "2026-12-10T20:07:35.964607+06:00",
+        "2026-12-10T20:22:35.964607+06:00",
+        "2026-12-10T20:37:35.964607+06:00",
+        "2026-12-10T20:52:35.964607+06:00"
       ],
       "next_post_times": [
         "2026-12-10T20:04:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T18:38:28.025235+06:00",
-        "2026-12-10T18:53:28.025235+06:00",
-        "2026-12-10T19:08:28.025235+06:00",
-        "2026-12-10T19:23:28.025235+06:00",
-        "2026-12-10T19:38:28.025235+06:00"
+        "2026-12-10T19:53:28.025235+06:00",
+        "2026-12-10T20:08:28.025235+06:00",
+        "2026-12-10T20:23:28.025235+06:00",
+        "2026-12-10T20:38:28.025235+06:00",
+        "2026-12-10T20:53:28.025235+06:00"
       ],
       "next_post_times": [
         "2026-12-10T20:06:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T18:38:29.144439+06:00",
-        "2026-12-10T18:53:29.144439+06:00",
-        "2026-12-10T19:08:29.144439+06:00",
-        "2026-12-10T19:23:29.144439+06:00",
-        "2026-12-10T19:38:29.144439+06:00"
+        "2026-12-10T19:53:29.144439+06:00",
+        "2026-12-10T20:08:29.144439+06:00",
+        "2026-12-10T20:23:29.144439+06:00",
+        "2026-12-10T20:38:29.144439+06:00",
+        "2026-12-10T20:53:29.144439+06:00"
       ],
       "next_post_times": [
-        "2026-12-10T19:32:00+06:00",
         "2026-12-10T23:53:00+06:00",
         "2026-12-11T03:57:00+06:00",
         "2026-12-11T08:01:00+06:00",
-        "2026-12-11T12:05:00+06:00"
+        "2026-12-11T12:05:00+06:00",
+        "2026-12-11T16:09:00+06:00"
       ],
       "success": 30,
       "fail": 111,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-10T12:22:28.986068+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-10T13:45:54.036172+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "US-Israel war with Iran",
+    "UK blocks Eritrean visitor visas",
     "Game Awards reveals and rumors",
-    "Rubio demands Zelenskyy gratitude",
-    "Education Department strips ABA accreditation",
+    "DOJ charges three in Megaspeed case",
     "Central banks raise interest rates",
-    "Global temperature tops 2C in November",
-    "Twin Peaks video game announced",
     "Advent calendar day 9",
-    "Nicky Hilton's nanny lobster salad story",
+    "Frank Miller reportedly dies",
     "Bird photography",
-    "Anthropic bans Claude encryption cracking"
+    "Boreen daily trivia scores",
+    "Kodak resurrects microfilm"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-10T13:45:58.270565+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-10T13:45:58.268172+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-10T13:45:57.869934+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-10T13:45:54.037760+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-10T13:45:54.036182+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #639 started (--only blogger)",
+      "created_at": "2026-12-10T13:45:54.034028+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-10T12:23:29.258892+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Game Awards reveals and rumors', 'Rubio demands Zelenskyy gratitude', 'Education Department strips ABA accreditation', 'Central banks raise interest rates', 'Global temperature tops 2C in November']",
+      "created_at": "2026-12-10T12:23:29.251980+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/JBBX9J/vector-detailed-map-of-iran-country-JBBX9J.jpg REJECTED watermarked_stock_preview",
       "created_at": "2026-12-10T12:23:20.806007+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://upload.wikimedia.org/wikipedia/commons/2/2b/Un-iran.png",
-      "created_at": "2026-12-10T12:23:20.804694+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://upload.wikimedia.org/wikipedia/commons/2/2b/Un-iran.png REJECTED download_failed",
-      "created_at": "2026-12-10T12:23:20.803216+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3164/3063189829_17b63b86da_b.jpg",
-      "created_at": "2026-12-10T12:23:17.757604+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/1701/26028309594_b402f61d29_b.jpg",
-      "created_at": "2026-12-10T12:23:17.756160+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=openverse url=https://live.staticflickr.com/1701/26028309594_b402f61d29_b.jpg REJECTED download_failed",
-      "created_at": "2026-12-10T12:23:17.754732+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://live.staticflickr.com/5534/9247175523_8e08d9fba7_b.jpg",
-      "created_at": "2026-12-10T12:23:17.728515+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=openverse url=https://live.staticflickr.com/5534/9247175523_8e08d9fba7_b.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-10T12:23:17.727281+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Before Iran War, Top Commander Pushed for More Pla' (. The photo shows a desert landscape with hills and a blue sky, which is unrelated to the news headline about a top military commander pushing for mor)",
-      "created_at": "2026-12-10T12:23:17.725762+00:00",
       "card": ""
     }
   ]
