@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:06:50.112506+00:00",
+  "generated_at": "2026-12-10T03:38:28.851379+00:00",
   "last_run": "2026-12-10T02:54:28.143208+00:00",
   "runs": 628,
   "stats": {
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T09:19:23.694279+06:00",
-        "2026-12-10T09:34:23.694279+06:00",
         "2026-12-10T09:49:23.694279+06:00",
         "2026-12-10T10:04:23.694279+06:00",
-        "2026-12-10T10:19:23.694279+06:00"
+        "2026-12-10T10:19:23.694279+06:00",
+        "2026-12-10T10:34:23.694279+06:00",
+        "2026-12-10T10:49:23.694279+06:00"
       ],
       "next_post_times": [
         "2026-12-10T10:07:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T09:19:25.623777+06:00",
-        "2026-12-10T09:34:25.623777+06:00",
         "2026-12-10T09:49:25.623777+06:00",
         "2026-12-10T10:04:25.623777+06:00",
-        "2026-12-10T10:19:25.623777+06:00"
+        "2026-12-10T10:19:25.623777+06:00",
+        "2026-12-10T10:34:25.623777+06:00",
+        "2026-12-10T10:49:25.623777+06:00"
       ],
       "next_post_times": [
         "2026-12-10T10:03:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-10T09:21:49.824591+06:00",
-        "2026-12-10T09:36:49.824591+06:00",
         "2026-12-10T09:51:49.824591+06:00",
         "2026-12-10T10:06:49.824591+06:00",
-        "2026-12-10T10:21:49.824591+06:00"
+        "2026-12-10T10:21:49.824591+06:00",
+        "2026-12-10T10:36:49.824591+06:00",
+        "2026-12-10T10:51:49.824591+06:00"
       ],
       "next_post_times": [
         "2026-12-10T12:25:00+06:00",
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -363,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 6,
+      "status": "up",
+      "success": 7,
       "failures": 19,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:11.288834+00:00",
+      "last_success": "2026-12-10T03:38:27.763645+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 1285,
-      "failures": 119,
+      "failures": 120,
       "last_error": "HTTP 400",
       "last_success": "2026-12-10T03:06:06.880011+00:00",
       "disabled_until": ""
@@ -393,41 +393,41 @@
     {
       "name": "wikimedia",
       "label": "Wikimedia Commons",
-      "status": "disabled",
-      "success": 26,
+      "status": "up",
+      "success": 27,
       "failures": 32,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:09.254915+00:00",
-      "disabled_until": "2026-12-10T03:44:35.800926+00:00"
+      "last_success": "2026-12-10T03:38:26.938345+00:00",
+      "disabled_until": ""
     },
     {
       "name": "openverse",
       "label": "Openverse",
       "status": "up",
-      "success": 1289,
+      "success": 1290,
       "failures": 24,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-10T03:06:07.471187+00:00",
+      "last_success": "2026-12-10T03:38:27.160120+00:00",
       "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 1545,
+      "success": 1546,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-10T03:06:07.770830+00:00",
+      "last_success": "2026-12-10T03:38:27.429445+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 1545,
+      "success": 1546,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-10T03:06:07.587233+00:00",
+      "last_success": "2026-12-10T03:38:27.306825+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 6,
+      "status": "up",
+      "success": 7,
       "failures": 428,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "disabled_until": "2026-12-10T05:12:23.450237+00:00"
+      "last_success": "2026-12-10T03:38:27.820427+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-09T03:04:08.464716+00:00",
+  "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2026-12-10T02:54:28.144482+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-10T03:38:28.852820+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +473,109 @@
     "open": false
   },
   "trending": [
-    "JD Vance's economy op-ed",
-    "Kash Patel's visit to Russia",
+    "House stock trading ban vote",
+    "Rubio's Venezuelan oil \"piggybank\" remark",
     "DOJ charges three in Megaspeed case",
-    "Central banks raise interest rates",
-    "Survivor 51 new episode",
     "Home Christmas tree decorating",
-    "Shows to watch instead of HBO's Harry Potter",
-    "Dune: Part Three reviews",
-    "Sports betting legalization chart",
-    "ChatGPT and Tumbler Ridge shooting"
+    "Central banks raise interest rates",
+    "Unseasonably warm December weather",
+    "Twin Peaks video game announced",
+    "NASA releases Roman telescope's first images",
+    "Game Awards reveals and rumors",
+    "Bird photography"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 6/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-10T03:38:28.542567+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-10T03:38:28.541376+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-10T03:38:28.540276+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-10T03:38:28.539014+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-10T03:38:28.537882+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-10T03:38:28.536728+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia up (ok)",
+      "created_at": "2026-12-10T03:38:28.535621+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-10T03:38:28.534397+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-10T03:38:28.533239+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-10T03:38:28.531722+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-10T03:38:28.079586+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-10T03:38:27.820446+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: wikimedia - answering again",
+      "created_at": "2026-12-10T03:38:26.938363+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-10T03:06:50.113777+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"JD Vance's economy op-ed\", \"Kash Patel's visit to Russia\", 'DOJ charges three in Megaspeed case', 'Central banks raise interest rates', 'Survivor 51 new episode']",
+      "created_at": "2026-12-10T03:06:50.110523+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -688,96 +784,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'India'",
       "created_at": "2026-12-10T03:06:07.588534+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'India'",
-      "created_at": "2026-12-10T03:06:07.471224+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'India'",
-      "created_at": "2026-12-10T03:06:06.880047+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Inside India newsletter: Modi is turning Trump’s t' - trying entity search 'India'",
-      "created_at": "2026-12-10T03:06:06.752896+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Inside India newsletter: Modi is turning Trump’s t'): https://img.freepik.com/premium-photo/dark-black-abstract-scratch-overlay-photo_960396-895138.jpg (page: Abstract Black Overlay Images - Free Download on Freepik - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-10T03:06:06.751862+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Inside India newsletter: Modi is turning Trump’s t'): https://pixabay.com/get/ge361ff34025370d800b71530877f6dc41df59e1738b11a519ba22c29ca6591bfb0cd5e07dc9 (page: https://pixabay.com/photos/little-boy-window-waiting-bored-731165/ | little boy, window, waiting, bo - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-10T03:06:06.750729+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Inside India newsletter'",
-      "created_at": "2026-12-10T03:06:06.749158+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Inside India newsletter'",
-      "created_at": "2026-12-10T03:06:06.643733+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Inside India newsletter'",
-      "created_at": "2026-12-10T03:06:06.503242+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Inside India newsletter'",
-      "created_at": "2026-12-10T03:06:06.404206+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Inside India newsletter: Modi is turning Trump’s t'): https://simkl.in/episodes/11/11432878cfb63a979d_w.jpg (page: Mickey Mouse Works Season 2 Episode 23 - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-10T03:06:06.253577+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Inside India newsletter: Modi is turning Trump’s t'): https://pixabay.com/get/g7929675cb7942793c4e2a8c0ae024731f29f2faf4723e260148b91ab8eb9b979d7192524434 (page: https://pixabay.com/photos/little-boy-window-waiting-bored-731165/ | little boy, window, waiting, bo - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-10T03:06:06.252457+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Inside India newsletter Modi turning'",
-      "created_at": "2026-12-10T03:06:06.250894+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Inside India newsletter Modi turning'",
-      "created_at": "2026-12-10T03:06:06.117657+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Inside India newsletter Modi turning'",
-      "created_at": "2026-12-10T03:06:05.992500+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Inside India newsletter Modi turning'",
-      "created_at": "2026-12-10T03:06:05.607102+00:00",
       "card": ""
     }
   ]

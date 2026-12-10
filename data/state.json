@@ -795,24 +795,14 @@
   },
   "photo_sources": {
     "og_image": {
-      "success": 6,
+      "success": 7,
       "failures": 19,
-      "consecutive": 2,
+      "consecutive": 0,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:11.288834+00:00",
-      "last_check": "2026-12-09T16:21:58.601693+00:00",
+      "last_success": "2026-12-10T03:38:27.763645+00:00",
+      "last_check": "2026-12-10T03:38:27.763658+00:00",
       "disabled_until": "",
-      "status": "down"
-    },
-    "wikimedia": {
-      "success": 26,
-      "failures": 32,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-09T03:04:09.254915+00:00",
-      "last_check": "2026-12-09T03:44:35.800911+00:00",
-      "disabled_until": "2026-12-10T03:44:35.800926+00:00",
-      "status": "disabled"
+      "status": "up"
     },
     "unsplash": {
       "success": 0,
@@ -823,46 +813,6 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
-    },
-    "openverse": {
-      "success": 1289,
-      "failures": 24,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-10T03:06:07.471187+00:00",
-      "last_check": "2026-12-10T03:06:07.471193+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1545,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-10T03:06:07.770830+00:00",
-      "last_check": "2026-12-10T03:06:07.770836+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 1285,
-      "failures": 119,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-10T03:06:06.880011+00:00",
-      "last_check": "2026-12-10T03:06:06.880016+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 6,
-      "failures": 428,
-      "consecutive": 56,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-09T03:04:11.340726+00:00",
-      "last_check": "2026-12-10T03:06:04.035178+00:00",
-      "disabled_until": "2026-12-10T05:12:23.450237+00:00",
-      "status": "down"
     },
     "pexels": {
       "success": 0,
@@ -875,14 +825,64 @@
       "status": "not_configured"
     },
     "google_images": {
-      "success": 1545,
+      "success": 1546,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-10T03:06:07.587233+00:00",
-      "last_check": "2026-12-10T03:06:07.587239+00:00",
+      "last_success": "2026-12-10T03:38:27.306825+00:00",
+      "last_check": "2026-12-10T03:38:27.306840+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "openverse": {
+      "success": 1290,
+      "failures": 24,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-10T03:38:27.160120+00:00",
+      "last_check": "2026-12-10T03:38:27.160135+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 27,
+      "failures": 32,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T03:38:26.938345+00:00",
+      "last_check": "2026-12-10T03:38:26.938358+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 7,
+      "failures": 428,
+      "consecutive": 0,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-10T03:38:27.820427+00:00",
+      "last_check": "2026-12-10T03:38:27.820442+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1546,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-10T03:38:27.429445+00:00",
+      "last_check": "2026-12-10T03:38:27.429462+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 1285,
+      "failures": 120,
+      "consecutive": 1,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-10T03:06:06.880011+00:00",
+      "last_check": "2026-12-10T03:38:26.304993+00:00",
+      "disabled_until": "",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
@@ -914,7 +914,7 @@
     "https://pixabay.com/get/g4be0923a5ba645d3e5376dfee9640762ebb3bd6b94ab9fada7c2171c735d8acedaa458b1a8cc61f9e96caea7e945c38f5f5ed4713612b868c34d0f01f7826ff0_1280.jpg"
   ],
   "source_health": {
-    "checked_at": "2026-12-09T03:04:08.464716+00:00",
+    "checked_at": "2026-12-10T03:38:26.082998+00:00",
     "photo_sources": {
       "pixabay": {
         "status": "down",
@@ -959,8 +959,8 @@
       "detail": "401 AccountTakedown: Account has been taken down"
     },
     "blogger": {
-      "status": "down",
-      "blog": "down",
+      "status": "up",
+      "blog": "live",
       "api": "reachable (account restricted - appeal is the route)"
     }
   }
