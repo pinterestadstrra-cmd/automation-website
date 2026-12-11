@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T09:51:09.852525+00:00",
-  "last_run": "2026-12-11T09:46:54.417032+00:00",
-  "runs": 663,
+  "generated_at": "2026-12-11T10:43:11.726412+00:00",
+  "last_run": "2026-12-11T10:43:09.346070+00:00",
+  "runs": 664,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T16:03:35.491611+06:00",
-        "2026-12-11T16:18:35.491611+06:00",
-        "2026-12-11T16:33:35.491611+06:00",
         "2026-12-11T16:48:35.491611+06:00",
-        "2026-12-11T17:03:35.491611+06:00"
+        "2026-12-11T17:03:35.491611+06:00",
+        "2026-12-11T17:18:35.491611+06:00",
+        "2026-12-11T17:33:35.491611+06:00",
+        "2026-12-11T17:48:35.491611+06:00"
       ],
       "next_post_times": [
-        "2026-12-11T15:59:00+06:00",
         "2026-12-11T18:04:00+06:00",
         "2026-12-11T19:51:00+06:00",
         "2026-12-11T22:07:00+06:00",
-        "2026-12-12T00:05:00+06:00"
+        "2026-12-12T00:05:00+06:00",
+        "2026-12-12T02:00:00+06:00"
       ],
       "success": 19,
       "fail": 141,
@@ -175,18 +175,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T16:03:37.562649+06:00",
-        "2026-12-11T16:18:37.562649+06:00",
-        "2026-12-11T16:33:37.562649+06:00",
         "2026-12-11T16:48:37.562649+06:00",
-        "2026-12-11T17:03:37.562649+06:00"
+        "2026-12-11T17:03:37.562649+06:00",
+        "2026-12-11T17:18:37.562649+06:00",
+        "2026-12-11T17:33:37.562649+06:00",
+        "2026-12-11T17:48:37.562649+06:00"
       ],
       "next_post_times": [
-        "2026-12-11T15:55:00+06:00",
         "2026-12-11T18:00:00+06:00",
         "2026-12-11T19:59:00+06:00",
         "2026-12-11T21:54:00+06:00",
-        "2026-12-12T00:02:00+06:00"
+        "2026-12-12T00:02:00+06:00",
+        "2026-12-12T01:57:00+06:00"
       ],
       "success": 18,
       "fail": 137,
@@ -247,18 +247,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T16:06:09.788056+06:00",
-        "2026-12-11T16:21:09.788056+06:00",
-        "2026-12-11T16:36:09.788056+06:00",
         "2026-12-11T16:51:09.788056+06:00",
-        "2026-12-11T17:06:09.788056+06:00"
+        "2026-12-11T17:06:09.788056+06:00",
+        "2026-12-11T17:21:09.788056+06:00",
+        "2026-12-11T17:36:09.788056+06:00",
+        "2026-12-11T17:51:09.788056+06:00"
       ],
       "next_post_times": [
-        "2026-12-11T16:09:00+06:00",
         "2026-12-11T20:13:00+06:00",
         "2026-12-12T00:29:00+06:00",
         "2026-12-12T04:25:00+06:00",
-        "2026-12-12T08:21:00+06:00"
+        "2026-12-12T08:21:00+06:00",
+        "2026-12-12T12:17:00+06:00"
       ],
       "success": 33,
       "fail": 121,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-11T03:34:02.280034+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-11T09:46:54.418717+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-11T10:43:09.348347+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "The Game Awards announcements",
-    "Advent calendar day 10",
-    "RAM in your first computer",
-    "Simpsons Hit and Run remake",
     "Don McLean dies",
-    "Dow falls below 50,000",
-    "Documents missing from Epstein files",
     "Israeli government formation",
+    "Kash Patel names Trump FBI agent",
+    "Simpsons Hit and Run remake",
+    "Bird photography",
+    "Cyberattacks hit Australia",
+    "RAM in your first computer",
     "Home Christmas tree decorating",
-    "Albums heard on cassette tape"
+    "Embarrassing work holiday party stories"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-11T10:43:11.397116+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-11T10:43:11.394147+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-11T10:43:11.160312+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-11T10:43:09.350150+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-11T10:43:09.348357+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #664 started (--only blogger)",
+      "created_at": "2026-12-11T10:43:09.346098+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-11T09:51:09.854789+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['The Game Awards announcements', 'Advent calendar day 10', 'RAM in your first computer', 'Simpsons Hit and Run remake', 'Don McLean dies']",
+      "created_at": "2026-12-11T09:51:09.849375+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: NO - photo rejected for 'Putin doubles down on Ukraine war and makes veiled' (. The image is an artistic graphic combining the Ukrainian flag with a soldier's face, not a direct photograph of the specific press conference or eve)",
       "created_at": "2026-12-11T09:50:59.585689+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Putin doubles down Ukraine war'",
-      "created_at": "2026-12-11T09:49:27.914012+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Putin doubles down Ukraine war'",
-      "created_at": "2026-12-11T09:49:27.757111+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 2 result(s) for 'Putin doubles down Ukraine war'",
-      "created_at": "2026-12-11T09:49:27.646918+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Putin doubles down Ukraine war'",
-      "created_at": "2026-12-11T09:49:26.593293+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://c.dlnws.com/image/upload/c_limit,f_auto,q_auto,w_1800/v1739891352/hulu-free-trial-signin_ish (page: https://www.digitalcitizen.life/how-to-add-hbo-max-to-hulu/ | Hulu Free Trial: Best Ways to Stream f - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-11T09:49:26.196341+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://i0.wp.com/www.alphr.com/wp-content/uploads/2022/08/log-in1-2.png?w=660&ssl=1 (page: https://www.dealnews.com/features/free-trial/hulu/ | How To View Your Watch History on Hulu - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-11T09:49:26.194682+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://www.lifewire.com/thmb/pyzm3PkSDZBF0qIjBFnj-X9pDno=/1500x0/filters:no_upscale():max_bytes(150 (page: https://www.alphr.com/check-watch-history-hulu/ | Log Out of Hulu on Roku in Just a Few Steps - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-11T09:49:26.193189+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://www.cloudwards.net/wp-content/uploads/2022/08/hulu-log-in-1.png (page: https://www.lifewire.com/log-out-of-hulu-on-roku-11774633 | How to Get Hulu On TV in 2026 [Easy Step - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-11T09:49:26.191810+00:00",
       "card": ""
     }
   ]
