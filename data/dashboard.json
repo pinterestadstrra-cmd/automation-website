@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T18:02:12.596264+00:00",
-  "last_run": "2026-12-11T17:54:51.985092+00:00",
-  "runs": 673,
+  "generated_at": "2026-12-11T18:49:06.856797+00:00",
+  "last_run": "2026-12-11T18:49:03.266872+00:00",
+  "runs": 674,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T00:10:09.696884+06:00",
-        "2026-12-12T00:25:09.696884+06:00",
-        "2026-12-12T00:40:09.696884+06:00",
         "2026-12-12T00:55:09.696884+06:00",
-        "2026-12-12T01:10:09.696884+06:00"
+        "2026-12-12T01:10:09.696884+06:00",
+        "2026-12-12T01:25:09.696884+06:00",
+        "2026-12-12T01:40:09.696884+06:00",
+        "2026-12-12T01:55:09.696884+06:00"
       ],
       "next_post_times": [
-        "2026-12-12T00:05:00+06:00",
         "2026-12-12T02:00:00+06:00",
         "2026-12-12T03:54:00+06:00",
         "2026-12-12T06:10:00+06:00",
-        "2026-12-12T08:04:00+06:00"
+        "2026-12-12T08:04:00+06:00",
+        "2026-12-12T09:59:00+06:00"
       ],
       "success": 19,
       "fail": 146,
@@ -175,11 +175,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T00:17:10.038692+06:00",
-        "2026-12-12T00:32:10.038692+06:00",
-        "2026-12-12T00:47:10.038692+06:00",
         "2026-12-12T01:02:10.038692+06:00",
-        "2026-12-12T01:17:10.038692+06:00"
+        "2026-12-12T01:17:10.038692+06:00",
+        "2026-12-12T01:32:10.038692+06:00",
+        "2026-12-12T01:47:10.038692+06:00",
+        "2026-12-12T02:02:10.038692+06:00"
       ],
       "next_post_times": [
         "2026-12-12T01:57:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T00:17:12.549876+06:00",
-        "2026-12-12T00:32:12.549876+06:00",
-        "2026-12-12T00:47:12.549876+06:00",
         "2026-12-12T01:02:12.549876+06:00",
-        "2026-12-12T01:17:12.549876+06:00"
+        "2026-12-12T01:17:12.549876+06:00",
+        "2026-12-12T01:32:12.549876+06:00",
+        "2026-12-12T01:47:12.549876+06:00",
+        "2026-12-12T02:02:12.549876+06:00"
       ],
       "next_post_times": [
-        "2026-12-12T00:29:00+06:00",
         "2026-12-12T04:25:00+06:00",
         "2026-12-12T08:21:00+06:00",
         "2026-12-12T12:17:00+06:00",
-        "2026-12-12T15:44:00+06:00"
+        "2026-12-12T15:44:00+06:00",
+        "2026-12-12T19:40:00+06:00"
       ],
       "success": 34,
       "fail": 125,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-11T03:34:02.280034+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-11T17:54:51.986039+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-11T18:49:03.268607+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Putin agrees to holiday ceasefire",
+    "Netflix wins World Cup rights",
+    "US measles cases surge",
     "Meuser tells journalist \"drop dead\"",
+    "Merkley plan lifts payroll tax cap",
     "Survey ranks world's most popular cuisines",
-    "New Armored Core game announced",
-    "Punch the monkey dies",
-    "Jake Dickert takes Michigan job",
+    "RAM in your first computer",
+    "BDS boycott of Xbox games",
     "Make a band edible",
-    "Jensen Huang testifies before Congress",
-    "Avengers: Doomsday nears release",
-    "RAM in your first computer"
+    "Punch the monkey dies",
+    "2027 Women's World Cup draw"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-11T18:49:06.580444+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-11T18:49:06.578872+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-11T18:49:06.354484+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-11T18:49:03.270012+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-11T18:49:03.268618+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #674 started (--only blogger)",
+      "created_at": "2026-12-11T18:49:03.266904+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-11T18:02:12.597699+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Putin agrees to holiday ceasefire', 'Meuser tells journalist \"drop dead\"', \"Survey ranks world's most popular cuisines\", 'New Armored Core game announced', 'Punch the monkey dies']",
+      "created_at": "2026-12-11T18:02:12.593226+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "prepared ready post: 'Defense policy bill would block Trump’s ‘Department of War’ ' for card 'Ethan Mendoza' (queue now 2)",
       "created_at": "2026-12-11T18:02:02.661820+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Defense policy bill would block Trump’s ‘Department of War’ ' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-11T18:01:54.806000+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-11T18:01:54.805332+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Defense policy bill would block Trump’s ‘Department of War’ ': https://defensescoop.com/wp-content/uploads/sites/8/2024/08/Weapon-Systems.jpg (from bing-images, query 'Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details', page: https://www.war.gov/Multimedia/Photos/igphoto/2001702977/ | Data highlights US defense industry’s mo - matches 2 key entities (defense, war))",
-      "created_at": "2026-12-11T18:01:54.804465+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://defensescoop.com/wp-content/uploads/sites/8/2024/08/Weapon-Systems.jpg ACCEPTED vision_ok",
-      "created_at": "2026-12-11T18:01:54.803701+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: budget used (6 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-11T18:01:54.802359+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Defense policy bill would block Trump’s ‘Departmen'): https://pixabay.com/get/g5c66c68be1d3a2b4de90b98dba6941781ed750694887af0a8c43cb2974c5ce116a6b7b165b9 (page: https://pixabay.com/photos/apocalypse-war-disaster-destruction-2459465/ | apocalypse, war, disaster, - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-11T18:01:54.736729+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Defense policy bill would block Trump’s ‘Department of War’ '",
-      "created_at": "2026-12-11T18:01:54.734571+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Defense policy bill would block Trump’s ‘Department of War’ '",
-      "created_at": "2026-12-11T18:01:54.556354+00:00",
       "card": ""
     }
   ]
