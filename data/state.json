@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 658,
-  "last_run": "2026-12-11T04:41:30.664082+00:00",
+  "runs": 659,
+  "last_run": "2026-12-11T06:00:16.649527+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 138,
+      "fail": 139,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-11T04:17:11.925657+00:00"
+      "last_run": "2026-12-11T06:03:52.135836+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 134,
+      "fail": 135,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-11T04:22:01.191346+00:00"
+      "last_run": "2026-12-11T06:03:53.228015+00:00"
     },
     "bbk177944": {
       "success": 33,
-      "fail": 118,
+      "fail": 119,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-11T04:22:01.905251+00:00"
+      "last_run": "2026-12-11T06:04:24.500512+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-11T04:17:11.925660+00:00",
+    "Marko XD": "2026-12-11T06:03:52.135839+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-11T04:22:01.191350+00:00",
-    "bbk177944": "2026-12-11T04:22:01.905254+00:00"
+    "Ethan Mendoza": "2026-12-11T06:03:53.228018+00:00",
+    "bbk177944": "2026-12-11T06:04:24.500516+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-11",
-      "count": 3
+      "count": 4
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-11",
-      "count": 3
+      "count": 4
     },
     "bbk177944": {
       "date": "2026-12-11",
-      "count": 3
+      "count": 4
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-11T04:41:30.665872+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-11T06:00:16.650784+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -714,56 +714,30 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong - Al Jazeera",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVphSmFoTzJURTd0TzFsVnhKNlFmMVhBeXRrZmhEQi10YlpwTy0yVXhwaVgzRGdrRko0dWFBRXhRd21FT1Uzd1J6bVhJM0l0dGwycTd5THhHdWtIOGlvSEh6YWdFdTBOWDJKNkZFaW03SGNmcl9ocy1DeWljQTQ0eWpzRzlLM3BzeXJ6ZjZFRGFfTjh6MVpPeE9td2VENWlZMU5NR3VyYWVteFJBa0ZBMk4xV2g1c1I1MVFzTDBYV1FWQdIBxwFBVV95cUxOeDEzbUxZeWZQTmd2TUljRFZVcFJVRWJucXNmUVVlRVhKS2lyOE45MENMZmZwNVdYdUY3VktZSVZYRXRUd2owMFBWaWNFX1k4VGJ4VTIxN3RET3FhV3gxRE9IeFl1RGNnX3BXOHdCNkJwT3RvSVd1dVRTLUUyanRhc1N6eEtKdGI2RU9xUjJvZHlMaWJMWWRyMWE1N1ROWW5fcEV3U0p3NGs1WDJWSFVNNWt5N1pEX04yMnk1Zk5BUlVrcy1zVW1v?oc=5",
-        "hook": "A secret memo from the CENTCOM chief just exposed a massive failure in US war planning on Iran. You won't believe how badly they miscalculated this.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-11T02:37:30.541627+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference - The Guardian",
-        "photo_url": "https://pixabay.com/get/g837556b8719fad4740aa9156e8e211b8145a7e2f6d7a5d7f1bb2dee429f31e08e2f133fd0bed3c21c74be24b62bc59afcdd09edac04564fc61ff0e2028e4005f_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa19DTVFQczFHS3ZiVTF3SkxLa214ZW5pYkdkZGMtM2daT0VnX3gtMC15bXdVeUFmNjU5R1FFelNwa0o1UFF3cXBING1EM1pmTWN4cW10enhac1JsQ01hMDRzb1VMNDNmcm1pcDR0MUl1cFdiZkVVZUFacm1TTjF0WHNJa3BzYVNrQ2c1UXpXTWQyZDBSOHdwdlJFZ3FweDJWSlB3Y3pCQklzaDB1bFN3bkJmZkFqWVphQnc?oc=5",
-        "hook": "Putin just doubled down on Ukraine—and issued a chilling veiled nuclear threat at his latest press conference. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-11T02:38:19.592891+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Tehran closes some schools to save energy as shortages hit - Al Jazeera",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Tehran closes some schools to save energy as shortages hit - Al Jazeera",
+        "headline": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://pixabay.com/get/g5fdbd21f3c33c53ad5d0a9406069a5fb563ab72ed49166802df6778cdbc680a68dfd102ef1167e47933e75d76480183d73718e7c3c833c11ec064923e8410100_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?oc=5",
-        "hook": "Schools closed in Tehran?! Energy shortages are hitting Iran hard right now as the crisis escalates. This is getting intense.",
+        "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDkwSXNlaUpseHBHN0dFTlBRUml1MWV1S2VVeDA3Q3A0MFd5Mk12bDhjMjUzMWlsbVJaM0dDVzYzcGdHSnlOdzVCT2std09LU002SjJ4dEJpUHg5Wmg5M2RGYjhzMnRMOW5fU3V3ald3aHpraVZwR095ZXV2R2E3N19PTjEtZUhURi0xUnZsY2c0RFNXS1UyMV9XWGxvZldnWEdKaHJKSGN0QdIBrwFBVV95cUxQT0VUQ2FXLThLZDZoNEVxdXV4MzdQemI0Y2h5cVJ0VlMwWW43MWRtZzZJQ21MV25JX2N1WTl1QXRfV0tmbzZIZjZmRVU2LWNTWkY2X3l0WnNIUVFMbVBLOFpSWjZ6TS1UNWZkUGxKdUlWWG4waUJiaTZNYmpEaU5ScU9IOXNPbEJZUnM1TjdrTDdmOUlJbmZ3M0NzQVJnVmxpTGdmcUNPN3BOaERxZGZ3?oc=5",
+        "hook": "Putin just dropped his absolute bottom line for ending the war—and it changes everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-11T02:39:01.737928+00:00"
+        "prepared_at": "2026-12-11T06:04:13.571455+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’ - The New York Times",
-        "photo_url": "https://pixabay.com/get/gd1fc17982c25926d8dfacc230e01ac3508d8b3fa3d2764fb0fdb60e7d596eaec6f8fd2b559b18d06faec03ea7f842c252581c1ddaa05b51d6440ae0e64d3cb68_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "nuclear power plant, rhine, flow, nuclear power, atomic energy, smoke, steam, industrial, energy, power supply, electricity, nuclear reactor, backlighting, nuclear power, nuclear power, nuclear power, nuclear power, smoke, smoke, industrial, energy, energy, energy, energy, energy, nuclear reactor",
+        "headline": "Plan for memorial to war on terrorism is reworked to reflect Trump’s tastes - The Washington Post",
+        "photo_url": "https://pbs.twimg.com/media/HKeb5mcWcAAm83B.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Plan for memorial to war on terrorism is reworked to reflect Trump’s tastes",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXBnRGNvOC1oRERGNGR4VXplbEFDbGtULVpnSjZmbHUxc2paa21iU1k1cWhfTGU1eDRmbU1Zc3JMVllobUhiT19zNzhLSlpZVG1DQlozZzQ1YzhUSUc1QkZhQVRWT1NrUUZTcl9SYkNsajNfZG5CTnJTYmI2cXFSczFkOVpOT1hmSzl4MDk5dUZNVVRo?oc=5",
-        "hook": "Wait,",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkpwdTd5dHBwcWowY0RmUWF5dzg0dWJ3NzlYVmlSNktGdGM2ZE9DTmFicmpaZC1FOFloaFBMelVNT1JzdUVadlBlZ21sOGpNTHRTQmVTZWZFUENrVmNFSGJ6YVNCajNrLWtsVENybkxFS2dteFlmSkhpNmNlRVlfbXpOLXdtWVdTQU1ibldBbk81TGlabUJFUFZ1MUpva29QekMxWFJ2UTZIY0Vv?oc=5",
+        "hook": "Wait, they’re actually redesigning the War on Terror memorial to fit Trump’s personal tastes?! This is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-11T02:41:25.118855+00:00"
+        "prepared_at": "2026-12-11T06:04:22.915816+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -791,29 +765,35 @@
         "strict_photo": true,
         "prepared_at": "2026-12-11T04:21:59.048372+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Tehran closes some schools to save energy as shortages hit - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/gf10f0343885af86246cc5839a7cc816199a5370cf160ca069fb870cbe30939331ee5a9ee97a8e6dc13f62e5f8c3896ddf2c749beeee81640ce62a28dd15e0065_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?oc=5",
+        "hook": "Schools are literally shutting down in Tehran right now?! Energy shortages are hitting Iran hard amid the war crisis. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-11T06:01:50.797467+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen - The Guardian",
+        "photo_url": "https://intellicurious.com/wp-content/uploads/2022/02/the-guardian-weekly-covers-1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Guardian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUERFM29FQVUtZjlfMkszRnZ4ZjFEeTItUmVLSV9zd0RVU1l0OHlPaFBacmQyVFpIMDVJa2htVzBybEUtVXhzSzNPZERTYWRCN2NBWW9JYlY4VXBWWEZYV3pUdmctSloyTDJISnR0dVdadi04WXl0WWZlWkJNX2JZLVpubkRFS0VXdUNmQUp3cllUWDhXR3VZamlNaTdDVjJkcG9IVTJzQ0lPT1pzdVJUaFl2SURaUQ?oc=5",
+        "hook": "Unimaginable tragedy in Yemen. Nine children selling ice cream just wiped out in an airstrike. An entire generation is paying the ultimate price for this brutal war.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-11T06:03:50.257969+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 1670,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-11T04:19:34.383891+00:00",
-      "last_check": "2026-12-11T04:19:34.383908+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 8,
-      "failures": 472,
-      "consecutive": 2,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-11T04:18:26.252520+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -824,23 +804,33 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 1429,
-      "failures": 131,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-11T04:19:33.803045+00:00",
-      "last_check": "2026-12-11T04:19:33.803059+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 8,
-      "failures": 20,
-      "consecutive": 0,
+      "failures": 22,
+      "consecutive": 2,
       "last_error": "HTTP 429",
       "last_success": "2026-12-11T03:34:03.446702+00:00",
-      "last_check": "2026-12-11T03:34:03.446720+00:00",
+      "last_check": "2026-12-11T06:02:00.324518+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "wikimedia": {
+      "success": 71,
+      "failures": 36,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T10:49:51.904444+00:00",
+      "last_check": "2026-12-11T03:34:02.650825+00:00",
+      "disabled_until": "2026-12-11T12:22:55.670718+00:00",
+      "status": "down"
+    },
+    "pixabay": {
+      "success": 1453,
+      "failures": 133,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-11T06:04:18.172956+00:00",
+      "last_check": "2026-12-11T06:04:18.172970+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -854,33 +844,43 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "article_images": {
+      "success": 8,
+      "failures": 478,
+      "consecutive": 8,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-11T06:04:17.047759+00:00",
+      "disabled_until": "2026-12-12T06:01:24.018883+00:00",
+      "status": "down"
+    },
     "openverse": {
-      "success": 1413,
+      "success": 1433,
       "failures": 26,
       "consecutive": 0,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-11T04:19:34.080123+00:00",
-      "last_check": "2026-12-11T04:19:34.080138+00:00",
+      "last_success": "2026-12-11T06:04:18.843847+00:00",
+      "last_check": "2026-12-11T06:04:18.843862+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "wikimedia": {
-      "success": 71,
-      "failures": 36,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T10:49:51.904444+00:00",
-      "last_check": "2026-12-11T03:34:02.650825+00:00",
-      "disabled_until": "2026-12-11T12:22:55.670718+00:00",
-      "status": "down"
-    },
     "google_images": {
-      "success": 1671,
+      "success": 1691,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-11T04:19:34.212366+00:00",
-      "last_check": "2026-12-11T04:19:34.212380+00:00",
+      "last_success": "2026-12-11T06:04:18.952000+00:00",
+      "last_check": "2026-12-11T06:04:18.952015+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1690,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-11T06:04:19.086374+00:00",
+      "last_check": "2026-12-11T06:04:19.086392+00:00",
       "disabled_until": "",
       "status": "up"
     }
