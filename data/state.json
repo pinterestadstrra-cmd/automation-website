@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 656,
-  "last_run": "2026-12-11T02:51:27.854062+00:00",
+  "runs": 657,
+  "last_run": "2026-12-11T04:17:06.491612+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 137,
+      "fail": 138,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-11T02:38:21.416963+00:00"
+      "last_run": "2026-12-11T04:17:11.925657+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 133,
+      "fail": 134,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-11T02:38:22.546520+00:00"
+      "last_run": "2026-12-11T04:22:01.191346+00:00"
     },
     "bbk177944": {
       "success": 33,
-      "fail": 117,
+      "fail": 118,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-11T02:41:28.238351+00:00"
+      "last_run": "2026-12-11T04:22:01.905251+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-11T02:38:21.416966+00:00",
+    "Marko XD": "2026-12-11T04:17:11.925660+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-11T02:38:22.546523+00:00",
-    "bbk177944": "2026-12-11T02:41:28.238354+00:00"
+    "Ethan Mendoza": "2026-12-11T04:22:01.191350+00:00",
+    "bbk177944": "2026-12-11T04:22:01.905254+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-11",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-11",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-11",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-11T02:51:27.856655+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-11T04:17:06.493033+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -740,32 +740,6 @@
         "prepared_at": "2026-12-11T02:38:19.592891+00:00"
       }
     ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Tehran says US strengthening military presence in region - Al Jazeera",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war updates: Tehran says US strengthening military presence in region - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcdIBwgFBVV95cUxOSll4Z1l4VEFyd2RXZnBsQUtIcTBLVEhSRVZuN0c2dFFJVjFON0FVcXpreXAtWFlOMW5wVDVBN09yVDlVcW9SZVJqa0dnVXNsUlZVVUhQNzlRUTliVTBmS2ZPR1gtbnB1WXBjQy16VVcxRWUyQWI4MkFSYVdZcFF2R2NDQ2ZJRlNBaUtvS2YzS0lDVXF2WGJyTnJZNFpWcW9xNmpDR0o5VEpPeE8wY2JOaGgzRUkxUlFmeVkybWkzOFQydw?oc=5",
-        "hook": "Whoa, this is escalating fast. Tehran is officially sounding the alarm over a massive US military buildup in the region. Things are getting extremely tense.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-11T00:45:37.475966+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/07/iran-flag-image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran War Commander Pushed More",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
-        "hook": "Wait, what?! Secret messages show a top Iranian commander actually tried to pump the brakes before the war? This changes everything we knew.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-11T00:46:37.072518+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -791,9 +765,55 @@
         "strict_photo": true,
         "prepared_at": "2026-12-11T02:41:25.118855+00:00"
       }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end - BBC",
+        "photo_url": "https://pixabay.com/get/g3afe896d0165ceeadafcfc60035850f853bf2164557872439f496f3b424eaacbdc2f6459f956dda2bb1541f47f81ccb574c448136262477bda732d0dc97a203d_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "buildings, houses, ukraine, flag, kiev, city, architecture, ukraine, ukraine, ukraine, ukraine, ukraine",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVEdvOHlfLXRqZEtrcHlITHppMlRBQ1JGNlJ3bERnWXVhVy1KaEwzdlZmVHRKanFKUFRNWXhQYlRxbFdrX1I4SEVIdG1nLTRydDZBOHdlZ0NyNFE?oc=5",
+        "hook": "Putin just claimed taking east Ukraine is \"inevitable.\" Meanwhile",
+        "strict_photo": true,
+        "prepared_at": "2026-12-11T04:18:25.596341+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "US House passes fourth war powers resolution in effort to end Iran war - The Guardian",
+        "photo_url": "https://images.ctfassets.net/gau1nv66ynug/1kvfCFoyhdj2YsmSulUPnU/0a6a2200d995a6c6db16b137755adb55/guardian-logo-1600x900__1_.png",
+        "photo_source": "bing-images",
+        "photo_alt": "Guardian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5",
+        "hook": "The House just pulled the trigger on a FOURTH war powers resolution to finally halt the Iran conflict. Is this the turning point we’ve been waiting for?",
+        "strict_photo": true,
+        "prepared_at": "2026-12-11T04:21:59.048372+00:00"
+      }
     ]
   },
   "photo_sources": {
+    "bing": {
+      "success": 1670,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-11T04:19:34.383891+00:00",
+      "last_check": "2026-12-11T04:19:34.383908+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 8,
+      "failures": 472,
+      "consecutive": 2,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-11T04:18:26.252520+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -805,32 +825,12 @@
       "status": "not_configured"
     },
     "pixabay": {
-      "success": 1418,
+      "success": 1429,
       "failures": 131,
-      "consecutive": 1,
+      "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-11T02:39:02.787367+00:00",
-      "last_check": "2026-12-11T03:34:02.489848+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 1660,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-11T03:34:02.887869+00:00",
-      "last_check": "2026-12-11T03:34:02.887886+00:00",
+      "last_success": "2026-12-11T04:19:33.803045+00:00",
+      "last_check": "2026-12-11T04:19:33.803059+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -844,23 +844,23 @@
       "disabled_until": "",
       "status": "up"
     },
-    "openverse": {
-      "success": 1402,
-      "failures": 26,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-11T03:34:02.735867+00:00",
-      "last_check": "2026-12-11T03:34:02.735883+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1660,
+    "pexels": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-11T03:34:03.065737+00:00",
-      "last_check": "2026-12-11T03:34:03.065758+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 1413,
+      "failures": 26,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-11T04:19:34.080123+00:00",
+      "last_check": "2026-12-11T04:19:34.080138+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -874,13 +874,13 @@
       "disabled_until": "2026-12-11T12:22:55.670718+00:00",
       "status": "down"
     },
-    "article_images": {
-      "success": 8,
-      "failures": 470,
+    "google_images": {
+      "success": 1671,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-11T03:34:03.565848+00:00",
+      "last_error": "",
+      "last_success": "2026-12-11T04:19:34.212366+00:00",
+      "last_check": "2026-12-11T04:19:34.212380+00:00",
       "disabled_until": "",
       "status": "up"
     }
