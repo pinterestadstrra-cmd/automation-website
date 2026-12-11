@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T20:51:07.123484+00:00",
-  "last_run": "2026-12-11T20:42:01.979940+00:00",
-  "runs": 677,
+  "generated_at": "2026-12-11T21:40:08.179855+00:00",
+  "last_run": "2026-12-11T21:40:05.678834+00:00",
+  "runs": 678,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T03:01:47.404249+06:00",
-        "2026-12-12T03:16:47.404249+06:00",
-        "2026-12-12T03:31:47.404249+06:00",
         "2026-12-12T03:46:47.404249+06:00",
-        "2026-12-12T04:01:47.404249+06:00"
+        "2026-12-12T04:01:47.404249+06:00",
+        "2026-12-12T04:16:47.404249+06:00",
+        "2026-12-12T04:31:47.404249+06:00",
+        "2026-12-12T04:46:47.404249+06:00"
       ],
       "next_post_times": [
         "2026-12-12T03:54:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T03:01:49.508164+06:00",
-        "2026-12-12T03:16:49.508164+06:00",
-        "2026-12-12T03:31:49.508164+06:00",
         "2026-12-12T03:46:49.508164+06:00",
-        "2026-12-12T04:01:49.508164+06:00"
+        "2026-12-12T04:01:49.508164+06:00",
+        "2026-12-12T04:16:49.508164+06:00",
+        "2026-12-12T04:31:49.508164+06:00",
+        "2026-12-12T04:46:49.508164+06:00"
       ],
       "next_post_times": [
         "2026-12-12T03:51:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T03:06:07.011571+06:00",
-        "2026-12-12T03:21:07.011571+06:00",
-        "2026-12-12T03:36:07.011571+06:00",
         "2026-12-12T03:51:07.011571+06:00",
-        "2026-12-12T04:06:07.011571+06:00"
+        "2026-12-12T04:06:07.011571+06:00",
+        "2026-12-12T04:21:07.011571+06:00",
+        "2026-12-12T04:36:07.011571+06:00",
+        "2026-12-12T04:51:07.011571+06:00"
       ],
       "next_post_times": [
         "2026-12-12T04:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-11T03:34:02.280034+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-11T20:42:01.981559+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-11T21:40:05.680462+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Milwaukee Islamic center shooting reported",
     "Make a band edible",
-    "ICE detention and family deportations",
-    "Netflix wins World Cup rights",
+    "Shooting reported at Milwaukee mosque",
+    "US measles cases surge",
+    "Dow falls below 50,000",
+    "Putin agrees to holiday ceasefire",
     "Universal's Harry Potter park ad",
-    "RAM in your first computer",
-    "Survey ranks world's most popular cuisines",
-    "Punch the monkey dies",
-    "Kelsey Grammer's second job advice",
-    "Jake Dickert takes Michigan job"
+    "Netflix wins World Cup rights",
+    "Jensen Huang testifies before Congress",
+    "Tifa joins Street Fighter 6",
+    "Cyberattacks hit Australia"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-11T21:40:08.040595+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-11T21:40:08.038700+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-11T21:40:07.725114+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-11T21:40:05.681805+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-11T21:40:05.680472+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #678 started (--only blogger)",
+      "created_at": "2026-12-11T21:40:05.678855+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://pixabay.com/get/g1485c5491c116cfbbc1c7e044b683cba8ad6a102ca5c49f54a88df5f2e8b16ddc0f3a856914 (page: https://pixabay.com/photos/make-the-day-great-letterbox-4166221/ | make the day great, letterbox, li - only 1 of 12 key entities in the source page)",
       "created_at": "2026-12-11T20:50:44.790218+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'US Dems make'",
-      "created_at": "2026-12-11T20:50:44.784857+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'US Dems make'",
-      "created_at": "2026-12-11T20:50:44.665347+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'US Dems make'",
-      "created_at": "2026-12-11T20:50:44.538913+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://printable-us-map.com/wp-content/uploads/2019/05/us-map-with-cities-printable-us-political-ma (page: https://greendorphin.com/home-grown-cannabis-countries/unitedstates/ | Printable Us Map With Cities  - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-11T20:50:44.392623+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://www.publicdomainpictures.net/pictures/50000/velka/us-flag-and-eagle.jpg (page: https://printable-us-map.com/printable-us-map-with-cities-and-states/ | US Flag And Eagle Free Stock - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-11T20:50:44.391196+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://www.publicdomainpictures.net/pictures/120000/velka/us-flag-breeze.jpg (page: https://www.publicdomainpictures.net/en/view-image.php?image=49011&picture=us-flag-and-eagle | US Fl - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-11T20:50:44.389501+00:00",
       "card": ""
     }
   ]
