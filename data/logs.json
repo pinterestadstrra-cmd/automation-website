@@ -1,6 +1,78 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-11T03:34:04.330170+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-11T03:34:04.328576+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-11T03:34:04.326938+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-11T03:34:04.325358+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-11T03:34:04.323709+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-11T03:34:04.322029+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-11T03:34:04.320576+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-11T03:34:04.318891+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-11T03:34:04.317025+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-11T03:34:04.314599+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-11T03:34:03.867782+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-11T03:34:03.565853+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-11T02:51:59.217000+00:00",
     "card": ""
@@ -2925,78 +2997,6 @@
     "level": "info",
     "message": "photo: rejected (irrelevant to 'Before Iran War, Top Commander Pushed for More Pla'): https://www.scottsdalesalonstylist.com/wp-content/uploads/example1_front.jpg (page: https://www.salongoldhair.com/pages/before-after | Scottsdale Hair Stylist Jodi Salvatore – L'Oreal  - only 0 of 10 key entities in the source page)",
     "created_at": "2026-12-11T00:45:40.505941+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Before Iran War, Top Commander Pushed for More Pla'): https://www.browlady.com/wp-content/uploads/2026/08/Eyebrow-Before-After.png (page: https://www.scottsdalesalonstylist.com/brazilian-blowout-before-after-photos/ | Permanent Makeup Bef - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-11T00:45:40.504921+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Before Iran War, Top Commander Pushed for More Pla'): https://pixabay.com/get/gd2e3b62ef6cd3c06391f27e65be20fee0be6237fe1a69002ea57cdd8a938ba4edfadb5de489 (page: https://pixabay.com/photos/message-in-a-bottle-sea-wreck-3437294/ | message in a bottle, sea, wreck, - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-11T00:45:40.503880+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Before Iran War, Top Commander Pushed for More Planning in S'",
-    "created_at": "2026-12-11T00:45:40.502373+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Before Iran War, Top Commander Pushed for More Planning in S'",
-    "created_at": "2026-12-11T00:45:40.281065+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "openverse: 0 result(s) for 'Before Iran War, Top Commander Pushed for More Planning in S'",
-    "created_at": "2026-12-11T00:45:40.109741+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Before Iran War, Top Commander Pushed for More Planning in S'",
-    "created_at": "2026-12-11T00:45:39.672165+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Before Iran War, Top Commander Pushed for More Pla'): https://i.pinimg.com/736x/8e/88/d4/8e88d45dbb0b241299f94f352d3b5222.jpg (page: https://www.pinterest.com/pin/basic-color-highlights--335307134737844030/ | Pin by Tanya Neale on Be - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-11T00:45:39.371616+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Before Iran War, Top Commander Pushed for More Pla'): https://cdn.shopify.com/s/files/1/0246/8783/7235/files/109226830_337807583903616_4706901015413813375 (page: https://www.pinterest.com/pin/before-afters--381398662174965114/ | Gold Hair Collection Hair Toppers - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-11T00:45:39.370624+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Before Iran War, Top Commander Pushed for More Pla'): https://www.scottsdalesalonstylist.com/wp-content/uploads/example1_front.jpg (page: https://www.salongoldhair.com/pages/before-after | Scottsdale Hair Stylist Jodi Salvatore – L'Oreal  - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-11T00:45:39.369583+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Before Iran War, Top Commander Pushed for More Pla'): https://www.browlady.com/wp-content/uploads/2026/08/Eyebrow-Before-After.png (page: https://www.scottsdalesalonstylist.com/brazilian-blowout-before-after-photos/ | Permanent Makeup Bef - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-11T00:45:39.368445+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Before Iran War, Top Commander Pushed for More Planning in S'",
-    "created_at": "2026-12-11T00:45:39.366949+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Before Iran War, Top Commander Pushed for More Planning in S'",
-    "created_at": "2026-12-11T00:45:39.089575+00:00",
     "card": ""
   }
 ]

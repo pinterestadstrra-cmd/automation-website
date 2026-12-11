@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:51:59.215453+00:00",
+  "generated_at": "2026-12-11T03:34:04.683750+00:00",
   "last_run": "2026-12-11T02:51:27.854062+00:00",
   "runs": 656,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T08:53:21.416966+06:00",
-        "2026-12-11T09:08:21.416966+06:00",
-        "2026-12-11T09:23:21.416966+06:00",
         "2026-12-11T09:38:21.416966+06:00",
-        "2026-12-11T09:53:21.416966+06:00"
+        "2026-12-11T09:53:21.416966+06:00",
+        "2026-12-11T10:08:21.416966+06:00",
+        "2026-12-11T10:23:21.416966+06:00",
+        "2026-12-11T10:38:21.416966+06:00"
       ],
       "next_post_times": [
         "2026-12-11T10:01:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T08:53:22.546523+06:00",
-        "2026-12-11T09:08:22.546523+06:00",
-        "2026-12-11T09:23:22.546523+06:00",
         "2026-12-11T09:38:22.546523+06:00",
-        "2026-12-11T09:53:22.546523+06:00"
+        "2026-12-11T09:53:22.546523+06:00",
+        "2026-12-11T10:08:22.546523+06:00",
+        "2026-12-11T10:23:22.546523+06:00",
+        "2026-12-11T10:38:22.546523+06:00"
       ],
       "next_post_times": [
         "2026-12-11T09:57:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-11T08:56:28.238354+06:00",
-        "2026-12-11T09:11:28.238354+06:00",
-        "2026-12-11T09:26:28.238354+06:00",
         "2026-12-11T09:41:28.238354+06:00",
-        "2026-12-11T09:56:28.238354+06:00"
+        "2026-12-11T09:56:28.238354+06:00",
+        "2026-12-11T10:11:28.238354+06:00",
+        "2026-12-11T10:26:28.238354+06:00",
+        "2026-12-11T10:41:28.238354+06:00"
       ],
       "next_post_times": [
         "2026-12-11T12:05:00+06:00",
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 7,
+      "status": "up",
+      "success": 8,
       "failures": 20,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-10T03:38:27.763645+00:00",
+      "last_success": "2026-12-11T03:34:03.446702+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 1418,
-      "failures": 130,
+      "failures": 131,
       "last_error": "HTTP 400",
       "last_success": "2026-12-11T02:39:02.787367+00:00",
       "disabled_until": ""
@@ -372,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 71,
-      "failures": 35,
+      "failures": 36,
       "last_error": "HTTP 429",
       "last_success": "2026-12-10T10:49:51.904444+00:00",
       "disabled_until": "2026-12-11T12:22:55.670718+00:00"
@@ -381,30 +404,30 @@
       "name": "openverse",
       "label": "Openverse",
       "status": "up",
-      "success": 1401,
+      "success": 1402,
       "failures": 26,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-11T02:38:43.826931+00:00",
+      "last_success": "2026-12-11T03:34:02.735867+00:00",
       "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 1659,
+      "success": 1660,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-11T02:38:44.191490+00:00",
+      "last_success": "2026-12-11T03:34:03.065737+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 1659,
+      "success": 1660,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-11T02:38:44.075007+00:00",
+      "last_success": "2026-12-11T03:34:02.887869+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 7,
+      "status": "up",
+      "success": 8,
       "failures": 470,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-10T03:38:27.820427+00:00",
-      "disabled_until": "2026-12-11T06:35:23.010102+00:00"
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
+  "photo_sources_checked_at": "2026-12-11T03:34:02.280034+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2026-12-11T02:51:27.856655+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-11T03:34:04.684647+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-11T03:34:04.686228+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,103 @@
     "open": false
   },
   "trending": [
-    "House House's \"Free Palestine\" speech",
-    "The Game Awards",
-    "Simpsons Hit and Run remake",
+    "ICE detention and family deportations",
+    "New Spyro game's chonky skin bonus",
     "Kash Patel names Trump FBI agent",
+    "Simpsons Hit and Run remake",
     "Nvidia cuts Jensen Huang's pay to $1",
-    "Israeli government formation",
+    "Albums heard on cassette tape",
+    "Don McLean dies",
     "Steven Pinker's university syllabus post",
-    "Bird photography",
-    "TIME names Dario Amodei Person of the Year",
-    "Brookline may have caught wrong owl"
+    "NSA weighs limits on AI cryptography",
+    "Unseasonably warm December weather"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-11T03:34:04.330170+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-11T03:34:04.328576+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-11T03:34:04.326938+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-11T03:34:04.325358+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-11T03:34:04.323709+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-11T03:34:04.322029+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-11T03:34:04.320576+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-11T03:34:04.318891+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-11T03:34:04.317025+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-11T03:34:04.314599+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-11T03:34:03.867782+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-11T03:34:03.565853+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-11T02:51:59.217000+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['House House\\'s \"Free Palestine\" speech', 'The Game Awards', 'Simpsons Hit and Run remake', 'Kash Patel names Trump FBI agent', \"Nvidia cuts Jensen Huang's pay to $1\"]",
+      "created_at": "2026-12-11T02:51:59.212298+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -671,90 +790,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://learnmetrics.com/wp-content/uploads/Temperature-And-Humidity-Relationship-Chart-768x740.jpg (page: https://lisaworksheets.com/p/dew-point-and-relative-humidity-graphs-worksheet.html | How Does Humidi - only 0 of 9 key entities in the source page)",
       "created_at": "2026-12-11T02:39:02.755947+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://s2.studylib.net/store/data/027373018_1-da395032972e075ff4fb7b90e4612ac9-768x994.png (page: https://learnmetrics.com/how-does-humidity-affect-temperature-chart/ | Humidex Chart: Temperature &  - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.754720+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://www.researchgate.net/profile/J-Gaughan/publication/43288629/figure/fig1/AS:394300736196617@1 (page: https://studylib.net/doc/27373018/humidex-table-pryme-australia-heat-stress-management | Temperature - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.753504+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://i.pinimg.com/736x/ea/7d/b4/ea7db4957a91d1fc1cda5809a0b7ff17.jpg (page: https://storage.googleapis.com/dlcafskcxwlfoe/temperature-with-humidity-chart.html | Temp And Relati - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.752215+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://pixabay.com/get/g111a08de5452d41a098ddd59f71046cd4c2389b491ff6fbf215e33e95c6424a0aecb4f5d8c5 (page: https://pixabay.com/photos/nuclear-power-plant-rhine-flow-4535760/ | nuclear power plant, rhine, flo - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.750928+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: bing-images 'Head Nuclear Watchdog' (4 result(s))",
-      "created_at": "2026-12-11T02:39:02.749574+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'Head Nuclear Watchdog' (0 result(s))",
-      "created_at": "2026-12-11T02:39:02.748495+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: openverse 'Head Nuclear Watchdog' (0 result(s))",
-      "created_at": "2026-12-11T02:39:02.747333+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Head Nuclear Watchdog'",
-      "created_at": "2026-12-11T02:39:02.745319+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://media.fstatic.com/wGqKYn8Ab6qfUE3UTnFIPk5PffQ=/322x478/smart/filters:format(webp)/media/movi (page: https://tsuburaya-prod.com/news/7381 | Shin Ultraman: filme de 2022 - Filmow - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.706790+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://upload.wikimedia.org/wikipedia/en/6/69/Ultraman_Chronicle_D_Poster.jpg (page: https://filmow.com/shin-ultraman-t300067/ | Ultraman Chronicle D - Wikipedia - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.705399+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://i.ebayimg.com/images/g/cYYAAOSwGzBmfILq/s-l400.jpg (page: https://en.wikipedia.org/wiki/Ultraman_Chronicle_D | Ultraman Rising 2024 Movie TV Series Poster Pri - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.704152+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://cdn.displate.com/artwork/857x1200/2026-12-09/447585e9-e311-4e0b-bb27-6bee2ae5d667.jpg (page: https://www.ebay.com/itm/226213869482 | Ultraman Flying Hero Poster Poster, Picture & Metal Print –  - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.702847+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://pixabay.com/get/g2e87fa3ed01c8e1aa00d69e4956a4fbf84fae414da54140cd7fc9068fdb681d4d0da19cc738 (page: https://pixabay.com/photos/nuclear-power-plant-rhine-flow-4535760/ | nuclear power plant, rhine, flo - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.701598+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: bing-images 'Head Nuclear Watchdog Calls War' (4 result(s))",
-      "created_at": "2026-12-11T02:39:02.700238+00:00",
       "card": ""
     }
   ]
