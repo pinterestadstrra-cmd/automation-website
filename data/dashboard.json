@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T02:41:28.414813+00:00",
-  "last_run": "2026-12-11T02:34:12.456015+00:00",
-  "runs": 655,
+  "generated_at": "2026-12-11T02:51:59.215453+00:00",
+  "last_run": "2026-12-11T02:51:27.854062+00:00",
+  "runs": 656,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-10T03:38:26.082998+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-11T02:34:12.457621+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-11T02:51:27.856655+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "ICE detention and family deportations",
+    "House House's \"Free Palestine\" speech",
+    "The Game Awards",
+    "Simpsons Hit and Run remake",
     "Kash Patel names Trump FBI agent",
-    "New BioShock game revealed",
-    "Don McLean dies",
     "Nvidia cuts Jensen Huang's pay to $1",
-    "Tales of the Abyss remake limits play to Luke",
-    "Brookline may have caught wrong owl",
+    "Israeli government formation",
     "Steven Pinker's university syllabus post",
-    "Home Christmas tree decorating",
-    "Michigan pursues Wake Forest coach"
+    "Bird photography",
+    "TIME names Dario Amodei Person of the Year",
+    "Brookline may have caught wrong owl"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-11T02:51:58.827126+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-11T02:51:58.825463+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-11T02:51:58.416819+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-11T02:51:27.857771+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-11T02:51:27.856666+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #656 started (--only blogger)",
+      "created_at": "2026-12-11T02:51:27.854092+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-11T02:41:28.416969+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['ICE detention and family deportations', 'Kash Patel names Trump FBI agent', 'New BioShock game revealed', 'Don McLean dies', \"Nvidia cuts Jensen Huang's pay to $1\"]",
+      "created_at": "2026-12-11T02:41:28.411685+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo search cache hit: bing-images 'Head Nuclear Watchdog Calls War' (4 result(s))",
       "created_at": "2026-12-11T02:39:02.700238+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'Head Nuclear Watchdog Calls War' (0 result(s))",
-      "created_at": "2026-12-11T02:39:02.699121+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: openverse 'Head Nuclear Watchdog Calls War' (0 result(s))",
-      "created_at": "2026-12-11T02:39:02.697901+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Head Nuclear Watchdog Calls War'",
-      "created_at": "2026-12-11T02:39:02.696016+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://www.wordtemplatesonline.net/wp-content/uploads/2022/04/Memo-Template-04-22-10.jpg (page: https://www.template.net/edit-online/436557/apa-memo-format | Proper Memo Layout: Memo Format Exampl - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.663749+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://www.adobe.com/acrobat/business/resources/media_139bbe7962a103a8e7d005bee1cc95bf7dcd19734.jpe (page: https://flmg.palapafishbowl.com/proper-memo-layout-memo-format-examples/ | How to write a memo & fre - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.662477+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://www.templateral.com/wp-content/uploads/Sample-of-Business-Memo-Format.jpg (page: https://www.adobe.com/acrobat/business/resources/how-to-write-memo-template.html | √ Free Printable  - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.661098+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://images.examples.com/wp-content/uploads/2017/05/Formal-Internal-Memo-Sample.jpg (page: https://www.templateral.com/business-templates/business-memo-format/ | 15+ Formal Memo Examples to D - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.659878+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Head of Nuclear Watchdog Calls War With Iran a ‘Wa'): https://pixabay.com/get/gf58635e7c6d7511862f7893fa3569c5cc36103bc1026737e51890468b2c59df0e5eaf251826 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-11T02:39:02.658629+00:00",
       "card": ""
     }
   ]
