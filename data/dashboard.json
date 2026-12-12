@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T03:26:39.749126+00:00",
-  "last_run": "2026-12-12T03:23:08.282612+00:00",
-  "runs": 686,
+  "generated_at": "2026-12-12T04:02:23.237823+00:00",
+  "last_run": "2026-12-12T04:02:21.077777+00:00",
+  "runs": 687,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -100,21 +100,21 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-12T03:25:58.723807+00:00",
-      "runs_today": 3,
+      "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T09:40:58.723807+06:00",
-        "2026-12-12T09:55:58.723807+06:00",
         "2026-12-12T10:10:58.723807+06:00",
         "2026-12-12T10:25:58.723807+06:00",
-        "2026-12-12T10:40:58.723807+06:00"
+        "2026-12-12T10:40:58.723807+06:00",
+        "2026-12-12T10:55:58.723807+06:00",
+        "2026-12-12T11:10:58.723807+06:00"
       ],
       "next_post_times": [
-        "2026-12-12T09:59:00+06:00",
         "2026-12-12T11:53:00+06:00",
         "2026-12-12T14:09:00+06:00",
         "2026-12-12T16:07:00+06:00",
-        "2026-12-12T18:02:00+06:00"
+        "2026-12-12T18:02:00+06:00",
+        "2026-12-12T19:55:00+06:00"
       ],
       "success": 19,
       "fail": 153,
@@ -172,21 +172,21 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-12T03:26:00.719794+00:00",
-      "runs_today": 3,
+      "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T09:41:00.719794+06:00",
-        "2026-12-12T09:56:00.719794+06:00",
         "2026-12-12T10:11:00.719794+06:00",
         "2026-12-12T10:26:00.719794+06:00",
-        "2026-12-12T10:41:00.719794+06:00"
+        "2026-12-12T10:41:00.719794+06:00",
+        "2026-12-12T10:56:00.719794+06:00",
+        "2026-12-12T11:11:00.719794+06:00"
       ],
       "next_post_times": [
-        "2026-12-12T09:56:00+06:00",
         "2026-12-12T11:50:00+06:00",
         "2026-12-12T14:06:00+06:00",
         "2026-12-12T16:04:00+06:00",
-        "2026-12-12T17:59:00+06:00"
+        "2026-12-12T17:59:00+06:00",
+        "2026-12-12T20:06:00+06:00"
       ],
       "success": 18,
       "fail": 149,
@@ -244,14 +244,14 @@
       "posts_per_day": 6,
       "schedule_times": [],
       "last_run": "2026-12-12T03:26:39.583152+00:00",
-      "runs_today": 3,
+      "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T09:41:39.583152+06:00",
-        "2026-12-12T09:56:39.583152+06:00",
         "2026-12-12T10:11:39.583152+06:00",
         "2026-12-12T10:26:39.583152+06:00",
-        "2026-12-12T10:41:39.583152+06:00"
+        "2026-12-12T10:41:39.583152+06:00",
+        "2026-12-12T10:56:39.583152+06:00",
+        "2026-12-12T11:11:39.583152+06:00"
       ],
       "next_post_times": [
         "2026-12-12T12:17:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -363,12 +340,12 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "disabled",
-      "success": 8,
+      "status": "up",
+      "success": 9,
       "failures": 23,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-11T03:34:03.446702+00:00",
-      "disabled_until": "2026-12-12T18:01:44.243926+00:00"
+      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "disabled_until": ""
     },
     {
       "name": "pixabay",
@@ -395,7 +372,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 71,
-      "failures": 39,
+      "failures": 40,
       "last_error": "HTTP 429",
       "last_success": "2026-12-10T10:49:51.904444+00:00",
       "disabled_until": "2026-12-12T12:51:21.348536+00:00"
@@ -403,12 +380,12 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 1468,
+      "status": "up",
+      "success": 1469,
       "failures": 29,
       "last_error": "HTTP 500",
-      "last_success": "2026-12-11T12:51:16.214518+00:00",
-      "disabled_until": "2026-12-12T12:52:35.441749+00:00"
+      "last_success": "2026-12-12T03:23:05.704696+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
@@ -444,7 +421,7 @@
       "name": "article_images",
       "label": "Article body images",
       "status": "disabled",
-      "success": 8,
+      "success": 9,
       "failures": 533,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-11T03:34:03.565829+00:00",
@@ -452,13 +429,13 @@
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-11T03:34:02.280034+00:00",
+  "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T03:23:08.283885+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T04:02:21.079238+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Tyson Fury vs. Anthony Joshua",
+    "Milwaukee mosque shooting",
     "DOJ seeks to unmask Bluesky critics",
-    "Mark Kelly Pentagon discipline case",
-    "The Game Awards 2026",
     "Make a band edible",
-    "Survey ranks world's most popular cuisines",
-    "Jensen Huang testifies before Congress",
-    "J.K. Rowling skips Harry Potter premiere",
+    "Tyson Fury vs. Anthony Joshua",
+    "Embarrassing work holiday party stories",
     "Home Christmas tree decorating",
-    "Cyberattacks hit Australia"
+    "Punch the monkey dies",
+    "Nicky Hilton apologizes for nanny story",
+    "Avengers: Doomsday nears release",
+    "RAM in your first computer"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T04:02:22.893407+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T04:02:22.891777+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-12T04:02:22.596978+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T04:02:21.080283+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T04:02:21.079245+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #687 started (--only blogger)",
+      "created_at": "2026-12-12T04:02:21.077799+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T03:26:39.750663+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Tyson Fury vs. Anthony Joshua', 'DOJ seeks to unmask Bluesky critics', 'Mark Kelly Pentagon discipline case', 'The Game Awards 2026', 'Make a band edible']",
+      "created_at": "2026-12-12T03:26:39.745907+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Iran war live: Houthi missiles target Riyadh as Ye'): https://pixabay.com/get/g1cac1400e2681e1952e2d483d8f7428e9dab4cff2d4947723ec040d570695debf6cb123a142 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 11 key entities in the source page)",
       "created_at": "2026-12-12T03:26:28.724992+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war live Houthi missiles'",
-      "created_at": "2026-12-12T03:26:28.723007+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war live Houthi missiles'",
-      "created_at": "2026-12-12T03:26:28.493854+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Iran war live Houthi missiles'",
-      "created_at": "2026-12-12T03:26:28.344341+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/JBBX9J/vector-detailed-map-of-iran-country-JBBX9J.jpg",
-      "created_at": "2026-12-12T03:26:28.193116+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/JBBX9J/vector-detailed-map-of-iran-country-JBBX9J.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-12T03:26:28.191905+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthi missiles target Riyadh as Ye'): https://www.mapsofindia.com/world-map/iran/iran-states-and-capital-map.jpg (page: https://aka.pv-witten-ost.de/where-is-iran-iran-location-map-geography-iran-karte-welt/ | Iran Provi - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-12T03:26:28.190674+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthi missiles target Riyadh as Ye'): https://www.lib.utexas.edu/maps/middle_east_and_asia/iran_rel96.jpg (page: https://www.mapsofindia.com/world-map/iran/provinces-and-capital-list-map.html | IRAN MEDIA - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-12T03:26:28.189406+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthi missiles target Riyadh as Ye'): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | 50 Facts About Iran - OhM - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-12T03:26:28.188211+00:00",
       "card": ""
     }
   ]
