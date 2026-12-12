@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:18:47.027759+00:00",
+  "generated_at": "2026-12-12T03:23:07.523692+00:00",
   "last_run": "2026-12-12T02:18:39.302582+00:00",
   "runs": 685,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T08:23:47.979584+06:00",
-        "2026-12-12T08:38:47.979584+06:00",
-        "2026-12-12T08:53:47.979584+06:00",
-        "2026-12-12T09:08:47.979584+06:00",
-        "2026-12-12T09:23:47.979584+06:00"
+        "2026-12-12T09:23:47.979584+06:00",
+        "2026-12-12T09:38:47.979584+06:00",
+        "2026-12-12T09:53:47.979584+06:00",
+        "2026-12-12T10:08:47.979584+06:00",
+        "2026-12-12T10:23:47.979584+06:00"
       ],
       "next_post_times": [
         "2026-12-12T09:59:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T08:24:15.378847+06:00",
-        "2026-12-12T08:39:15.378847+06:00",
-        "2026-12-12T08:54:15.378847+06:00",
-        "2026-12-12T09:09:15.378847+06:00",
-        "2026-12-12T09:24:15.378847+06:00"
+        "2026-12-12T09:24:15.378847+06:00",
+        "2026-12-12T09:39:15.378847+06:00",
+        "2026-12-12T09:54:15.378847+06:00",
+        "2026-12-12T10:09:15.378847+06:00",
+        "2026-12-12T10:24:15.378847+06:00"
       ],
       "next_post_times": [
         "2026-12-12T09:56:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T08:24:16.788379+06:00",
-        "2026-12-12T08:39:16.788379+06:00",
-        "2026-12-12T08:54:16.788379+06:00",
-        "2026-12-12T09:09:16.788379+06:00",
-        "2026-12-12T09:24:16.788379+06:00"
+        "2026-12-12T09:24:16.788379+06:00",
+        "2026-12-12T09:39:16.788379+06:00",
+        "2026-12-12T09:54:16.788379+06:00",
+        "2026-12-12T10:09:16.788379+06:00",
+        "2026-12-12T10:24:16.788379+06:00"
       ],
       "next_post_times": [
-        "2026-12-12T08:21:00+06:00",
         "2026-12-12T12:17:00+06:00",
         "2026-12-12T15:44:00+06:00",
         "2026-12-12T19:40:00+06:00",
-        "2026-12-13T00:11:00+06:00"
+        "2026-12-13T00:11:00+06:00",
+        "2026-12-13T04:15:00+06:00"
       ],
       "success": 34,
       "fail": 131,
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "disabled",
-      "success": 8,
+      "status": "up",
+      "success": 9,
       "failures": 23,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-11T03:34:03.446702+00:00",
-      "disabled_until": "2026-12-12T18:01:44.243926+00:00"
+      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 1682,
-      "failures": 138,
+      "failures": 139,
       "last_error": "HTTP 400",
       "last_success": "2026-12-12T01:54:01.259519+00:00",
       "disabled_until": ""
@@ -372,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 71,
-      "failures": 39,
+      "failures": 40,
       "last_error": "HTTP 429",
       "last_success": "2026-12-10T10:49:51.904444+00:00",
       "disabled_until": "2026-12-12T12:51:21.348536+00:00"
@@ -380,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 1468,
+      "status": "up",
+      "success": 1469,
       "failures": 29,
       "last_error": "HTTP 500",
-      "last_success": "2026-12-11T12:51:16.214518+00:00",
-      "disabled_until": "2026-12-12T12:52:35.441749+00:00"
+      "last_success": "2026-12-12T03:23:05.704696+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 1857,
+      "success": 1858,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-12T01:54:01.753261+00:00",
+      "last_success": "2026-12-12T03:23:06.112181+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 1858,
+      "success": 1859,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-12T01:54:01.374030+00:00",
+      "last_success": "2026-12-12T03:23:05.907776+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 8,
+      "status": "up",
+      "success": 9,
       "failures": 529,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "disabled_until": "2026-12-12T06:01:24.018883+00:00"
+      "last_success": "2026-12-12T03:23:06.612134+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-11T03:34:02.280034+00:00",
+  "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2026-12-12T02:18:39.303913+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-12T03:23:07.524334+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T03:23:07.525187+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,115 @@
     "open": false
   },
   "trending": [
-    "DOJ seeks to unmask Bluesky critics",
     "Tyson Fury vs. Anthony Joshua",
-    "Gavin Newsom's possible presidential run",
+    "DOJ seeks to unmask Bluesky critics",
+    "Mark Kelly Pentagon discipline case",
+    "The Game Awards 2026",
     "Make a band edible",
+    "Survey ranks world's most popular cuisines",
     "Jensen Huang testifies before Congress",
-    "Embarrassing work holiday party stories",
-    "US measles cases surge",
-    "RAM in your first computer",
-    "Nicky Hilton apologizes for nanny story",
-    "Rallies honor Jacky Liang"
+    "J.K. Rowling skips Harry Potter premiere",
+    "Home Christmas tree decorating",
+    "Cyberattacks hit Australia"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-12T03:23:07.352935+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-12T03:23:07.350813+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-12T03:23:07.347437+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-12T03:23:07.343232+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-12T03:23:07.342425+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-12T03:23:07.341618+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-12T03:23:07.340726+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-12T03:23:07.339821+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-12T03:23:07.338913+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-12T03:23:07.337653+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-12T03:23:06.816610+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-12T03:23:06.612145+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+      "created_at": "2026-12-12T03:23:06.534361+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2026-12-12T03:23:05.704714+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T02:18:47.029106+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['DOJ seeks to unmask Bluesky critics', 'Tyson Fury vs. Anthony Joshua', \"Gavin Newsom's possible presidential run\", 'Make a band edible', 'Jensen Huang testifies before Congress']",
+      "created_at": "2026-12-12T02:18:47.025425+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -659,102 +790,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-12T01:54:15.253705+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-12T01:54:15.115120+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-12T01:54:15.053914+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-12T01:54:14.994312+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-12T01:54:14.910486+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-12T01:54:14.594664+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-12T01:54:14.475026+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n' for card 'Ethan Mendoza' (queue now 2)",
-      "created_at": "2026-12-12T01:54:14.471216+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-12T01:54:06.118151+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-12T01:54:06.116990+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n': https://www.aljazeera.com/wp-content/uploads/2025/12/afp_6942abde3ac4-1765977054.jpg?resize=1920%2C1 (from bing-images, query 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera', page: https://www.foxnews.com/media/ex-cia-station-chief-warns-putin-using-talks-gain-leverage-ukraine-del - matches 4 key entities (chief, cia, putin, ukraine))",
-      "created_at": "2026-12-12T01:54:06.115741+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.aljazeera.com/wp-content/uploads/2025/12/afp_6942abde3ac4-1765977054.jpg?resize=1920%2C1440 ACCEPTED vision_ok",
-      "created_at": "2026-12-12T01:54:06.113935+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Putin claims Ukraine conquests as CIA chief says ‘' (\n\n**Reason:** The photo depicts Russian President Vladimir Putin alongside a high-ranking military official, directly relevant to the news headline re)",
-      "created_at": "2026-12-12T01:54:06.111853+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n'",
-      "created_at": "2026-12-12T01:54:01.764612+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n'",
-      "created_at": "2026-12-12T01:54:01.377053+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n'",
-      "created_at": "2026-12-12T01:54:01.259561+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGl (Google News page did not resolve)",
-      "created_at": "2026-12-12T01:54:01.091879+00:00",
       "card": ""
     }
   ]
