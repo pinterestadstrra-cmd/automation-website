@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 683,
-  "last_run": "2026-12-12T00:29:35.662130+00:00",
+  "runs": 684,
+  "last_run": "2026-12-12T01:53:44.202566+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 151,
+      "fail": 152,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T00:11:09.173437+00:00"
+      "last_run": "2026-12-12T01:53:47.979579+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 147,
+      "fail": 148,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T00:11:12.741844+00:00"
+      "last_run": "2026-12-12T01:54:15.378841+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 130,
+      "fail": 131,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T00:12:57.662160+00:00"
+      "last_run": "2026-12-12T01:54:16.788376+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-12T00:11:09.173440+00:00",
+    "Marko XD": "2026-12-12T01:53:47.979584+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-12T00:11:12.741847+00:00",
-    "bbk177944": "2026-12-12T00:12:57.662166+00:00"
+    "Ethan Mendoza": "2026-12-12T01:54:15.378847+00:00",
+    "bbk177944": "2026-12-12T01:54:16.788379+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-12",
-      "count": 1
+      "count": 2
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-12",
-      "count": 1
+      "count": 2
     },
     "bbk177944": {
       "date": "2026-12-12",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-12T00:29:35.663401+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T01:53:44.204147+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz - Al Jazeera",
+        "photo_url": "https://s.yimg.com/lo/mysterio/api/d4feb95746e60c35e6e8f0eda9bea516312de4b09fa4cda502881eff0b2634cc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/dpa_international_526/ff062b9e4b90e88f962e795e0449b5f1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?oc=5",
+        "hook": "Two rogue oil tankers just exploded in the Strait of Hormuz, and the IRGC is officially speaking out. This is a massive escalation—developing story unfolding right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T01:54:00.620185+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
+        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2025/12/afp_6942abde3ac4-1765977054.jpg?resize=1920%2C1440",
+        "photo_source": "bing-images",
+        "photo_alt": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE1azZnczFnREhFbnRQb3FVbks4WGJOTlRuNHAxVU5TVWlsSkFSQ0pSMlRIS2hjX1FLSXBoRi1KZDdtWnZNaUc0OG1oUkhueHBoV0QzV1Bma1lyYk5yb1hHb3ZtRkdyZ0wxcEl3b1VuaUp2ZmxVRDdTSzlhY2RKR3Y2MNIBuAFBVV95cUxQRzRybC03UzNaa0JncGd0ZEFWN2ZCMHBKZDFPek92TkRISlU5eWNuZDZLTVh0cWtnSVV2SDhlUkQyd0VIWTZyZy16ZEY5eTBLTmtHWWNpWW04OEtCcVppTFUtQXR1TVotemhJNXZXakREbnJ6V3dqSFRRZUZqRlFBaWticTdoTjl4VWlCcHA3dThCNHR2bWVDY0cwZnNrdV8tNDRxc0czbkhMVHZDbW0ta0pJTmpoQ25E?oc=5",
+        "hook": "Putin is doubling down on Ukraine, but the CIA just dropped a major reality check. 👀 This is getting intense.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T01:54:14.471199+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -738,32 +764,6 @@
         "hook": "Wait, what?! Zelenskyy just told Sky News he’s actually open to a Christmas ceasefire deal with Putin. This could change everything. 🤯",
         "strict_photo": true,
         "prepared_at": "2026-12-12T00:11:06.128903+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
-        "photo_url": "http://static.kremlin.ru/media/events/press-photos/orig/41d3e9385e34ebc0e3ba.jpeg?kremlin-ru_photo-1.jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE1azZnczFnREhFbnRQb3FVbks4WGJOTlRuNHAxVU5TVWlsSkFSQ0pSMlRIS2hjX1FLSXBoRi1KZDdtWnZNaUc0OG1oUkhueHBoV0QzV1Bma1lyYk5yb1hHb3ZtRkdyZ0wxcEl3b1VuaUp2ZmxVRDdTSzlhY2RKR3Y2MNIBuAFBVV95cUxQRzRybC03UzNaa0JncGd0ZEFWN2ZCMHBKZDFPek92TkRISlU5eWNuZDZLTVh0cWtnSVV2SDhlUkQyd0VIWTZyZy16ZEY5eTBLTmtHWWNpWW04OEtCcVppTFUtQXR1TVotemhJNXZXakREbnJ6V3dqSFRRZUZqRlFBaWticTdoTjl4VWlCcHA3dThCNHR2bWVDY0cwZnNrdV8tNDRxc0czbkhMVHZDbW0ta0pJTmpoQ25E?oc=5",
-        "hook": "Putin is doubling down on Ukraine, but the CIA just dropped a reality check. You won't believe what they're saying about Russia's actual condition right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-11T21:51:32.089813+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays - CNN",
-        "photo_url": "https://www.coloradopolitics.com/wp-content/uploads/2026/12/Trump_fa594f.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays - CNN",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5",
-        "hook": "Trump just announced Putin agreed to TWO holiday ceasefires in Ukraine! 🚨 Did this actually just happen?!",
-        "strict_photo": true,
-        "prepared_at": "2026-12-11T21:53:51.696877+00:00"
       }
     ],
     "bbk177944": [
@@ -804,14 +804,54 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "openverse": {
-      "success": 1468,
-      "failures": 29,
+    "google_images": {
+      "success": 1858,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-12T01:54:01.374030+00:00",
+      "last_check": "2026-12-12T01:54:01.374045+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1857,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-12T01:54:01.753261+00:00",
+      "last_check": "2026-12-12T01:54:01.753279+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 8,
+      "failures": 529,
+      "consecutive": 59,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-12T01:54:01.091861+00:00",
+      "disabled_until": "2026-12-12T06:01:24.018883+00:00",
+      "status": "down"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 8,
+      "failures": 23,
       "consecutive": 3,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-11T12:51:16.214518+00:00",
-      "last_check": "2026-12-11T12:52:35.441733+00:00",
-      "disabled_until": "2026-12-12T12:52:35.441749+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-11T03:34:03.446702+00:00",
+      "last_check": "2026-12-11T18:01:44.243909+00:00",
+      "disabled_until": "2026-12-12T18:01:44.243926+00:00",
       "status": "disabled"
     },
     "wikimedia": {
@@ -824,65 +864,25 @@
       "disabled_until": "2026-12-12T12:51:21.348536+00:00",
       "status": "disabled"
     },
-    "og_image": {
-      "success": 8,
-      "failures": 23,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-11T03:34:03.446702+00:00",
-      "last_check": "2026-12-11T18:01:44.243909+00:00",
-      "disabled_until": "2026-12-12T18:01:44.243926+00:00",
-      "status": "disabled"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "pixabay": {
-      "success": 1680,
+      "success": 1682,
       "failures": 138,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-12T00:12:30.613547+00:00",
-      "last_check": "2026-12-12T00:12:30.613557+00:00",
+      "last_success": "2026-12-12T01:54:01.259519+00:00",
+      "last_check": "2026-12-12T01:54:01.259535+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 8,
-      "failures": 527,
-      "consecutive": 57,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-12T00:12:28.213942+00:00",
-      "disabled_until": "2026-12-12T06:01:24.018883+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 1856,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-12T00:12:30.798105+00:00",
-      "last_check": "2026-12-12T00:12:30.798114+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1855,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-12T00:12:31.025915+00:00",
-      "last_check": "2026-12-12T00:12:31.025929+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "openverse": {
+      "success": 1468,
+      "failures": 29,
+      "consecutive": 3,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-11T12:51:16.214518+00:00",
+      "last_check": "2026-12-11T12:52:35.441733+00:00",
+      "disabled_until": "2026-12-12T12:52:35.441749+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
