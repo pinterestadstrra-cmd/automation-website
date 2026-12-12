@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T06:36:52.755000+00:00",
-  "last_run": "2026-12-12T06:30:01.876299+00:00",
-  "runs": 690,
+  "generated_at": "2026-12-12T06:56:23.356306+00:00",
+  "last_run": "2026-12-12T06:56:20.186043+00:00",
+  "runs": 691,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T12:46:40.275848+06:00",
         "2026-12-12T13:01:40.275848+06:00",
         "2026-12-12T13:16:40.275848+06:00",
         "2026-12-12T13:31:40.275848+06:00",
-        "2026-12-12T13:46:40.275848+06:00"
+        "2026-12-12T13:46:40.275848+06:00",
+        "2026-12-12T14:01:40.275848+06:00"
       ],
       "next_post_times": [
         "2026-12-12T14:09:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T12:46:41.350926+06:00",
         "2026-12-12T13:01:41.350926+06:00",
         "2026-12-12T13:16:41.350926+06:00",
         "2026-12-12T13:31:41.350926+06:00",
-        "2026-12-12T13:46:41.350926+06:00"
+        "2026-12-12T13:46:41.350926+06:00",
+        "2026-12-12T14:01:41.350926+06:00"
       ],
       "next_post_times": [
         "2026-12-12T14:06:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T12:51:52.639941+06:00",
         "2026-12-12T13:06:52.639941+06:00",
         "2026-12-12T13:21:52.639941+06:00",
         "2026-12-12T13:36:52.639941+06:00",
-        "2026-12-12T13:51:52.639941+06:00"
+        "2026-12-12T13:51:52.639941+06:00",
+        "2026-12-12T14:06:52.639941+06:00"
       ],
       "next_post_times": [
         "2026-12-12T15:44:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T06:30:01.877315+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T06:56:20.187456+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Milwaukee mosque shooting suspect's outfit",
-    "DOJ seeks to unmask Bluesky critics",
     "Make a band edible",
+    "DOJ seeks to unmask Bluesky critics",
+    "Milwaukee mosque shooting suspect's outfit",
     "Cyberattacks hit Australia",
-    "OpenAI launches GPT-6.3 Astra",
+    "Gotye sues Doechii over sample",
     "Tyson Fury vs. Anthony Joshua",
-    "Advent calendar day 11",
-    "The Game Awards 2026",
+    "Child First Policy Center anti-AI ads",
     "NSA weighs limits on AI cryptography",
-    "Don McLean dies"
+    "Boreen daily trivia scores",
+    "Punch the monkey dies"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T06:56:23.149998+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T06:56:23.148153+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T06:56:22.762556+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T06:56:20.188434+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T06:56:20.187466+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #691 started (--only blogger)",
+      "created_at": "2026-12-12T06:56:20.186068+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://wallpapers.com/images/hd/vladimir-putin-against-blurry-red-backdrop-3blsf8wubamq414h.jpg (page: https://wallpapers.com/vladimir-putin | Download Vladimir Putin Against Blurry Red Backdrop Wallpape - only 1 of 13 key entities in the source page)",
       "created_at": "2026-12-12T06:36:36.299045+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Владимир_Путин_%2808-03-2024%29_%28cropped (page: https://wallpapers.com/wallpapers/vladimir-putin-against-blurry-red-backdrop-3blsf8wubamq414h.html | - only 1 of 13 key entities in the source page)",
-      "created_at": "2026-12-12T06:36:36.298200+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://upload.wikimedia.org/wikipedia/commons/1/11/Swiss_Army_%2852029962394%29.jpg (page: https://commons.wikimedia.org/w/index.php?curid=119821148 | Swiss Army (52029962394) - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-12T06:36:36.297380+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Putin doubles down on Ukraine war and makes veiled'): https://live.staticflickr.com/65535/52029962394_172412556d_b.jpg (page: https://www.flickr.com/photos/70981241@N00/52029962394 | Swiss Army - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-12T06:36:36.296497+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/g13ccab2843ce00c134ba5cbee9f9d8572f16593f60cc05f7701bd33bf9140c28456e92e3ef2",
-      "created_at": "2026-12-12T06:36:36.295639+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g13ccab2843ce00c134ba5cbee9f9d8572f16593f60cc05f7701bd33bf9140c28456e92e3ef2d8055afa0a0b2392301032918633406a3a0dd1a2cbbbec521b REJECTED topic_mismatch",
-      "created_at": "2026-12-12T06:36:36.294884+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Putin doubles down on Ukraine war and makes veiled' (. The photo is a graphic illustration of a Ukrainian soldier, not a depiction of Vladimir Putin or his annual press conference mentioned in the headli)",
-      "created_at": "2026-12-12T06:36:36.293503+00:00",
       "card": ""
     }
   ]
