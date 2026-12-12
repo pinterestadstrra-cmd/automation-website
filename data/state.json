@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 685,
-  "last_run": "2026-12-12T02:18:39.302582+00:00",
+  "runs": 686,
+  "last_run": "2026-12-12T03:23:08.282612+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 152,
+      "fail": 153,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T01:53:47.979579+00:00"
+      "last_run": "2026-12-12T03:25:58.723805+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 148,
+      "fail": 149,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T01:54:15.378841+00:00"
+      "last_run": "2026-12-12T03:26:00.719790+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 131,
+      "fail": 132,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T01:54:16.788376+00:00"
+      "last_run": "2026-12-12T03:26:39.583150+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-12T01:53:47.979584+00:00",
+    "Marko XD": "2026-12-12T03:25:58.723807+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-12T01:54:15.378847+00:00",
-    "bbk177944": "2026-12-12T01:54:16.788379+00:00"
+    "Ethan Mendoza": "2026-12-12T03:26:00.719794+00:00",
+    "bbk177944": "2026-12-12T03:26:39.583152+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-12T02:18:39.303913+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T03:23:08.283885+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 20,
+      "fails": 21,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 20,
+      "fails": 21,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - The Guardian",
+        "photo_url": "https://www.ukrainetravelnews.com/wp-content/uploads/2018/05/kiev-740x572.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Kyiv",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR?oc=5",
+        "hook": "Massive Russian missile strikes just hammered Kyiv and Dnipro as Putin vows to escalate. The situation is rapidly intensifying.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T03:25:44.226961+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
+        "photo_url": "https://pixabay.com/get/g426f04298ad5927ffc945ea9d4f97639fbdf0b83bd0bb29f7d3969b919ea7d9e6aae376f8487f8ab5c8056253a95ce3b1536bb6fdcb8552d774837adc19ab78a_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+        "hook": "Putin just agreed to a holiday ceasefire and prisoner swap after a \"constructive\" call with Trump?! What is happening right now...",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T03:25:55.586323+00:00"
+      }
+    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -739,16 +765,42 @@
         "strict_photo": true,
         "prepared_at": "2026-12-12T01:54:14.471199+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Zelenskyy tells Sky News he backs Christmas ceasefire deal with Putin - Sky News",
+        "photo_url": "https://e3.365dm.com/26/12/1600x900/skynews-ukraine-chernihiv_7429329.jpg?20261210061935",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war latest",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
+        "hook": "Zelenskyy just dropped a bombshell: he's actually open to a Christmas ceasefire with Putin. Did not see this coming.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T03:26:26.235278+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates - Al Jazeera",
+        "photo_url": "https://static.independent.co.uk/2024/02/15/01/United_Nations_Yemen_Red_Sea_Shipping_05413.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Houthi",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG1nNWJXd0xGWE5GZDE1ODBjZXhuVVZoRXFGU3VZU2RHc1F4c1RaaHQwTi1HRFFXSVdUV1hwc2dJX0ZvdThfOFFSUElldXpqVjRKLU5lUm1JanJtQ2dQbjZVQ0hiTzExdkxYODl5TGh1RHA4TVNLallKUHVqa0lfaFlBTkpSNVRuOXBPaVJQX2h1NnA2MGhMd2xTbzhmSFBNcUFwQzJ6TlNmQjhRRDZDTzI4clBaYUF2VkdtdkRQd9IBxAFBVV95cUxQaWVjMjRtbVlxam9QTUxQczdyN1FDZnZrQXowbUh6U0ttN1lna0IyQ1FpWmtkRGRPRWtzai0wY2dxeDdvVUpNcG1BS0ZZcktYRzBTYTJZTTJyNjhGZEQ5R0Rjcno1WjhPSkt1d3lqbzNxQlhFRThaLXl3a1hrYWNLeWo2emdEWVVUNUFicmpNOFVjaFJpaXB2ZlZZcU9zdnFmYUFtd1dfRDloRlZFMlNCb21fTFA1VTNEWlZCZ2xMdkx2NUd3?oc=5",
+        "hook": "Riyadh under fire! Houthi missiles just targeted the Saudi capital as the war in Yemen explodes. This is a massive escalation—developing live updates right now:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T03:26:36.438108+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 9,
-      "failures": 23,
+    "pixabay": {
+      "success": 1699,
+      "failures": 139,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-12T03:23:06.534346+00:00",
-      "last_check": "2026-12-12T03:23:06.534357+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T03:26:29.500810+00:00",
+      "last_check": "2026-12-12T03:26:29.500819+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -761,26 +813,6 @@
       "last_check": "2026-12-12T03:23:04.484973+00:00",
       "disabled_until": "2026-12-12T12:51:21.348536+00:00",
       "status": "down"
-    },
-    "pixabay": {
-      "success": 1682,
-      "failures": 139,
-      "consecutive": 1,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T01:54:01.259519+00:00",
-      "last_check": "2026-12-12T03:23:04.429774+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "article_images": {
-      "success": 9,
-      "failures": 529,
-      "consecutive": 0,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-12T03:23:06.612134+00:00",
-      "last_check": "2026-12-12T03:23:06.612142+00:00",
-      "disabled_until": "",
-      "status": "up"
     },
     "unsplash": {
       "success": 0,
@@ -802,23 +834,13 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 1859,
-      "failures": 0,
+    "og_image": {
+      "success": 9,
+      "failures": 23,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-12T03:23:05.907776+00:00",
-      "last_check": "2026-12-12T03:23:05.907794+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1858,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-12T03:23:06.112181+00:00",
-      "last_check": "2026-12-12T03:23:06.112200+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "last_check": "2026-12-12T03:23:06.534357+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -829,6 +851,36 @@
       "last_error": "HTTP 500",
       "last_success": "2026-12-12T03:23:05.704696+00:00",
       "last_check": "2026-12-12T03:23:05.704709+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1875,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-12T03:26:29.916886+00:00",
+      "last_check": "2026-12-12T03:26:29.916904+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 9,
+      "failures": 533,
+      "consecutive": 63,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-12T03:26:27.126124+00:00",
+      "disabled_until": "2026-12-12T06:01:24.018883+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 1876,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-12T03:26:29.685600+00:00",
+      "last_check": "2026-12-12T03:26:29.685613+00:00",
       "disabled_until": "",
       "status": "up"
     }
