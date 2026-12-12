@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 687,
-  "last_run": "2026-12-12T04:02:21.077777+00:00",
+  "runs": 688,
+  "last_run": "2026-12-12T04:58:38.636127+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 153,
+      "fail": 154,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T03:25:58.723805+00:00"
+      "last_run": "2026-12-12T04:58:47.750073+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 149,
+      "fail": 150,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T03:26:00.719790+00:00"
+      "last_run": "2026-12-12T04:59:58.852503+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 132,
+      "fail": 133,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T03:26:39.583150+00:00"
+      "last_run": "2026-12-12T05:00:00.334205+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-12T03:25:58.723807+00:00",
+    "Marko XD": "2026-12-12T04:58:47.750076+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-12T03:26:00.719794+00:00",
-    "bbk177944": "2026-12-12T03:26:39.583152+00:00"
+    "Ethan Mendoza": "2026-12-12T04:59:58.852506+00:00",
+    "bbk177944": "2026-12-12T05:00:00.334208+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-12",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-12",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-12",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-12T04:02:21.079238+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T04:58:38.637681+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 7,
+      "fails": 8,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Zelenskyy tells Sky News he backs Christmas ceasefire deal with Putin - Sky News",
+        "photo_url": "https://e3.365dm.com/26/12/1600x900/skynews-ukraine-chernihiv_7429329.jpg?20261210061935",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war latest",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
+        "hook": "Zelenskyy just dropped a bombshell: he's actually open to a Christmas ceasefire with Putin. Did not see this coming.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T03:26:26.235278+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates - Al Jazeera",
+        "photo_url": "https://static.independent.co.uk/2024/02/15/01/United_Nations_Yemen_Red_Sea_Shipping_05413.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Houthi",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG1nNWJXd0xGWE5GZDE1ODBjZXhuVVZoRXFGU3VZU2RHc1F4c1RaaHQwTi1HRFFXSVdUV1hwc2dJX0ZvdThfOFFSUElldXpqVjRKLU5lUm1JanJtQ2dQbjZVQ0hiTzExdkxYODl5TGh1RHA4TVNLallKUHVqa0lfaFlBTkpSNVRuOXBPaVJQX2h1NnA2MGhMd2xTbzhmSFBNcUFwQzJ6TlNmQjhRRDZDTzI4clBaYUF2VkdtdkRQd9IBxAFBVV95cUxQaWVjMjRtbVlxam9QTUxQczdyN1FDZnZrQXowbUh6U0ttN1lna0IyQ1FpWmtkRGRPRWtzai0wY2dxeDdvVUpNcG1BS0ZZcktYRzBTYTJZTTJyNjhGZEQ5R0Rjcno1WjhPSkt1d3lqbzNxQlhFRThaLXl3a1hrYWNLeWo2emdEWVVUNUFicmpNOFVjaFJpaXB2ZlZZcU9zdnFmYUFtd1dfRDloRlZFMlNCb21fTFA1VTNEWlZCZ2xMdkx2NUd3?oc=5",
+        "hook": "Riyadh under fire! Houthi missiles just targeted the Saudi capital as the war in Yemen explodes. This is a massive escalation—developing live updates right now:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T03:26:36.438108+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -743,66 +769,50 @@
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz - Al Jazeera",
-        "photo_url": "https://s.yimg.com/lo/mysterio/api/d4feb95746e60c35e6e8f0eda9bea516312de4b09fa4cda502881eff0b2634cc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/dpa_international_526/ff062b9e4b90e88f962e795e0449b5f1.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?oc=5",
-        "hook": "Two rogue oil tankers just exploded in the Strait of Hormuz, and the IRGC is officially speaking out. This is a massive escalation—developing story unfolding right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T01:54:00.620185+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
-        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2025/12/afp_6942abde3ac4-1765977054.jpg?resize=1920%2C1440",
-        "photo_source": "bing-images",
-        "photo_alt": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g6886e1dde1a8e085b2fffbfeccf30b515df167d3d4f132fd7d80d5c8d265f3ea0ec40f063f3172014f3083a069abc526263dbfe760427fa6dfa797b2d1f35c6e_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "putin, politics, russia, government, the president, camera, putin, putin, putin, putin, putin",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE1azZnczFnREhFbnRQb3FVbks4WGJOTlRuNHAxVU5TVWlsSkFSQ0pSMlRIS2hjX1FLSXBoRi1KZDdtWnZNaUc0OG1oUkhueHBoV0QzV1Bma1lyYk5yb1hHb3ZtRkdyZ0wxcEl3b1VuaUp2ZmxVRDdTSzlhY2RKR3Y2MNIBuAFBVV95cUxQRzRybC03UzNaa0JncGd0ZEFWN2ZCMHBKZDFPek92TkRISlU5eWNuZDZLTVh0cWtnSVV2SDhlUkQyd0VIWTZyZy16ZEY5eTBLTmtHWWNpWW04OEtCcVppTFUtQXR1TVotemhJNXZXakREbnJ6V3dqSFRRZUZqRlFBaWticTdoTjl4VWlCcHA3dThCNHR2bWVDY0cwZnNrdV8tNDRxc0czbkhMVHZDbW0ta0pJTmpoQ25E?oc=5",
-        "hook": "Putin is doubling down on Ukraine, but the CIA just dropped a major reality check. 👀 This is getting intense.",
+        "hook": "Putin’s bragging about Ukraine gains—meanwhile, the CIA chief just dropped a massive reality check on Russia's actual condition. You won’t believe what's really happening behind the front lines.",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T01:54:14.471199+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war latest: Zelenskyy tells Sky News he backs Christmas ceasefire deal with Putin - Sky News",
-        "photo_url": "https://e3.365dm.com/26/12/1600x900/skynews-ukraine-chernihiv_7429329.jpg?20261210061935",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war latest",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
-        "hook": "Zelenskyy just dropped a bombshell: he's actually open to a Christmas ceasefire with Putin. Did not see this coming.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T03:26:26.235278+00:00"
+        "prepared_at": "2026-12-12T04:59:21.812426+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates - Al Jazeera",
-        "photo_url": "https://static.independent.co.uk/2024/02/15/01/United_Nations_Yemen_Red_Sea_Shipping_05413.jpg",
+        "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
+        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Houthi",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG1nNWJXd0xGWE5GZDE1ODBjZXhuVVZoRXFGU3VZU2RHc1F4c1RaaHQwTi1HRFFXSVdUV1hwc2dJX0ZvdThfOFFSUElldXpqVjRKLU5lUm1JanJtQ2dQbjZVQ0hiTzExdkxYODl5TGh1RHA4TVNLallKUHVqa0lfaFlBTkpSNVRuOXBPaVJQX2h1NnA2MGhMd2xTbzhmSFBNcUFwQzJ6TlNmQjhRRDZDTzI4clBaYUF2VkdtdkRQd9IBxAFBVV95cUxQaWVjMjRtbVlxam9QTUxQczdyN1FDZnZrQXowbUh6U0ttN1lna0IyQ1FpWmtkRGRPRWtzai0wY2dxeDdvVUpNcG1BS0ZZcktYRzBTYTJZTTJyNjhGZEQ5R0Rjcno1WjhPSkt1d3lqbzNxQlhFRThaLXl3a1hrYWNLeWo2emdEWVVUNUFicmpNOFVjaFJpaXB2ZlZZcU9zdnFmYUFtd1dfRDloRlZFMlNCb21fTFA1VTNEWlZCZ2xMdkx2NUd3?oc=5",
-        "hook": "Riyadh under fire! Houthi missiles just targeted the Saudi capital as the war in Yemen explodes. This is a massive escalation—developing live updates right now:",
+        "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
+        "hook": "The House is moving to BLOCK an Iran war right as a massive government shutdown looms over us. This is unfolding fast!",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T03:26:36.438108+00:00"
+        "prepared_at": "2026-12-12T04:59:56.503416+00:00"
       }
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 1699,
-      "failures": 139,
+    "bing": {
+      "success": 1888,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T03:26:29.500810+00:00",
-      "last_check": "2026-12-12T03:26:29.500819+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-12T04:59:38.837886+00:00",
+      "last_check": "2026-12-12T04:59:38.837894+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "article_images": {
+      "success": 9,
+      "failures": 537,
+      "consecutive": 67,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-12T04:59:35.767146+00:00",
+      "disabled_until": "2026-12-12T06:01:24.018883+00:00",
+      "status": "down"
     },
     "wikimedia": {
       "success": 71,
@@ -814,25 +824,15 @@
       "disabled_until": "2026-12-12T12:51:21.348536+00:00",
       "status": "down"
     },
-    "unsplash": {
-      "success": 0,
+    "google_images": {
+      "success": 1889,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_success": "2026-12-12T04:59:38.682343+00:00",
+      "last_check": "2026-12-12T04:59:38.682356+00:00",
       "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     },
     "og_image": {
       "success": 9,
@@ -844,43 +844,43 @@
       "disabled_until": "",
       "status": "up"
     },
-    "openverse": {
-      "success": 1469,
-      "failures": 29,
-      "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-12T03:23:05.704696+00:00",
-      "last_check": "2026-12-12T03:23:05.704709+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1875,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-12T03:26:29.916886+00:00",
-      "last_check": "2026-12-12T03:26:29.916904+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 9,
-      "failures": 533,
-      "consecutive": 63,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-12T03:26:27.126124+00:00",
-      "disabled_until": "2026-12-12T06:01:24.018883+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 1876,
+    "pexels": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-12T03:26:29.685600+00:00",
-      "last_check": "2026-12-12T03:26:29.685613+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 1482,
+      "failures": 29,
+      "consecutive": 0,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-12T04:59:38.431567+00:00",
+      "last_check": "2026-12-12T04:59:38.431573+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 1718,
+      "failures": 139,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T04:59:38.390368+00:00",
+      "last_check": "2026-12-12T04:59:38.390375+00:00",
       "disabled_until": "",
       "status": "up"
     }
