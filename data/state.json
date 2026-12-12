@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 716,
-  "last_run": "2026-12-12T23:30:16.316985+00:00",
+  "runs": 717,
+  "last_run": "2026-12-12T23:46:58.832380+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 20,
-      "fail": 167,
+      "fail": 168,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-12T22:45:56.093094+00:00"
+      "last_run": "2026-12-12T23:52:50.675365+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 163,
+      "fail": 164,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-12T22:45:57.595059+00:00"
+      "last_run": "2026-12-12T23:53:33.298437+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 147,
+      "fail": 148,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-12T22:45:58.541497+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-12T23:54:08.566371+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-12T22:45:56.093097+00:00",
+    "Marko XD": "2026-12-12T23:52:50.675369+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-12T22:45:57.595062+00:00",
-    "bbk177944": "2026-12-12T22:45:58.541500+00:00"
+    "Ethan Mendoza": "2026-12-12T23:53:33.298440+00:00",
+    "bbk177944": "2026-12-12T23:54:08.566378+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-12",
-      "count": 17
+      "count": 18
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-12",
-      "count": 17
+      "count": 18
     },
     "bbk177944": {
       "date": "2026-12-12",
-      "count": 17
+      "count": 18
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-12T23:30:16.318268+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T23:46:58.837400+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 22,
+      "fails": 23,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -717,103 +717,83 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: 4 killed in drone attack on coastguard HQ in Yemen’s Aden - Al Jazeera",
-        "photo_url": "https://1-e8259.azureedge.net/wp-content/uploads/2026/08/2026-08-11T014155Z_920576559_RC2JVMALG6M4_RTRMADP_3_IRAN-CRISIS-YEMEN-MOCHA-1786800659.jpg?resize=1920%2C1440",
+        "headline": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
+        "photo_url": "https://wallpapers.com/images/hd/yellow-sunflower-hello-august-bihlvpmq3pp2ayob.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: 4 killed in drone attack on coastguard HQ in Yemen’s Aden - Al Jazeera",
+        "photo_alt": "August",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG1nNWJXd0xGWE5GZDE1ODBjZXhuVVZoRXFGU3VZU2RHc1F4c1RaaHQwTi1HRFFXSVdUV1hwc2dJX0ZvdThfOFFSUElldXpqVjRKLU5lUm1JanJtQ2dQbjZVQ0hiTzExdkxYODl5TGh1RHA4TVNLallKUHVqa0lfaFlBTkpSNVRuOXBPaVJQX2h1NnA2MGhMd2xTbzhmSFBNcUFwQzJ6TlNmQjhRRDZDTzI4clBaYUF2VkdtdkRQd9IBxAFBVV95cUxQaWVjMjRtbVlxam9QTUxQczdyN1FDZnZrQXowbUh6U0ttN1lna0IyQ1FpWmtkRGRPRWtzai0wY2dxeDdvVUpNcG1BS0ZZcktYRzBTYTJZTTJyNjhGZEQ5R0Rjcno1WjhPSkt1d3lqbzNxQlhFRThaLXl3a1hrYWNLeWo2emdEWVVUNUFicmpNOFVjaFJpaXB2ZlZZcU9zdnFmYUFtd1dfRDloRlZFMlNCb21fTFA1VTNEWlZCZ2xMdkx2NUd3?oc=5",
-        "hook": "4 dead after a massive drone strike hits the coastguard HQ in Aden. The regional crisis is escalating fast right now—full details on the ground:",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
+        "hook": "Oil prices just crashed to their lowest since August! 📉 US-Iran war peace hopes are finally shaking the market. You need to see this.",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T20:31:13.125660+00:00"
+        "prepared_at": "2026-12-12T23:51:53.272582+00:00"
       },
       {
         "topic": "war news",
-        "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
-        "photo_url": "https://image.cnbcfm.com/api/v1/image/106326784-1578501278866ap_20008593032100r.jpg?v=1578501338&w=750&h=422&vtcrop=y",
-        "photo_source": "bing-images",
-        "photo_alt": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
+        "headline": "Iran War Could Usher in a New Energy World Order - The New York Times",
+        "photo_url": "https://pixabay.com/get/g08418daac9b3548f0128b124fd730970e2dc45f65c39aaafb1832a4e15b659c76e9afce7ad684caeb82e6dd48cd6f68cf2cd0f477e0a51cfecd8332cfd2d5764_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "apocalypse, catastrophe, end time, armageddon, end of the world, explosion, destroyed, devastation, destruction, flame, force of nature, fire, destroy, natural disaster, big bang, atomic, atomic bomb, bomb, smoke, heat, world war, battle, explosion, fire, fire, fire, fire, fire, smoke",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
-        "hook": "Wait, the House is actually moving to BLOCK an Iran war right as a government shutdown is breathing down our necks?! This is getting wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
+        "hook": "This could literally change the global map of power forever. The NYT is reporting how a potential Iran war is about to completely upend the world’s energy order. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T20:33:02.080452+00:00"
+        "prepared_at": "2026-12-12T23:52:43.819738+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Democrats learn an early lesson from government shutdown talks - CNN",
-        "photo_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/a8b504d9-4224-471f-b338-0b591cfdfa70/a2cfb0f2-d00e-4135-af4e-381fa3b568cb/1280x720/match/896/500/image.jpg?ve=1&tl=1",
+        "headline": "Iran war live: 4 killed in drone attack on coastguard HQ in Yemen’s Aden - Al Jazeera",
+        "photo_url": "https://www.worldatlas.com/upload/19/2f/ee/artboard-4.png",
         "photo_source": "bing-images",
-        "photo_alt": "Democrats learn an early lesson from government shutdown talks - CNN",
+        "photo_alt": "Yemen",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmxNbDZqYVlwa0IyY1BCZVl6ZG5tbTZuWVNWUzNGRjd6T3hoYlZ5LW9OZ0dFaFIxWUVQNkVfMFJac2Rfb2dLYkxvZVRQYkk2UjdRX2d5WkxlbFZkOF9Gd3pJaEwzQmU3VGZMWWF4a2pQN19Ea0ZNeUc5R3g2OGxITkxfUzFXWHo4?oc=5",
-        "hook": "That was fast. Shutdown talks just exposed a massive early reality check for Dems—and Washington is scrambling. You need to see this.",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG1nNWJXd0xGWE5GZDE1ODBjZXhuVVZoRXFGU3VZU2RHc1F4c1RaaHQwTi1HRFFXSVdUV1hwc2dJX0ZvdThfOFFSUElldXpqVjRKLU5lUm1JanJtQ2dQbjZVQ0hiTzExdkxYODl5TGh1RHA4TVNLallKUHVqa0lfaFlBTkpSNVRuOXBPaVJQX2h1NnA2MGhMd2xTbzhmSFBNcUFwQzJ6TlNmQjhRRDZDTzI4clBaYUF2VkdtdkRQd9IBxAFBVV95cUxQaWVjMjRtbVlxam9QTUxQczdyN1FDZnZrQXowbUh6U0ttN1lna0IyQ1FpWmtkRGRPRWtzai0wY2dxeDdvVUpNcG1BS0ZZcktYRzBTYTJZTTJyNjhGZEQ5R0Rjcno1WjhPSkt1d3lqbzNxQlhFRThaLXl3a1hrYWNLeWo2emdEWVVUNUFicmpNOFVjaFJpaXB2ZlZZcU9zdnFmYUFtd1dfRDloRlZFMlNCb21fTFA1VTNEWlZCZ2xMdkx2NUd3?oc=5",
+        "hook": "Four dead after a massive drone strike hits the Yemeni coastguard HQ in Aden. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T20:34:18.568559+00:00"
+        "prepared_at": "2026-12-12T23:53:17.142038+00:00"
       },
       {
         "topic": "war news",
         "headline": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
-        "photo_url": "https://e3.365dm.com/25/03/2048x1152/skynews-trump-putin-us-russia_6849405.jpg?20250307202527",
+        "photo_url": "https://media.telanganatoday.com/wp-content/uploads/2022/02/Ukraine-2.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
-        "hook": "Putin just agreed to a holiday ceasefire and prisoner swap after a \"constructive\" call with Trump?! Major shift in the war unfolding right now. 🤯",
+        "hook": "Wait, what?! Putin just agreed to a holiday ceasefire AND a prisoner swap after a \"constructive\" call with Trump?! 🤯 This could actually change everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T20:36:20.912928+00:00"
+        "prepared_at": "2026-12-12T23:53:29.457644+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
-        "photo_url": "https://i.ytimg.com/vi/Qm5yAemVoOw/maxresdefault.jpg",
+        "headline": "Ukraine war latest: Zelenskyy 'exasperated and tired' as his Russia warnings fall on deaf ears - Sky News",
+        "photo_url": "https://media.telanganatoday.com/wp-content/uploads/2022/02/Ukraine-2.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
+        "photo_alt": "Ukraine war latest: Zelenskyy 'exasperated and tired' as his Russia warnings fall on deaf ears - Sky News",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
-        "hook": "Russia and Ukraine just agreed to a holiday ceasefire. 🚨 But the big question everyone's asking: will it actually hold?",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
+        "hook": "Zelenskyy is reportedly at his breaking point. \n\nSources say he’s completely exhausted and exasperated as crucial warnings about Russia keep getting ignored by allies. This is a massive turning point.",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T20:37:53.275718+00:00"
+        "prepared_at": "2026-12-12T23:53:43.959958+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
-        "photo_url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/03/trump-putin-ukraine-flag.jpg",
+        "headline": "Congress rejects ‘War Department,’ Hegseth’s chosen name for the Pentagon - USA Today",
+        "photo_url": "https://now.tufts.edu/sites/default/files/uploaded-assets/images/2023-03/230302_ukraine_overview_lg.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
+        "photo_alt": "War",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
-        "hook": "Did Trump just crack the code on Ukraine? 👀 He claims Putin is ready to halt escalations and insists this war MUST end now. The details are wild—read it here:",
+        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0pCRlN0WDRkRlBNU0IzZGRiWkFYblZTcmlCOV9EOHVoUVp3TXgyXzBSTElEYmdHR2hnZjFuczlIV3RNUUM4R0V2XzZZVy1SREw0ZUl3a091YXdjTmE4TXN3T3NiT0JBQ0FrVVVtQ2Y2SmJvb1hBMjl1ZTZpVXdZSElyVWFvSUZsVjJZcFJldGNQQ0Y2aWdwNUx4dXMwRnZ3VVJucjB1SEswUG5SWEJBVUg0a1Vaclo1RTVBMjRyVjNUdw?oc=5",
+        "hook": "Congress just",
         "strict_photo": true,
-        "prepared_at": "2026-12-12T20:38:08.789437+00:00"
+        "prepared_at": "2026-12-12T23:54:04.920140+00:00"
       }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 2041,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-12T20:37:55.802331+00:00",
-      "last_check": "2026-12-12T20:37:55.802348+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -824,43 +804,33 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 2042,
-      "failures": 0,
+    "bing": {
+      "success": 2068,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-12T20:37:55.388095+00:00",
-      "last_check": "2026-12-12T20:37:55.388105+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 1934,
-      "failures": 148,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T20:37:54.763050+00:00",
-      "last_check": "2026-12-12T20:37:54.763062+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-12T23:53:50.498240+00:00",
+      "last_check": "2026-12-12T23:53:50.498257+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "article_images": {
       "success": 9,
-      "failures": 586,
-      "consecutive": 49,
+      "failures": 595,
+      "consecutive": 58,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-12T20:37:54.440403+00:00",
+      "last_check": "2026-12-12T23:53:48.367784+00:00",
       "disabled_until": "2026-12-13T06:30:36.950437+00:00",
       "status": "down"
     },
-    "openverse": {
-      "success": 1635,
-      "failures": 29,
+    "og_image": {
+      "success": 9,
+      "failures": 23,
       "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-12T20:37:55.285359+00:00",
-      "last_check": "2026-12-12T20:37:55.285373+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "last_check": "2026-12-12T03:23:06.534357+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -874,13 +844,43 @@
       "disabled_until": "2026-12-13T13:33:00.345369+00:00",
       "status": "disabled"
     },
-    "og_image": {
-      "success": 9,
-      "failures": 23,
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-12T03:23:06.534346+00:00",
-      "last_check": "2026-12-12T03:23:06.534357+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 2069,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-12T23:53:50.327483+00:00",
+      "last_check": "2026-12-12T23:53:50.327497+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 1961,
+      "failures": 151,
+      "consecutive": 3,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T23:52:52.331166+00:00",
+      "last_check": "2026-12-12T23:53:44.528047+00:00",
+      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
+      "status": "disabled"
+    },
+    "openverse": {
+      "success": 1662,
+      "failures": 29,
+      "consecutive": 0,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-12T23:53:50.161002+00:00",
+      "last_check": "2026-12-12T23:53:50.161018+00:00",
       "disabled_until": "",
       "status": "up"
     }
