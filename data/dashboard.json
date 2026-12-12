@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T10:00:03.626853+00:00",
-  "last_run": "2026-12-12T09:54:14.317813+00:00",
-  "runs": 694,
+  "generated_at": "2026-12-12T10:22:26.074528+00:00",
+  "last_run": "2026-12-12T10:21:34.731172+00:00",
+  "runs": 695,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T16:12:11.438769+06:00",
         "2026-12-12T16:27:11.438769+06:00",
         "2026-12-12T16:42:11.438769+06:00",
         "2026-12-12T16:57:11.438769+06:00",
-        "2026-12-12T17:12:11.438769+06:00"
+        "2026-12-12T17:12:11.438769+06:00",
+        "2026-12-12T17:27:11.438769+06:00"
       ],
       "next_post_times": [
-        "2026-12-12T16:07:00+06:00",
         "2026-12-12T18:02:00+06:00",
         "2026-12-12T19:55:00+06:00",
         "2026-12-12T22:00:00+06:00",
-        "2026-12-12T23:54:00+06:00"
+        "2026-12-12T23:54:00+06:00",
+        "2026-12-13T01:59:00+06:00"
       ],
       "success": 19,
       "fail": 157,
@@ -175,18 +175,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T16:12:12.163948+06:00",
         "2026-12-12T16:27:12.163948+06:00",
         "2026-12-12T16:42:12.163948+06:00",
         "2026-12-12T16:57:12.163948+06:00",
-        "2026-12-12T17:12:12.163948+06:00"
+        "2026-12-12T17:12:12.163948+06:00",
+        "2026-12-12T17:27:12.163948+06:00"
       ],
       "next_post_times": [
-        "2026-12-12T16:04:00+06:00",
         "2026-12-12T17:59:00+06:00",
         "2026-12-12T20:06:00+06:00",
         "2026-12-12T21:50:00+06:00",
-        "2026-12-12T23:51:00+06:00"
+        "2026-12-12T23:51:00+06:00",
+        "2026-12-13T01:56:00+06:00"
       ],
       "success": 18,
       "fail": 153,
@@ -247,11 +247,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T16:15:03.597777+06:00",
         "2026-12-12T16:30:03.597777+06:00",
         "2026-12-12T16:45:03.597777+06:00",
         "2026-12-12T17:00:03.597777+06:00",
-        "2026-12-12T17:15:03.597777+06:00"
+        "2026-12-12T17:15:03.597777+06:00",
+        "2026-12-12T17:30:03.597777+06:00"
       ],
       "next_post_times": [
         "2026-12-12T19:40:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T09:54:14.319448+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T10:21:34.732944+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Russia's war in Ukraine",
+    "Explosion at Serbian explosives factory",
+    "Advent calendar day 11",
     "Milwaukee mosque shooting suspect's outfit",
     "Tyson Fury vs. Anthony Joshua",
-    "J.K. Rowling skips Harry Potter premiere",
-    "Avengers: Doomsday nears release",
-    "Global temperature tops 2C in November",
-    "Advent calendar day 11",
-    "Home Christmas tree decorating",
-    "Jensen Huang testifies before Congress",
-    "Bird photography"
+    "Cyberattacks hit Australia",
+    "Bird photography",
+    "The Game Awards 2026",
+    "OpenAI launches GPT-6.3 Astra",
+    "Simpsons Hit and Run remake",
+    "J.K. Rowling skips Harry Potter premiere"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T10:22:25.659205+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T10:22:25.656737+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T10:22:25.407427+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T10:21:34.734428+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T10:21:34.732952+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #695 started (--only blogger)",
+      "created_at": "2026-12-12T10:21:34.731192+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Democrats learn an early lesson from government sh'): https://pixabay.com/get/g08ff2959ef38972ca1b333f507e576bb12097e26fde3bd39149d68ce253506c33a211c9094e (page: https://pixabay.com/photos/piano-music-keys-exercise-pianist-5353974/ | piano, music, keys, exercise - only 0 of 8 key entities in the source page)",
       "created_at": "2026-12-12T09:59:13.729472+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Democrats learn early lesson government'",
-      "created_at": "2026-12-12T09:59:13.726470+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Democrats learn early lesson government'",
-      "created_at": "2026-12-12T09:59:13.598543+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Democrats learn early lesson government'",
-      "created_at": "2026-12-12T09:59:13.484472+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Democrats learn early lesson government'",
-      "created_at": "2026-12-12T09:59:13.341337+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats learn an early lesson from government sh'): https://thehill.com/wp-content/uploads/sites/2/2022/12/senate_dems_120822gn_w.jpg?w=1400&h=787&crop= (page: https://www.worldatlas.com/articles/what-is-the-democratic-party-symbol.html | Campaign Report — Dem - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T09:59:13.256792+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Democrats learn an early lesson from government sh'): https://digihexagon.com/wp-content/uploads/2024/07/The-Evolution-of-Democratic-and-Republican-Party- (page: https://thehill.com/homenews/campaign/3767588-campaign-report-democrats-overcome-historic-headwinds/ - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T09:59:13.255230+00:00",
       "card": ""
     }
   ]
