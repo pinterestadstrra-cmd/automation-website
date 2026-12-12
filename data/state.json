@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 695,
-  "last_run": "2026-12-12T10:21:34.731172+00:00",
+  "runs": 696,
+  "last_run": "2026-12-12T10:59:06.967984+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 157,
+      "fail": 158,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T09:57:11.438766+00:00"
+      "last_run": "2026-12-12T10:59:15.804886+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 153,
+      "fail": 154,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T09:57:12.163942+00:00"
+      "last_run": "2026-12-12T10:59:16.878515+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 136,
+      "fail": 137,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T10:00:03.597773+00:00"
+      "last_run": "2026-12-12T10:59:18.044519+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-12T09:57:11.438769+00:00",
+    "Marko XD": "2026-12-12T10:59:15.804893+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-12T09:57:12.163948+00:00",
-    "bbk177944": "2026-12-12T10:00:03.597777+00:00"
+    "Ethan Mendoza": "2026-12-12T10:59:16.878519+00:00",
+    "bbk177944": "2026-12-12T10:59:18.044523+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-12",
-      "count": 6
+      "count": 7
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-12",
-      "count": 6
+      "count": 7
     },
     "bbk177944": {
       "date": "2026-12-12",
-      "count": 6
+      "count": 7
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-12T10:21:34.732944+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T10:59:06.970104+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 25,
+      "fails": 26,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 25,
+      "fails": 26,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 11,
+      "fails": 12,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
+        "photo_url": "https://pixabay.com/get/gddd1a79c42a8b2aaf4b48e1bf7d55c731ed13eb7d01b2682f3d1b658ddae2f4335e80df43feb15c7b75b975ebfb3a13b5607e0bc8226fcabd5940e73c7429910_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+        "hook": "Putin just agreed to a holiday ceasefire and prisoner swap after a \"constructive\" call with Trump?! Major shift in the war.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T08:22:25.254250+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/gb2c4894a9e611db0e5b84c4c09fa289b7bc2e6148383559bf08554f006b41549a58c09a18939513b8320b14fb595df70e998cf9b57d55bd356862cc11afe841e_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "putin, politics, russia, government, the president, camera, putin, putin, putin, putin, putin",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE1azZnczFnREhFbnRQb3FVbks4WGJOTlRuNHAxVU5TVWlsSkFSQ0pSMlRIS2hjX1FLSXBoRi1KZDdtWnZNaUc0OG1oUkhueHBoV0QzV1Bma1lyYk5yb1hHb3ZtRkdyZ0wxcEl3b1VuaUp2ZmxVRDdTSzlhY2RKR3Y2MNIBuAFBVV95cUxQRzRybC03UzNaa0JncGd0ZEFWN2ZCMHBKZDFPek92TkRISlU5eWNuZDZLTVh0cWtnSVV2SDhlUkQyd0VIWTZyZy16ZEY5eTBLTmtHWWNpWW04OEtCcVppTFUtQXR1TVotemhJNXZXakREbnJ6V3dqSFRRZUZqRlFBaWticTdoTjl4VWlCcHA3dThCNHR2bWVDY0cwZnNrdV8tNDRxc0czbkhMVHZDbW0ta0pJTmpoQ25E?oc=5",
+        "hook": "Putin’s claiming big wins in Ukraine, but the CIA chief just dropped a massive reality check. You won't believe what they're saying about Russia's actual condition right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T08:23:13.249865+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -765,74 +791,18 @@
         "strict_photo": true,
         "prepared_at": "2026-12-12T10:00:01.505624+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian",
-        "photo_url": "https://pixabay.com/get/gddd1a79c42a8b2aaf4b48e1bf7d55c731ed13eb7d01b2682f3d1b658ddae2f4335e80df43feb15c7b75b975ebfb3a13b5607e0bc8226fcabd5940e73c7429910_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
-        "hook": "Putin just agreed to a holiday ceasefire and prisoner swap after a \"constructive\" call with Trump?! Major shift in the war.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T08:22:25.254250+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’ - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/gb2c4894a9e611db0e5b84c4c09fa289b7bc2e6148383559bf08554f006b41549a58c09a18939513b8320b14fb595df70e998cf9b57d55bd356862cc11afe841e_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "putin, politics, russia, government, the president, camera, putin, putin, putin, putin, putin",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE1azZnczFnREhFbnRQb3FVbks4WGJOTlRuNHAxVU5TVWlsSkFSQ0pSMlRIS2hjX1FLSXBoRi1KZDdtWnZNaUc0OG1oUkhueHBoV0QzV1Bma1lyYk5yb1hHb3ZtRkdyZ0wxcEl3b1VuaUp2ZmxVRDdTSzlhY2RKR3Y2MNIBuAFBVV95cUxQRzRybC03UzNaa0JncGd0ZEFWN2ZCMHBKZDFPek92TkRISlU5eWNuZDZLTVh0cWtnSVV2SDhlUkQyd0VIWTZyZy16ZEY5eTBLTmtHWWNpWW04OEtCcVppTFUtQXR1TVotemhJNXZXakREbnJ6V3dqSFRRZUZqRlFBaWticTdoTjl4VWlCcHA3dThCNHR2bWVDY0cwZnNrdV8tNDRxc0czbkhMVHZDbW0ta0pJTmpoQ25E?oc=5",
-        "hook": "Putin’s claiming big wins in Ukraine, but the CIA chief just dropped a massive reality check. You won't believe what they're saying about Russia's actual condition right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T08:23:13.249865+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 9,
-      "failures": 560,
-      "consecutive": 23,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-12T09:59:12.196020+00:00",
-      "disabled_until": "2026-12-13T06:30:36.950437+00:00",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 9,
-      "failures": 23,
+    "pixabay": {
+      "success": 1835,
+      "failures": 142,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-12T03:23:06.534346+00:00",
-      "last_check": "2026-12-12T03:23:06.534357+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T09:59:14.417171+00:00",
+      "last_check": "2026-12-12T09:59:14.417186+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "google_images": {
-      "success": 1956,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-12T09:59:14.639095+00:00",
-      "last_check": "2026-12-12T09:59:14.639111+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "wikimedia": {
       "success": 71,
@@ -844,25 +814,15 @@
       "disabled_until": "2026-12-12T12:51:21.348536+00:00",
       "status": "down"
     },
-    "pixabay": {
-      "success": 1835,
-      "failures": 142,
+    "pexels": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T09:59:14.417171+00:00",
-      "last_check": "2026-12-12T09:59:14.417186+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 1955,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-12T09:59:14.755722+00:00",
-      "last_check": "2026-12-12T09:59:14.755740+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "unsplash": {
       "success": 0,
@@ -874,6 +834,26 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "article_images": {
+      "success": 9,
+      "failures": 560,
+      "consecutive": 23,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-12T09:59:12.196020+00:00",
+      "disabled_until": "2026-12-13T06:30:36.950437+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 1956,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-12T09:59:14.639095+00:00",
+      "last_check": "2026-12-12T09:59:14.639111+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "openverse": {
       "success": 1549,
       "failures": 29,
@@ -881,6 +861,26 @@
       "last_error": "HTTP 500",
       "last_success": "2026-12-12T09:59:14.548552+00:00",
       "last_check": "2026-12-12T09:59:14.548566+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 9,
+      "failures": 23,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "last_check": "2026-12-12T03:23:06.534357+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1955,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-12T09:59:14.755722+00:00",
+      "last_check": "2026-12-12T09:59:14.755740+00:00",
       "disabled_until": "",
       "status": "up"
     }
