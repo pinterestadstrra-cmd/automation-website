@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 681,
-  "last_run": "2026-12-11T23:07:27.772491+00:00",
+  "runs": 682,
+  "last_run": "2026-12-12T00:09:17.552880+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 19,
-      "fail": 150,
+      "fail": 151,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-11T23:02:37.262940+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-12T00:11:09.173437+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 18,
-      "fail": 146,
+      "fail": 147,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-11T23:02:40.974458+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-12T00:11:12.741844+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 129,
+      "fail": 130,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-11T23:02:43.599546+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-12T00:12:57.662160+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-11T23:02:37.262942+00:00",
+    "Marko XD": "2026-12-12T00:11:09.173440+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-11T23:02:40.974460+00:00",
-    "bbk177944": "2026-12-11T23:02:43.599548+00:00"
+    "Ethan Mendoza": "2026-12-12T00:11:12.741847+00:00",
+    "bbk177944": "2026-12-12T00:12:57.662166+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-11",
-      "count": 15
+      "date": "2026-12-12",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-11",
-      "count": 15
+      "date": "2026-12-12",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-11",
-      "count": 15
+      "date": "2026-12-12",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-11T23:07:27.774309+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T00:09:17.554447+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 18,
+      "fails": 19,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 18,
+      "fails": 19,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -714,30 +714,30 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
+    "Marko XD": [
       {
         "topic": "war news",
-        "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
-        "photo_url": "https://opentheword.org/wp-content/uploads/2023/05/tehran-iran-sajad-nori-unsplash.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "headline": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - The Guardian",
+        "photo_url": "https://pixabay.com/get/g8fb8f7658a420f89401db0920409c54cec4381e0af91908365ffef151d18699f394eb08dfacd78f545b40f5e1d43bdd9c4df5cd39c63ad0227d146e10afc381e_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
-        "hook": "Hold up. The House just made a massive move to block an Iran war right as a government shutdown is breathing down our necks. This is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR?oc=5",
+        "hook": "Massive Russian missile strikes just hammered Kyiv and Dnipro as Putin officially vows to keep fighting. This changes everything on the ground right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-11T20:49:47.615435+00:00"
+        "prepared_at": "2026-12-12T00:10:40.054665+00:00"
       },
       {
         "topic": "war news",
-        "headline": "US Dems make last-minute push to stop Iran war funding in shutdown standoff - Al Jazeera",
-        "photo_url": "https://opentheword.org/wp-content/uploads/2023/05/tehran-iran-sajad-nori-unsplash.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "headline": "Ukraine war latest: Zelenskyy tells Sky News he backs Christmas ceasefire deal with Putin - Sky News",
+        "photo_url": "https://pixabay.com/get/g3a5ea4a72d54b1e26710bde435919e62ebcc0f4eb838ee0a75b59b8693ab279d100caa8f16e4c8a7fc7e31b78beb24e27ebc2a8ed9bda89b6a8d68f788cbcf92_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5",
-        "hook": "Wait, Democrats are trying to block Iran war funding in the middle of the shutdown showdown?! This could change EVERYTHING. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1pmOXg2N1dCN1R5bDYxVGVBRVFrZjBHa3VCQ3c1cDdwX0ltdFh6UHA2OUw3dDRGc2FVMVpDcnY3ZW9zMTh4UkZQTFprandQQkZxT0xVR0kxdFd5NTRuWXQxWUNMUHc1VngydlA1a3JqeXA2cGxMZmpzNlpoWnlWS0FBWWx1LXJ2MlFDSmpDdEZGRWRkYjVtU3J6Sk1MRWphaENfSnJJWldpRTJO?oc=5",
+        "hook": "Wait, what?! Zelenskyy just told Sky News he’s actually open to a Christmas ceasefire deal with Putin. This could change everything. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-11T20:51:04.444377+00:00"
+        "prepared_at": "2026-12-12T00:11:06.128903+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -766,51 +766,41 @@
         "prepared_at": "2026-12-11T21:53:51.696877+00:00"
       }
     ],
-    "Marko XD": [
+    "bbk177944": [
       {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - The Guardian",
-        "photo_url": "https://pixabay.com/get/g8c3f233b9366c221b76f97d9d3c5276137d241468e1e35a53e1aef391ae1f585af4b8df18f83c9bff91e3356e3544d74545b9b6cb0d4fd6335a4025f4726d8d2_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "topic": "USA political news",
+        "headline": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
+        "photo_url": "http://getwallpapers.com/wallpaper/full/2/7/c/838623-israel-wallpapers-3840x2160-for-computer.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Israel",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR?oc=5",
-        "hook": "Massive missile barrages just hammered Kyiv and Dnipro as Putin doubles down. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+        "hook": "Oil just plunged 6% out of nowhere! 📉 Political shifts in the US and Israel are sparking massive hope for de-escalation with Iran. This could change everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-11T20:43:23.742809+00:00"
+        "prepared_at": "2026-12-12T00:12:19.989875+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Senator Tammy Duckworth walks up U.S. Capitol steps to protest Iran war funding - CBS News",
-        "photo_url": "https://images.flickdirect.com/movies/tammy/tammy-poster.jpg",
+        "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
+        "photo_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/msnbc/Components/Photo/_new/081015-Khatami-vmed-258p.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Tammy",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbjNCWEJiZXZhWERpQUFXbmxJMS03bXFIVjdKOFBMbXAxMUhwS0o4VGdIMUNERW04QnNLYVBzU18wcS1UVThtNThzRlh3cnpHSk9oUHkzRHNBenhHd0c1VUExdDcxSXJiUDN2eFlXOGxHTnoxejhDMlJITkFHNmNTWFRYWm1GMTJUZUFzYTZQMTV2bEpJZDNrQWQ4Mi14RDNPbXktWEFqYlZ6Wm9rNVRETG40WGw2S3ds?oc=5",
-        "hook": "Senator Tammy Duckworth literally walked up the U.S. Capitol steps to protest Iran war funding. You need to see this.",
+        "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
+        "hook": "The House just made a massive move to block an Iran war right as a government shutdown is breathing down our necks. This is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-11T20:46:45.175158+00:00"
+        "prepared_at": "2026-12-12T00:12:53.787956+00:00"
       }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 1826,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-11T21:52:05.627851+00:00",
-      "last_check": "2026-12-11T21:52:05.627865+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
@@ -834,26 +824,6 @@
       "disabled_until": "2026-12-12T12:51:21.348536+00:00",
       "status": "disabled"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pixabay": {
-      "success": 1639,
-      "failures": 138,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-11T21:52:05.314121+00:00",
-      "last_check": "2026-12-11T21:52:05.314136+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 8,
       "failures": 23,
@@ -864,25 +834,55 @@
       "disabled_until": "2026-12-12T18:01:44.243926+00:00",
       "status": "disabled"
     },
-    "google_images": {
-      "success": 1827,
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-11T21:52:05.456171+00:00",
-      "last_check": "2026-12-11T21:52:05.456186+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 1680,
+      "failures": 138,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T00:12:30.613547+00:00",
+      "last_check": "2026-12-12T00:12:30.613557+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "article_images": {
       "success": 8,
-      "failures": 519,
-      "consecutive": 49,
+      "failures": 527,
+      "consecutive": 57,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-11T21:52:05.040328+00:00",
+      "last_check": "2026-12-12T00:12:28.213942+00:00",
       "disabled_until": "2026-12-12T06:01:24.018883+00:00",
       "status": "down"
+    },
+    "google_images": {
+      "success": 1856,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-12T00:12:30.798105+00:00",
+      "last_check": "2026-12-12T00:12:30.798114+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 1855,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-12T00:12:31.025915+00:00",
+      "last_check": "2026-12-12T00:12:31.025929+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
