@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T10:59:18.178584+00:00",
-  "last_run": "2026-12-12T10:59:06.967984+00:00",
-  "runs": 696,
+  "generated_at": "2026-12-12T11:41:00.671616+00:00",
+  "last_run": "2026-12-12T11:40:54.293206+00:00",
+  "runs": 697,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T17:14:15.804893+06:00",
-        "2026-12-12T17:29:15.804893+06:00",
         "2026-12-12T17:44:15.804893+06:00",
         "2026-12-12T17:59:15.804893+06:00",
-        "2026-12-12T18:14:15.804893+06:00"
+        "2026-12-12T18:14:15.804893+06:00",
+        "2026-12-12T18:29:15.804893+06:00",
+        "2026-12-12T18:44:15.804893+06:00"
       ],
       "next_post_times": [
         "2026-12-12T18:02:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T17:14:16.878519+06:00",
-        "2026-12-12T17:29:16.878519+06:00",
         "2026-12-12T17:44:16.878519+06:00",
         "2026-12-12T17:59:16.878519+06:00",
-        "2026-12-12T18:14:16.878519+06:00"
+        "2026-12-12T18:14:16.878519+06:00",
+        "2026-12-12T18:29:16.878519+06:00",
+        "2026-12-12T18:44:16.878519+06:00"
       ],
       "next_post_times": [
         "2026-12-12T17:59:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T17:14:18.044523+06:00",
-        "2026-12-12T17:29:18.044523+06:00",
         "2026-12-12T17:44:18.044523+06:00",
         "2026-12-12T17:59:18.044523+06:00",
-        "2026-12-12T18:14:18.044523+06:00"
+        "2026-12-12T18:14:18.044523+06:00",
+        "2026-12-12T18:29:18.044523+06:00",
+        "2026-12-12T18:44:18.044523+06:00"
       ],
       "next_post_times": [
         "2026-12-12T19:40:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T10:59:06.970104+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T11:40:54.294298+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Milwaukee mosque shooting suspect's outfit",
     "Explosion at Serbian explosives factory",
+    "Home Christmas tree decorating",
+    "Jensen Huang testifies before Congress",
     "Tyson Fury vs. Anthony Joshua",
-    "The Game Awards 2026",
-    "Child First Policy Center anti-AI ads",
-    "OpenAI launches GPT-6.3 Astra",
+    "J.K. Rowling skips Harry Potter premiere",
+    "Advent calendar day 11",
     "Make a band edible",
-    "Punch the monkey dies",
-    "Rock and Roll Hall of Fame ceremony",
-    "Netflix wins World Cup rights"
+    "Gotye sues Doechii over sample",
+    "Dow falls below 50,000"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T11:41:00.562849+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T11:41:00.561559+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T11:41:00.223500+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T11:40:54.294923+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T11:40:54.294305+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #697 started (--only blogger)",
+      "created_at": "2026-12-12T11:40:54.293229+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T10:59:18.180353+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Milwaukee mosque shooting suspect's outfit\", 'Explosion at Serbian explosives factory', 'Tyson Fury vs. Anthony Joshua', 'The Game Awards 2026', 'Child First Policy Center anti-AI ads']",
+      "created_at": "2026-12-12T10:59:18.174569+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "ai health: groq ok (openai/gpt-oss-120b)",
       "created_at": "2026-12-12T10:22:25.656737+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-12-12T10:22:25.407427+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-12T10:21:34.734428+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] No Bluesky accounts - posts and replies are skipped",
-      "created_at": "2026-12-12T10:21:34.732952+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #695 started (--only blogger)",
-      "created_at": "2026-12-12T10:21:34.731192+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
-      "created_at": "2026-12-12T10:00:03.597817+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-12T10:00:03.596409+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "card 'bbk177944': Bluesky account bbk177944.bsky.social looks blocked/suspended - login refused",
-      "created_at": "2026-12-12T10:00:03.594943+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-12T10:00:03.593086+00:00",
       "card": ""
     }
   ]
