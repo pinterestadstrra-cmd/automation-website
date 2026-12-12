@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T08:23:16.286669+00:00",
-  "last_run": "2026-12-12T08:21:05.773821+00:00",
-  "runs": 692,
+  "generated_at": "2026-12-12T08:49:40.328936+00:00",
+  "last_run": "2026-12-12T08:49:35.515829+00:00",
+  "runs": 693,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T14:36:10.664220+06:00",
         "2026-12-12T14:51:10.664220+06:00",
         "2026-12-12T15:06:10.664220+06:00",
         "2026-12-12T15:21:10.664220+06:00",
-        "2026-12-12T15:36:10.664220+06:00"
+        "2026-12-12T15:36:10.664220+06:00",
+        "2026-12-12T15:51:10.664220+06:00"
       ],
       "next_post_times": [
         "2026-12-12T16:07:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T14:38:14.921042+06:00",
         "2026-12-12T14:53:14.921042+06:00",
         "2026-12-12T15:08:14.921042+06:00",
         "2026-12-12T15:23:14.921042+06:00",
-        "2026-12-12T15:38:14.921042+06:00"
+        "2026-12-12T15:38:14.921042+06:00",
+        "2026-12-12T15:53:14.921042+06:00"
       ],
       "next_post_times": [
         "2026-12-12T16:04:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T14:38:16.234152+06:00",
         "2026-12-12T14:53:16.234152+06:00",
         "2026-12-12T15:08:16.234152+06:00",
         "2026-12-12T15:23:16.234152+06:00",
-        "2026-12-12T15:38:16.234152+06:00"
+        "2026-12-12T15:38:16.234152+06:00",
+        "2026-12-12T15:53:16.234152+06:00"
       ],
       "next_post_times": [
         "2026-12-12T15:44:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T08:21:05.775147+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T08:49:35.518209+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Russia's war in Ukraine",
-    "Make a band edible",
-    "Milwaukee mosque shooting suspect's outfit",
     "Tyson Fury vs. Anthony Joshua",
+    "Advent calendar day 11",
+    "Milwaukee mosque shooting suspect's outfit",
+    "The Game Awards 2026",
+    "Make a band edible",
     "Boreen daily trivia scores",
     "Child First Policy Center anti-AI ads",
-    "Cyberattacks hit Australia",
-    "Punch the monkey dies",
-    "The Game Awards 2026",
-    "Microsoft issues emergency IIS fix"
+    "Dow falls below 50,000",
+    "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T08:49:40.170058+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T08:49:40.167908+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T08:49:39.818015+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T08:49:35.519561+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T08:49:35.518220+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #693 started (--only blogger)",
+      "created_at": "2026-12-12T08:49:35.515853+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T08:23:16.288130+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Russia's war in Ukraine\", 'Make a band edible', \"Milwaukee mosque shooting suspect's outfit\", 'Tyson Fury vs. Anthony Joshua', 'Boreen daily trivia scores']",
+      "created_at": "2026-12-12T08:23:16.283913+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n'",
       "created_at": "2026-12-12T08:22:54.620032+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n'",
-      "created_at": "2026-12-12T08:22:54.492185+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n'",
-      "created_at": "2026-12-12T08:22:53.915211+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGl (Google News page did not resolve)",
-      "created_at": "2026-12-12T08:22:53.718938+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Putin claims Ukraine conquests as CIA chief says ‘Russia’s n' - rejected (no og:image)",
-      "created_at": "2026-12-12T08:22:53.462659+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE) - skipping, og:image would be the logo",
-      "created_at": "2026-12-12T08:22:53.460473+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Putin agrees to holiday ceasefire and ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-12T08:22:52.931869+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: story 1/12 tried: 'Iran war live: Fierce fighting around Taiz as Houthi missile' - no usable photo, trying the next story",
-      "created_at": "2026-12-12T08:22:52.930750+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Fierce fighting around Taiz as Houthi missile' - rejected (no real photo found for this story)",
-      "created_at": "2026-12-12T08:22:52.929857+00:00",
       "card": ""
     }
   ]
