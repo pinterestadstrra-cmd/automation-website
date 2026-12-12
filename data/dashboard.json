@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T00:12:57.896348+00:00",
-  "last_run": "2026-12-12T00:09:17.552880+00:00",
-  "runs": 682,
+  "generated_at": "2026-12-12T00:29:39.151894+00:00",
+  "last_run": "2026-12-12T00:29:35.662130+00:00",
+  "runs": 683,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T06:26:09.173440+06:00",
         "2026-12-12T06:41:09.173440+06:00",
         "2026-12-12T06:56:09.173440+06:00",
         "2026-12-12T07:11:09.173440+06:00",
-        "2026-12-12T07:26:09.173440+06:00"
+        "2026-12-12T07:26:09.173440+06:00",
+        "2026-12-12T07:41:09.173440+06:00"
       ],
       "next_post_times": [
         "2026-12-12T08:04:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T06:26:12.741847+06:00",
         "2026-12-12T06:41:12.741847+06:00",
         "2026-12-12T06:56:12.741847+06:00",
         "2026-12-12T07:11:12.741847+06:00",
-        "2026-12-12T07:26:12.741847+06:00"
+        "2026-12-12T07:26:12.741847+06:00",
+        "2026-12-12T07:41:12.741847+06:00"
       ],
       "next_post_times": [
         "2026-12-12T08:01:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T06:27:57.662166+06:00",
         "2026-12-12T06:42:57.662166+06:00",
         "2026-12-12T06:57:57.662166+06:00",
         "2026-12-12T07:12:57.662166+06:00",
-        "2026-12-12T07:27:57.662166+06:00"
+        "2026-12-12T07:27:57.662166+06:00",
+        "2026-12-12T07:42:57.662166+06:00"
       ],
       "next_post_times": [
         "2026-12-12T08:21:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-11T03:34:02.280034+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T00:09:17.554447+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T00:29:35.663401+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Milwaukee mosque shooting manifesto",
     "Make a band edible",
+    "Milwaukee mosque shooting",
     "Mark Kelly Pentagon discipline case",
-    "Child First Policy Center anti-AI ads",
-    "Universal's Harry Potter park ad",
-    "Jensen Huang testifies before Congress",
-    "Kelsey Grammer's second job advice",
+    "Tyson Fury vs. Anthony Joshua",
+    "Avengers: Doomsday nears release",
+    "Nicky Hilton apologizes for nanny story",
+    "Home Christmas tree decorating",
     "RAM in your first computer",
-    "Bird photography",
-    "Netflix wins World Cup rights"
+    "Global temperature tops 2C in November",
+    "Punch the monkey dies"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T00:29:38.987362+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T00:29:38.986130+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T00:29:38.554448+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T00:29:35.664228+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T00:29:35.663409+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #683 started (--only blogger)",
+      "created_at": "2026-12-12T00:29:35.662149+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T00:12:57.898617+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Milwaukee mosque shooting manifesto', 'Make a band edible', 'Mark Kelly Pentagon discipline case', 'Child First Policy Center anti-AI ads', \"Universal's Harry Potter park ad\"]",
+      "created_at": "2026-12-12T00:12:57.892821+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://myblessingshub.com/wp-content/uploads/2025/07/beautiful-friday-blessings-images-free-downloa (page: https://happybirthdayblessings.com/happy-friday-images/ | 100+ Friday Blessings Images & Quotes for  - only 0 of 10 key entities in the source page)",
       "created_at": "2026-12-12T00:12:29.935597+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://pixabay.com/get/g35057025527b30d2ccbc7d679c8b3987e4875575e04a24a616c04ab949ecf351ebb9a562857 (page: https://pixabay.com/photos/umbrella-vietnamese-tradition-1822586/ | umbrella, vietnamese, tradition, - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T00:12:29.934255+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'U S House advances resolution'",
-      "created_at": "2026-12-12T00:12:29.931395+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'U S House advances resolution'",
-      "created_at": "2026-12-12T00:12:29.749487+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'U S House advances resolution'",
-      "created_at": "2026-12-12T00:12:29.576676+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://img.magnific.com/premium-photo/png-christmas-wreath-clipart-winter-home-decor-transparent-ba (page: https://www.clipartkey.com/search/christmas-transparent-background/5/ | Png christmas wreath clipart - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T00:12:29.415900+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): http://clipart-library.com/img/1564980.png (page: https://www.magnific.com/premium-photo/png-christmas-wreath-clipart-winter-home-decor-transparent-ba - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T00:12:29.414572+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://static.vecteezy.com/system/resources/previews/050/560/940/non_2x/christmas-tree-transparent- (page: https://ae.groups.adobe.com/free-christmas-clipart | Holiday Tree Clip Art Set - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T00:12:29.413125+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://static.vecteezy.com/system/resources/previews/010/789/063/original/christmas-santa-sleigh-a- (page: https://wiki.jmir.org/christmas-tree-png-transparent-clip-art-free/christmas-tree-transparent-pngs-f - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T00:12:29.411685+00:00",
       "card": ""
     }
   ]
