@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 714,
-  "last_run": "2026-12-12T22:10:50.934926+00:00",
+  "runs": 715,
+  "last_run": "2026-12-12T22:45:50.577491+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 20,
-      "fail": 166,
+      "fail": 167,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T21:43:55.846923+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-12T22:45:56.093094+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 162,
+      "fail": 163,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T21:43:57.875729+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-12T22:45:57.595059+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 146,
+      "fail": 147,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T21:43:59.866925+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-12T22:45:58.541497+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-12T21:43:55.846924+00:00",
+    "Marko XD": "2026-12-12T22:45:56.093097+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-12T21:43:57.875731+00:00",
-    "bbk177944": "2026-12-12T21:43:59.866928+00:00"
+    "Ethan Mendoza": "2026-12-12T22:45:57.595062+00:00",
+    "bbk177944": "2026-12-12T22:45:58.541500+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-12",
-      "count": 16
+      "count": 17
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-12",
-      "count": 16
+      "count": 17
     },
     "bbk177944": {
       "date": "2026-12-12",
-      "count": 16
+      "count": 17
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-12T22:10:50.936306+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-12T22:45:50.579211+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 2,
-      "next_retry": "2026-12-12T22:13:55.846203+00:00"
+      "fails": 3,
+      "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 2,
-      "next_retry": "2026-12-12T22:13:57.875055+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -740,32 +740,6 @@
         "prepared_at": "2026-12-12T20:33:02.080452+00:00"
       }
     ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
-        "photo_url": "https://i.ytimg.com/vi/Qm5yAemVoOw/maxresdefault.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
-        "hook": "Russia and Ukraine just agreed to a holiday ceasefire. 🚨 But the big question everyone's asking: will it actually hold?",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T20:37:53.275718+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
-        "photo_url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/03/trump-putin-ukraine-flag.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
-        "hook": "Did Trump just crack the code on Ukraine? 👀 He claims Putin is ready to halt escalations and insists this war MUST end now. The details are wild—read it here:",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T20:38:08.789437+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,79 +765,35 @@
         "strict_photo": true,
         "prepared_at": "2026-12-12T20:36:20.912928+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
+        "photo_url": "https://i.ytimg.com/vi/Qm5yAemVoOw/maxresdefault.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
+        "hook": "Russia and Ukraine just agreed to a holiday ceasefire. 🚨 But the big question everyone's asking: will it actually hold?",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T20:37:53.275718+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
+        "photo_url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/03/trump-putin-ukraine-flag.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
+        "hook": "Did Trump just crack the code on Ukraine? 👀 He claims Putin is ready to halt escalations and insists this war MUST end now. The details are wild—read it here:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T20:38:08.789437+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 1934,
-      "failures": 148,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T20:37:54.763050+00:00",
-      "last_check": "2026-12-12T20:37:54.763062+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 2042,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-12T20:37:55.388095+00:00",
-      "last_check": "2026-12-12T20:37:55.388105+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 9,
-      "failures": 23,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-12T03:23:06.534346+00:00",
-      "last_check": "2026-12-12T03:23:06.534357+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 9,
-      "failures": 586,
-      "consecutive": 49,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-12T20:37:54.440403+00:00",
-      "disabled_until": "2026-12-13T06:30:36.950437+00:00",
-      "status": "down"
-    },
-    "wikimedia": {
-      "success": 71,
-      "failures": 43,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T10:49:51.904444+00:00",
-      "last_check": "2026-12-12T13:33:00.345359+00:00",
-      "disabled_until": "2026-12-13T13:33:00.345369+00:00",
-      "status": "disabled"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "openverse": {
-      "success": 1635,
-      "failures": 29,
-      "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-12T20:37:55.285359+00:00",
-      "last_check": "2026-12-12T20:37:55.285373+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "bing": {
       "success": 2041,
       "failures": 1,
@@ -883,6 +813,76 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 2042,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-12T20:37:55.388095+00:00",
+      "last_check": "2026-12-12T20:37:55.388105+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 1934,
+      "failures": 148,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T20:37:54.763050+00:00",
+      "last_check": "2026-12-12T20:37:54.763062+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 9,
+      "failures": 586,
+      "consecutive": 49,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-12T20:37:54.440403+00:00",
+      "disabled_until": "2026-12-13T06:30:36.950437+00:00",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 1635,
+      "failures": 29,
+      "consecutive": 0,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-12T20:37:55.285359+00:00",
+      "last_check": "2026-12-12T20:37:55.285373+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 71,
+      "failures": 43,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T10:49:51.904444+00:00",
+      "last_check": "2026-12-12T13:33:00.345359+00:00",
+      "disabled_until": "2026-12-13T13:33:00.345369+00:00",
+      "status": "disabled"
+    },
+    "og_image": {
+      "success": 9,
+      "failures": 23,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "last_check": "2026-12-12T03:23:06.534357+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
