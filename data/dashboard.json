@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T16:59:32.721844+00:00",
-  "last_run": "2026-12-12T16:52:20.293880+00:00",
-  "runs": 705,
+  "generated_at": "2026-12-12T17:13:14.255090+00:00",
+  "last_run": "2026-12-12T17:13:01.432165+00:00",
+  "runs": 706,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 12,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T23:09:09.498109+06:00",
         "2026-12-12T23:24:09.498109+06:00",
         "2026-12-12T23:39:09.498109+06:00",
         "2026-12-12T23:54:09.498109+06:00",
-        "2026-12-13T00:09:09.498109+06:00"
+        "2026-12-13T00:09:09.498109+06:00",
+        "2026-12-13T00:24:09.498109+06:00"
       ],
       "next_post_times": [
         "2026-12-12T23:54:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 12,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T23:09:13.360810+06:00",
         "2026-12-12T23:24:13.360810+06:00",
         "2026-12-12T23:39:13.360810+06:00",
         "2026-12-12T23:54:13.360810+06:00",
-        "2026-12-13T00:09:13.360810+06:00"
+        "2026-12-13T00:09:13.360810+06:00",
+        "2026-12-13T00:24:13.360810+06:00"
       ],
       "next_post_times": [
         "2026-12-12T23:51:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T16:52:20.295402+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T17:13:01.433875+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Al Leong dies at 74",
-    "Home Christmas tree decorating",
-    "ICE detention and family deportations",
-    "Explosion at Serbian explosives factory",
+    "Calls to tear down Trump's ballroom",
     "Influencers and vitamin K shot refusals",
-    "US measles cases surge",
-    "Nvidia Megaspeed chip diversion allegations",
+    "ICE detention and family deportations",
+    "Home Christmas tree decorating",
+    "Rallies honor Jacky Liang",
+    "Dow falls below 50,000",
     "Advent calendar day 11",
     "Avengers: Doomsday nears release",
-    "Jake Dickert takes Michigan job"
+    "Nvidia Megaspeed chip diversion allegations"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T17:13:13.931048+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T17:13:13.929270+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T17:13:13.604550+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T17:13:01.435069+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T17:13:01.433884+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #706 started (--only blogger)",
+      "created_at": "2026-12-12T17:13:01.432188+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T16:59:32.724098+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Al Leong dies at 74', 'Home Christmas tree decorating', 'ICE detention and family deportations', 'Explosion at Serbian explosives factory', 'Influencers and vitamin K shot refusals']",
+      "created_at": "2026-12-12T16:59:32.718450+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'Ukraine war latest: Zelenskyy tells Sky News Russia has 'cha'",
       "created_at": "2026-12-12T16:57:35.258201+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war latest: Zelenskyy tells Sky News Russia has 'cha'",
-      "created_at": "2026-12-12T16:57:35.150779+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Ukraine war latest: Zelenskyy tells Sky News Russia has 'cha'",
-      "created_at": "2026-12-12T16:57:34.961671+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Ukraine war latest: Zelenskyy tells Sky News Russia has 'cha'",
-      "created_at": "2026-12-12T16:57:33.954749+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock host (media.istockphoto.com)): https://media.istockphoto.com/id/1428668967/vector/map-of-ukraine.jpg?s=1024x1024&w=is&k=20&c=iX1Wib",
-      "created_at": "2026-12-12T16:57:33.759996+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://media.istockphoto.com/id/1428668967/vector/map-of-ukraine.jpg?s=1024x1024&w=is&k=20&c=iX1WibZaJakGAx6Cggxp7dBGRegVSWFTOxXxL7Jdc7c= REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-12T16:57:33.758878+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock page host (www.istockphoto.com)): https://as2.ftcdn.net/v2/jpg/05/93/72/17/1000_F_593721780_ri6Po927Jyni46FX8b2hScsw4s1SZl0a.jpg",
-      "created_at": "2026-12-12T16:57:33.757755+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://as2.ftcdn.net/v2/jpg/05/93/72/17/1000_F_593721780_ri6Po927Jyni46FX8b2hScsw4s1SZl0a.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-12T16:57:33.756414+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (duplicate_photo - already posted): https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg",
-      "created_at": "2026-12-12T16:57:33.755236+00:00",
       "card": ""
     }
   ]
