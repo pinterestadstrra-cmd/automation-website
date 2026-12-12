@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T20:38:11.902465+00:00",
-  "last_run": "2026-12-12T20:30:33.531707+00:00",
-  "runs": 711,
+  "generated_at": "2026-12-12T21:00:46.250878+00:00",
+  "last_run": "2026-12-12T21:00:03.307629+00:00",
+  "runs": 712,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T02:48:05.947311+06:00",
         "2026-12-13T03:03:05.947311+06:00",
         "2026-12-13T03:18:05.947311+06:00",
         "2026-12-13T03:33:05.947311+06:00",
-        "2026-12-13T03:48:05.947311+06:00"
+        "2026-12-13T03:48:05.947311+06:00",
+        "2026-12-13T04:03:05.947311+06:00"
       ],
       "next_post_times": [
         "2026-12-13T04:04:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T02:51:23.594614+06:00",
         "2026-12-13T03:06:23.594614+06:00",
         "2026-12-13T03:21:23.594614+06:00",
         "2026-12-13T03:36:23.594614+06:00",
-        "2026-12-13T03:51:23.594614+06:00"
+        "2026-12-13T03:51:23.594614+06:00",
+        "2026-12-13T04:06:23.594614+06:00"
       ],
       "next_post_times": [
         "2026-12-13T04:01:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T02:53:11.845407+06:00",
         "2026-12-13T03:08:11.845407+06:00",
         "2026-12-13T03:23:11.845407+06:00",
         "2026-12-13T03:38:11.845407+06:00",
-        "2026-12-13T03:53:11.845407+06:00"
+        "2026-12-13T03:53:11.845407+06:00",
+        "2026-12-13T04:08:11.845407+06:00"
       ],
       "next_post_times": [
         "2026-12-13T04:15:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T20:30:33.533329+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T21:00:03.309547+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Describe your accent prompt",
-    "ICE detention and family deportations",
     "Putin agrees to holiday ceasefire",
-    "Al Leong dies at 74",
     "Influencers and vitamin K shot refusals",
+    "NYT headline on mosque shooting suspect",
+    "Al Leong dies at 74",
     "Home Christmas tree decorating",
-    "David Alston remembered as hero",
+    "Avengers: Doomsday nears release",
     "Embarrassing work holiday party stories",
-    "Unseasonably warm December weather",
-    "Ethel Caterham dies at 117"
+    "Make a band edible",
+    "OpenAI launches GPT-6.3 Astra"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T21:00:46.018746+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T21:00:46.016268+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T21:00:45.776116+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T21:00:03.311177+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T21:00:03.309556+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #712 started (--only blogger)",
+      "created_at": "2026-12-12T21:00:03.307652+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T20:38:11.904764+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Describe your accent prompt', 'ICE detention and family deportations', 'Putin agrees to holiday ceasefire', 'Al Leong dies at 74', 'Influencers and vitamin K shot refusals']",
+      "created_at": "2026-12-12T20:38:11.899102+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Russia, Ukraine agree holiday ceasefire: Will it h' (. The photo shows Ukrainian soldiers and citizens gathered among memorial flags, which relates to the context of the Russia-Ukraine war discussed in t)",
       "created_at": "2026-12-12T20:37:44.033118+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Russia, Ukraine agree holiday ceasefire: Will it hold? - Al '",
-      "created_at": "2026-12-12T20:36:26.555471+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Russia, Ukraine agree holiday ceasefire: Will it hold? - Al '",
-      "created_at": "2026-12-12T20:36:26.085299+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Russia, Ukraine agree holiday ceasefire: Will it hold? - Al '",
-      "created_at": "2026-12-12T20:36:25.971599+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Russia, Ukraine agree holiday ceasefire: Will it hold? - Al '",
-      "created_at": "2026-12-12T20:36:25.331788+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp (Google News page did not resolve)",
-      "created_at": "2026-12-12T20:36:25.124230+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Russia, Ukraine agree holiday ceasefire: Will it hold? - Al ' - rejected (no og:image)",
-      "created_at": "2026-12-12T20:36:24.810703+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEF) - skipping, og:image would be the logo",
-      "created_at": "2026-12-12T20:36:24.808018+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Putin agrees to holiday ceasefire and ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-12T20:36:24.114027+00:00",
       "card": ""
     }
   ]
