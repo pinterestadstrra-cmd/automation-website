@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T12:12:55.783823+00:00",
-  "last_run": "2026-12-12T12:08:53.982391+00:00",
-  "runs": 698,
+  "generated_at": "2026-12-12T13:16:10.500020+00:00",
+  "last_run": "2026-12-12T13:16:07.670293+00:00",
+  "runs": 699,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T18:23:59.311078+06:00",
-        "2026-12-12T18:38:59.311078+06:00",
-        "2026-12-12T18:53:59.311078+06:00",
-        "2026-12-12T19:08:59.311078+06:00",
-        "2026-12-12T19:23:59.311078+06:00"
+        "2026-12-12T19:23:59.311078+06:00",
+        "2026-12-12T19:38:59.311078+06:00",
+        "2026-12-12T19:53:59.311078+06:00",
+        "2026-12-12T20:08:59.311078+06:00",
+        "2026-12-12T20:23:59.311078+06:00"
       ],
       "next_post_times": [
         "2026-12-12T19:55:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T18:27:54.387040+06:00",
-        "2026-12-12T18:42:54.387040+06:00",
-        "2026-12-12T18:57:54.387040+06:00",
-        "2026-12-12T19:12:54.387040+06:00",
-        "2026-12-12T19:27:54.387040+06:00"
+        "2026-12-12T19:27:54.387040+06:00",
+        "2026-12-12T19:42:54.387040+06:00",
+        "2026-12-12T19:57:54.387040+06:00",
+        "2026-12-12T20:12:54.387040+06:00",
+        "2026-12-12T20:27:54.387040+06:00"
       ],
       "next_post_times": [
         "2026-12-12T20:06:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T18:27:55.622198+06:00",
-        "2026-12-12T18:42:55.622198+06:00",
-        "2026-12-12T18:57:55.622198+06:00",
-        "2026-12-12T19:12:55.622198+06:00",
-        "2026-12-12T19:27:55.622198+06:00"
+        "2026-12-12T19:27:55.622198+06:00",
+        "2026-12-12T19:42:55.622198+06:00",
+        "2026-12-12T19:57:55.622198+06:00",
+        "2026-12-12T20:12:55.622198+06:00",
+        "2026-12-12T20:27:55.622198+06:00"
       ],
       "next_post_times": [
         "2026-12-12T19:40:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -393,12 +370,12 @@
     {
       "name": "wikimedia",
       "label": "Wikimedia Commons",
-      "status": "disabled",
+      "status": "up",
       "success": 71,
       "failures": 40,
       "last_error": "HTTP 429",
       "last_success": "2026-12-10T10:49:51.904444+00:00",
-      "disabled_until": "2026-12-12T12:51:21.348536+00:00"
+      "disabled_until": ""
     },
     {
       "name": "openverse",
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T12:08:53.983850+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T13:16:07.671659+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,73 @@
     "open": false
   },
   "trending": [
+    "Explosion at Serbian explosives factory",
     "Russia's war in Ukraine",
-    "Milwaukee mosque shooting suspect's outfit",
-    "Advent calendar day 11",
     "Unseasonably warm December weather",
-    "Child First Policy Center anti-AI ads",
+    "Punch the monkey dies",
+    "Tyson Fury vs. Anthony Joshua",
+    "J.K. Rowling skips Harry Potter premiere",
+    "Bird photography",
     "Avengers: Doomsday nears release",
-    "Make a band edible",
-    "New Ace Attorney game announced",
-    "Cyberattacks hit Australia",
-    "Tyson Fury vs. Anthony Joshua"
+    "Boreen daily trivia scores",
+    "OpenAI launches GPT-6.3 Astra"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T13:16:10.332236+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: wikimedia - 24h cooldown over, retrying",
+      "created_at": "2026-12-12T13:16:10.330097+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T13:16:10.328780+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T13:16:10.042365+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T13:16:07.672671+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T13:16:07.671669+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #699 started (--only blogger)",
+      "created_at": "2026-12-12T13:16:07.670316+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T12:12:55.785559+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Russia's war in Ukraine\", \"Milwaukee mosque shooting suspect's outfit\", 'Advent calendar day 11', 'Unseasonably warm December weather', 'Child First Policy Center anti-AI ads']",
+      "created_at": "2026-12-12T12:12:55.780268+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -724,60 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://www.britannica.com/place/Iran/Relief | 50 Facts About Iran - OhMyFacts - only 1 of 8 key entities in the source page)",
       "created_at": "2026-12-12T12:11:53.853290+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/3454/3291729961_807bcafa12_b.jpg (page: https://www.flickr.com/photos/25182210@N07/3291729961 | Naqsh-e Rostam IV - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T12:11:53.852015+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/154/417936161_09aa06785f_b.jpg (page: https://www.flickr.com/photos/44124425616@N01/417936161 | I am a Persian Girl! - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T12:11:53.850758+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/3091/2873357130_517ee70781.jpg (page: https://www.flickr.com/photos/65754265@N00/2873357130 | 'The Great Satan' - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T12:11:53.849346+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/165/403486715_2cd6e46424_b.jpg (page: https://www.flickr.com/photos/44124425616@N01/403486715 | Kamikaze @ Flickr Snow War I - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T12:11:53.848046+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/1/434398_8840804072_b.jpg (page: https://www.flickr.com/photos/44124425616@N01/434398 | Me, Iraqi war tank - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T12:11:53.846773+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://pixabay.com/get/g03a5202e28d97d6b5dab3b785015c9972b84ef2fefe1485f298b8f7323dcd444347e68db143 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-12T12:11:53.845384+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran War Could'",
-      "created_at": "2026-12-12T12:11:53.842489+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran War Could'",
-      "created_at": "2026-12-12T12:11:53.705595+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Iran War Could'",
-      "created_at": "2026-12-12T12:11:53.529273+00:00",
       "card": ""
     }
   ]
