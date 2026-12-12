@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T05:00:00.515928+00:00",
-  "last_run": "2026-12-12T04:58:38.636127+00:00",
-  "runs": 688,
+  "generated_at": "2026-12-12T05:29:00.574327+00:00",
+  "last_run": "2026-12-12T05:28:33.051766+00:00",
+  "runs": 689,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T11:13:47.750076+06:00",
-        "2026-12-12T11:28:47.750076+06:00",
         "2026-12-12T11:43:47.750076+06:00",
         "2026-12-12T11:58:47.750076+06:00",
-        "2026-12-12T12:13:47.750076+06:00"
+        "2026-12-12T12:13:47.750076+06:00",
+        "2026-12-12T12:28:47.750076+06:00",
+        "2026-12-12T12:43:47.750076+06:00"
       ],
       "next_post_times": [
         "2026-12-12T11:53:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T11:14:58.852506+06:00",
         "2026-12-12T11:29:58.852506+06:00",
         "2026-12-12T11:44:58.852506+06:00",
         "2026-12-12T11:59:58.852506+06:00",
-        "2026-12-12T12:14:58.852506+06:00"
+        "2026-12-12T12:14:58.852506+06:00",
+        "2026-12-12T12:29:58.852506+06:00"
       ],
       "next_post_times": [
         "2026-12-12T11:50:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-12T11:15:00.334208+06:00",
         "2026-12-12T11:30:00.334208+06:00",
         "2026-12-12T11:45:00.334208+06:00",
         "2026-12-12T12:00:00.334208+06:00",
-        "2026-12-12T12:15:00.334208+06:00"
+        "2026-12-12T12:15:00.334208+06:00",
+        "2026-12-12T12:30:00.334208+06:00"
       ],
       "next_post_times": [
         "2026-12-12T12:17:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T04:58:38.637681+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-12T05:28:33.053614+00:00"
     }
   ],
   "dry_run": false,
@@ -470,16 +447,64 @@
     "DOJ seeks to unmask Bluesky critics",
     "Milwaukee mosque shooting suspect's outfit",
     "Make a band edible",
-    "Tyson Fury vs. Anthony Joshua",
-    "OpenAI launches GPT-6.3 Astra",
-    "Home Christmas tree decorating",
-    "Kelsey Grammer's second job advice",
+    "Gotye sues Doechii over sample",
+    "Don McLean dies",
+    "Punch the monkey dies",
     "Jensen Huang testifies before Congress",
-    "Cyberattacks hit Australia",
-    "Silksong Sea of Sorrow update"
+    "Advent calendar day 11",
+    "Home Christmas tree decorating",
+    "Tyson Fury vs. Anthony Joshua"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-12T05:29:00.265245+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-12T05:29:00.262990+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-12T05:28:59.924250+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-12T05:28:33.054789+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-12T05:28:33.053627+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #689 started (--only blogger)",
+      "created_at": "2026-12-12T05:28:33.051785+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-12T05:00:00.518255+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['DOJ seeks to unmask Bluesky critics', \"Milwaukee mosque shooting suspect's outfit\", 'Make a band edible', 'Tyson Fury vs. Anthony Joshua', 'OpenAI launches GPT-6.3 Astra']",
+      "created_at": "2026-12-12T05:00:00.512363+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'Iran'",
       "created_at": "2026-12-12T04:59:38.390426+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'U.S. House advances resolution to halt Iran war as' - trying entity search 'Iran'",
-      "created_at": "2026-12-12T04:59:38.256767+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://static.vecteezy.com/system/resources/previews/021/054/561/original/3d-gold-effect-letter-u-f (page: https://www.vecteezy.com/png/22286212-letter-u-pink-alphabet-glossy | 3D Gold Effect Letter U 210545 - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T04:59:38.255463+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://static.vecteezy.com/system/resources/previews/019/776/127/original/alphabet-letter-u-green-3 (page: https://www.vecteezy.com/png/21054561-3d-gold-effect-letter-u | Alphabet letter u green 3d render 19 - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T04:59:38.253940+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://www.readingvine.com/wp-content/uploads/2023/02/Straight-Block-Capital-Letter-U-Image.jpg (page: https://www.vecteezy.com/png/19776127-alphabet-letter-u-green-3d-render | Letter U Worksheets for Pr - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T04:59:38.252274+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://wallpapers.com/images/hd/black-letter-u-c5gg55quyode3yj2.jpg (page: https://www.readingvine.com/collections/letter-u-worksheets/ | [100+] Letter U Pictures | Wallpapers - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T04:59:38.250660+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://live.staticflickr.com/65535/47938168848_8fd0791646_b.jpg (page: https://www.flickr.com/photos/148748355@N05/47938168848 | President Trump Visits the U.S. Ambassador - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T04:59:38.249345+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://live.staticflickr.com/2577/3873938388_aa510fd74e_b.jpg (page: https://www.flickr.com/photos/22714323@N06/3873938388 | Sunset, Marshall Point Lighthouse - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T04:59:38.247751+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'U.S. House advances resolution to halt Iran war as'): https://live.staticflickr.com/3093/3873151109_ea3faca4e7.jpg (page: https://www.flickr.com/photos/22714323@N06/3873151109 | Marshall Point Lighthouse in the Evening - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T04:59:38.246132+00:00",
       "card": ""
     }
   ]
