@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T14:30:36.061668+00:00",
-  "last_run": "2026-12-13T14:16:33.080894+00:00",
-  "runs": 733,
+  "generated_at": "2026-12-13T14:46:06.100917+00:00",
+  "last_run": "2026-12-13T14:46:00.925694+00:00",
+  "runs": 734,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T20:35:14.120091+06:00",
         "2026-12-13T20:50:14.120091+06:00",
         "2026-12-13T21:05:14.120091+06:00",
         "2026-12-13T21:20:14.120091+06:00",
-        "2026-12-13T21:35:14.120091+06:00"
+        "2026-12-13T21:35:14.120091+06:00",
+        "2026-12-13T21:50:14.120091+06:00"
       ],
       "next_post_times": [
         "2026-12-13T22:09:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T20:40:06.461480+06:00",
         "2026-12-13T20:55:06.461480+06:00",
         "2026-12-13T21:10:06.461480+06:00",
         "2026-12-13T21:25:06.461480+06:00",
-        "2026-12-13T21:40:06.461480+06:00"
+        "2026-12-13T21:40:06.461480+06:00",
+        "2026-12-13T21:55:06.461480+06:00"
       ],
       "next_post_times": [
         "2026-12-13T21:59:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T20:45:35.911102+06:00",
         "2026-12-13T21:00:35.911102+06:00",
         "2026-12-13T21:15:35.911102+06:00",
         "2026-12-13T21:30:35.911102+06:00",
-        "2026-12-13T21:45:35.911102+06:00"
+        "2026-12-13T21:45:35.911102+06:00",
+        "2026-12-13T22:00:35.911102+06:00"
       ],
       "next_post_times": [
         "2026-12-13T23:55:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-13T03:39:48.431919+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-13T14:16:33.083215+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-13T14:46:00.926895+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Lee Majors dies at 87",
-    "Trump hosts G20 at Doral resort",
     "Putin agrees to holiday ceasefire",
+    "Gun groups reject Muslim gun rights",
     "Describe your accent prompt",
     "NFL Week 14 game previews",
-    "Home Christmas tree decorating",
-    "Unseasonably warm December weather",
-    "Sunsets start getting later",
-    "Advent calendar day 12",
-    "Heisman Trophy ceremony"
+    "Fictional deaths you haven't gotten over",
+    "Male characters who aren't toxic",
+    "Eric Trump's crypto fortune collapses",
+    "US measles cases surge",
+    "Oil prices fall on Iran peace hopes"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-13T14:46:05.836697+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-13T14:46:05.820843+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-13T14:46:05.600972+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-13T14:46:00.927805+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-13T14:46:00.926901+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #734 started (--only blogger)",
+      "created_at": "2026-12-13T14:46:00.925713+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-13T14:30:36.063711+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Lee Majors dies at 87', 'Trump hosts G20 at Doral resort', 'Putin agrees to holiday ceasefire', 'Describe your accent prompt', 'NFL Week 14 game previews']",
+      "created_at": "2026-12-13T14:30:36.058062+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: NO - photo rejected for 'Trump's tariff war fuels Canada’s reset with India' (. The photo is a vector map of Canada, not a depiction of political events, trade relations, or a news scene related to Trump's tariffs and Canada-Ind)",
       "created_at": "2026-12-13T14:28:40.919873+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://www.presidential-aviation.com/wp-content/uploads/post/Toronto-skyline-at-dusk.jpg",
-      "created_at": "2026-12-13T14:28:18.824235+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.presidential-aviation.com/wp-content/uploads/post/Toronto-skyline-at-dusk.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-13T14:28:18.822694+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Trump's tariff war fuels Canada’s reset with India' (. The photo shows the skyline of Toronto, Canada, whereas the headline is about trade and diplomatic relations between Canada and India.)",
-      "created_at": "2026-12-13T14:28:18.820988+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/8838/17991339724_782baf0a89_b.jpg",
-      "created_at": "2026-12-13T14:26:46.722438+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/5636/21540373846_bb221b47d1_b.jpg",
-      "created_at": "2026-12-13T14:26:46.720853+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3656/3329017043_a3cc8169f7_b.jpg",
-      "created_at": "2026-12-13T14:26:46.719373+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/520/30765139183_62bb4e4667_b.jpg",
-      "created_at": "2026-12-13T14:26:46.717738+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/2110/13156906733_27e2f04f8b_b.jpg",
-      "created_at": "2026-12-13T14:26:46.715883+00:00",
       "card": ""
     }
   ]
