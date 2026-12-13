@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T15:34:16.074612+00:00",
-  "last_run": "2026-12-13T15:33:59.486872+00:00",
-  "runs": 735,
+  "generated_at": "2026-12-13T16:04:37.634628+00:00",
+  "last_run": "2026-12-13T16:04:31.303200+00:00",
+  "runs": 736,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T21:49:11.145474+06:00",
-        "2026-12-13T22:04:11.145474+06:00",
         "2026-12-13T22:19:11.145474+06:00",
         "2026-12-13T22:34:11.145474+06:00",
-        "2026-12-13T22:49:11.145474+06:00"
+        "2026-12-13T22:49:11.145474+06:00",
+        "2026-12-13T23:04:11.145474+06:00",
+        "2026-12-13T23:19:11.145474+06:00"
       ],
       "next_post_times": [
         "2026-12-13T22:09:00+06:00",
@@ -175,18 +175,18 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T21:49:14.209489+06:00",
-        "2026-12-13T22:04:14.209489+06:00",
         "2026-12-13T22:19:14.209489+06:00",
         "2026-12-13T22:34:14.209489+06:00",
-        "2026-12-13T22:49:14.209489+06:00"
+        "2026-12-13T22:49:14.209489+06:00",
+        "2026-12-13T23:04:14.209489+06:00",
+        "2026-12-13T23:19:14.209489+06:00"
       ],
       "next_post_times": [
-        "2026-12-13T21:59:00+06:00",
         "2026-12-14T00:09:00+06:00",
         "2026-12-14T02:04:00+06:00",
         "2026-12-14T03:59:00+06:00",
-        "2026-12-14T05:54:00+06:00"
+        "2026-12-14T05:54:00+06:00",
+        "2026-12-14T08:10:00+06:00"
       ],
       "success": 19,
       "fail": 174,
@@ -247,11 +247,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T21:49:15.962575+06:00",
-        "2026-12-13T22:04:15.962575+06:00",
         "2026-12-13T22:19:15.962575+06:00",
         "2026-12-13T22:34:15.962575+06:00",
-        "2026-12-13T22:49:15.962575+06:00"
+        "2026-12-13T22:49:15.962575+06:00",
+        "2026-12-13T23:04:15.962575+06:00",
+        "2026-12-13T23:19:15.962575+06:00"
       ],
       "next_post_times": [
         "2026-12-13T23:55:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-13T03:39:48.431919+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-13T15:33:59.488162+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-13T16:04:31.304775+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Lee Majors dies",
     "Dick Van Dyke turns 101",
-    "NFL Week 14 game previews",
-    "Russia's war in Ukraine",
-    "Describe your accent prompt",
+    "Lee Majors dies",
     "Gun groups reject Muslim gun rights",
-    "Advent calendar day 12",
-    "Boreen daily trivia scores",
+    "Describe your accent prompt",
+    "Putin agrees to holiday ceasefire",
+    "NFL Week 14 game previews",
+    "Sunsets start getting later",
+    "Eric Trump's crypto fortune collapses",
     "Home Christmas tree decorating",
-    "Unseasonably warm December weather"
+    "Heisman Trophy ceremony"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-13T16:04:37.345899+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-13T16:04:37.344074+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-13T16:04:36.673103+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-13T16:04:31.305928+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-13T16:04:31.304784+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #736 started (--only blogger)",
+      "created_at": "2026-12-13T16:04:31.303219+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-13T15:34:16.076571+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Lee Majors dies', 'Dick Van Dyke turns 101', 'NFL Week 14 game previews', \"Russia's war in Ukraine\", 'Describe your accent prompt']",
+      "created_at": "2026-12-13T15:34:16.071263+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -731,54 +756,6 @@
       "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-12-13T15:34:11.146664+00:00",
       "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD' ran (skipped: Bluesky login failed - check account / app password)",
-      "created_at": "2026-12-13T15:34:11.145510+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-13T15:34:11.144340+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-      "created_at": "2026-12-13T15:34:11.143177+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-13T15:34:11.141657+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 1280x909 (ratio 1.41) - unchanged",
-      "created_at": "2026-12-13T15:34:11.067566+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 1280x909 (ratio 1.41) - kept, no crop",
-      "created_at": "2026-12-13T15:34:11.034802+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'Iran war live: More tankers hit mines; Houthi drone downed n'",
-      "created_at": "2026-12-13T15:34:11.032962+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-13T15:34:10.778432+00:00",
-      "card": "Marko XD"
     }
   ]
 }
