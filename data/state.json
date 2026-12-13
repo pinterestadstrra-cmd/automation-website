@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 728,
-  "last_run": "2026-12-13T10:28:21.947521+00:00",
+  "last_run": "2026-12-13T10:26:25.941083+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 20,
-      "fail": 173,
+      "fail": 174,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-13T08:56:29.701108+00:00"
+      "last_run": "2026-12-13T10:31:54.720532+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 169,
+      "fail": 170,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-13T08:56:30.969907+00:00"
+      "last_run": "2026-12-13T10:45:12.737377+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 153,
+      "fail": 154,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-13T08:56:32.325805+00:00"
+      "last_run": "2026-12-13T10:48:28.805718+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-13T08:56:29.701112+00:00",
+    "Marko XD": "2026-12-13T10:31:54.720533+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-13T08:56:30.969910+00:00",
-    "bbk177944": "2026-12-13T08:56:32.325806+00:00"
+    "Ethan Mendoza": "2026-12-13T10:45:12.737380+00:00",
+    "bbk177944": "2026-12-13T10:48:28.805720+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-13T10:28:21.948722+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-13T10:26:25.942130+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 28,
+      "fails": 29,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
@@ -714,70 +714,44 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war latest: Zelenskyy 'exasperated and tired' as his Russia warnings fall on deaf ears - Sky News",
-        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1diNmU4eVFfNDZ3VERZRm9YS2FoeDY1ZXRuejhJVjRWMGEyQnF3ZjR2d09lWlNZajFsR3U2MEc0WFRJLWQ3OWVwRVRvR1lFcHlocUpXZnl1Y1pkTWxaNUlGUGpnWEpKUWYyUVZJWFJuNWQycnd4ZFRYUERJSUdOZWtRckw0REl6TXVqQ0J3UVExdnJ3NnFaajR1VDVaVEdBcEozSkRR?oc=5",
-        "hook": "Zelenskyy is reportedly at his breaking point. \n\nBehind closed doors, his urgent warnings on Russia are getting completely ignored. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T06:57:36.622148+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
-        "hook": "WHOA. Democrats just officially fractured over the Iran war spending bill. This is massive.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T06:57:57.893205+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
-        "topic": "war news",
-        "headline": "Iran War Could Usher in a New Energy World Order - The New York Times",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
+        "topic": "USA political news",
+        "headline": "Vance has made conflicting comments on US wars abroad. Here’s what that could mean for his political ambitions. - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://i.ytimg.com/vi/DnI5zE4MywQ/maxresdefault.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran War Could Usher in a New Energy World Order - The New York Times",
+        "photo_alt": "ABC",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-        "hook": "An Iran war could completely rewrite the global energy map forever. This changes everything. ⚡️🌍",
+        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlVXcGt6aVFpNVRpek5lRFdoN2Q4Z3ZZTWpfVWZXYmRUejFGLU1veHNZeHhJNmhJVVVWRnNvbGhJRUR3ZmZaWnBlamZ5ZXJqMzdNV2NPVWNkX1g4TEZ0QWxnNjRsRGs2NVl5b1BtdGxXa1FtR1ZRakxsLU56NU93a1RPaFVZQXUtQVhrTjJvU0gyT3ZnUjVjbk5kN29ua3dhUmfSAacBQVVfeXFMTkY5VnFvTmJtNHQ3M1F4M0xnY3F5VGIzdG1zbTZPejdkaUtpTFpZdndzOTYwdGdoZzlELUxGbFMtdVlKWVJUOHF3dmJicDhKWDdUNTBkZ2ZhX2hDS0d0M1A1NmdjX1VMUGZwLVZFTTBMRGN4Q1o4cGhNamx4dHQ1WmZCSTdmSDcxMUdLaVA1VkxJODg2eV9ZM1ctUkVOUG1BNkpQQkJoYlE?oc=5",
+        "hook": "Wait, which side is he actually on?! 🤯 Vance’s wild flip-flops on foreign wars just exposed a massive political plot twist. You need to see this.",
         "strict_photo": true,
-        "prepared_at": "2026-12-13T06:56:43.023257+00:00"
+        "prepared_at": "2026-12-13T10:39:38.091834+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
-        "photo_url": "https://bloximages.chicago2.vip.townnews.com/thedailyreview.com/content/tncms/assets/v3/editorial/0/69/06907b51-4556-52db-8ece-1f727424032f/6b1aca076e785.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+        "headline": "Ukraine war latest: Putin will join G20 virtually, Trump says - as he ups the pressure on Zelenskyy again - Sky News",
+        "photo_url": "https://i.abcnewsfe.com/a/d765c8c6-64f4-4a56-ae48-958541b09b59/Putin-DB-261209_1796820662007_hpMain.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
+        "photo_alt": "Putin",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5",
-        "hook": "Just in: Trump says the Ukraine war *has* to end—and claims he’s confident Putin won't escalate further. Huge claim. What is he seeing that we aren't?! 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1diNmU4eVFfNDZ3VERZRm9YS2FoeDY1ZXRuejhJVjRWMGEyQnF3ZjR2d09lWlNZajFsR3U2MEc0WFRJLWQ3OWVwRVRvR1lFcHlocUpXZnl1Y1pkTWxaNUlGUGpnWEpKUWYyUVZJWFJuNWQycnd4ZFRYUERJSUdOZWtRckw0REl6TXVqQ0J3UVExdnJ3NnFaajR1VDVaVEdBcEozSkRR?oc=5",
+        "hook": "Putin is jumping on the G20 virtually and Trump is turning the screws on Zelenskyy AGAIN. This is getting intense.",
         "strict_photo": true,
-        "prepared_at": "2026-12-13T06:56:59.229665+00:00"
+        "prepared_at": "2026-12-13T10:45:10.475426+00:00"
       }
     ],
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Araghchi arrives in Libya; Houthi downed near Riyadh - Al Jazeera",
-        "photo_url": "https://d.ibtimes.com/en/full/4567214/iran.jpg",
+        "headline": "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh - Al Jazeera",
+        "photo_url": "https://www.powerthesaurus.org/_images/terms/more_and_more-synonyms.png",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Araghchi arrives in Libya; Houthi downed near Riyadh - Al Jazeera",
+        "photo_alt": "More",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGlfdDBVZndlLVFaSHNnZnpUSWFOQVZCMFdtV0lERXZVUnVCaDgyLUZHWEVyMGh4c1RGN1R0UmtZN3dMWHp4WmlWcXZzcmVEOUk1eVlKY1pCODBQa3dpTVBpS1R6MmlhTXlPQzQyczE0NVFLNDZ3UjQxWlNyZTBES1R3cXBJa2JiQzVtRjZybDVVcURWVExiYnBJNXM5MXlQeXNtNXhxaUFuNHh3eUI3Z2lsVTFNMkQ2ZVQ3cNIBwgFBVV95cUxPU1h3N1FHRFE0ajNFT25ubEh5QWZDTDQxU3JUNkdDNzhjYWZ5MzA5ekJaaEx3Y3ZVcXJiVDFzVGNmSWhOWnBYYUlLLWtsbEtvS1RMa1hxZVo5Wm44N2pzMWNyTVhVZkxZSFJvUWI0a1g2dGdDeXVvbzZYSGIwS2c0NGthTktOa2wxXzktRFd0Q3p0MHBCRnVpMlAtRUlZRWltLTdMZnJDUkg3R01YVGpSbEZOdm1aM3puN2kxSDdRV09OZw?oc=5",
-        "hook": "🚨",
+        "hook": "Mines are hitting tankers and",
         "strict_photo": true,
-        "prepared_at": "2026-12-13T06:55:05.566077+00:00"
+        "prepared_at": "2026-12-13T10:29:56.086153+00:00"
       },
       {
         "topic": "war news",
@@ -787,30 +761,56 @@
         "photo_alt": "Putin",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
-        "hook": "Putin is finally showing up to the G20—via video call, according to Trump. Meanwhile, Zelenskyy is furious. This summit just got explosive.",
+        "hook": "Putin is finally breaking cover to face the G20—virtually. But Zelenskyy is furious. This summit is about to explode.",
         "strict_photo": true,
-        "prepared_at": "2026-12-13T06:55:24.380335+00:00"
+        "prepared_at": "2026-12-13T10:31:52.219685+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+        "hook": "Ukraine just unleashed a massive counter-punch on the battlefield—even as brutal Russian strikes keep raining down. The war is shifting right now. You need to read this:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T10:46:20.296061+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Photos: Drought and war leave Darfur struggling for survival - Al Jazeera",
+        "photo_url": "https://static.srpcdigital.com/styles/1037xauto/public/2023-07/243385_0.jpeg",
+        "photo_source": "bing-images",
+        "photo_alt": "Darfur",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFF4Y2d5VXVZWlM2TGxqWUE0NEJMYzFGclVNeVZ3Ukx5TDZSSDl1QS1OQWFVRGtMVW4wY0pwa2NKdC1tbkNiNzFJdDFtMW01TXEwYVBCRVFHWlZGOVF1TXpjX3BBbE9sTWdzUlNTeldDWmNWY3dELVVGck1ydjFaa0RRZXVVd1VHSU5MQTVtVHRmRVdpX0wtT0ZhUEFzSHl3NTRCVTFKZ9IBrAFBVV95cUxQdEtYb3VUeDU2MUx2dDZDUWY3QjRVNXo5WWJtZ3pjanBoT3NxNFRaYkdIUG04Z2FKZVhWc0taellZRlNOSFFTS0cxc0xJcnNvcERFSnpVUTVNSFdfcHA0bVctbDRkb0phcnl0NUZJajE5R2toaWI3MEd2QWhfZlVWR1dwZ09ueFRpQmNfT1pPeXMtZ00ySUtHN1NJWlIzR1lmX1FiSzluNGw3UDVK?oc=5",
+        "hook": "Darfur is facing an unimaginable breaking point. Between brutal conflict and devastating drought, families are literally fighting just to survive right now. These harrowing new photos reveal the heartbreaking reality on the ground.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T10:48:26.531909+00:00"
       }
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 71,
-      "failures": 44,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T10:49:51.904444+00:00",
-      "last_check": "2026-12-13T03:39:48.680520+00:00",
-      "disabled_until": "2026-12-13T13:33:00.345369+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 2118,
-      "failures": 0,
+    "bing": {
+      "success": 2167,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-13T06:57:40.488700+00:00",
-      "last_check": "2026-12-13T06:57:40.488717+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-13T10:46:25.384166+00:00",
+      "last_check": "2026-12-13T10:46:25.384183+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 1761,
+      "failures": 29,
+      "consecutive": 0,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-13T10:46:25.088778+00:00",
+      "last_check": "2026-12-13T10:46:25.088793+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -824,33 +824,13 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 1961,
-      "failures": 152,
-      "consecutive": 4,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T23:52:52.331166+00:00",
-      "last_check": "2026-12-13T03:39:48.608030+00:00",
-      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 1711,
-      "failures": 29,
+    "google_images": {
+      "success": 2168,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-13T06:57:40.334534+00:00",
-      "last_check": "2026-12-13T06:57:40.334550+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 2117,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-13T06:57:40.662387+00:00",
-      "last_check": "2026-12-13T06:57:40.662407+00:00",
+      "last_error": "",
+      "last_success": "2026-12-13T10:46:25.237534+00:00",
+      "last_check": "2026-12-13T10:46:25.237568+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -864,14 +844,34 @@
       "disabled_until": "",
       "status": "up"
     },
+    "pixabay": {
+      "success": 1961,
+      "failures": 152,
+      "consecutive": 4,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T23:52:52.331166+00:00",
+      "last_check": "2026-12-13T03:39:48.608030+00:00",
+      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
+      "status": "down"
+    },
     "article_images": {
       "success": 10,
-      "failures": 608,
-      "consecutive": 6,
+      "failures": 618,
+      "consecutive": 16,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-13T03:39:50.509722+00:00",
-      "last_check": "2026-12-13T06:57:37.564288+00:00",
+      "last_check": "2026-12-13T10:46:20.796944+00:00",
       "disabled_until": "2026-12-14T06:55:29.075326+00:00",
+      "status": "down"
+    },
+    "wikimedia": {
+      "success": 71,
+      "failures": 44,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T10:49:51.904444+00:00",
+      "last_check": "2026-12-13T03:39:48.680520+00:00",
+      "disabled_until": "2026-12-13T13:33:00.345369+00:00",
       "status": "down"
     },
     "unsplash": {
