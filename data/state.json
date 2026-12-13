@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 718,
-  "last_run": "2026-12-13T00:37:22.075574+00:00",
+  "runs": 719,
+  "last_run": "2026-12-13T01:02:58.375652+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 20,
-      "fail": 168,
+      "fail": 169,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-12T23:52:50.675365+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-13T01:03:17.231416+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 164,
+      "fail": 165,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-12T23:53:33.298437+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-13T01:03:21.781668+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 148,
+      "fail": 149,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-12T23:54:08.566371+00:00"
+      "last_run": "2026-12-13T01:03:27.032156+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-12T23:52:50.675369+00:00",
+    "Marko XD": "2026-12-13T01:03:17.231418+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-12T23:53:33.298440+00:00",
-    "bbk177944": "2026-12-12T23:54:08.566378+00:00"
+    "Ethan Mendoza": "2026-12-13T01:03:21.781671+00:00",
+    "bbk177944": "2026-12-13T01:03:27.032161+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-12",
-      "count": 18
+      "date": "2026-12-13",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-12",
-      "count": 18
+      "date": "2026-12-13",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-12",
-      "count": 18
+      "date": "2026-12-13",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-13T00:37:22.077526+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-13T01:02:58.377163+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
-        "photo_url": "https://wallpapers.com/images/hd/yellow-sunflower-hello-august-bihlvpmq3pp2ayob.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "August",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
-        "hook": "Oil prices just crashed to their lowest since August! 📉 US-Iran war peace hopes are finally shaking the market. You need to see this.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T23:51:53.272582+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran War Could Usher in a New Energy World Order - The New York Times",
-        "photo_url": "https://pixabay.com/get/g08418daac9b3548f0128b124fd730970e2dc45f65c39aaafb1832a4e15b659c76e9afce7ad684caeb82e6dd48cd6f68cf2cd0f477e0a51cfecd8332cfd2d5764_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "apocalypse, catastrophe, end time, armageddon, end of the world, explosion, destroyed, devastation, destruction, flame, force of nature, fire, destroy, natural disaster, big bang, atomic, atomic bomb, bomb, smoke, heat, world war, battle, explosion, fire, fire, fire, fire, fire, smoke",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-        "hook": "This could literally change the global map of power forever. The NYT is reporting how a potential Iran war is about to completely upend the world’s energy order. 🤯",
-        "strict_photo": true,
-        "prepared_at": "2026-12-12T23:52:43.819738+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -764,6 +738,32 @@
         "hook": "Wait, what?! Putin just agreed to a holiday ceasefire AND a prisoner swap after a \"constructive\" call with Trump?! 🤯 This could actually change everything.",
         "strict_photo": true,
         "prepared_at": "2026-12-12T23:53:29.457644+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
+        "photo_url": "https://wallpapers.com/images/hd/yellow-sunflower-hello-august-bihlvpmq3pp2ayob.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "August",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
+        "hook": "Oil prices just crashed to their lowest since August! 📉 US-Iran war peace hopes are finally shaking the market. You need to see this.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T23:51:53.272582+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran War Could Usher in a New Energy World Order - The New York Times",
+        "photo_url": "https://pixabay.com/get/g08418daac9b3548f0128b124fd730970e2dc45f65c39aaafb1832a4e15b659c76e9afce7ad684caeb82e6dd48cd6f68cf2cd0f477e0a51cfecd8332cfd2d5764_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "apocalypse, catastrophe, end time, armageddon, end of the world, explosion, destroyed, devastation, destruction, flame, force of nature, fire, destroy, natural disaster, big bang, atomic, atomic bomb, bomb, smoke, heat, world war, battle, explosion, fire, fire, fire, fire, fire, smoke",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
+        "hook": "This could literally change the global map of power forever. The NYT is reporting how a potential Iran war is about to completely upend the world’s energy order. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-12T23:52:43.819738+00:00"
       }
     ],
     "bbk177944": [
@@ -794,66 +794,6 @@
     ]
   },
   "photo_sources": {
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "bing": {
-      "success": 2068,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-12T23:53:50.498240+00:00",
-      "last_check": "2026-12-12T23:53:50.498257+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 9,
-      "failures": 595,
-      "consecutive": 58,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "last_check": "2026-12-12T23:53:48.367784+00:00",
-      "disabled_until": "2026-12-13T06:30:36.950437+00:00",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 9,
-      "failures": 23,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-12T03:23:06.534346+00:00",
-      "last_check": "2026-12-12T03:23:06.534357+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 71,
-      "failures": 43,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-10T10:49:51.904444+00:00",
-      "last_check": "2026-12-12T13:33:00.345359+00:00",
-      "disabled_until": "2026-12-13T13:33:00.345369+00:00",
-      "status": "disabled"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "google_images": {
       "success": 2069,
       "failures": 0,
@@ -861,6 +801,16 @@
       "last_error": "",
       "last_success": "2026-12-12T23:53:50.327483+00:00",
       "last_check": "2026-12-12T23:53:50.327497+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 1662,
+      "failures": 29,
+      "consecutive": 0,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-12T23:53:50.161002+00:00",
+      "last_check": "2026-12-12T23:53:50.161018+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -874,13 +824,63 @@
       "disabled_until": "2026-12-13T23:53:44.528062+00:00",
       "status": "disabled"
     },
-    "openverse": {
-      "success": 1662,
-      "failures": 29,
+    "bing": {
+      "success": 2068,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-12T23:53:50.161002+00:00",
-      "last_check": "2026-12-12T23:53:50.161018+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-12T23:53:50.498240+00:00",
+      "last_check": "2026-12-12T23:53:50.498257+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 71,
+      "failures": 43,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-10T10:49:51.904444+00:00",
+      "last_check": "2026-12-12T13:33:00.345359+00:00",
+      "disabled_until": "2026-12-13T13:33:00.345369+00:00",
+      "status": "disabled"
+    },
+    "article_images": {
+      "success": 9,
+      "failures": 595,
+      "consecutive": 58,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-11T03:34:03.565829+00:00",
+      "last_check": "2026-12-12T23:53:48.367784+00:00",
+      "disabled_until": "2026-12-13T06:30:36.950437+00:00",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 9,
+      "failures": 23,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "last_check": "2026-12-12T03:23:06.534357+00:00",
       "disabled_until": "",
       "status": "up"
     }
