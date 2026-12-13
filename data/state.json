@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 725,
-  "last_run": "2026-12-13T07:02:29.643724+00:00",
+  "runs": 726,
+  "last_run": "2026-12-13T08:56:23.406996+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 20,
-      "fail": 172,
+      "fail": 173,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-13T06:55:28.161799+00:00"
+      "last_run": "2026-12-13T08:56:29.701108+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 168,
+      "fail": 169,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-13T06:57:01.891210+00:00"
+      "last_run": "2026-12-13T08:56:30.969907+00:00"
     },
     "bbk177944": {
       "success": 34,
-      "fail": 152,
+      "fail": 153,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-13T06:58:01.246097+00:00"
+      "last_run": "2026-12-13T08:56:32.325805+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-13T06:55:28.161801+00:00",
+    "Marko XD": "2026-12-13T08:56:29.701112+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-13T06:57:01.891214+00:00",
-    "bbk177944": "2026-12-13T06:58:01.246099+00:00"
+    "Ethan Mendoza": "2026-12-13T08:56:30.969910+00:00",
+    "bbk177944": "2026-12-13T08:56:32.325806+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-13",
-      "count": 4
+      "count": 5
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-13",
-      "count": 4
+      "count": 5
     },
     "bbk177944": {
       "date": "2026-12-13",
-      "count": 4
+      "count": 5
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-13T07:02:29.645344+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-13T08:56:23.408412+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 27,
+      "fails": 28,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war latest: Zelenskyy 'exasperated and tired' as his Russia warnings fall on deaf ears - Sky News",
+        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1diNmU4eVFfNDZ3VERZRm9YS2FoeDY1ZXRuejhJVjRWMGEyQnF3ZjR2d09lWlNZajFsR3U2MEc0WFRJLWQ3OWVwRVRvR1lFcHlocUpXZnl1Y1pkTWxaNUlGUGpnWEpKUWYyUVZJWFJuNWQycnd4ZFRYUERJSUdOZWtRckw0REl6TXVqQ0J3UVExdnJ3NnFaajR1VDVaVEdBcEozSkRR?oc=5",
+        "hook": "Zelenskyy is reportedly at his breaking point. \n\nBehind closed doors, his urgent warnings on Russia are getting completely ignored. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T06:57:36.622148+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
+        "hook": "WHOA. Democrats just officially fractured over the Iran war spending bill. This is massive.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T06:57:57.893205+00:00"
+      }
+    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -765,32 +791,6 @@
         "strict_photo": true,
         "prepared_at": "2026-12-13T06:55:24.380335+00:00"
       }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war latest: Zelenskyy 'exasperated and tired' as his Russia warnings fall on deaf ears - Sky News",
-        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1diNmU4eVFfNDZ3VERZRm9YS2FoeDY1ZXRuejhJVjRWMGEyQnF3ZjR2d09lWlNZajFsR3U2MEc0WFRJLWQ3OWVwRVRvR1lFcHlocUpXZnl1Y1pkTWxaNUlGUGpnWEpKUWYyUVZJWFJuNWQycnd4ZFRYUERJSUdOZWtRckw0REl6TXVqQ0J3UVExdnJ3NnFaajR1VDVaVEdBcEozSkRR?oc=5",
-        "hook": "Zelenskyy is reportedly at his breaking point. \n\nBehind closed doors, his urgent warnings on Russia are getting completely ignored. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T06:57:36.622148+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
-        "hook": "WHOA. Democrats just officially fractured over the Iran war spending bill. This is massive.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T06:57:57.893205+00:00"
-      }
     ]
   },
   "photo_sources": {
@@ -804,15 +804,35 @@
       "disabled_until": "2026-12-13T13:33:00.345369+00:00",
       "status": "down"
     },
-    "unsplash": {
+    "google_images": {
+      "success": 2118,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-13T06:57:40.488700+00:00",
+      "last_check": "2026-12-13T06:57:40.488717+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 1961,
+      "failures": 152,
+      "consecutive": 4,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T23:52:52.331166+00:00",
+      "last_check": "2026-12-13T03:39:48.608030+00:00",
+      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
+      "status": "down"
     },
     "openverse": {
       "success": 1711,
@@ -821,6 +841,16 @@
       "last_error": "HTTP 500",
       "last_success": "2026-12-13T06:57:40.334534+00:00",
       "last_check": "2026-12-13T06:57:40.334550+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 2117,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-13T06:57:40.662387+00:00",
+      "last_check": "2026-12-13T06:57:40.662407+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -834,26 +864,6 @@
       "disabled_until": "",
       "status": "up"
     },
-    "google_images": {
-      "success": 2118,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-13T06:57:40.488700+00:00",
-      "last_check": "2026-12-13T06:57:40.488717+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 1961,
-      "failures": 152,
-      "consecutive": 4,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T23:52:52.331166+00:00",
-      "last_check": "2026-12-13T03:39:48.608030+00:00",
-      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
-      "status": "down"
-    },
     "article_images": {
       "success": 10,
       "failures": 608,
@@ -864,23 +874,13 @@
       "disabled_until": "2026-12-14T06:55:29.075326+00:00",
       "status": "down"
     },
-    "bing": {
-      "success": 2117,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-13T06:57:40.662387+00:00",
-      "last_check": "2026-12-13T06:57:40.662407+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
+    "unsplash": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
     }
