@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T23:54:08.799261+00:00",
-  "last_run": "2026-12-12T23:46:58.832380+00:00",
-  "runs": 717,
+  "generated_at": "2026-12-13T00:37:24.883420+00:00",
+  "last_run": "2026-12-13T00:37:22.075574+00:00",
+  "runs": 718,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -100,21 +100,21 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-12T23:52:50.675369+00:00",
-      "runs_today": 18,
+      "runs_today": 0,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T06:07:50.675369+06:00",
-        "2026-12-13T06:22:50.675369+06:00",
         "2026-12-13T06:37:50.675369+06:00",
         "2026-12-13T06:52:50.675369+06:00",
-        "2026-12-13T07:07:50.675369+06:00"
+        "2026-12-13T07:07:50.675369+06:00",
+        "2026-12-13T07:22:50.675369+06:00",
+        "2026-12-13T07:37:50.675369+06:00"
       ],
       "next_post_times": [
-        "2026-12-13T06:09:00+06:00",
         "2026-12-13T07:53:00+06:00",
         "2026-12-13T09:58:00+06:00",
         "2026-12-13T12:03:00+06:00",
-        "2026-12-13T14:08:00+06:00"
+        "2026-12-13T14:08:00+06:00",
+        "2026-12-13T15:52:00+06:00"
       ],
       "success": 20,
       "fail": 168,
@@ -172,21 +172,21 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-12T23:53:33.298440+00:00",
-      "runs_today": 18,
+      "runs_today": 0,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T06:08:33.298440+06:00",
-        "2026-12-13T06:23:33.298440+06:00",
         "2026-12-13T06:38:33.298440+06:00",
         "2026-12-13T06:53:33.298440+06:00",
-        "2026-12-13T07:08:33.298440+06:00"
+        "2026-12-13T07:08:33.298440+06:00",
+        "2026-12-13T07:23:33.298440+06:00",
+        "2026-12-13T07:38:33.298440+06:00"
       ],
       "next_post_times": [
-        "2026-12-13T06:06:00+06:00",
         "2026-12-13T07:50:00+06:00",
         "2026-12-13T09:55:00+06:00",
         "2026-12-13T12:00:00+06:00",
-        "2026-12-13T14:05:00+06:00"
+        "2026-12-13T14:05:00+06:00",
+        "2026-12-13T16:10:00+06:00"
       ],
       "success": 19,
       "fail": 164,
@@ -244,14 +244,14 @@
       "posts_per_day": 6,
       "schedule_times": [],
       "last_run": "2026-12-12T23:54:08.566378+00:00",
-      "runs_today": 18,
+      "runs_today": 0,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T06:09:08.566378+06:00",
-        "2026-12-13T06:24:08.566378+06:00",
         "2026-12-13T06:39:08.566378+06:00",
         "2026-12-13T06:54:08.566378+06:00",
-        "2026-12-13T07:09:08.566378+06:00"
+        "2026-12-13T07:09:08.566378+06:00",
+        "2026-12-13T07:24:08.566378+06:00",
+        "2026-12-13T07:39:08.566378+06:00"
       ],
       "next_post_times": [
         "2026-12-13T08:03:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-12T23:46:58.837400+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-13T00:37:22.077526+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Trump attends Army-Navy game",
-    "Describe your accent prompt",
+    "Israel's government formation",
     "Jake Lang chased out of Milwaukee",
-    "Rallies honor chef Jacky Liang",
-    "Home Christmas tree decorating",
+    "Describe your accent prompt",
     "Al Leong dies at 74",
-    "The Game Awards 2026",
-    "Influencers and vitamin K shot refusals",
-    "Ethel Caterham dies at 117",
-    "GTA VI's Jason and Lucia"
+    "Home Christmas tree decorating",
+    "Advent calendar day 12",
+    "Cyberattacks hit Australia",
+    "Fictional deaths you haven't gotten over",
+    "Boreen daily trivia scores",
+    "Influencers and vitamin K shot refusals"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-13T00:37:24.687342+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-13T00:37:24.685225+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-13T00:37:24.374430+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-13T00:37:22.078794+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-13T00:37:22.077535+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #718 started (--only blogger)",
+      "created_at": "2026-12-13T00:37:22.075592+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'Congress rejects War'",
       "created_at": "2026-12-12T23:53:50.502103+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Congress rejects War'",
-      "created_at": "2026-12-12T23:53:50.329813+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Congress rejects War'",
-      "created_at": "2026-12-12T23:53:50.161111+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock agency in image URL/filename): https://www.tripsavvy.com/thmb/V8G6PLyI3mbufSUrP2aLgJewaCQ=/2139x1403/filters:fill(auto,1)/GettyImag",
-      "created_at": "2026-12-12T23:53:49.983629+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.tripsavvy.com/thmb/V8G6PLyI3mbufSUrP2aLgJewaCQ=/2139x1403/filters:fill(auto,1)/GettyImages-10173742-56d8b6395f9b5854a9c50d08.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-12T23:53:49.982148+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://news.usni.org/wp-content/uploads/2018/06/US_Congress_02.jpg (page: https://www.tripsavvy.com/library-of-congress-visitors-information-1038988 | Report to Congress on t - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T23:53:49.980604+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://thewhistler.ng/wp-content/uploads/2019/01/House-of-Representatives-Congress.-1.jpg (page: https://news.usni.org/2018/06/15/report-congress-committee-foreign-investment-united-states-2 | US C - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-12T23:53:49.978891+00:00",
       "card": ""
     }
   ]
