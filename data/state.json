@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 742,
-  "last_run": "2026-12-13T19:50:49.389752+00:00",
+  "runs": 743,
+  "last_run": "2026-12-13T20:06:04.032424+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 21,
-      "fail": 180,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-13T18:46:57.696351+00:00"
+      "fail": 181,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-13T20:06:16.261764+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 177,
+      "fail": 178,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-13T18:46:59.698892+00:00"
+      "last_run": "2026-12-13T20:06:18.896469+00:00"
     },
     "bbk177944": {
-      "success": 35,
+      "success": 36,
       "fail": 160,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-13T18:47:00.935153+00:00"
+      "last_run": "2026-12-13T20:06:20.894605+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-13T18:46:57.696355+00:00",
+    "Marko XD": "2026-12-13T20:06:16.261767+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-13T18:46:59.698895+00:00",
-    "bbk177944": "2026-12-13T18:47:00.935155+00:00"
+    "Ethan Mendoza": "2026-12-13T20:06:18.896472+00:00",
+    "bbk177944": "2026-12-13T20:06:20.894608+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-13",
-      "count": 12
+      "count": 13
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-13",
-      "count": 12
+      "count": 13
     },
     "bbk177944": {
       "date": "2026-12-13",
-      "count": 12
+      "count": 13
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-13T19:50:49.390677+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-13T20:06:04.033763+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,8 +646,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
+    },
+    "Marko XD": {
+      "fails": 1,
+      "next_retry": "2026-12-13T20:36:16.260652+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -706,6 +710,32 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Tensions are flaring over an isolated patch of Russian territory in eastern Europe. Here’s why - CNN",
+        "photo_url": "https://cdn.britannica.com/42/3842-050-68EEE2C4/Flag-Russia.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzIzd0w5UUNMdzA3VWljZmt6V3ItempHQ0szSUNVRlRvOW5HYU52VlZvY1ZuU29JSzFDeGJlSmVZdHFyWjYxNkdoUUpINUw3TmxZN3hWWnQ1bVNxb2k2Y2NxTHIxcV93M0stRHVtb0NhNW1ibXFleV93dXU3amFDODNR?oc=5",
+        "hook": "Wait, what is actually happening in this forgotten corner of Russia?! 😳 Things are suddenly boiling over and nobody is talking about it enough.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T17:51:03.242444+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall - CNBC",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzRHJjRTBCcXVBRW9DanRSUWVsTFFacm9UN2cxQ2tkOUEzX0lWTTh6bTNHczhOdkpVcG9wWkthNHdvdVJhTWRJNjRNQzFGWXEyNjBLaEhsQWVsSzdQT2VhRDZKZTB4eFpIOWluUXhzRjhNTmVBamdZS3RR0gF_QVVfeXFMT1JkcmdiRkN0R01lVWEtV0FlTVB4T01wZlBKWmJlNGpGQnMwSklHSVZiWXB5WHhLSS14bnhrUlFEb0YxVXdabk9lc2RpandEa3kySzNwenhscVJUT2FaQjM3MzFmb1lZdGFtY0NYT2szanN4WGpZRjNfVTdtVG9QSQ?oc=5",
+        "hook": "BP just dodged a massive takeover… and now they’re sitting on a huge Iran war windfall. 👀 Here’s what investors are demanding next!",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T17:51:47.549566+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -757,32 +787,6 @@
         "strict_photo": true,
         "prepared_at": "2026-12-13T17:52:39.659359+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Tensions are flaring over an isolated patch of Russian territory in eastern Europe. Here’s why - CNN",
-        "photo_url": "https://cdn.britannica.com/42/3842-050-68EEE2C4/Flag-Russia.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzIzd0w5UUNMdzA3VWljZmt6V3ItempHQ0szSUNVRlRvOW5HYU52VlZvY1ZuU29JSzFDeGJlSmVZdHFyWjYxNkdoUUpINUw3TmxZN3hWWnQ1bVNxb2k2Y2NxTHIxcV93M0stRHVtb0NhNW1ibXFleV93dXU3amFDODNR?oc=5",
-        "hook": "Wait, what is actually happening in this forgotten corner of Russia?! 😳 Things are suddenly boiling over and nobody is talking about it enough.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T17:51:03.242444+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall - CNBC",
-        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzRHJjRTBCcXVBRW9DanRSUWVsTFFacm9UN2cxQ2tkOUEzX0lWTTh6bTNHczhOdkpVcG9wWkthNHdvdVJhTWRJNjRNQzFGWXEyNjBLaEhsQWVsSzdQT2VhRDZKZTB4eFpIOWluUXhzRjhNTmVBamdZS3RR0gF_QVVfeXFMT1JkcmdiRkN0R01lVWEtV0FlTVB4T01wZlBKWmJlNGpGQnMwSklHSVZiWXB5WHhLSS14bnhrUlFEb0YxVXdabk9lc2RpandEa3kySzNwenhscVJUT2FaQjM3MzFmb1lZdGFtY0NYT2szanN4WGpZRjNfVTdtVG9QSQ?oc=5",
-        "hook": "BP just dodged a massive takeover… and now they’re sitting on a huge Iran war windfall. 👀 Here’s what investors are demanding next!",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T17:51:47.549566+00:00"
-      }
     ]
   },
   "photo_sources": {
@@ -796,14 +800,24 @@
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
+    "wikimedia": {
+      "success": 76,
+      "failures": 47,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-13T14:20:26.192175+00:00",
+      "disabled_until": "2026-12-14T14:20:26.192188+00:00",
+      "status": "disabled"
+    },
+    "og_image": {
       "success": 10,
-      "failures": 635,
-      "consecutive": 33,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-13T03:39:50.509722+00:00",
-      "last_check": "2026-12-13T17:52:18.847795+00:00",
-      "disabled_until": "2026-12-14T06:55:29.075326+00:00",
+      "failures": 24,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T03:39:50.322073+00:00",
+      "last_check": "2026-12-13T17:47:56.902831+00:00",
+      "disabled_until": "",
       "status": "down"
     },
     "openverse": {
@@ -816,26 +830,6 @@
       "disabled_until": "",
       "status": "up"
     },
-    "wikimedia": {
-      "success": 76,
-      "failures": 47,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-13T14:20:26.192175+00:00",
-      "disabled_until": "2026-12-14T14:20:26.192188+00:00",
-      "status": "disabled"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "pixabay": {
       "success": 1961,
       "failures": 152,
@@ -844,26 +838,6 @@
       "last_success": "2026-12-12T23:52:52.331166+00:00",
       "last_check": "2026-12-13T03:39:48.608030+00:00",
       "disabled_until": "2026-12-13T23:53:44.528062+00:00",
-      "status": "down"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "og_image": {
-      "success": 10,
-      "failures": 24,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T03:39:50.322073+00:00",
-      "last_check": "2026-12-13T17:47:56.902831+00:00",
-      "disabled_until": "",
       "status": "down"
     },
     "bing": {
@@ -875,6 +849,36 @@
       "last_check": "2026-12-13T17:52:19.691105+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 10,
+      "failures": 635,
+      "consecutive": 33,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-13T03:39:50.509722+00:00",
+      "last_check": "2026-12-13T17:52:18.847795+00:00",
+      "disabled_until": "2026-12-14T06:55:29.075326+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
