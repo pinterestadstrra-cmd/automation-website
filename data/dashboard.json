@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:58:17.586085+00:00",
+  "generated_at": "2026-12-13T03:39:51.462565+00:00",
   "last_run": "2026-12-13T02:55:35.978193+00:00",
   "runs": 721,
   "stats": {
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T09:11:29.601598+06:00",
-        "2026-12-13T09:26:29.601598+06:00",
         "2026-12-13T09:41:29.601598+06:00",
         "2026-12-13T09:56:29.601598+06:00",
-        "2026-12-13T10:11:29.601598+06:00"
+        "2026-12-13T10:11:29.601598+06:00",
+        "2026-12-13T10:26:29.601598+06:00",
+        "2026-12-13T10:41:29.601598+06:00"
       ],
       "next_post_times": [
         "2026-12-13T09:58:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T09:12:41.247471+06:00",
-        "2026-12-13T09:27:41.247471+06:00",
         "2026-12-13T09:42:41.247471+06:00",
         "2026-12-13T09:57:41.247471+06:00",
-        "2026-12-13T10:12:41.247471+06:00"
+        "2026-12-13T10:12:41.247471+06:00",
+        "2026-12-13T10:27:41.247471+06:00",
+        "2026-12-13T10:42:41.247471+06:00"
       ],
       "next_post_times": [
         "2026-12-13T09:55:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-13T09:13:17.371687+06:00",
-        "2026-12-13T09:28:17.371687+06:00",
         "2026-12-13T09:43:17.371687+06:00",
         "2026-12-13T09:58:17.371687+06:00",
-        "2026-12-13T10:13:17.371687+06:00"
+        "2026-12-13T10:13:17.371687+06:00",
+        "2026-12-13T10:28:17.371687+06:00",
+        "2026-12-13T10:43:17.371687+06:00"
       ],
       "next_post_times": [
         "2026-12-13T12:07:00+06:00",
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -364,10 +364,10 @@
       "name": "og_image",
       "label": "Article og:image",
       "status": "up",
-      "success": 9,
+      "success": 10,
       "failures": 23,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-12T03:23:06.534346+00:00",
+      "last_success": "2026-12-13T03:39:50.322073+00:00",
       "disabled_until": ""
     },
     {
@@ -375,7 +375,7 @@
       "label": "Pixabay",
       "status": "disabled",
       "success": 1961,
-      "failures": 151,
+      "failures": 152,
       "last_error": "HTTP 400",
       "last_success": "2026-12-12T23:52:52.331166+00:00",
       "disabled_until": "2026-12-13T23:53:44.528062+00:00"
@@ -395,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 71,
-      "failures": 43,
+      "failures": 44,
       "last_error": "HTTP 429",
       "last_success": "2026-12-10T10:49:51.904444+00:00",
       "disabled_until": "2026-12-13T13:33:00.345369+00:00"
@@ -404,30 +404,30 @@
       "name": "openverse",
       "label": "Openverse",
       "status": "up",
-      "success": 1691,
+      "success": 1692,
       "failures": 29,
       "last_error": "HTTP 500",
-      "last_success": "2026-12-13T02:58:05.897458+00:00",
+      "last_success": "2026-12-13T03:39:49.752336+00:00",
       "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 2097,
+      "success": 2098,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-13T02:58:06.182636+00:00",
+      "last_success": "2026-12-13T03:39:50.049062+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 2098,
+      "success": 2099,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-13T02:58:06.014420+00:00",
+      "last_success": "2026-12-13T03:39:49.897820+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 9,
+      "status": "up",
+      "success": 10,
       "failures": 602,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-11T03:34:03.565829+00:00",
-      "disabled_until": "2026-12-13T06:30:36.950437+00:00"
+      "last_success": "2026-12-13T03:39:50.509722+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-12T03:23:04.295513+00:00",
+  "photo_sources_checked_at": "2026-12-13T03:39:48.431919+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2026-12-13T02:55:35.980250+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-13T03:39:51.463252+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +473,103 @@
     "open": false
   },
   "trending": [
-    "Male characters who aren't toxic",
-    "Describe your accent prompt",
     "Russ Vought threatens Minnesota actions",
-    "Jake Lang chased out of Milwaukee",
-    "Home Christmas tree decorating",
-    "Heisman Trophy ceremony",
-    "OpenAI launches GPT-6.3 Astra",
+    "Describe your accent prompt",
+    "Putin agrees to holiday ceasefire",
+    "Male characters who aren't toxic",
+    "Al Leong dies at 74",
     "Influencers and vitamin K shot refusals",
-    "Advent calendar day 12",
-    "Dow falls below 50,000"
+    "Heisman Trophy ceremony",
+    "Boreen daily trivia scores",
+    "Unseasonably warm December weather",
+    "Global temperature tops 2C in November"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-13T03:39:51.315007+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-13T03:39:51.314458+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-13T03:39:51.313920+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-13T03:39:51.313372+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-13T03:39:51.312854+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-13T03:39:51.312278+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-13T03:39:51.311760+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-13T03:39:51.311198+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-13T03:39:51.310591+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-13T03:39:51.309386+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-13T03:39:50.687530+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-13T03:39:50.509745+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-13T02:58:17.588448+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Male characters who aren't toxic\", 'Describe your accent prompt', 'Russ Vought threatens Minnesota actions', 'Jake Lang chased out of Milwaukee', 'Home Christmas tree decorating']",
+      "created_at": "2026-12-13T02:58:17.581819+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -694,90 +784,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://live.staticflickr.com/65535/52567642858_6f32234933_b.jpg (page: https://www.flickr.com/photos/144614754@N02/52567642858 | Hubble Homes in on a Celestial Fireworks D - only 0 of 12 key entities in the source page)",
       "created_at": "2026-12-13T02:58:05.577267+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://live.staticflickr.com/54/118038398_7b4d325fa9_b.jpg (page: https://www.flickr.com/photos/74708580@N00/118038398 | Standrecht - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:05.575106+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://live.staticflickr.com/5053/5474274669_db54e7f036_b.jpg (page: https://www.flickr.com/photos/35742910@N05/5474274669 | 31/365 Lets go Lightpainting ! - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:05.572810+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://live.staticflickr.com/8096/8395755688_ff663ff78d_b.jpg (page: https://www.flickr.com/photos/72530635@N06/8395755688 | 017 / 365 - Spoon and Fork // Löffel und Gab - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:05.570846+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://live.staticflickr.com/2745/4375617052_f87a830bb5_b.jpg (page: https://www.flickr.com/photos/39415781@N06/4375617052 | Hall Green Church from the snowy dual carria - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:05.568727+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'US Dems make'",
-      "created_at": "2026-12-13T02:58:05.564985+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'US Dems make'",
-      "created_at": "2026-12-13T02:58:05.443155+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'US Dems make'",
-      "created_at": "2026-12-13T02:58:04.323197+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://i.pinimg.com/originals/34/23/09/342309bf570c6e7a2cf215ac26c85ef9.jpg (page: Couple tattoos | Cuff tattoo wrist, Roman numeral tattoo arm, Crown ... - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:04.132257+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'US Dems make last minute'",
-      "created_at": "2026-12-13T02:58:04.128583+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'US Dems make last minute'",
-      "created_at": "2026-12-13T02:58:04.005359+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'US Dems make last minute'",
-      "created_at": "2026-12-13T02:58:03.869282+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://static.boredpanda.com/blog/wp-content/uploads/2026/05/funny-cute-pics-soft-cat-memes-part-2- (page: https://www.rd.com/list/hilarious-cat-memes-youll-laugh-at-every-time/ | 45 Viral Cat Memes That Per - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:03.575756+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://s.yimg.com/lo/mysterio/api/9356f91a7dd152637be7e75232d08b5836d5af1e0d047524b226a942b38b994c/ (page: https://www.boredpanda.com/funny-cute-pics-soft-cat-memes-part-2/?page=2 | 30+ Cat Memes For Pet Par - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:03.573971+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US Dems make last-minute push to stop Iran war fun'): https://static.boredpanda.com/blog/wp-content/uploads/2025/10/funny-cat-memes-meovvmaster-fb-68ea444 (page: https://www.yahoo.com/lifestyle/pets-animals/articles/30-cat-memes-pet-parents-163000382.html | 78 C - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-13T02:58:03.572010+00:00",
       "card": ""
     }
   ]

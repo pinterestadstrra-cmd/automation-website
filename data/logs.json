@@ -1,6 +1,78 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-13T03:39:51.315007+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-13T03:39:51.314458+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-13T03:39:51.313920+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-13T03:39:51.313372+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-13T03:39:51.312854+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-13T03:39:51.312278+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-13T03:39:51.311760+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-13T03:39:51.311198+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-13T03:39:51.310591+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-13T03:39:51.309386+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-13T03:39:50.687530+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-13T03:39:50.509745+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-13T02:58:17.588448+00:00",
     "card": ""
@@ -2925,78 +2997,6 @@
     "level": "info",
     "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://thewhistler.ng/wp-content/uploads/2019/01/House-of-Representatives-Congress.-1.jpg (page: https://news.usni.org/2018/06/15/report-congress-committee-foreign-investment-united-states-2 | US C - only 1 of 10 key entities in the source page)",
     "created_at": "2026-12-12T23:53:50.515721+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://www.brookings.edu/wp-content/uploads/2016/06/congress001_original-1.jpg (page: https://thewhistler.ng/us-congress-warns-apc-pdp-others-against-campaign-of-hate-incitement/ | What  - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-12T23:53:50.514021+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://live.staticflickr.com/7451/10860711424_d0ac73f72c_b.jpg (page: https://www.flickr.com/photos/23165290@N00/10860711424 | Swift Boat PCF-1 - Washington Navy Yard - W - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-12T23:53:50.512286+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://live.staticflickr.com/69/215409098_9e1a920c35_b.jpg (page: https://www.flickr.com/photos/65193799@N00/215409098 | Gen. Adolphus Greely - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-12T23:53:50.510680+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://live.staticflickr.com/716/23524500470_f57987280f_b.jpg (page: https://www.flickr.com/photos/35759981@N08/23524500470 | New Zealand Expeditionary Attestation Form - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-12T23:53:50.508941+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://live.staticflickr.com/153/359047222_c185b2deee_b.jpg (page: https://www.flickr.com/photos/65193799@N00/359047222 | Alexander Hamilton - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-12T23:53:50.507154+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://live.staticflickr.com/3404/3435081651_7135c4a186_b.jpg (page: https://www.flickr.com/photos/22714323@N06/3435081651 | Ethan Allen, Vermonter and Revolutionary War - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-12T23:53:50.505347+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Congress rejects War'",
-    "created_at": "2026-12-12T23:53:50.502103+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Congress rejects War'",
-    "created_at": "2026-12-12T23:53:50.329813+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "openverse: 5 result(s) for 'Congress rejects War'",
-    "created_at": "2026-12-12T23:53:50.161111+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock agency in image URL/filename): https://www.tripsavvy.com/thmb/V8G6PLyI3mbufSUrP2aLgJewaCQ=/2139x1403/filters:fill(auto,1)/GettyImag",
-    "created_at": "2026-12-12T23:53:49.983629+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.tripsavvy.com/thmb/V8G6PLyI3mbufSUrP2aLgJewaCQ=/2139x1403/filters:fill(auto,1)/GettyImages-10173742-56d8b6395f9b5854a9c50d08.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-12T23:53:49.982148+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Congress rejects ‘War Department,’ Hegseth’s chose'): https://news.usni.org/wp-content/uploads/2018/06/US_Congress_02.jpg (page: https://www.tripsavvy.com/library-of-congress-visitors-information-1038988 | Report to Congress on t - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-12T23:53:49.980604+00:00",
     "card": ""
   }
 ]
