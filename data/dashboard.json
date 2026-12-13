@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T17:52:44.423096+00:00",
-  "last_run": "2026-12-13T17:47:08.332681+00:00",
-  "runs": 739,
+  "generated_at": "2026-12-13T18:25:20.823660+00:00",
+  "last_run": "2026-12-13T18:25:17.623037+00:00",
+  "runs": 740,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T00:05:08.254485+06:00",
-        "2026-12-14T00:20:08.254485+06:00",
         "2026-12-14T00:35:08.254485+06:00",
         "2026-12-14T00:50:08.254485+06:00",
-        "2026-12-14T01:05:08.254485+06:00"
+        "2026-12-14T01:05:08.254485+06:00",
+        "2026-12-14T01:20:08.254485+06:00",
+        "2026-12-14T01:35:08.254485+06:00"
       ],
       "next_post_times": [
-        "2026-12-13T23:55:00+06:00",
         "2026-12-14T01:50:00+06:00",
         "2026-12-14T04:06:00+06:00",
         "2026-12-14T06:01:00+06:00",
-        "2026-12-14T07:56:00+06:00"
+        "2026-12-14T07:56:00+06:00",
+        "2026-12-14T09:51:00+06:00"
       ],
       "success": 20,
       "fail": 180,
@@ -175,18 +175,18 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T00:06:52.638901+06:00",
-        "2026-12-14T00:21:52.638901+06:00",
         "2026-12-14T00:36:52.638901+06:00",
         "2026-12-14T00:51:52.638901+06:00",
-        "2026-12-14T01:06:52.638901+06:00"
+        "2026-12-14T01:06:52.638901+06:00",
+        "2026-12-14T01:21:52.638901+06:00",
+        "2026-12-14T01:36:52.638901+06:00"
       ],
       "next_post_times": [
-        "2026-12-14T00:09:00+06:00",
         "2026-12-14T02:04:00+06:00",
         "2026-12-14T03:59:00+06:00",
         "2026-12-14T05:54:00+06:00",
-        "2026-12-14T08:10:00+06:00"
+        "2026-12-14T08:10:00+06:00",
+        "2026-12-14T10:05:00+06:00"
       ],
       "success": 19,
       "fail": 176,
@@ -247,18 +247,18 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T00:07:44.247839+06:00",
-        "2026-12-14T00:22:44.247839+06:00",
         "2026-12-14T00:37:44.247839+06:00",
         "2026-12-14T00:52:44.247839+06:00",
-        "2026-12-14T01:07:44.247839+06:00"
+        "2026-12-14T01:07:44.247839+06:00",
+        "2026-12-14T01:22:44.247839+06:00",
+        "2026-12-14T01:37:44.247839+06:00"
       ],
       "next_post_times": [
-        "2026-12-13T23:55:00+06:00",
         "2026-12-14T03:51:00+06:00",
         "2026-12-14T08:03:00+06:00",
         "2026-12-14T11:59:00+06:00",
-        "2026-12-14T15:39:00+06:00"
+        "2026-12-14T15:39:00+06:00",
+        "2026-12-14T19:35:00+06:00"
       ],
       "success": 34,
       "fail": 160,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-13T03:39:48.431919+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-13T17:47:08.334390+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-13T18:25:17.624621+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
+    "Gun groups reject Muslim gun rights",
     "Crenshaw backs strikes on Cuba",
-    "Times investigates Epstein's elite network",
-    "Dick Van Dyke turns 101",
-    "NFL Week 14 game previews",
     "Lee Majors dies",
-    "Describe your accent prompt",
+    "Dick Van Dyke turns 101",
     "Home Christmas tree decorating",
+    "Avengers: Doomsday nears release",
+    "Describe your accent prompt",
+    "Advent calendar day 12",
     "OpenAI launches GPT-6.3 Astra",
-    "Male characters who aren't toxic",
-    "Advent calendar day 12"
+    "Unseasonably warm December weather"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-13T18:25:20.624627+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-13T18:25:20.622882+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-13T18:25:20.142778+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-13T18:25:17.625636+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-13T18:25:17.624628+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #740 started (--only blogger)",
+      "created_at": "2026-12-13T18:25:17.623065+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo candidate: 'BP weathered takeover talk. Now investors want to know what ' - skipped (already prepared in the ready queue)",
       "created_at": "2026-12-13T17:52:18.357146+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Tensions are flaring over an isolated patch of Russian terri' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-13T17:52:18.355528+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Democrats split over decision to pass spending bill without ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-13T17:52:18.354004+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine hits back on battlefield while suffering under Russi' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-13T17:52:18.352205+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Five tankers hit mines; Houthi drone downed n' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-13T17:52:18.350231+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Iran war live: Five tankers hit mines; Houthi drone downed n' for card 'bbk177944' (queue now 1)",
-      "created_at": "2026-12-13T17:52:17.786259+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Five tankers hit mines; Houthi drone downed n' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-13T17:52:08.597381+00:00",
       "card": ""
     }
   ]
