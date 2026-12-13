@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 740,
-  "last_run": "2026-12-13T18:25:17.623037+00:00",
+  "runs": 741,
+  "last_run": "2026-12-13T18:46:51.554963+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 20,
+      "success": 21,
       "fail": 180,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-13T17:50:08.254481+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-13T18:46:57.696351+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 176,
+      "fail": 177,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-13T17:51:52.638898+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-13T18:46:59.698892+00:00"
     },
     "bbk177944": {
-      "success": 34,
+      "success": 35,
       "fail": 160,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-13T17:52:44.247836+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-13T18:47:00.935153+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-13T17:50:08.254485+00:00",
+    "Marko XD": "2026-12-13T18:46:57.696355+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-13T17:51:52.638901+00:00",
-    "bbk177944": "2026-12-13T17:52:44.247839+00:00"
+    "Ethan Mendoza": "2026-12-13T18:46:59.698895+00:00",
+    "bbk177944": "2026-12-13T18:47:00.935155+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-13",
-      "count": 11
+      "count": 12
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-13",
-      "count": 11
+      "count": 12
     },
     "bbk177944": {
       "date": "2026-12-13",
-      "count": 11
+      "count": 12
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-13T18:25:17.624621+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-13T18:46:51.556385+00:00"
     }
   ],
   "posted_urls": [],
@@ -645,16 +645,8 @@
       "fails": 1,
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
-    "bbk177944": {
-      "fails": 35,
-      "next_retry": ""
-    },
-    "Marko XD": {
-      "fails": 16,
-      "next_retry": ""
-    },
     "Ethan Mendoza": {
-      "fails": 16,
+      "fails": 17,
       "next_retry": ""
     }
   },
@@ -714,6 +706,32 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+        "photo_url": "https://www.khaama.com/wp-content/uploads/2022/09/US-Ukraine-880x587.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+        "hook": "Ukraine just struck back hard on the frontlines while enduring relentless bombardment. The war is shifting right now—you need to read this.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T17:48:36.751421+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
+        "photo_url": "https://d.ibtimes.com/en/full/4567214/iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
+        "hook": "Major Democratic fracture happening RIGHT NOW over the new spending bill. They just bypassed Iran war limits and party lines are officially shattering. 🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-13T17:50:01.940373+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -765,54 +783,28 @@
         "strict_photo": true,
         "prepared_at": "2026-12-13T17:51:47.549566+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-        "photo_url": "https://www.khaama.com/wp-content/uploads/2022/09/US-Ukraine-880x587.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-        "hook": "Ukraine just struck back hard on the frontlines while enduring relentless bombardment. The war is shifting right now—you need to read this.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T17:48:36.751421+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
-        "photo_url": "https://d.ibtimes.com/en/full/4567214/iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
-        "hook": "Major Democratic fracture happening RIGHT NOW over the new spending bill. They just bypassed Iran war limits and party lines are officially shattering. 🚨",
-        "strict_photo": true,
-        "prepared_at": "2026-12-13T17:50:01.940373+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 10,
-      "failures": 24,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T03:39:50.322073+00:00",
-      "last_check": "2026-12-13T17:47:56.902831+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "pexels": {
-      "success": 0,
+    "google_images": {
+      "success": 2214,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_success": "2026-12-13T17:52:19.506891+00:00",
+      "last_check": "2026-12-13T17:52:19.506903+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
+    },
+    "article_images": {
+      "success": 10,
+      "failures": 635,
+      "consecutive": 33,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-13T03:39:50.509722+00:00",
+      "last_check": "2026-12-13T17:52:18.847795+00:00",
+      "disabled_until": "2026-12-14T06:55:29.075326+00:00",
+      "status": "down"
     },
     "openverse": {
       "success": 1807,
@@ -821,36 +813,6 @@
       "last_error": "HTTP 500",
       "last_success": "2026-12-13T17:52:19.369547+00:00",
       "last_check": "2026-12-13T17:52:19.369559+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 1961,
-      "failures": 152,
-      "consecutive": 4,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-12T23:52:52.331166+00:00",
-      "last_check": "2026-12-13T03:39:48.608030+00:00",
-      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 2214,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-13T17:52:19.506891+00:00",
-      "last_check": "2026-12-13T17:52:19.506903+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -864,6 +826,46 @@
       "disabled_until": "2026-12-14T14:20:26.192188+00:00",
       "status": "disabled"
     },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 1961,
+      "failures": 152,
+      "consecutive": 4,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-12T23:52:52.331166+00:00",
+      "last_check": "2026-12-13T03:39:48.608030+00:00",
+      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 10,
+      "failures": 24,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T03:39:50.322073+00:00",
+      "last_check": "2026-12-13T17:47:56.902831+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
     "bing": {
       "success": 2213,
       "failures": 1,
@@ -873,16 +875,6 @@
       "last_check": "2026-12-13T17:52:19.691105+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "article_images": {
-      "success": 10,
-      "failures": 635,
-      "consecutive": 33,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-13T03:39:50.509722+00:00",
-      "last_check": "2026-12-13T17:52:18.847795+00:00",
-      "disabled_until": "2026-12-14T06:55:29.075326+00:00",
-      "status": "down"
     }
   },
   "posted_photo_urls": [
