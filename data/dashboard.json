@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T03:33:57.238148+00:00",
-  "last_run": "2026-12-14T02:27:29.176704+00:00",
-  "runs": 752,
+  "generated_at": "2026-12-14T04:16:37.517169+00:00",
+  "last_run": "2026-12-14T04:16:31.608881+00:00",
+  "runs": 753,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T09:42:43.607174+06:00",
-        "2026-12-14T09:57:43.607174+06:00",
-        "2026-12-14T10:12:43.607174+06:00",
         "2026-12-14T10:27:43.607174+06:00",
-        "2026-12-14T10:42:43.607174+06:00"
+        "2026-12-14T10:42:43.607174+06:00",
+        "2026-12-14T10:57:43.607174+06:00",
+        "2026-12-14T11:12:43.607174+06:00",
+        "2026-12-14T11:27:43.607174+06:00"
       ],
       "next_post_times": [
-        "2026-12-14T09:51:00+06:00",
         "2026-12-14T12:07:00+06:00",
         "2026-12-14T14:02:00+06:00",
         "2026-12-14T15:57:00+06:00",
-        "2026-12-14T17:52:00+06:00"
+        "2026-12-14T17:52:00+06:00",
+        "2026-12-14T20:02:00+06:00"
       ],
       "success": 21,
       "fail": 186,
@@ -175,18 +175,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T09:42:45.057388+06:00",
-        "2026-12-14T09:57:45.057388+06:00",
-        "2026-12-14T10:12:45.057388+06:00",
         "2026-12-14T10:27:45.057388+06:00",
-        "2026-12-14T10:42:45.057388+06:00"
+        "2026-12-14T10:42:45.057388+06:00",
+        "2026-12-14T10:57:45.057388+06:00",
+        "2026-12-14T11:12:45.057388+06:00",
+        "2026-12-14T11:27:45.057388+06:00"
       ],
       "next_post_times": [
-        "2026-12-14T10:05:00+06:00",
         "2026-12-14T12:00:00+06:00",
         "2026-12-14T13:55:00+06:00",
         "2026-12-14T15:50:00+06:00",
-        "2026-12-14T18:06:00+06:00"
+        "2026-12-14T18:06:00+06:00",
+        "2026-12-14T19:58:00+06:00"
       ],
       "success": 19,
       "fail": 183,
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T09:46:34.385973+06:00",
-        "2026-12-14T10:01:34.385973+06:00",
-        "2026-12-14T10:16:34.385973+06:00",
         "2026-12-14T10:31:34.385973+06:00",
-        "2026-12-14T10:46:34.385973+06:00"
+        "2026-12-14T10:46:34.385973+06:00",
+        "2026-12-14T11:01:34.385973+06:00",
+        "2026-12-14T11:16:34.385973+06:00",
+        "2026-12-14T11:31:34.385973+06:00"
       ],
       "next_post_times": [
         "2026-12-14T11:59:00+06:00",
@@ -303,48 +303,25 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": false,
-      "detail": "no GEMINI_API_KEYS secret"
+      "ok": true,
+      "detail": "10 key(s) configured"
     },
     "groq": {
-      "ok": false,
-      "detail": "no GROQ_API_KEYS secret"
+      "ok": true,
+      "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,16 +432,10 @@
   "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-14T02:27:29.177683+00:00"
-    },
-    {
-      "level": "error",
-      "code": "health",
-      "message": "Gemini keys missing - articles cannot be written",
-      "time": "2026-12-14T03:33:57.240449+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-14T04:16:31.610196+00:00"
     }
   ],
   "dry_run": false,
@@ -473,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Russian flags greet Lavrov in Miami",
-    "MultiPail bucket redesign",
     "Tiffani Amber Thiessen's viral TikTok",
-    "Calls to restrict online sports betting",
-    "Home Christmas tree decorating",
+    "Russian flags greet Lavrov in Miami",
+    "Trump's tense call with Zelensky",
+    "ICE detention and family deportations",
     "Paul Martin dies at 88",
     "Lee Majors dies",
-    "Gun groups reject Muslim gun rights",
     "Influencers and vitamin K shot refusals",
-    "Male characters who aren't toxic"
+    "Male characters who aren't toxic",
+    "Dick Van Dyke turns 101",
+    "Punch the monkey dies"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-14T04:16:37.283231+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-14T04:16:37.281540+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-14T04:16:36.872893+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-14T04:16:31.611324+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-14T04:16:31.610203+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #753 started (--only blogger)",
+      "created_at": "2026-12-14T04:16:31.608902+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
@@ -748,42 +755,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'War'",
       "created_at": "2026-12-14T02:30:34.018976+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'War'",
-      "created_at": "2026-12-14T02:30:33.875392+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'War'",
-      "created_at": "2026-12-14T02:30:32.946280+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Iran War Could Usher in a New Energy World Order -' - trying entity search 'War'",
-      "created_at": "2026-12-14T02:30:32.756386+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://www.mapsofindia.com/world-map/iran/iran-states-and-capital-map.jpg (page: https://commons.wikimedia.org/wiki/File:Un-iran.png | Iran Provinces and Capitals List and Map | Lis - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.755753+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host www.lib.utexas.edu failed recently): https://www.lib.utexas.edu/maps/middle_east_and_asia/iran_rel96.jpg",
-      "created_at": "2026-12-14T02:30:32.755024+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
-      "created_at": "2026-12-14T02:30:32.754305+00:00",
       "card": ""
     }
   ]
