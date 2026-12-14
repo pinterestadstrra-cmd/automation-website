@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T16:52:57.454525+00:00",
-  "last_run": "2026-12-14T16:24:32.299442+00:00",
-  "runs": 764,
+  "generated_at": "2026-12-14T17:39:56.131102+00:00",
+  "last_run": "2026-12-14T17:38:22.721896+00:00",
+  "runs": 765,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T22:54:17.040726+06:00",
-        "2026-12-14T23:09:17.040726+06:00",
-        "2026-12-14T23:24:17.040726+06:00",
-        "2026-12-14T23:39:17.040726+06:00",
-        "2026-12-14T23:54:17.040726+06:00"
+        "2026-12-14T23:54:17.040726+06:00",
+        "2026-12-15T00:09:17.040726+06:00",
+        "2026-12-15T00:24:17.040726+06:00",
+        "2026-12-15T00:39:17.040726+06:00",
+        "2026-12-15T00:54:17.040726+06:00"
       ],
       "next_post_times": [
         "2026-12-15T00:00:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T23:07:52.968374+06:00",
-        "2026-12-14T23:22:52.968374+06:00",
-        "2026-12-14T23:37:52.968374+06:00",
         "2026-12-14T23:52:52.968374+06:00",
-        "2026-12-15T00:07:52.968374+06:00"
+        "2026-12-15T00:07:52.968374+06:00",
+        "2026-12-15T00:22:52.968374+06:00",
+        "2026-12-15T00:37:52.968374+06:00",
+        "2026-12-15T00:52:52.968374+06:00"
       ],
       "next_post_times": [
         "2026-12-15T00:03:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T23:07:57.192009+06:00",
-        "2026-12-14T23:22:57.192009+06:00",
-        "2026-12-14T23:37:57.192009+06:00",
         "2026-12-14T23:52:57.192009+06:00",
-        "2026-12-15T00:07:57.192009+06:00"
+        "2026-12-15T00:07:57.192009+06:00",
+        "2026-12-15T00:22:57.192009+06:00",
+        "2026-12-15T00:37:57.192009+06:00",
+        "2026-12-15T00:52:57.192009+06:00"
       ],
       "next_post_times": [
         "2026-12-15T00:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-14T16:24:32.301572+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-14T17:38:22.723457+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,54 @@
   },
   "trending": [
     "Meta's Project Vellum book scanning",
-    "Upcoming Commander format announcement",
-    "Holy Family ICE detention message",
+    "MultiPail bucket account goes viral",
     "Supreme Court Ten Commandments case",
     "Gun groups reject Muslim gun rights",
-    "Sandy Hook shooting anniversary",
     "Guardian column on Pattinson as Bond",
-    "Unseasonably warm December weather",
-    "Home Christmas tree decorating",
-    "Tiffani Amber Thiessen's viral TikTok"
+    "White House plans to stall Democratic probes",
+    "Badenoch criticizes Burnham's Putin pledge",
+    "Upcoming Commander format announcement",
+    "Avengers: Doomsday nears release",
+    "Unseasonably warm December weather"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-14T17:39:55.973656+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-14T17:39:55.971732+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-14T17:39:55.517633+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-14T17:38:22.724396+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-14T17:38:22.723466+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #765 started (--only blogger)",
+      "created_at": "2026-12-14T17:38:22.721919+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'Russia'",
       "created_at": "2026-12-14T16:51:08.485472+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Russia'",
-      "created_at": "2026-12-14T16:51:08.297885+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Russia'",
-      "created_at": "2026-12-14T16:50:59.126852+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'UK says 'highly likely' Russia will intensify war ' - trying entity search 'Russia'",
-      "created_at": "2026-12-14T16:50:58.957634+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK says 'highly likely' Russia will intensify war '): https://static.vecteezy.com/system/resources/previews/019/050/343/original/united-kingdom-flag-png.p (page: https://www.publicdomainpictures.net/view-image.php?image=327580&picture=nationale-vlag-van-het-vk-h - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-14T16:50:58.955946+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK says 'highly likely' Russia will intensify war '): https://static.vecteezy.com/system/resources/previews/015/309/522/non_2x/united-kingdom-waving-flag- (page: https://fdp.aau.edu.et/ipa/bandeira-do-united-kingdom.html | Uk Flag Png PNGs for Free Download - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-14T16:50:58.953965+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK says 'highly likely' Russia will intensify war '): https://4kwallpapers.com/images/wallpapers/british-flag-union-3840x2160-9445.jpg (page: https://www.vecteezy.com/free-png/uk-flag-png | Great Britain National Judo Team: Overview and Inter - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-14T16:50:58.952084+00:00",
       "card": ""
     }
   ]
