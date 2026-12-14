@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 771,
-  "last_run": "2026-12-14T22:02:43.684379+00:00",
+  "runs": 772,
+  "last_run": "2026-12-14T23:22:40.831485+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 21,
-      "fail": 197,
+      "fail": 198,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T21:58:17.023197+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-14T23:22:47.094604+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 194,
+      "fail": 195,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T21:58:19.088317+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-14T23:22:52.851559+00:00"
     },
     "bbk177944": {
       "success": 38,
-      "fail": 174,
+      "fail": 175,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T21:59:41.232879+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-14T23:22:55.551077+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-14T21:58:17.023201+00:00",
+    "Marko XD": "2026-12-14T23:22:47.094606+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-14T21:58:19.088320+00:00",
-    "bbk177944": "2026-12-14T21:59:41.232881+00:00"
+    "Ethan Mendoza": "2026-12-14T23:22:52.851561+00:00",
+    "bbk177944": "2026-12-14T23:22:55.551078+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-14",
-      "count": 10
+      "count": 11
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-14",
-      "count": 10
+      "count": 11
     },
     "bbk177944": {
       "date": "2026-12-14",
-      "count": 10
+      "count": 11
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-14T22:02:43.686491+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-14T23:22:40.832429+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 34,
+      "fails": 35,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -714,6 +714,20 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran live updates: Kuwait's army reports fresh drone attacks - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://www.wideworldtrips.com/wp-content/uploads/2020/12/sightseeing-in-kuwait-city.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Kuwait",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUhhLUhMVHFrRjdMTGp1b1NOS1RJd3lxanl0RDRqeElEd3JweElQbnFWV1BFN3BXbzJKcWQ0R2RnZFMycGtzSEY0RDB1MV9NQmFKVUZIQWdMZG9LZl9zOHdSRkRuc0lwZjltOXhwcTRMUjZUVU4wS1hpTzk1N0Nic29kVTlHdWc4b01Dc2Q4MzYwSHJQdjlHbXQzSkFVT0xpdHFLbTU3UTdUNlg3SUgyc9IBtgFBVV95cUxOOE9YSS16akNNT0txOWVxY0FyN0ZNTHlLQnpLTm9tSnZuanFvTDlQWFNoRWhmX0xxT2ZYSjBVSG83TTFoZmgzMUNwM0xVRjRtSnZQeWhQT1k3OUgyZVd5R0haVmkwdHItcFBLLURmeDUzZldKY1RTUVBSUnJJZjB0TExNT01wV29YNjBNU0l0QXpPMzVpYlRjMVY2YUgxZ3VWNjhsRDZwT0VQNDRWSV9wVmNTTGdQQQ?oc=5",
+        "hook": "🚨 This is escalating fast. Kuwait just reported fresh drone attacks. Everything we know right now:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T20:58:08.845442+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -738,32 +752,6 @@
         "hook": "Wait, did this *actually* just happen?! Russia just agreed to a surprise holiday pause in Ukraine. This changes everything.",
         "strict_photo": true,
         "prepared_at": "2026-12-14T20:56:13.298077+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war - The Guardian",
-        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Anthony_Albanese_portrait_%28cropped%29.jpg",
-        "photo_source": "openverse",
-        "photo_alt": "Anthony Albanese portrait (cropped)",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQlpSSkYyalBmQnBlMHJlQ1NDekViX0YtMDJySF9GZ2xBRU9yRlZDRXR6YU8tbDZzRnRvNXhGQzZfYVVEOW4yTjl6UmxQOWoyRUpWYkdmanEyeWlFaVVadURBcEkzWUppYUE0RllZdkR4eGRNdWlOWHVhb0x5WnBqUm44bjNwb2p3Wi1zbVBaNzJ1V25MbmZqXy16REEtYUJaVjdiNHFXZFhuNXBCVFVIa3hYb2JvWmN3VE4wTjJuczVQMXRfc3NoTDNjbTZKc0ZBXzJuWVJlNzJFakpB?oc=5",
-        "hook": "Albanese just dropped the hammer on Putin at the G20! 🇦🇺💥 \"It needs to end now.\" The pressure is officially reaching boiling point. You won't believe who else just joined the chorus.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-14T20:56:59.418288+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran live updates: Kuwait's army reports fresh drone attacks - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "https://www.wideworldtrips.com/wp-content/uploads/2020/12/sightseeing-in-kuwait-city.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Kuwait",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUhhLUhMVHFrRjdMTGp1b1NOS1RJd3lxanl0RDRqeElEd3JweElQbnFWV1BFN3BXbzJKcWQ0R2RnZFMycGtzSEY0RDB1MV9NQmFKVUZIQWdMZG9LZl9zOHdSRkRuc0lwZjltOXhwcTRMUjZUVU4wS1hpTzk1N0Nic29kVTlHdWc4b01Dc2Q4MzYwSHJQdjlHbXQzSkFVT0xpdHFLbTU3UTdUNlg3SUgyc9IBtgFBVV95cUxOOE9YSS16akNNT0txOWVxY0FyN0ZNTHlLQnpLTm9tSnZuanFvTDlQWFNoRWhmX0xxT2ZYSjBVSG83TTFoZmgzMUNwM0xVRjRtSnZQeWhQT1k3OUgyZVd5R0haVmkwdHItcFBLLURmeDUzZldKY1RTUVBSUnJJZjB0TExNT01wV29YNjBNU0l0QXpPMzVpYlRjMVY2YUgxZ3VWNjhsRDZwT0VQNDRWSV9wVmNTTGdQQQ?oc=5",
-        "hook": "🚨 This is escalating fast. Kuwait just reported fresh drone attacks. Everything we know right now:",
-        "strict_photo": true,
-        "prepared_at": "2026-12-14T20:58:08.845442+00:00"
       }
     ],
     "bbk177944": [
@@ -794,36 +782,6 @@
     ]
   },
   "photo_sources": {
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "wikimedia": {
-      "success": 76,
-      "failures": 51,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-14T14:45:18.850914+00:00",
-      "disabled_until": "2026-12-15T14:45:18.850926+00:00",
-      "status": "disabled"
-    },
-    "openverse": {
-      "success": 2024,
-      "failures": 30,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-14T21:59:16.122498+00:00",
-      "last_check": "2026-12-14T21:59:16.122515+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "pixabay": {
       "success": 2188,
       "failures": 162,
@@ -834,13 +792,43 @@
       "disabled_until": "",
       "status": "up"
     },
-    "google_images": {
-      "success": 2432,
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-14T21:59:16.301327+00:00",
-      "last_check": "2026-12-14T21:59:16.301343+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 11,
+      "failures": 26,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-14T03:33:56.156204+00:00",
+      "last_check": "2026-12-14T16:31:53.568046+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 2024,
+      "failures": 30,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-14T21:59:16.122498+00:00",
+      "last_check": "2026-12-14T21:59:16.122515+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -854,6 +842,16 @@
       "disabled_until": "2026-12-15T04:17:57.835066+00:00",
       "status": "down"
     },
+    "google_images": {
+      "success": 2432,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-14T21:59:16.301327+00:00",
+      "last_check": "2026-12-14T21:59:16.301343+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "bing": {
       "success": 2431,
       "failures": 1,
@@ -864,25 +862,15 @@
       "disabled_until": "",
       "status": "up"
     },
-    "og_image": {
-      "success": 11,
-      "failures": 26,
-      "consecutive": 2,
+    "wikimedia": {
+      "success": 76,
+      "failures": 51,
+      "consecutive": 3,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-14T03:33:56.156204+00:00",
-      "last_check": "2026-12-14T16:31:53.568046+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-14T14:45:18.850914+00:00",
+      "disabled_until": "2026-12-15T14:45:18.850926+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
