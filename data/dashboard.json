@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T06:24:04.815390+00:00",
-  "last_run": "2026-12-14T06:20:51.364250+00:00",
-  "runs": 754,
+  "generated_at": "2026-12-14T06:36:26.324331+00:00",
+  "last_run": "2026-12-14T06:36:21.455637+00:00",
+  "runs": 755,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T12:35:58.749940+06:00",
         "2026-12-14T12:50:58.749940+06:00",
         "2026-12-14T13:05:58.749940+06:00",
         "2026-12-14T13:20:58.749940+06:00",
-        "2026-12-14T13:35:58.749940+06:00"
+        "2026-12-14T13:35:58.749940+06:00",
+        "2026-12-14T13:50:58.749940+06:00"
       ],
       "next_post_times": [
         "2026-12-14T14:02:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T12:36:01.341901+06:00",
         "2026-12-14T12:51:01.341901+06:00",
         "2026-12-14T13:06:01.341901+06:00",
         "2026-12-14T13:21:01.341901+06:00",
-        "2026-12-14T13:36:01.341901+06:00"
+        "2026-12-14T13:36:01.341901+06:00",
+        "2026-12-14T13:51:01.341901+06:00"
       ],
       "next_post_times": [
         "2026-12-14T13:55:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-14T06:20:51.365620+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-14T06:36:21.456867+00:00"
     }
   ],
   "dry_run": false,
@@ -470,16 +447,64 @@
     "Tiffani Amber Thiessen's viral TikTok",
     "Viral bucket meme",
     "MultiPail bucket account goes viral",
-    "Trump's tense call with Zelensky",
     "Russia's war in Ukraine",
     "Paul Martin dies at 88",
     "Lee Majors dies",
     "Gun groups reject Muslim gun rights",
     "Influencers and vitamin K shot refusals",
+    "Times investigates Epstein's elite network",
     "Male characters who aren't toxic"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-14T06:36:26.046032+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-14T06:36:26.044109+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-14T06:36:25.798616+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-14T06:36:21.457871+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-14T06:36:21.456872+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #755 started (--only blogger)",
+      "created_at": "2026-12-14T06:36:21.455656+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-14T06:24:04.817362+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Tiffani Amber Thiessen's viral TikTok\", 'Viral bucket meme', 'MultiPail bucket account goes viral', \"Trump's tense call with Zelensky\", \"Russia's war in Ukraine\"]",
+      "created_at": "2026-12-14T06:24:04.812304+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Gold Star family demands answers on Iranian attack'): https://pixabay.com/get/g80d7f585d792826fed2e43bfaa767608bb8e9e7bb3d540b4cfe45b49a657acdb5a9bb334b6b (page: https://pixabay.com/photos/pointing-finger-gesture-4190930/ | pointing, finger, gesture, index finge - only 0 of 12 key entities in the source page)",
       "created_at": "2026-12-14T06:23:34.688161+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Gold family demands'",
-      "created_at": "2026-12-14T06:23:34.685599+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Gold family demands'",
-      "created_at": "2026-12-14T06:23:34.304801+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Gold family demands'",
-      "created_at": "2026-12-14T06:23:34.176842+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Gold family demands'",
-      "created_at": "2026-12-14T06:23:33.611394+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Gold Star family demands answers on Iranian attack'): https://headlineusa.com/wp-content/uploads/2025/08/Iran-Using-Gold-to-Support-Its-Economy-in-the-Mid (page: https://www.timesofisrael.com/why-has-irans-investment-gold-rush-been-so-slow-to-emerge/ | Iran Usin - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-14T06:23:33.338558+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://firstgold.com.au/wp-content/uploads/2026/01/Gold-as-Safe-Haven-Demand-Builds-1024x683.png",
-      "created_at": "2026-12-14T06:23:33.337259+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://firstgold.com.au/wp-content/uploads/2026/01/Gold-as-Safe-Haven-Demand-Builds-1024x683.png REJECTED topic_mismatch",
-      "created_at": "2026-12-14T06:23:33.335919+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Gold Star family demands answers on Iranian attack' (The image is an AI-generated graphic illustrating geopolitical conflict and gold prices, not a photograph depicting the specific Gold Star family or U)",
-      "created_at": "2026-12-14T06:23:33.282810+00:00",
       "card": ""
     }
   ]
