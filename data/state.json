@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 753,
-  "last_run": "2026-12-14T04:16:31.608881+00:00",
+  "last_run": "2026-12-14T04:16:09.329136+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 21,
-      "fail": 186,
+      "fail": 187,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T02:27:43.607172+00:00"
+      "last_run": "2026-12-14T04:18:15.867032+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 183,
+      "fail": 184,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T02:27:45.057386+00:00"
+      "last_run": "2026-12-14T04:19:42.559267+00:00"
     },
     "bbk177944": {
       "success": 37,
-      "fail": 164,
+      "fail": 165,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T02:31:34.385972+00:00"
+      "last_run": "2026-12-14T04:19:44.522390+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-14T02:27:43.607174+00:00",
+    "Marko XD": "2026-12-14T04:18:15.867035+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-14T02:27:45.057388+00:00",
-    "bbk177944": "2026-12-14T02:31:34.385973+00:00"
+    "Ethan Mendoza": "2026-12-14T04:19:42.559273+00:00",
+    "bbk177944": "2026-12-14T04:19:44.522396+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-14T04:16:31.610196+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-14T04:16:09.330808+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -739,6 +739,58 @@
         "strict_photo": true,
         "prepared_at": "2026-12-14T02:31:32.329174+00:00"
       }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: IRGC says 5 tankers hit mines; 2 children killed in Yemen - Al Jazeera",
+        "photo_url": "https://www.abbreviationfinder.org/wp-content/uploads/2019/07/Map-of-Yemen.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Yemen",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGlfdDBVZndlLVFaSHNnZnpUSWFOQVZCMFdtV0lERXZVUnVCaDgyLUZHWEVyMGh4c1RGN1R0UmtZN3dMWHp4WmlWcXZzcmVEOUk1eVlKY1pCODBQa3dpTVBpS1R6MmlhTXlPQzQyczE0NVFLNDZ3UjQxWlNyZTBES1R3cXBJa2JiQzVtRjZybDVVcURWVExiYnBJNXM5MXlQeXNtNXhxaUFuNHh3eUI3Z2lsVTFNMkQ2ZVQ3cNIBwgFBVV95cUxPU1h3N1FHRFE0ajNFT25ubEh5QWZDTDQxU3JUNkdDNzhjYWZ5MzA5ekJaaEx3Y3ZVcXJiVDFzVGNmSWhOWnBYYUlLLWtsbEtvS1RMa1hxZVo5Wm44N2pzMWNyTVhVZkxZSFJvUWI0a1g2dGdDeXVvbzZYSGIwS2c0NGthTktOa2wxXzktRFd0Q3p0MHBCRnVpMlAtRUlZRWltLTdMZnJDUkg3R01YVGpSbEZOdm1aM3puN2kxSDdRV09OZw?oc=5",
+        "hook": "The IRGC just confirmed 5 tankers hit mines, and devastating news is coming out of Yemen. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T04:19:01.037381+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’ - Al Jazeera",
+        "photo_url": "https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/assets/v3/editorial/9/3e/93ed22da-f11c-5baf-abe8-091ae7a99508/6b1d89ccdad0a.image.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0VfNnJnbFRwc3Zjd2ljMEhDYU9vWU1MUUdWcm0tOHQ5MmR5VjlxdE9NaElYSGVWV3F0VFpHLTRfdmxKREc1YWpnYjczZklyaUlWVDQwMUkxbUgyRFJDa3Rkb0xGc1NjeGV2Mmh0QzJoeTlPMW9pc2pxNEFvMkV5Q0FqNDMwQ1FVMEdqa1YxZTQ0cmxuQnJQS2p6bmtVeTdfLUt5ejJTRV8yWlBOb2M5SWhXOVh5RkQ0bUp0ZW5n0gHDAUFVX3lxTE8waWtGbXo2a0Rza0RHd3dGMENuT1N4ODNDajBQYmxBTDhfc3hnMVNJVnVWZHBlWUJ3SzREZUxYUURBaWdJYjMwejZOYWdTMm9Kb2tKUWFaTXlIS01xRXVDUV9ha3V5bGY4dEFUT21RTkphN0NNNGZJNU1WSnp1c1QyYk9FbllIbkNRZGdFTFBfNzM0QXhUZW1MUTdsZ2NfcHh5RUdlYkVsY1Jrd2NkMjFhOURtb051YkljQk5SUmFfTWR4MA?oc=5",
+        "hook": "Donald Trump just dropped a massive warning on Iran, saying the US \"may go offensive\" and \"finish it all off.\" This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T04:19:39.610925+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "USA political news",
+        "headline": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
+        "photo_url": "https://d.newsweek.com/en/full/2427144/president-joe-biden.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+        "hook": "The 2026 battle for Congress has officially begun! 🚨 New polls and data just dropped and the shifting maps are wild. Everything you thought you knew about the midterms is changing right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T04:16:44.768039+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+        "photo_url": "https://civilisable.com/wp-content/uploads/2024/02/Traditional-Russian-Clothing-25.2.2024.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+        "hook": "The battlefield just shifted. Ukraine is striking back hard while enduring a brutal barrage of Russian attacks. You need to read this update right now:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T04:18:13.762138+00:00"
+      }
     ]
   },
   "photo_sources": {
@@ -752,13 +804,43 @@
       "disabled_until": "",
       "status": "up"
     },
-    "google_images": {
-      "success": 2299,
+    "pexels": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-14T03:33:55.867872+00:00",
-      "last_check": "2026-12-14T03:33:55.867886+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 2049,
+      "failures": 156,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-14T04:19:06.595146+00:00",
+      "last_check": "2026-12-14T04:19:06.595156+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 1909,
+      "failures": 29,
+      "consecutive": 0,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-14T04:19:08.877077+00:00",
+      "last_check": "2026-12-14T04:19:08.877090+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 2315,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-14T04:19:09.232973+00:00",
+      "last_check": "2026-12-14T04:19:09.232985+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -772,46 +854,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 11,
-      "failures": 661,
-      "consecutive": 0,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-14T03:33:56.193255+00:00",
-      "last_check": "2026-12-14T03:33:56.193266+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2026,
-      "failures": 156,
-      "consecutive": 1,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-14T02:30:32.946215+00:00",
-      "last_check": "2026-12-14T03:33:54.982849+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 1892,
-      "failures": 29,
-      "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-14T03:33:55.726026+00:00",
-      "last_check": "2026-12-14T03:33:55.726041+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "wikimedia": {
       "success": 76,
       "failures": 48,
@@ -822,13 +864,23 @@
       "disabled_until": "2026-12-14T14:20:26.192188+00:00",
       "status": "down"
     },
-    "bing": {
-      "success": 2298,
-      "failures": 1,
+    "article_images": {
+      "success": 11,
+      "failures": 666,
+      "consecutive": 5,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-14T03:33:56.193255+00:00",
+      "last_check": "2026-12-14T04:19:02.922947+00:00",
+      "disabled_until": "2026-12-15T04:17:57.835066+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 2316,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-14T03:33:55.970245+00:00",
-      "last_check": "2026-12-14T03:33:55.970260+00:00",
+      "last_error": "",
+      "last_success": "2026-12-14T04:19:09.092747+00:00",
+      "last_check": "2026-12-14T04:19:09.092756+00:00",
       "disabled_until": "",
       "status": "up"
     }
