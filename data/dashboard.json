@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T12:51:25.468007+00:00",
-  "last_run": "2026-12-14T12:44:52.896877+00:00",
-  "runs": 760,
+  "generated_at": "2026-12-14T13:54:32.977053+00:00",
+  "last_run": "2026-12-14T13:54:27.727620+00:00",
+  "runs": 761,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T19:02:59.725169+06:00",
-        "2026-12-14T19:17:59.725169+06:00",
-        "2026-12-14T19:32:59.725169+06:00",
-        "2026-12-14T19:47:59.725169+06:00",
-        "2026-12-14T20:02:59.725169+06:00"
+        "2026-12-14T20:02:59.725169+06:00",
+        "2026-12-14T20:17:59.725169+06:00",
+        "2026-12-14T20:32:59.725169+06:00",
+        "2026-12-14T20:47:59.725169+06:00",
+        "2026-12-14T21:02:59.725169+06:00"
       ],
       "next_post_times": [
         "2026-12-14T20:02:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T19:06:22.966923+06:00",
-        "2026-12-14T19:21:22.966923+06:00",
-        "2026-12-14T19:36:22.966923+06:00",
-        "2026-12-14T19:51:22.966923+06:00",
-        "2026-12-14T20:06:22.966923+06:00"
+        "2026-12-14T20:06:22.966923+06:00",
+        "2026-12-14T20:21:22.966923+06:00",
+        "2026-12-14T20:36:22.966923+06:00",
+        "2026-12-14T20:51:22.966923+06:00",
+        "2026-12-14T21:06:22.966923+06:00"
       ],
       "next_post_times": [
         "2026-12-14T19:58:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T19:06:25.281089+06:00",
-        "2026-12-14T19:21:25.281089+06:00",
-        "2026-12-14T19:36:25.281089+06:00",
-        "2026-12-14T19:51:25.281089+06:00",
-        "2026-12-14T20:06:25.281089+06:00"
+        "2026-12-14T20:06:25.281089+06:00",
+        "2026-12-14T20:21:25.281089+06:00",
+        "2026-12-14T20:36:25.281089+06:00",
+        "2026-12-14T20:51:25.281089+06:00",
+        "2026-12-14T21:06:25.281089+06:00"
       ],
       "next_post_times": [
-        "2026-12-14T19:35:00+06:00",
         "2026-12-15T00:29:00+06:00",
         "2026-12-15T03:32:00+06:00",
         "2026-12-15T07:36:00+06:00",
-        "2026-12-15T11:40:00+06:00"
+        "2026-12-15T11:40:00+06:00",
+        "2026-12-15T16:13:00+06:00"
       ],
       "success": 37,
       "fail": 169,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-14T12:44:52.898501+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-14T13:54:27.729171+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Tony Blair urges data center push",
-    "MultiPail bucket account goes viral",
-    "Tiffani Amber Thiessen's viral TikTok",
-    "Trump's tense call with Zelensky",
     "Trump hosts G20 summit",
-    "Russia's war in Ukraine",
-    "Unseasonably warm December weather",
+    "Trump's tense call with Zelensky",
+    "Russian flags greet Lavrov in Miami",
+    "MultiPail bucket account goes viral",
+    "Tony Blair urges data center push",
     "Viral bucket meme",
-    "Lee Majors dies",
-    "Meta apps hit by outage"
+    "Home Christmas tree decorating",
+    "Unseasonably warm December weather",
+    "Advent calendar days 13 and 14",
+    "Tiffani Amber Thiessen's viral TikTok"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-14T13:54:32.636688+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-14T13:54:32.635026+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-14T13:54:32.390525+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-14T13:54:27.731088+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-14T13:54:27.729180+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #761 started (--only blogger)",
+      "created_at": "2026-12-14T13:54:27.727638+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-14T12:51:25.469622+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Tony Blair urges data center push', 'MultiPail bucket account goes viral', \"Tiffani Amber Thiessen's viral TikTok\", \"Trump's tense call with Zelensky\", 'Trump hosts G20 summit']",
+      "created_at": "2026-12-14T12:51:25.463642+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/2759/4458162935_766967c5f9_b.jpg",
       "created_at": "2026-12-14T12:49:58.205769+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/5589/15147968852_3f9aa97d20_b.jpg",
-      "created_at": "2026-12-14T12:49:58.204575+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=openverse url=https://live.staticflickr.com/5589/15147968852_3f9aa97d20_b.jpg REJECTED download_failed",
-      "created_at": "2026-12-14T12:49:58.203119+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/g22761d005149aebc9837d042153780331cb14f656ae1cc86bc02d2d750f945bbf6052f450eb",
-      "created_at": "2026-12-14T12:49:58.032812+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g22761d005149aebc9837d042153780331cb14f656ae1cc86bc02d2d750f945bbf6052f450ebadde2892323bbbf03d84c66cc87ebd3fc63489114d0c4670af REJECTED topic_mismatch",
-      "created_at": "2026-12-14T12:49:58.031702+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'UK says 'highly likely' Russia will intensify war ' (. The photo shows a cityscape and river in Moscow (specifically the Kotelnicheskaya Embankment Building), which is unrelated to the UK government's st)",
-      "created_at": "2026-12-14T12:49:58.030066+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Russia'",
-      "created_at": "2026-12-14T12:49:54.361608+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Russia'",
-      "created_at": "2026-12-14T12:49:54.159938+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Russia'",
-      "created_at": "2026-12-14T12:49:53.983760+00:00",
       "card": ""
     }
   ]
