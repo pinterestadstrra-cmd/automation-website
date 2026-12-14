@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 761,
-  "last_run": "2026-12-14T13:54:27.727620+00:00",
+  "runs": 762,
+  "last_run": "2026-12-14T14:43:00.273083+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 21,
-      "fail": 191,
+      "fail": 192,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T12:47:59.725165+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-14T14:44:50.515420+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 188,
+      "fail": 189,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T12:51:22.966920+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-14T14:44:58.225991+00:00"
     },
     "bbk177944": {
       "success": 37,
-      "fail": 169,
+      "fail": 170,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-14T12:51:25.281087+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-14T14:50:23.171786+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-14T12:47:59.725169+00:00",
+    "Marko XD": "2026-12-14T14:44:50.515422+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-14T12:51:22.966923+00:00",
-    "bbk177944": "2026-12-14T12:51:25.281089+00:00"
+    "Ethan Mendoza": "2026-12-14T14:44:58.225994+00:00",
+    "bbk177944": "2026-12-14T14:50:23.171789+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-14",
-      "count": 5
+      "count": 6
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-14",
-      "count": 5
+      "count": 6
     },
     "bbk177944": {
       "date": "2026-12-14",
-      "count": 5
+      "count": 6
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-14T13:54:27.729171+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-14T14:43:00.274512+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 28,
+      "fails": 29,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 11,
+      "fails": 12,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Video: Born Into Yemen’s War - The New York Times",
-        "photo_url": "https://www.healthychildren.org/SiteCollectionImagesArticleImages/new-born-baby-with-his-mother.jpg?RenditionID=6",
-        "photo_source": "bing-images",
-        "photo_alt": "Born",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3pmMDZHRFl3b1N1UmtSa0YxMWRsQUJ2anJKOTFSOVdJQzBKVmRBaXc4cUs0SGNQbGdfSTB6UEFFV3puMUtmV21VdHl4V2ZsUEZMRWJfQlJ6SEpWald2WVpkTHo1VkpGVEkwelVoSy1UbmRjY2s2Qkxoc3JZekJsWHlOT1ZKdVd3bGlUbnFCa2d1S2Mwd3Ita2ZTeWdUT2hrejBGZjd1aEN5MGNKN25F?oc=5",
-        "hook": "A whole generation growing up in the crossfire. 💔 This devastating new NYT visual investigation inside Yemen’s war is heartbreaking.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-14T11:00:21.275077+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - ABC News - Breaking News, Latest News and Videos",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnItSEVBaFJaOV9nZW1FazVPT2pic2RlT29vSlhsdGFsaUJhSUxidk10a1c2ZHFwV3FGSWdnU081aENlN1c2NzEyUHNKMU5URDBEb2RRY1V0OWZpb3hCM3dKS3M0TzFFRndQMVFMaHJCM2dJNHdtSTF2bUYzbXRLTHhzMzdjeEZsM2JkT3BxSzZrY3JEOEc5czhOTUlvYU5kbTRYbjlB0gGrAUFVX3lxTE05bFdSdDFMOVAzVTZ1MXR3aGI2NllXNTdib1N4RWN3QVN2NXhQNnZMb3cxQlU3amVkdS1OZTRsZ0Y2MnR3UjVYajUwTWRJVXl4TlpoY2l2cXJzTmtTWjFTdENIOVRkM1k4NnpEVFVTVExaamFhWjNZdHNXUDVWTW54VFJPbFdPSnJKSWwyaUJlaVp3c3pmN1NFRnNmZlBfaG1id0dXNDdkRUxLbw?oc=5",
-        "hook": "UK intel just dropped a massive warning: Russia is gearing up to brutally ramp up attacks on Ukraine... but they're drawing a hard line to avoid a direct war with NATO. 😳📉",
-        "strict_photo": true,
-        "prepared_at": "2026-12-14T11:00:30.685046+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -764,6 +738,32 @@
         "hook": "UK just dropped a chilling warning: Moscow is \"highly likely\" to go all-in on Ukraine and ramp up attacks across Europe. This is escalating fast.",
         "strict_photo": true,
         "prepared_at": "2026-12-14T12:51:19.815590+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms - The Hill",
+        "photo_url": "https://media.wonderwall.com/umcebvyqmj/uploads/2026/12/11/Vance-ZUMAPRESS.COM-MEGA1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Vance",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzdTdDYxRHY3Z1JBeTdGcHc2V1llQ0Rpa0pXa0hLRDRyVUVYUmMxUG84UlNSRlFJdjFIbjA0T2RDOFJtdnVyMXhlaVhTbC1KMVBPS2JPRjdIeXd3czRSYzQ0UWt1RnBfV0VvejdNeUVIRWRjX3RDM0E5MVBsUlVYaU1R0gGHAUFVX3lxTE5SeU16cTZFVlc2c1N0U2IzU0V2Ull1eWZ6Z1pKbGZxYWRJYVU1SHY4VUpmU2JoeTBrYVQyVENxZ3FWbVpWVFg0c1BGSTJ4TmQxRVVFVkd4X2tMaWtrWm9KREQ4eFRLb0lUV2x5TEV6c2dmVFRiVWdTVDFkYjUtZS1SR19SS3VGUQ?oc=5",
+        "hook": "Dan Crenshaw just straight-up said he DOESN",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T14:48:19.002845+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold - The Guardian",
+        "photo_url": "https://pixabay.com/get/g4c6b88ea6e66ba4fc38fde6e60c5a38e3ccf2992091603b6fa12a8b230bcce1e9f5a4d149724db2aa13e6113311d0bb134abb4d27af23aba18786a62f025411b_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1ZIZU0yNjFSRnpoU2JvcGdDcHRYV19vVHVhOEdYTlkzT0xvZi1fTHpxLUNFcGlRMHREdTUtSndsQmFLRUFHc3UzRWNvZnZWckJGMzZZU2RxV01xLVE3eWYzbGJkYno5LUtSYm5xME1MVFRueGtkVV9RaV9neHZ0RkhQYmdldXIxSXhQV0JrWnVzR3JqbjJ5SmhHaXJTajl4THhkVWdSM1p6WG5sODFYSXVNLWRnM1U4bkktMmRQR2xDYmNzUmpoUjJkVnJwQ3JCOGpF?oc=5",
+        "hook": "Zelenskyy just drew a hard line at the G20. Do NOT let Putin back in. The details on this are wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T14:50:15.054098+00:00"
       }
     ],
     "Marko XD": [
@@ -794,65 +794,25 @@
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 2077,
-      "failures": 158,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-14T12:49:53.912387+00:00",
-      "last_check": "2026-12-14T12:49:53.912403+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 2345,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-14T12:49:54.358946+00:00",
-      "last_check": "2026-12-14T12:49:54.358965+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "article_images": {
+      "success": 11,
+      "failures": 680,
+      "consecutive": 19,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-14T03:33:56.193255+00:00",
+      "last_check": "2026-12-14T14:48:20.507347+00:00",
+      "disabled_until": "2026-12-15T04:17:57.835066+00:00",
+      "status": "down"
     },
     "wikimedia": {
       "success": 76,
-      "failures": 48,
-      "consecutive": 4,
+      "failures": 51,
+      "consecutive": 3,
       "last_error": "HTTP 429",
       "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-14T03:33:55.051204+00:00",
-      "disabled_until": "2026-12-14T14:20:26.192188+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "openverse": {
-      "success": 1939,
-      "failures": 29,
-      "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-14T12:49:53.983677+00:00",
-      "last_check": "2026-12-14T12:49:53.983693+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "last_check": "2026-12-14T14:45:18.850914+00:00",
+      "disabled_until": "2026-12-15T14:45:18.850926+00:00",
+      "status": "disabled"
     },
     "og_image": {
       "success": 11,
@@ -864,25 +824,65 @@
       "disabled_until": "",
       "status": "down"
     },
-    "google_images": {
-      "success": 2346,
-      "failures": 0,
+    "openverse": {
+      "success": 1947,
+      "failures": 29,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-14T12:49:54.158279+00:00",
-      "last_check": "2026-12-14T12:49:54.158297+00:00",
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-14T14:48:24.123423+00:00",
+      "last_check": "2026-12-14T14:48:24.123438+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 11,
-      "failures": 678,
-      "consecutive": 17,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-14T03:33:56.193255+00:00",
-      "last_check": "2026-12-14T12:49:42.214115+00:00",
-      "disabled_until": "2026-12-15T04:17:57.835066+00:00",
-      "status": "down"
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "bing": {
+      "success": 2353,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-14T14:48:24.523824+00:00",
+      "last_check": "2026-12-14T14:48:24.523838+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 2354,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-14T14:48:24.252397+00:00",
+      "last_check": "2026-12-14T14:48:24.252412+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 2084,
+      "failures": 159,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-14T14:48:22.841290+00:00",
+      "last_check": "2026-12-14T14:48:22.841304+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
