@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T18:13:01.652057+00:00",
-  "last_run": "2026-12-14T17:59:00.463906+00:00",
-  "runs": 766,
+  "generated_at": "2026-12-14T19:26:13.186155+00:00",
+  "last_run": "2026-12-14T19:26:07.290083+00:00",
+  "runs": 767,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T00:14:06.557408+06:00",
-        "2026-12-15T00:29:06.557408+06:00",
-        "2026-12-15T00:44:06.557408+06:00",
-        "2026-12-15T00:59:06.557408+06:00",
-        "2026-12-15T01:14:06.557408+06:00"
+        "2026-12-15T01:29:06.557408+06:00",
+        "2026-12-15T01:44:06.557408+06:00",
+        "2026-12-15T01:59:06.557408+06:00",
+        "2026-12-15T02:14:06.557408+06:00",
+        "2026-12-15T02:29:06.557408+06:00"
       ],
       "next_post_times": [
         "2026-12-15T02:05:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T00:14:09.074748+06:00",
-        "2026-12-15T00:29:09.074748+06:00",
-        "2026-12-15T00:44:09.074748+06:00",
-        "2026-12-15T00:59:09.074748+06:00",
-        "2026-12-15T01:14:09.074748+06:00"
+        "2026-12-15T01:29:09.074748+06:00",
+        "2026-12-15T01:44:09.074748+06:00",
+        "2026-12-15T01:59:09.074748+06:00",
+        "2026-12-15T02:14:09.074748+06:00",
+        "2026-12-15T02:29:09.074748+06:00"
       ],
       "next_post_times": [
         "2026-12-15T02:08:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T00:28:01.515932+06:00",
-        "2026-12-15T00:43:01.515932+06:00",
-        "2026-12-15T00:58:01.515932+06:00",
-        "2026-12-15T01:13:01.515932+06:00",
-        "2026-12-15T01:28:01.515932+06:00"
+        "2026-12-15T01:28:01.515932+06:00",
+        "2026-12-15T01:43:01.515932+06:00",
+        "2026-12-15T01:58:01.515932+06:00",
+        "2026-12-15T02:13:01.515932+06:00",
+        "2026-12-15T02:28:01.515932+06:00"
       ],
       "next_post_times": [
-        "2026-12-15T00:29:00+06:00",
         "2026-12-15T03:32:00+06:00",
         "2026-12-15T07:36:00+06:00",
         "2026-12-15T11:40:00+06:00",
-        "2026-12-15T16:13:00+06:00"
+        "2026-12-15T16:13:00+06:00",
+        "2026-12-15T20:17:00+06:00"
       ],
       "success": 38,
       "fail": 171,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-14T17:59:00.465873+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-14T19:26:07.291635+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "The Hunt for Gollum teaser trailer",
-    "ECB unveils bird-themed euro banknotes",
     "Badenoch criticizes Burnham's Putin pledge",
-    "Trump urges respect for Putin",
+    "NYT story on online instructor",
+    "Howe, Oklahoma police department resigns",
+    "Melania standing in the middle of nowhere",
     "Vance's kitchen staff Miller joke",
-    "Russia's war in Ukraine",
     "Meta's Project Vellum book scanning",
-    "MultiPail bucket account goes viral",
+    "The Hunt for Gollum teaser trailer",
     "Guardian column on Pattinson as Bond",
+    "ECB unveils bird-themed euro banknotes",
     "Avengers: Doomsday nears release"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-14T19:26:12.990455+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-14T19:26:12.887199+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-14T19:26:12.528961+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-14T19:26:07.292686+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-14T19:26:07.291643+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #767 started (--only blogger)",
+      "created_at": "2026-12-14T19:26:07.290106+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-14T18:13:01.654271+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['The Hunt for Gollum teaser trailer', 'ECB unveils bird-themed euro banknotes', \"Badenoch criticizes Burnham's Putin pledge\", 'Trump urges respect for Putin', \"Vance's kitchen staff Miller joke\"]",
+      "created_at": "2026-12-14T18:13:01.647771+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'Mexico Probes Suspected'",
       "created_at": "2026-12-14T18:11:21.331796+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Mexico Probes Suspected Deceptive Recruitment for '): https://static.vecteezy.com/system/resources/previews/023/022/036/original/mexico-map-with-detail-co (page: https://www.vecteezy.com/vector-art/22668734-map-of-mexico-with-region-names | mapa de méxico con no - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T18:11:21.017590+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Mexico Probes Suspected Deceptive Recruitment for '): https://www.fodors.com/wp-content/uploads/2020/01/SEO_BestBeachesInCancun_shutterstock_556910035.jpg (page: https://es.vecteezy.com/arte-vectorial/23022036-mapa-de-mexico-con-nombre-de-pais-detallado | The 9  - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T18:11:21.015958+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Mexico Probes Suspected Deceptive Recruitment for '): https://wallup.net/wp-content/uploads/2019/09/301147-2000px-flag-of-mexico-1916-1934-svg.jpg (page: https://www.fodors.com/world/mexico-and-central-america/mexico/cancun/experiences/news/the-9-best-be - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T18:11:21.014252+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock agency in image URL/filename): https://www.tripsavvy.com/thmb/3O-tVXOcTt-nYWsqUDeAyDjTqAI=/2121x1413/filters:fill(auto,1)/GettyImag",
-      "created_at": "2026-12-14T18:11:21.012525+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.tripsavvy.com/thmb/3O-tVXOcTt-nYWsqUDeAyDjTqAI=/2121x1413/filters:fill(auto,1)/GettyImages-545489580-e95a1093ff304748b74dbd271a9c818f.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-14T18:11:21.010974+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Mexico Probes Suspected Deceptive Recruitment for '): https://pixabay.com/get/g039eb1986bfcc9998f7c371e39296f5ebe5f0577c525ea5dccd985abe9b9c823f9f7f06de30 (page: https://pixabay.com/photos/map-car-toy-road-trip-ford-bronco-2530069/ | map, car, free wallpaper, fr - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T18:11:21.009227+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Mexico Probes Suspected Deceptive Recruitment'",
-      "created_at": "2026-12-14T18:11:21.005628+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Mexico Probes Suspected Deceptive Recruitment'",
-      "created_at": "2026-12-14T18:11:20.703442+00:00",
       "card": ""
     }
   ]
