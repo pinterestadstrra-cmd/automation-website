@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 763,
-  "last_run": "2026-12-14T15:55:19.601639+00:00",
+  "runs": 764,
+  "last_run": "2026-12-14T16:24:32.299442+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 21,
-      "fail": 192,
+      "fail": 193,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-14T14:44:50.515420+00:00"
+      "last_run": "2026-12-14T16:39:17.040722+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 189,
+      "fail": 190,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-14T14:44:58.225991+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-14T16:52:52.968370+00:00"
     },
     "bbk177944": {
       "success": 37,
-      "fail": 170,
+      "fail": 171,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-14T14:50:23.171786+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-14T16:52:57.192006+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-14T14:44:50.515422+00:00",
+    "Marko XD": "2026-12-14T16:39:17.040726+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-14T14:44:58.225994+00:00",
-    "bbk177944": "2026-12-14T14:50:23.171789+00:00"
+    "Ethan Mendoza": "2026-12-14T16:52:52.968374+00:00",
+    "bbk177944": "2026-12-14T16:52:57.192009+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-14",
-      "count": 6
+      "count": 7
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-14",
-      "count": 6
+      "count": 7
     },
     "bbk177944": {
       "date": "2026-12-14",
-      "count": 6
+      "count": 7
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-14T15:55:19.602605+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-14T16:24:32.301572+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 29,
+      "fails": 30,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 10,
+      "fails": 11,
       "next_retry": ""
     }
   },
@@ -714,30 +714,56 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Drone warfare surged in 2026, hitting a quarter of the world’s countries - NBC News",
+        "photo_url": "https://media.dkrop.com/files/shorts/og/world.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1M1Tk4yU3R0ZlpvSkNkYjVEcG1VVG0tLXNFbWJVZzM3VjFubC1ORUFQOUhKaFEteEpTaE9ITWdtVWlOX2hzRFBYQmpsTzhIYTI4cTZkb1FnVUVDdGdBUUN0TUlabC1td0ktVTdDVzV5X1lpZWhybGdjZnk1NnlEaW90cnlDeVFwT1V2RXV4ZGYwTE0wSXBPVV9iMmxyMmptU2lVd2ZRLVl2WWFwM2xWWG53?oc=5",
+        "hook": "A quarter of the world is now fighting drone wars. 2026 just changed global conflict forever.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T16:37:15.665066+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns - BBC",
+        "photo_url": "https://cdn.britannica.com/67/367-050-0F839196/Europe.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Europe",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54ODcwMUZJV2VUeHUzZjRoN09COC1WN2Y1T3JFQW5Gc29FTndiN3VpV3NGV1A0Ul9zcHIyTUYtNUViOGM1aXZvbkRVQVphaERsYjIwTlJmd1dyYzQ?oc=5",
+        "hook": "UK's top commander just dropped a massive warning: get ready for a major surge in Russian hybrid attacks across Europe. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-14T16:39:09.854055+00:00"
+      }
+    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran - CNBC",
-        "photo_url": "https://live.staticflickr.com/5503/14235999738_6aac76417b_b.jpg",
-        "photo_source": "openverse",
-        "photo_alt": "Donald Trump",
+        "headline": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - ABC News - Breaking News, Latest News and Videos",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iQUx0Q2x5UnFKa0h5cDBEN2M3NktBT0RrVVJnR1VMdVB6S3lrcVNrXzBGRVJUZVdmYTF0cU9yQkJqcHo0QmFXRWhSbmgxQTY1bXJuQjdkQTVxOUdHVDV0aW9NWXN1S2pERVM0T2lrcDDSAXZBVV95cUxNbDlUZnA0VGVLaTJRLUVlWHBzeW1MRFRvR2NiZGV5RjJuWXppR3pqY2w5UWItanZPdjhQQk5YZGdueGNwNHFJN19GZzQ0Umx6Qno4MHMtSFNVRnhOaW9lT3ZaZVBDMEpSTkhJWTNBanBia2wwN3ZB?oc=5",
-        "hook": "Trump just dropped a massive warning about Iran, floating the idea of taking the U.S. completely on the offensive. 🚨 This is huge.",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnItSEVBaFJaOV9nZW1FazVPT2pic2RlT29vSlhsdGFsaUJhSUxidk10a1c2ZHFwV3FGSWdnU081aENlN1c2NzEyUHNKMU5URDBEb2RRY1V0OWZpb3hCM3dKS3M0TzFFRndQMVFMaHJCM2dJNHdtSTF2bUYzbXRLTHhzMzdjeEZsM2JkT3BxSzZrY3JEOEc5czhOTUlvYU5kbTRYbjlB0gGrAUFVX3lxTE05bFdSdDFMOVAzVTZ1MXR3aGI2NllXNTdib1N4RWN3QVN2NXhQNnZMb3cxQlU3amVkdS1OZTRsZ0Y2MnR3UjVYajUwTWRJVXl4TlpoY2l2cXJzTmtTWjFTdENIOVRkM1k4NnpEVFVTVExaamFhWjNZdHNXUDVWTW54VFJPbFdPSnJKSWwyaUJlaVp3c3pmN1NFRnNmZlBfaG1id0dXNDdkRUxLbw?oc=5",
+        "hook": "UK intel just dropped a massive warning: Russia is gearing up to brutally escalate attacks on Ukraine—while desperately dodging a direct war with NATO. This changes everything. 🚨",
         "strict_photo": true,
-        "prepared_at": "2026-12-14T12:49:40.970634+00:00"
+        "prepared_at": "2026-12-14T16:43:27.090703+00:00"
       },
       {
         "topic": "war news",
         "headline": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe - Sky News",
-        "photo_url": "https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
+        "photo_url": "https://pixabay.com/get/g3fca86743da50f0e765c9ef5a007c893595d3f706d4d6eb52d5491dfa513f09bfb9a06b06eb5ed207968709920261302077f0b53d622bfb2b40cab5081288a93_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "sunset, moscow, city, twilight, dusk, cityscape, skyline, urban, skyscrapers, city lights, golden hour, nature, urban landscape, sunset photography, russia",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOUo3aTFmV3gzdzZ6NEh0MlpuZDhVNk5fXzJqMnY4V2FQTk1UbzVyc21zTzBKMnJ0OHBjcWdqUW1QbUtRQ1hHbnowTC1vQW5nZEpxMUpvSXpsdTFGWEljQUVpVHdaOUhUQUtvUWtobGtTQndlWEpnVlR2ZDVFYjMyR3JEU3A3QVdxN1BJbkZoYzVGWjZLVV80dHYtbndPQVRRTzhOYmNpa2hDakpfeWlxVTM5ZmcyR1E3Vk1SaVl4MS12QQ?oc=5",
-        "hook": "UK just dropped a chilling warning: Moscow is \"highly likely\" to go all-in on Ukraine and ramp up attacks across Europe. This is escalating fast.",
+        "hook": "Just in: UK intelligence warns it's \"highly likely\" Russia is about to violently escalate the war in Ukraine AND ramp up direct attacks across Europe. This is terrifying.",
         "strict_photo": true,
-        "prepared_at": "2026-12-14T12:51:19.815590+00:00"
+        "prepared_at": "2026-12-14T16:52:46.758258+00:00"
       }
     ],
     "bbk177944": [
@@ -765,72 +791,26 @@
         "strict_photo": true,
         "prepared_at": "2026-12-14T14:50:15.054098+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive - Al Jazeera",
-        "photo_url": "https://www.al-monitor.com/sites/default/files/styles/article_header/public/2026-12/000_897k6ja.jpg?h=199d8c1f&itok=JJWzy5s_",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0VfNnJnbFRwc3Zjd2ljMEhDYU9vWU1MUUdWcm0tOHQ5MmR5VjlxdE9NaElYSGVWV3F0VFpHLTRfdmxKREc1YWpnYjczZklyaUlWVDQwMUkxbUgyRFJDa3Rkb0xGc1NjeGV2Mmh0QzJoeTlPMW9pc2pxNEFvMkV5Q0FqNDMwQ1FVMEdqa1YxZTQ0cmxuQnJQS2p6bmtVeTdfLUt5ejJTRV8yWlBOb2M5SWhXOVh5RkQ0bUp0ZW5n0gHDAUFVX3lxTE8waWtGbXo2a0Rza0RHd3dGMENuT1N4ODNDajBQYmxBTDhfc3hnMVNJVnVWZHBlWUJ3SzREZUxYUURBaWdJYjMwejZOYWdTMm9Kb2tKUWFaTXlIS01xRXVDUV9ha3V5bGY4dEFUT21RTkphN0NNNGZJNU1WSnp1c1QyYk9FbllIbkNRZGdFTFBfNzM0QXhUZW1MUTdsZ2NfcHh5RUdlYkVsY1Jrd2NkMjFhOURtb051YkljQk5SUmFfTWR4MA?oc=5",
-        "hook": "WHOA. IRGC just claimed a strike on Kuwait, and Trump is warning the US might go fully on the offensive. This is rapidly escalating. 🚨",
-        "strict_photo": true,
-        "prepared_at": "2026-12-14T12:46:27.757942+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: IRGC says 5 tankers hit mines; 2 children killed in Yemen - Al Jazeera",
-        "photo_url": "https://www.al-monitor.com/sites/default/files/styles/article_header/public/2026-12/000_897k6ja.jpg?h=199d8c1f&itok=JJWzy5s_",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war updates IRGC says",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGlfdDBVZndlLVFaSHNnZnpUSWFOQVZCMFdtV0lERXZVUnVCaDgyLUZHWEVyMGh4c1RGN1R0UmtZN3dMWHp4WmlWcXZzcmVEOUk1eVlKY1pCODBQa3dpTVBpS1R6MmlhTXlPQzQyczE0NVFLNDZ3UjQxWlNyZTBES1R3cXBJa2JiQzVtRjZybDVVcURWVExiYnBJNXM5MXlQeXNtNXhxaUFuNHh3eUI3Z2lsVTFNMkQ2ZVQ3cNIBwgFBVV95cUxPU1h3N1FHRFE0ajNFT25ubEh5QWZDTDQxU3JUNkdDNzhjYWZ5MzA5ekJaaEx3Y3ZVcXJiVDFzVGNmSWhOWnBYYUlLLWtsbEtvS1RMa1hxZVo5Wm44N2pzMWNyTVhVZkxZSFJvUWI0a1g2dGdDeXVvbzZYSGIwS2c0NGthTktOa2wxXzktRFd0Q3p0MHBCRnVpMlAtRUlZRWltLTdMZnJDUkg3R01YVGpSbEZOdm1aM3puN2kxSDdRV09OZw?oc=5",
-        "hook": "Five oil tankers just hit mines and children are casualties in Yemen. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-14T12:47:56.260440+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 11,
-      "failures": 680,
-      "consecutive": 19,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-14T03:33:56.193255+00:00",
-      "last_check": "2026-12-14T14:48:20.507347+00:00",
-      "disabled_until": "2026-12-15T04:17:57.835066+00:00",
-      "status": "down"
-    },
-    "wikimedia": {
-      "success": 76,
-      "failures": 51,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-14T14:45:18.850914+00:00",
-      "disabled_until": "2026-12-15T14:45:18.850926+00:00",
-      "status": "disabled"
-    },
-    "og_image": {
-      "success": 11,
-      "failures": 25,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-14T03:33:56.156204+00:00",
-      "last_check": "2026-12-14T12:46:28.653528+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 1947,
-      "failures": 29,
+    "bing": {
+      "success": 2394,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-14T14:48:24.123423+00:00",
-      "last_check": "2026-12-14T14:48:24.123438+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-14T16:51:08.662660+00:00",
+      "last_check": "2026-12-14T16:51:08.662681+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 2395,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-14T16:51:08.483042+00:00",
+      "last_check": "2026-12-14T16:51:08.483060+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -844,15 +824,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "bing": {
-      "success": 2353,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-14T14:48:24.523824+00:00",
-      "last_check": "2026-12-14T14:48:24.523838+00:00",
+    "og_image": {
+      "success": 11,
+      "failures": 26,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-14T03:33:56.156204+00:00",
+      "last_check": "2026-12-14T16:31:53.568046+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "down"
     },
     "pexels": {
       "success": 0,
@@ -864,23 +844,43 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 2354,
-      "failures": 0,
+    "wikimedia": {
+      "success": 76,
+      "failures": 51,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-14T14:45:18.850914+00:00",
+      "disabled_until": "2026-12-15T14:45:18.850926+00:00",
+      "status": "disabled"
+    },
+    "article_images": {
+      "success": 11,
+      "failures": 692,
+      "consecutive": 31,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-14T03:33:56.193255+00:00",
+      "last_check": "2026-12-14T16:48:55.131257+00:00",
+      "disabled_until": "2026-12-15T04:17:57.835066+00:00",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 1987,
+      "failures": 30,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-14T14:48:24.252397+00:00",
-      "last_check": "2026-12-14T14:48:24.252412+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-14T16:51:08.297727+00:00",
+      "last_check": "2026-12-14T16:51:08.297743+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "pixabay": {
-      "success": 2084,
-      "failures": 159,
+      "success": 2147,
+      "failures": 160,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-14T14:48:22.841290+00:00",
-      "last_check": "2026-12-14T14:48:22.841304+00:00",
+      "last_success": "2026-12-14T16:50:59.126754+00:00",
+      "last_check": "2026-12-14T16:50:59.126788+00:00",
       "disabled_until": "",
       "status": "up"
     }
