@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T14:50:23.226190+00:00",
-  "last_run": "2026-12-14T14:43:00.273083+00:00",
-  "runs": 762,
+  "generated_at": "2026-12-14T15:55:47.725996+00:00",
+  "last_run": "2026-12-14T15:55:19.601639+00:00",
+  "runs": 763,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T20:59:50.515422+06:00",
-        "2026-12-14T21:14:50.515422+06:00",
-        "2026-12-14T21:29:50.515422+06:00",
-        "2026-12-14T21:44:50.515422+06:00",
-        "2026-12-14T21:59:50.515422+06:00"
+        "2026-12-14T21:59:50.515422+06:00",
+        "2026-12-14T22:14:50.515422+06:00",
+        "2026-12-14T22:29:50.515422+06:00",
+        "2026-12-14T22:44:50.515422+06:00",
+        "2026-12-14T22:59:50.515422+06:00"
       ],
       "next_post_times": [
         "2026-12-14T22:07:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T20:59:58.225994+06:00",
-        "2026-12-14T21:14:58.225994+06:00",
-        "2026-12-14T21:29:58.225994+06:00",
-        "2026-12-14T21:44:58.225994+06:00",
-        "2026-12-14T21:59:58.225994+06:00"
+        "2026-12-14T21:59:58.225994+06:00",
+        "2026-12-14T22:14:58.225994+06:00",
+        "2026-12-14T22:29:58.225994+06:00",
+        "2026-12-14T22:44:58.225994+06:00",
+        "2026-12-14T22:59:58.225994+06:00"
       ],
       "next_post_times": [
         "2026-12-14T22:03:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T21:05:23.171789+06:00",
-        "2026-12-14T21:20:23.171789+06:00",
-        "2026-12-14T21:35:23.171789+06:00",
-        "2026-12-14T21:50:23.171789+06:00",
-        "2026-12-14T22:05:23.171789+06:00"
+        "2026-12-14T22:05:23.171789+06:00",
+        "2026-12-14T22:20:23.171789+06:00",
+        "2026-12-14T22:35:23.171789+06:00",
+        "2026-12-14T22:50:23.171789+06:00",
+        "2026-12-14T23:05:23.171789+06:00"
       ],
       "next_post_times": [
         "2026-12-15T00:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-14T14:43:00.274512+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-14T15:55:19.602605+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Tiffani Amber Thiessen's viral TikTok",
-    "MultiPail bucket account goes viral",
-    "Viral bucket meme",
-    "Trump's tense call with Zelensky",
-    "Gun groups reject Muslim gun rights",
+    "Supreme Court Ten Commandments case",
     "Trump hosts G20 summit",
-    "Russian flags greet Lavrov in Miami",
-    "Deadly earthquake strikes Gansu, China",
+    "Guardian column on Pattinson as Bond",
+    "MultiPail bucket account goes viral",
+    "Gun groups reject Muslim gun rights",
+    "Trump's tense call with Zelensky",
     "Avengers: Doomsday nears release",
-    "Home Christmas tree decorating"
+    "Tiffani Amber Thiessen's viral TikTok",
+    "Lee Majors dies",
+    "Meta apps hit by outage"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-14T15:55:47.608769+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-14T15:55:47.607235+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-14T15:55:47.320873+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-14T15:55:19.603337+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-14T15:55:19.602611+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #763 started (--only blogger)",
+      "created_at": "2026-12-14T15:55:19.601656+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-14T14:50:23.228172+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Tiffani Amber Thiessen's viral TikTok\", 'MultiPail bucket account goes viral', 'Viral bucket meme', \"Trump's tense call with Zelensky\", 'Gun groups reject Muslim gun rights']",
+      "created_at": "2026-12-14T14:50:23.222909+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Zelenskyy warns G20 leaders '): https://m.media-amazon.com/images/I/61snUMTBxJL._SL1200_.jpg (page: https://www.amazon.co.uk/Calvinism-mixed-defence-Westminster-standards/dp/0217819877 | Calvinism: Pu - only 0 of 13 key entities in the source page)",
       "created_at": "2026-12-14T14:48:22.645109+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Zelenskyy warns G20 leaders '): https://m.media-amazon.com/images/I/91UI9C5o8xL._SL1500_.jpg (page: https://archive.org/details/calvinismpuremix00shed_0 | Calvinism: Pure and Mixed, a Defence of the W - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-14T14:48:22.643725+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Zelenskyy warns G20 leaders '): https://m.media-amazon.com/images/I/41VJUffrq5L.jpg (page: https://www.amazon.in/Calvinism-Mixed-Defence-Westminster-Standards/dp/1116474328 | Calvinism: Pure  - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-14T14:48:22.642467+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Zelenskyy warns G20 leaders '): https://m.media-amazon.com/images/I/41u+mLTZubL._SY445_SX342_ML2_.jpg (page: https://www.amazon.com/Calvinism-Mixed-Defence-Westminster-Standards/dp/0559702531 | Calvinism; Pure - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-14T14:48:22.641142+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: Zelenskyy warns G20 leaders against we'",
-      "created_at": "2026-12-14T14:48:22.638424+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: Zelenskyy warns G20 leaders against we'",
-      "created_at": "2026-12-14T14:48:22.485536+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'Ukraine war briefing: Zelenskyy warns G20 leaders against we'",
-      "created_at": "2026-12-14T14:48:22.328726+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Ukraine war briefing: Zelenskyy warns G20 leaders against we'",
-      "created_at": "2026-12-14T14:48:21.163271+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Zelenskyy warns G20 leaders '): https://i.etsystatic.com/23019979/r/il/3de5ef/5052665311/il_800x800.5052665311_s3ep.jpg (page: https://www.medievalchronicles.com/medieval-clothing/medieval-shoes/ | Medieval Shoes - Etsy - only 0 of 13 key entities in the source page)",
-      "created_at": "2026-12-14T14:48:21.023731+00:00",
       "card": ""
     }
   ]
