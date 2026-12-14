@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:31:34.496042+00:00",
+  "generated_at": "2026-12-14T03:33:57.238148+00:00",
   "last_run": "2026-12-14T02:27:29.176704+00:00",
   "runs": 752,
   "stats": {
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T08:42:43.607174+06:00",
-        "2026-12-14T08:57:43.607174+06:00",
-        "2026-12-14T09:12:43.607174+06:00",
-        "2026-12-14T09:27:43.607174+06:00",
-        "2026-12-14T09:42:43.607174+06:00"
+        "2026-12-14T09:42:43.607174+06:00",
+        "2026-12-14T09:57:43.607174+06:00",
+        "2026-12-14T10:12:43.607174+06:00",
+        "2026-12-14T10:27:43.607174+06:00",
+        "2026-12-14T10:42:43.607174+06:00"
       ],
       "next_post_times": [
         "2026-12-14T09:51:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T08:42:45.057388+06:00",
-        "2026-12-14T08:57:45.057388+06:00",
-        "2026-12-14T09:12:45.057388+06:00",
-        "2026-12-14T09:27:45.057388+06:00",
-        "2026-12-14T09:42:45.057388+06:00"
+        "2026-12-14T09:42:45.057388+06:00",
+        "2026-12-14T09:57:45.057388+06:00",
+        "2026-12-14T10:12:45.057388+06:00",
+        "2026-12-14T10:27:45.057388+06:00",
+        "2026-12-14T10:42:45.057388+06:00"
       ],
       "next_post_times": [
         "2026-12-14T10:05:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-14T08:46:34.385973+06:00",
-        "2026-12-14T09:01:34.385973+06:00",
-        "2026-12-14T09:16:34.385973+06:00",
-        "2026-12-14T09:31:34.385973+06:00",
-        "2026-12-14T09:46:34.385973+06:00"
+        "2026-12-14T09:46:34.385973+06:00",
+        "2026-12-14T10:01:34.385973+06:00",
+        "2026-12-14T10:16:34.385973+06:00",
+        "2026-12-14T10:31:34.385973+06:00",
+        "2026-12-14T10:46:34.385973+06:00"
       ],
       "next_post_times": [
         "2026-12-14T11:59:00+06:00",
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -363,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 10,
+      "status": "up",
+      "success": 11,
       "failures": 24,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-13T03:39:50.322073+00:00",
+      "last_success": "2026-12-14T03:33:56.156204+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 2026,
-      "failures": 155,
+      "failures": 156,
       "last_error": "HTTP 400",
       "last_success": "2026-12-14T02:30:32.946215+00:00",
       "disabled_until": ""
@@ -395,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 76,
-      "failures": 47,
+      "failures": 48,
       "last_error": "HTTP 429",
       "last_success": "2026-12-13T14:18:11.418988+00:00",
       "disabled_until": "2026-12-14T14:20:26.192188+00:00"
@@ -404,30 +404,30 @@
       "name": "openverse",
       "label": "Openverse",
       "status": "up",
-      "success": 1891,
+      "success": 1892,
       "failures": 29,
       "last_error": "HTTP 500",
-      "last_success": "2026-12-14T02:30:33.875321+00:00",
+      "last_success": "2026-12-14T03:33:55.726026+00:00",
       "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 2297,
+      "success": 2298,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-14T02:30:34.169516+00:00",
+      "last_success": "2026-12-14T03:33:55.970245+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 2298,
+      "success": 2299,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-14T02:30:34.017111+00:00",
+      "last_success": "2026-12-14T03:33:55.867872+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 10,
+      "status": "up",
+      "success": 11,
       "failures": 661,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-13T03:39:50.509722+00:00",
-      "disabled_until": "2026-12-14T06:55:29.075326+00:00"
+      "last_success": "2026-12-14T03:33:56.193255+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-13T03:39:48.431919+00:00",
+  "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2026-12-14T02:27:29.177683+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-14T03:33:57.240449+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +473,103 @@
     "open": false
   },
   "trending": [
-    "MultiPail bucket redesign",
-    "Paul Martin dies at 88",
-    "Gun groups reject Muslim gun rights",
-    "Trump's tense call with Zelensky",
     "Russian flags greet Lavrov in Miami",
+    "MultiPail bucket redesign",
+    "Tiffani Amber Thiessen's viral TikTok",
+    "Calls to restrict online sports betting",
     "Home Christmas tree decorating",
-    "Avengers: Doomsday nears release",
+    "Paul Martin dies at 88",
     "Lee Majors dies",
+    "Gun groups reject Muslim gun rights",
     "Influencers and vitamin K shot refusals",
     "Male characters who aren't toxic"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-14T03:33:56.967603+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-14T03:33:56.966487+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-14T03:33:56.965296+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-14T03:33:56.964149+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-14T03:33:56.962830+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-14T03:33:56.961402+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-14T03:33:56.960340+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-14T03:33:56.959301+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-14T03:33:56.958031+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-14T03:33:56.956460+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-14T03:33:56.541753+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-14T03:33:56.193271+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-14T02:31:34.497457+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['MultiPail bucket redesign', 'Paul Martin dies at 88', 'Gun groups reject Muslim gun rights', \"Trump's tense call with Zelensky\", 'Russian flags greet Lavrov in Miami']",
+      "created_at": "2026-12-14T02:31:34.493467+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -694,90 +784,6 @@
       "level": "info",
       "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
       "created_at": "2026-12-14T02:30:32.754305+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-vector-map-of-iran-with-administrative-regions-mai REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-14T02:30:32.753687+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | 50 Facts About Iran - OhM - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.753008+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/3454/3291729961_807bcafa12_b.jpg (page: https://www.flickr.com/photos/25182210@N07/3291729961 | Naqsh-e Rostam IV - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.752273+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/154/417936161_09aa06785f_b.jpg (page: https://www.flickr.com/photos/44124425616@N01/417936161 | I am a Persian Girl! - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.751522+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/3091/2873357130_517ee70781.jpg (page: https://www.flickr.com/photos/65754265@N00/2873357130 | 'The Great Satan' - only 0 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.750772+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/165/403486715_2cd6e46424_b.jpg (page: https://www.flickr.com/photos/44124425616@N01/403486715 | Kamikaze @ Flickr Snow War I - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.749911+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://live.staticflickr.com/1/434398_8840804072_b.jpg (page: https://www.flickr.com/photos/44124425616@N01/434398 | Me, Iraqi war tank - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.749128+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://pixabay.com/get/gefc1f071aa76e50d9362a728d6ff896c98ca94b83d155018d58d88a4ed9008516bb6264c355 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:32.748221+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran War Could'",
-      "created_at": "2026-12-14T02:30:32.745684+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran War Could'",
-      "created_at": "2026-12-14T02:30:32.594844+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Iran War Could'",
-      "created_at": "2026-12-14T02:30:32.334620+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Iran War Could'",
-      "created_at": "2026-12-14T02:30:31.871186+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran War Could Usher in a New Energy World Order -'): https://www.mapsofindia.com/world-map/iran/iran-states-and-capital-map.jpg (page: https://commons.wikimedia.org/wiki/File:Un-iran.png | Iran Provinces and Capitals List and Map | Lis - only 1 of 8 key entities in the source page)",
-      "created_at": "2026-12-14T02:30:31.449544+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host www.lib.utexas.edu failed recently): https://www.lib.utexas.edu/maps/middle_east_and_asia/iran_rel96.jpg",
-      "created_at": "2026-12-14T02:30:31.448680+00:00",
       "card": ""
     }
   ]
