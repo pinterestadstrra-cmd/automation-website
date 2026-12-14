@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 749,
-  "last_run": "2026-12-13T23:25:53.925506+00:00",
+  "runs": 750,
+  "last_run": "2026-12-14T00:30:23.603961+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-13T23:25:53.927178+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-14T00:30:23.604985+00:00"
     }
   ],
   "posted_urls": [],
@@ -847,12 +847,12 @@
     "pixabay": {
       "success": 1961,
       "failures": 152,
-      "consecutive": 4,
+      "consecutive": 0,
       "last_error": "HTTP 400",
       "last_success": "2026-12-12T23:52:52.331166+00:00",
       "last_check": "2026-12-13T03:39:48.608030+00:00",
-      "disabled_until": "2026-12-13T23:53:44.528062+00:00",
-      "status": "down"
+      "disabled_until": "",
+      "status": "up"
     },
     "bing": {
       "success": 2252,
