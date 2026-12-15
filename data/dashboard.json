@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T11:40:11.878119+00:00",
-  "last_run": "2026-12-15T11:22:32.862980+00:00",
-  "runs": 785,
+  "generated_at": "2026-12-15T12:30:47.742593+00:00",
+  "last_run": "2026-12-15T12:30:43.070545+00:00",
+  "runs": 786,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T17:46:18.706197+06:00",
-        "2026-12-15T18:01:18.706197+06:00",
-        "2026-12-15T18:16:18.706197+06:00",
         "2026-12-15T18:31:18.706197+06:00",
-        "2026-12-15T18:46:18.706197+06:00"
+        "2026-12-15T18:46:18.706197+06:00",
+        "2026-12-15T19:01:18.706197+06:00",
+        "2026-12-15T19:16:18.706197+06:00",
+        "2026-12-15T19:31:18.706197+06:00"
       ],
       "next_post_times": [
-        "2026-12-15T18:07:00+06:00",
         "2026-12-15T20:08:00+06:00",
         "2026-12-15T22:03:00+06:00",
         "2026-12-15T23:54:00+06:00",
-        "2026-12-16T02:10:00+06:00"
+        "2026-12-16T02:10:00+06:00",
+        "2026-12-16T04:04:00+06:00"
       ],
       "success": 21,
       "fail": 205,
@@ -175,18 +175,18 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T17:55:09.531451+06:00",
-        "2026-12-15T18:10:09.531451+06:00",
-        "2026-12-15T18:25:09.531451+06:00",
         "2026-12-15T18:40:09.531451+06:00",
-        "2026-12-15T18:55:09.531451+06:00"
+        "2026-12-15T18:55:09.531451+06:00",
+        "2026-12-15T19:10:09.531451+06:00",
+        "2026-12-15T19:25:09.531451+06:00",
+        "2026-12-15T19:40:09.531451+06:00"
       ],
       "next_post_times": [
-        "2026-12-15T18:10:00+06:00",
         "2026-12-15T20:09:00+06:00",
         "2026-12-15T22:04:00+06:00",
         "2026-12-15T23:50:00+06:00",
-        "2026-12-16T02:06:00+06:00"
+        "2026-12-16T02:06:00+06:00",
+        "2026-12-16T04:00:00+06:00"
       ],
       "success": 19,
       "fail": 202,
@@ -247,11 +247,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T17:55:11.697597+06:00",
-        "2026-12-15T18:10:11.697597+06:00",
-        "2026-12-15T18:25:11.697597+06:00",
         "2026-12-15T18:40:11.697597+06:00",
-        "2026-12-15T18:55:11.697597+06:00"
+        "2026-12-15T18:55:11.697597+06:00",
+        "2026-12-15T19:10:11.697597+06:00",
+        "2026-12-15T19:25:11.697597+06:00",
+        "2026-12-15T19:40:11.697597+06:00"
       ],
       "next_post_times": [
         "2026-12-15T20:17:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-15T03:34:11.410068+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-15T11:22:32.864341+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-15T12:30:43.072214+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Trump urges respect for Putin",
     "Burnham and Johnson clash over Ukraine",
-    "Andy Burnham recounts AI boss warning",
-    "Unseasonably warm December weather",
     "Trump appears to fall asleep at events",
+    "Trump urges respect for Putin",
+    "NYT's favorite children's bedrooms",
+    "Avengers: Doomsday world premiere",
+    "Unseasonably warm December weather",
+    "Trump says he dislikes some world leaders",
     "ChatGPT ad about child's allergy",
     "Tiffani Amber Thiessen's viral TikTok",
-    "Vaseline \"goon cave\" in dorm",
-    "Lee Majors dies",
-    "MultiPail bucket account goes viral"
+    "Vaseline \"goon cave\" in dorm"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-15T12:30:47.670230+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-15T12:30:47.668521+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-15T12:30:47.270570+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-15T12:30:43.073563+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-15T12:30:43.072223+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #786 started (--only blogger)",
+      "created_at": "2026-12-15T12:30:43.070563+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-15T11:40:11.880092+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump urges respect for Putin', 'Burnham and Johnson clash over Ukraine', 'Andy Burnham recounts AI boss warning', 'Unseasonably warm December weather', 'Trump appears to fall asleep at events']",
+      "created_at": "2026-12-15T11:40:11.874666+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'Russian'",
       "created_at": "2026-12-15T11:39:05.118902+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'UK prepares new war plan in event of Russian attac' - trying entity search 'Russian'",
-      "created_at": "2026-12-15T11:39:04.920704+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK prepares new war plan in event of Russian attac'): https://static.vecteezy.com/system/resources/previews/019/050/343/original/united-kingdom-flag-png.p (page: https://www.publicdomainpictures.net/view-image.php?image=327580&picture=nationale-vlag-van-het-vk-h - only 0 of 7 key entities in the source page)",
-      "created_at": "2026-12-15T11:39:04.919579+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK prepares new war plan in event of Russian attac'): https://static.vecteezy.com/system/resources/previews/015/309/522/non_2x/united-kingdom-waving-flag- (page: https://fdp.aau.edu.et/ipa/bandeira-do-united-kingdom.html | Uk Flag Png PNGs for Free Download - only 0 of 7 key entities in the source page)",
-      "created_at": "2026-12-15T11:39:04.918311+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK prepares new war plan in event of Russian attac'): https://4kwallpapers.com/images/wallpapers/british-flag-union-3840x2160-9445.jpg (page: https://www.vecteezy.com/free-png/uk-flag-png | Great Britain National Judo Team: Overview and Inter - only 0 of 7 key entities in the source page)",
-      "created_at": "2026-12-15T11:39:04.917083+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK prepares new war plan in event of Russian attac'): https://static.vecteezy.com/system/resources/previews/022/086/721/original/united-kingdom-geographic (page: https://www.archysport.com/2026/07/great-britain-national-judo-team-overview-and-international-compe - only 0 of 7 key entities in the source page)",
-      "created_at": "2026-12-15T11:39:04.915905+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK prepares new war plan in event of Russian attac'): https://live.staticflickr.com/6027/5979156415_78b12cb4c5_b.jpg (page: https://www.flickr.com/photos/37585279@N03/5979156415 | Through the Eyes of a Paratrooper: 173rd Jum - only 0 of 7 key entities in the source page)",
-      "created_at": "2026-12-15T11:39:04.914522+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK prepares new war plan in event of Russian attac'): https://live.staticflickr.com/6147/5979714108_8035b01af6_b.jpg (page: https://www.flickr.com/photos/37585279@N03/5979714108 | Through the Eyes of a Paratrooper: 173rd Jum - only 0 of 7 key entities in the source page)",
-      "created_at": "2026-12-15T11:39:04.913237+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK prepares new war plan in event of Russian attac'): https://live.staticflickr.com/6005/5979156687_1584f5a18d_b.jpg (page: https://www.flickr.com/photos/37585279@N03/5979156687 | Through the Eyes of a Paratrooper: 173rd Jum - only 0 of 7 key entities in the source page)",
-      "created_at": "2026-12-15T11:39:04.911976+00:00",
       "card": ""
     }
   ]
