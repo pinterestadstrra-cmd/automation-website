@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T02:27:20.051705+00:00",
-  "last_run": "2026-12-15T02:25:57.583167+00:00",
-  "runs": 775,
+  "generated_at": "2026-12-15T02:44:52.877929+00:00",
+  "last_run": "2026-12-15T02:44:48.765126+00:00",
+  "runs": 776,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T08:41:07.742051+06:00",
         "2026-12-15T08:56:07.742051+06:00",
         "2026-12-15T09:11:07.742051+06:00",
         "2026-12-15T09:26:07.742051+06:00",
-        "2026-12-15T09:41:07.742051+06:00"
+        "2026-12-15T09:41:07.742051+06:00",
+        "2026-12-15T09:56:07.742051+06:00"
       ],
       "next_post_times": [
         "2026-12-15T10:06:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T08:41:09.653646+06:00",
         "2026-12-15T08:56:09.653646+06:00",
         "2026-12-15T09:11:09.653646+06:00",
         "2026-12-15T09:26:09.653646+06:00",
-        "2026-12-15T09:41:09.653646+06:00"
+        "2026-12-15T09:41:09.653646+06:00",
+        "2026-12-15T09:56:09.653646+06:00"
       ],
       "next_post_times": [
         "2026-12-15T10:09:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T08:42:19.874376+06:00",
         "2026-12-15T08:57:19.874376+06:00",
         "2026-12-15T09:12:19.874376+06:00",
         "2026-12-15T09:27:19.874376+06:00",
-        "2026-12-15T09:42:19.874376+06:00"
+        "2026-12-15T09:42:19.874376+06:00",
+        "2026-12-15T09:57:19.874376+06:00"
       ],
       "next_post_times": [
         "2026-12-15T11:40:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-15T02:25:57.584614+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-15T02:44:48.766765+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Trump appears to fall asleep at events",
-    "ChatGPT ad about child's allergy",
     "FEMA halts disaster aid to Minnesota",
-    "Alex Kurtzman leaves Star Trek",
+    "ChatGPT ad about child's allergy",
+    "Trump appears to fall asleep at events",
+    "Trump sells branded water at G20",
     "Nintendo adds three SNES games",
-    "Carney cites UN Charter to Putin",
+    "Supreme Court Ten Commandments case",
     "MultiPail bucket account goes viral",
-    "Trump urges respect for Putin",
     "Avengers: Doomsday nears release",
-    "Home Christmas tree decorating"
+    "Home Christmas tree decorating",
+    "Terminator 7 to retcon sequels"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-15T02:44:52.474541+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-15T02:44:52.472880+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-15T02:44:51.838194+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-15T02:44:48.768002+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-15T02:44:48.766775+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #776 started (--only blogger)",
+      "created_at": "2026-12-15T02:44:48.765144+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-15T02:27:20.053327+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump appears to fall asleep at events', \"ChatGPT ad about child's allergy\", 'FEMA halts disaster aid to Minnesota', 'Alex Kurtzman leaves Star Trek', 'Nintendo adds three SNES games']",
+      "created_at": "2026-12-15T02:27:20.048413+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: NO - photo rejected for 'G20 live updates: world leaders gather at Trump’s ' (The image is AI-generated (depicting a fictional \"G20 Miami 2024\" summit), and Mar-a-Lago is not located in Miami nor did it host a G20 summit.)",
       "created_at": "2026-12-15T02:26:20.974215+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'G20 live updates: world leaders gather at Trump’s Mar-a-lago'",
-      "created_at": "2026-12-15T02:26:13.616416+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'G20 live updates: world leaders gather at Trump’s Mar-a-lago'",
-      "created_at": "2026-12-15T02:26:13.465107+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 0 result(s) for 'G20 live updates: world leaders gather at Trump’s Mar-a-lago'",
-      "created_at": "2026-12-15T02:26:13.280623+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: search HTTP 400 for 'G20 live updates: world leaders gather at Trump’s Mar-a-lago'",
-      "created_at": "2026-12-15T02:26:11.700412+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lmb1VZbVdqQVhuZUc1VlRXS01lVmZxOHA3U3N5ZFBHb3F (Google News page did not resolve)",
-      "created_at": "2026-12-15T02:26:11.492583+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'G20 live updates: world leaders gather at Trump’s Mar-a-lago' - rejected (no og:image)",
-      "created_at": "2026-12-15T02:26:11.238479+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lmb1VZbVdqQVhuZUc1VlRXS01lVmZxOHA3U3N5ZFBHb3F5WnhZNTgwZGN1YXNzRHk) - skipping, og:image would be the logo",
-      "created_at": "2026-12-15T02:26:11.236053+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Putin tells G20 Ukraine war is not an invasion as Burnham ur' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-15T02:26:10.335757+00:00",
       "card": ""
     }
   ]
