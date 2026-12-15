@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T06:03:36.994443+00:00",
-  "last_run": "2026-12-15T05:54:09.344162+00:00",
-  "runs": 779,
+  "generated_at": "2026-12-15T06:38:50.501791+00:00",
+  "last_run": "2026-12-15T06:37:44.571158+00:00",
+  "runs": 780,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T12:09:47.518836+06:00",
-        "2026-12-15T12:24:47.518836+06:00",
         "2026-12-15T12:39:47.518836+06:00",
         "2026-12-15T12:54:47.518836+06:00",
-        "2026-12-15T13:09:47.518836+06:00"
+        "2026-12-15T13:09:47.518836+06:00",
+        "2026-12-15T13:24:47.518836+06:00",
+        "2026-12-15T13:39:47.518836+06:00"
       ],
       "next_post_times": [
         "2026-12-15T13:56:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T12:09:50.796084+06:00",
-        "2026-12-15T12:24:50.796084+06:00",
         "2026-12-15T12:39:50.796084+06:00",
         "2026-12-15T12:54:50.796084+06:00",
-        "2026-12-15T13:09:50.796084+06:00"
+        "2026-12-15T13:09:50.796084+06:00",
+        "2026-12-15T13:24:50.796084+06:00",
+        "2026-12-15T13:39:50.796084+06:00"
       ],
       "next_post_times": [
         "2026-12-15T13:59:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T12:18:36.735553+06:00",
-        "2026-12-15T12:33:36.735553+06:00",
         "2026-12-15T12:48:36.735553+06:00",
         "2026-12-15T13:03:36.735553+06:00",
-        "2026-12-15T13:18:36.735553+06:00"
+        "2026-12-15T13:18:36.735553+06:00",
+        "2026-12-15T13:33:36.735553+06:00",
+        "2026-12-15T13:48:36.735553+06:00"
       ],
       "next_post_times": [
         "2026-12-15T16:13:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-15T03:34:11.410068+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-15T05:54:09.345505+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-15T06:37:44.572537+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Trump appears to fall asleep at events",
     "Trump urges respect for Putin",
-    "ChatGPT ad about child's allergy",
-    "FEMA halts disaster aid to Minnesota",
+    "Native American woman's ICE arrest",
+    "Avengers: Doomsday world premiere",
     "Trump says he dislikes some world leaders",
+    "ChatGPT ad about child's allergy",
     "Tiffani Amber Thiessen's viral TikTok",
     "MultiPail bucket account goes viral",
     "Alex Kurtzman leaves Star Trek",
-    "Terminator 7 to retcon sequels",
-    "Meta's Project Vellum book scanning"
+    "Terminator 7 to retcon sequels"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-15T06:38:50.193524+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-15T06:38:50.191827+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-15T06:38:50.009231+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-15T06:37:44.573480+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-15T06:37:44.572545+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #780 started (--only blogger)",
+      "created_at": "2026-12-15T06:37:44.571184+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-15T06:03:36.996495+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump appears to fall asleep at events', 'Trump urges respect for Putin', \"ChatGPT ad about child's allergy\", 'FEMA halts disaster aid to Minnesota', 'Trump says he dislikes some world leaders']",
+      "created_at": "2026-12-15T06:03:36.972180+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/12/18692978_1044c063b5_b.jpg",
       "created_at": "2026-12-15T06:02:20.771529+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'US seeks to deport Iraqi man accused of leading at'): https://live.staticflickr.com/3527/3247924631_0f778e633a_b.jpg (page: https://www.flickr.com/photos/28650594@N03/3247924631 | Iraqis Vote While Striker Soldiers Show Supp - page does not name the entity (Iraqi))",
-      "created_at": "2026-12-15T06:02:20.770297+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iraqi'",
-      "created_at": "2026-12-15T06:02:20.767885+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iraqi'",
-      "created_at": "2026-12-15T06:02:20.373628+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: rejected candidate (bad title): https://upload.wikimedia.org/wikipedia/commons/0/09/Iraqi_Wikimedians_Logo_2.0.svg",
-      "created_at": "2026-12-15T06:02:20.042579+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'Iraqi'",
-      "created_at": "2026-12-15T06:02:20.040947+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: rejected candidate (bad title): https://pixabay.com/get/g39f22f19dbbf445af229972fe553b8a5e5b84fc7bbafd558a75cd20432b079ba783c770fe6c",
-      "created_at": "2026-12-15T06:02:16.090102+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: rejected candidate (bad title): https://pixabay.com/get/g125f8707431265e2c177c598bcf003b75f5716b028d686ef7ef11c1bb70048f152e5bab26b9",
-      "created_at": "2026-12-15T06:02:16.088991+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: rejected candidate (bad title): https://pixabay.com/get/g86545f86f3e19831e76903c5f77620dcf922e1eaae24db064588bd374baf45b6c7e2f327485",
-      "created_at": "2026-12-15T06:02:16.087906+00:00",
       "card": ""
     }
   ]
