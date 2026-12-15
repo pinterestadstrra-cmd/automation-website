@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:44:52.877929+00:00",
+  "generated_at": "2026-12-15T03:34:21.536080+00:00",
   "last_run": "2026-12-15T02:44:48.765126+00:00",
   "runs": 776,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T08:56:07.742051+06:00",
-        "2026-12-15T09:11:07.742051+06:00",
-        "2026-12-15T09:26:07.742051+06:00",
         "2026-12-15T09:41:07.742051+06:00",
-        "2026-12-15T09:56:07.742051+06:00"
+        "2026-12-15T09:56:07.742051+06:00",
+        "2026-12-15T10:11:07.742051+06:00",
+        "2026-12-15T10:26:07.742051+06:00",
+        "2026-12-15T10:41:07.742051+06:00"
       ],
       "next_post_times": [
         "2026-12-15T10:06:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T08:56:09.653646+06:00",
-        "2026-12-15T09:11:09.653646+06:00",
-        "2026-12-15T09:26:09.653646+06:00",
         "2026-12-15T09:41:09.653646+06:00",
-        "2026-12-15T09:56:09.653646+06:00"
+        "2026-12-15T09:56:09.653646+06:00",
+        "2026-12-15T10:11:09.653646+06:00",
+        "2026-12-15T10:26:09.653646+06:00",
+        "2026-12-15T10:41:09.653646+06:00"
       ],
       "next_post_times": [
         "2026-12-15T10:09:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-15T08:57:19.874376+06:00",
-        "2026-12-15T09:12:19.874376+06:00",
-        "2026-12-15T09:27:19.874376+06:00",
         "2026-12-15T09:42:19.874376+06:00",
-        "2026-12-15T09:57:19.874376+06:00"
+        "2026-12-15T09:57:19.874376+06:00",
+        "2026-12-15T10:12:19.874376+06:00",
+        "2026-12-15T10:27:19.874376+06:00",
+        "2026-12-15T10:42:19.874376+06:00"
       ],
       "next_post_times": [
         "2026-12-15T11:40:00+06:00",
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 11,
+      "status": "up",
+      "success": 12,
       "failures": 26,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-14T03:33:56.156204+00:00",
+      "last_success": "2026-12-15T03:34:20.391316+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 2197,
-      "failures": 165,
+      "failures": 166,
       "last_error": "HTTP 400",
       "last_success": "2026-12-15T02:26:43.744257+00:00",
       "disabled_until": ""
@@ -372,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 76,
-      "failures": 51,
+      "failures": 52,
       "last_error": "HTTP 429",
       "last_success": "2026-12-13T14:18:11.418988+00:00",
       "disabled_until": "2026-12-15T14:45:18.850926+00:00"
@@ -381,30 +404,30 @@
       "name": "openverse",
       "label": "Openverse",
       "status": "up",
-      "success": 2036,
+      "success": 2037,
       "failures": 30,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-15T02:26:44.267609+00:00",
+      "last_success": "2026-12-15T03:34:19.680574+00:00",
       "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 2443,
+      "success": 2444,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-15T02:26:44.730749+00:00",
+      "last_success": "2026-12-15T03:34:20.040883+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 2444,
+      "success": 2445,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-15T02:26:44.544043+00:00",
+      "last_success": "2026-12-15T03:34:19.861333+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 11,
+      "status": "up",
+      "success": 12,
       "failures": 709,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-14T03:33:56.193255+00:00",
-      "disabled_until": "2026-12-15T04:17:57.835066+00:00"
+      "last_success": "2026-12-15T03:34:20.475144+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-14T03:33:54.887758+00:00",
+  "photo_sources_checked_at": "2026-12-15T03:34:11.410068+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2026-12-15T02:44:48.766765+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-15T03:34:21.536798+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-15T03:34:21.537754+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,103 @@
     "open": false
   },
   "trending": [
-    "FEMA halts disaster aid to Minnesota",
+    "James Talarico's Christmas sermon",
     "ChatGPT ad about child's allergy",
+    "FEMA halts disaster aid to Minnesota",
     "Trump appears to fall asleep at events",
     "Trump sells branded water at G20",
-    "Nintendo adds three SNES games",
-    "Supreme Court Ten Commandments case",
-    "MultiPail bucket account goes viral",
     "Avengers: Doomsday nears release",
-    "Home Christmas tree decorating",
-    "Terminator 7 to retcon sequels"
+    "Terminator 7 to retcon sequels",
+    "Alex Kurtzman leaves Star Trek",
+    "MultiPail bucket account goes viral",
+    "Tiffani Amber Thiessen's viral TikTok"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-15T03:34:21.431566+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-15T03:34:21.430543+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-15T03:34:21.429590+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-15T03:34:21.428636+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-15T03:34:21.427582+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-15T03:34:21.426669+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-15T03:34:21.425668+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-15T03:34:21.424587+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-15T03:34:21.423514+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-15T03:34:21.407160+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-15T03:34:20.613061+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-15T03:34:20.475156+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-15T02:44:52.880022+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['FEMA halts disaster aid to Minnesota', \"ChatGPT ad about child's allergy\", 'Trump appears to fall asleep at events', 'Trump sells branded water at G20', 'Nintendo adds three SNES games']",
+      "created_at": "2026-12-15T02:44:52.875255+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -671,90 +790,6 @@
       "level": "info",
       "message": "photo candidate: 'Opinion | Right and Wrong in the Ukraine War - The New York ' - skipped (non-visual story: survey/poll/analysis/opinion - no photo expected)",
       "created_at": "2026-12-15T02:26:42.836121+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'G20 live updates: world leaders gather at Trump’s Mar-a-lago' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-15T02:26:42.835084+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Putin tells G20 Ukraine war is not an invasion as Burnham ur' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-15T02:26:42.833274+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'G20 live updates: world leaders gather at Trump’s Mar-a-lago' for card 'bbk177944' (queue now 1)",
-      "created_at": "2026-12-15T02:26:42.669740+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'G20 live updates: world leaders gather at Trump’s Mar-a-lago' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-15T02:26:37.569939+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-15T02:26:37.569017+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'G20 live updates: world leaders gather at Trump’s Mar-a-lago': https://d.ibtimes.com/en/full/4654067/last-g20-summit-south-africa.jpg?w=736&f=20a531182e37885364d94 (from bing-images, query 'G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening - The Guardian', page: https://www.the-express.com/news/politics/221508/g20-travel-chaos-fears-florida | The G20 Summit Beg - matches 2 key entities (g20, summit))",
-      "created_at": "2026-12-15T02:26:37.567650+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://d.ibtimes.com/en/full/4654067/last-g20-summit-south-africa.jpg?w=736&f=20a531182e37885364d94f22ea2f4fcc ACCEPTED vision_ok",
-      "created_at": "2026-12-15T02:26:37.566574+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'G20 live updates: world leaders gather at Trump’s ' (\n\nReason: The photo shows world leaders gathered at a G20 summit, matching the subject matter of the headline.)",
-      "created_at": "2026-12-15T02:26:37.564888+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://s.yimg.com/lo/mysterio/api/449427479fde6a8889af2fc59af6e39213a06390e372f4a234b9e956da819543/",
-      "created_at": "2026-12-15T02:26:31.704637+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://s.yimg.com/lo/mysterio/api/449427479fde6a8889af2fc59af6e39213a06390e372f4a234b9e956da819543/lightyear_networkapi/resizefill_w1200%3Bquality_80 REJECTED topic_mismatch",
-      "created_at": "2026-12-15T02:26:31.703484+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'G20 live updates: world leaders gather at Trump’s ' (. The photo shows Marco Rubio in front of a fictional or modified G20 Miami 2026 logo, whereas the headline refers to a G20 summit at Mar-a-Lago.)",
-      "created_at": "2026-12-15T02:26:31.700763+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://d.ibtimes.com/en/full/4655043/g20-summit.jpg",
-      "created_at": "2026-12-15T02:26:20.976781+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://d.ibtimes.com/en/full/4655043/g20-summit.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-15T02:26:20.975716+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'G20 live updates: world leaders gather at Trump’s ' (The image is AI-generated (depicting a fictional \"G20 Miami 2024\" summit), and Mar-a-Lago is not located in Miami nor did it host a G20 summit.)",
-      "created_at": "2026-12-15T02:26:20.974215+00:00",
       "card": ""
     }
   ]
