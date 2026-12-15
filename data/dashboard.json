@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T22:08:41.955263+00:00",
-  "last_run": "2026-12-15T22:08:27.730874+00:00",
-  "runs": 798,
+  "generated_at": "2026-12-15T22:14:38.708378+00:00",
+  "last_run": "2026-12-15T22:14:36.834353+00:00",
+  "runs": 799,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-15T03:34:11.410068+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-15T22:08:27.732312+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-15T22:14:36.835816+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Shapiro opts Pennsylvania into vouchers",
-    "Minnesota prosecutes Alex Pretti case",
     "Rubio and Vance party with Lavrov",
-    "Bluesky launches post editing beta",
-    "Justice Department defends Trump's arch",
     "The Last Jedi turns nine",
+    "Russian drone attacks on Ukraine",
+    "Trump says he dislikes some world leaders",
+    "Scott gives Feeding America $1B",
+    "Minnesota prosecutes Alex Pretti case",
+    "Bluesky launches post editing beta",
     "HBO's Harry Potter series",
     "Avengers: Doomsday world premiere",
-    "Dow falls below 50,000",
-    "Epic exec's AI claim about GTA 6"
+    "Dow falls below 50,000"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-15T22:14:38.617305+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-15T22:14:38.615211+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-15T22:14:38.183790+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-15T22:14:36.836831+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-15T22:14:36.835827+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #799 started (--only blogger)",
+      "created_at": "2026-12-15T22:14:36.834376+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-15T22:08:41.956672+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Shapiro opts Pennsylvania into vouchers', 'Minnesota prosecutes Alex Pretti case', 'Rubio and Vance party with Lavrov', 'Bluesky launches post editing beta', \"Justice Department defends Trump's arch\"]",
+      "created_at": "2026-12-15T22:08:41.952008+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
       "created_at": "2026-12-15T22:08:37.183602+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-15T22:08:37.182052+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-15T22:08:36.110395+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-15T22:08:35.804274+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-15T22:08:35.463429+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-15T22:08:33.199812+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-15T22:08:32.945850+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-15T22:08:31.863165+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': retry 1/2 after failure - due now",
-      "created_at": "2026-12-15T22:08:31.862185+00:00",
       "card": "Marko XD"
     }
   ]
