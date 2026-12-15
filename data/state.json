@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 788,
-  "last_run": "2026-12-15T14:25:43.886015+00:00",
+  "runs": 789,
+  "last_run": "2026-12-15T14:57:10.894469+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 21,
-      "fail": 206,
+      "fail": 207,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-15T13:01:16.343679+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-15T15:12:18.275338+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 19,
-      "fail": 203,
+      "fail": 204,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-15T13:01:17.709998+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-15T15:16:18.644327+00:00"
     },
     "bbk177944": {
       "success": 39,
-      "fail": 182,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-15T13:01:20.727652+00:00"
+      "fail": 183,
+      "last_ok": false,
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-15T15:26:22.536319+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-15T13:01:16.343681+00:00",
+    "Marko XD": "2026-12-15T15:12:18.275343+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-15T13:01:17.710002+00:00",
-    "bbk177944": "2026-12-15T13:01:20.727656+00:00"
+    "Ethan Mendoza": "2026-12-15T15:16:18.644329+00:00",
+    "bbk177944": "2026-12-15T15:26:22.536322+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-15",
-      "count": 7
+      "count": 8
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-15",
-      "count": 7
+      "count": 8
     },
     "bbk177944": {
       "date": "2026-12-15",
-      "count": 7
+      "count": 8
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-15T14:25:43.887610+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-15T14:57:10.896129+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,12 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 43,
+      "fails": 44,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 26,
+      "fails": 27,
       "next_retry": ""
+    },
+    "bbk177944": {
+      "fails": 1,
+      "next_retry": "2026-12-15T15:56:22.535186+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -710,99 +714,125 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Pope Leo warns world leaders against using AI in warfare - CBS News",
+        "photo_url": "https://people.com/thmb/OFjhsX_vXRJOLW1gDwXJLxj3oW4=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(999x0:1001x2)/pope-leo-xiv-050825-9-1f856aa9fabd4f97a913fde4974eb4f7.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Pope Leo warns world leaders against using AI in warfare - CBS News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
+        "hook": "The Pope just dropped a massive warning to world leaders about AI in warfare. You need to see what he said.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T15:12:32.040561+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://cdn.enjoytravel.com/img/travel-news/saint-basils-cathedral.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWRMazdLZzJYZkhtdGl6S1BpT1NNTEdoT2RqOGN0a0pJblE2OWF4dC1TLWp4R3FwVlVWd2h2S0FjTWI1WTd3N3BfcmlRWFoyaktXOG1JWUdyQkZMOXk2WmN1TW9yMEpDTlMyVVRpRXZvelBISTgxNEtDTFZaWFQ3cGI0OU9ZbVlTNUVzMktOeXlDVWtTaXB5a2Q0WThhTjRacXgyNlM5QmRYSmNCd2fSAbMBQVVfeXFMTm9LNFNGYU5feXZaNTdGLUNXamdmV0xJbVNTWDktSmlGMHRQc0NIYUZiTlVOM2g3czRQOURNNjZiOFR2TVBXaXpFdHdSN2xETUFrNW1ENlhvX05IMU1DcmFwWWtORk5jTlhnY28tMjl0dDJQcWdydHJELTF2TndtWml2Q2MwUzdPcThvdW5QNkdHYVEwQy1tSm9hSEJqNDNGcGJtVHluRl9XUEtwcll0NDY3dDg?oc=5",
+        "hook": "History is unfolding right now. The largest prisoner swap of the entire Russia-Ukraine war is officially underway in Belarus. You need to see this.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T15:16:12.841553+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 - BBC",
+        "headline": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh - Al Jazeera",
+        "photo_url": "https://i2.wp.com/cdn.britannica.com/23/1723-050-55ED5D3F/Iran.jpg?w=800&strip=all",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?oc=5",
+        "hook": "SHOCKING: Multiple vessels just hit in the Strait of Hormuz and a missile intercepted right near Riyadh. The crisis in the Middle East just escalated dangerously fast. This is moving so, so fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T15:04:49.429989+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit - CNBC",
         "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Ukraine",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
-        "hook": "Wait, did Trump just shift his stance on Ukraine?! 😳 \n\n\"It takes two to tango\" — his shocking new take after Putin's G20 address changes EVERYTHING.",
+        "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjd1UXB6ZHVGMk54c0FXN0tFY1RyaWdaSHlfQVZSUlU4ODJ3NWVlbG1tLXFnWWNhWnNLQTRicmlnOGpYMlphU1M4d0FmNEEtY3lQUzJoTk42NjJWT19SVTNxYW1rUzFRY2Fzb3Q5MFBNSGNkSnNmN21LNnFUb20xNDFRel_SAYoBQVVfeXFMTkRzdHNGeEp5dEYwN0pvR0ZGSktMZUx1dFFTOWV3SkJSOE0yUnJvTnVRZFo4UVVmbHQ4ak1RbnJzLW96UnRBTlhRRGs0aDJ2V095c0JORmdLZW9ObHMtOHQyeTIxU2VFT29LLVY5QmVOXzBHMkdiYzdnazRKY2VkVEF5UllMcDVyRGV3?oc=5",
+        "hook": "Sparks are officially flying at the G20! Western leaders just confronted Putin face-to-face over the war in Ukraine. You won't believe how this went down.",
         "strict_photo": true,
-        "prepared_at": "2026-12-15T11:27:16.844410+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh - Al Jazeera",
-        "photo_url": "https://d.ibtimes.com/en/full/4567214/iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?oc=5",
-        "hook": "SHIPS HIT IN THE HORMUZ STRAIT?! 🚨 \n\nWe are watching this unfold LIVE right now. Absolute chaos in the Middle East.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-15T11:31:15.898406+00:00"
+        "prepared_at": "2026-12-15T15:12:12.028686+00:00"
       }
     ],
-    "Ethan Mendoza": [
+    "bbk177944": [
       {
-        "topic": "war news",
-        "headline": "Drone attack on Sudan’s capital Khartoum kills one - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/ge4353b08db55103332779e5b628049039eb4c5e1a507e4bff0d63ef71427884b4c50064bc7e41f45e2e8b82f97426d0d1ac41ae05edda248a73b78132148f5ac_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "friends, khartoum, sudan, people, country, arabic, republic, africa, bonding, communications, cooperation, connection, dimensional, link, nation, national, partnership, relations, sharing, solution, team, teamwork, gray team, gray community, gray communication, gray teamwork, sudan, sudan, sudan, sudan, sudan",
+        "topic": "USA political news",
+        "headline": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
+        "photo_url": "https://www.brookings.edu/wp-content/uploads/2016/06/congress001_original-1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Congress",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
-        "hook": "A drone just struck Khartoum. \n\nThis changes everything on the ground. Full details coming out now:",
+        "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+        "hook": "The battle for control of Congress starts NOW. 😳 These brand new 2026 midterm polls and charts are shifting faster than anyone expected. Everything is on the line.",
         "strict_photo": true,
-        "prepared_at": "2026-12-15T11:35:04.448712+00:00"
+        "prepared_at": "2026-12-15T15:19:34.241574+00:00"
       },
       {
         "topic": "war news",
-        "headline": "UK prepares new war plan in event of Russian attack - The Guardian",
-        "photo_url": "https://pixabay.com/get/g36514fa5044fb47226211d9d53debd2f42edf4e2742dc21ce9ddabcf0cb3546568d943cac5ff6345cf76a1b879a17665c80f78ed9302c543e488a530da105558_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "cat, nature, russian blue, russian blue cat, feline, pet, animal, kitten",
+        "headline": "Ukraine and Russia begin largest prisoner swap of the war in U.S.-brokered deal - NBC News",
+        "photo_url": "https://www.fubo.tv/news/wp-content/uploads/2024/12/NBC-Logo-1-scaled.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "NBC",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb04zbDVuUFdKRmlvN05pTkN2emg1TGQ2S3ZOaGhIUE5uekFuU0pTbEF5QmV3ODJiSlJpZUNBTms4VkRXQVNRSEwydFh0ZURvSmFvTngtT0N4Z3JtZk5fYldTdVFXYkswTkkwTHdSemdORkw2QnRyZTZfQThaMllKaWUzVS1XcEtWeE9RaGQ5ejl5aE52X19lb2FYXzdycVJ6dC1UeHpsQ1h0YTJ5NVNwdDByd1pNM0U1WEN5MlNXb0ItYUc3?oc=5",
-        "hook": "Britain is drawing up an entirely new war plan just in case Russia attacks. 🚨 This is a massive shift—we need to talk about what's actually happening behind closed doors right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxwZWRqODluV1ZrbktUckVNNXJlM2FBSjlDWGVyVXFrOUVSczlkTDdzVnRqZVN3dE0zU1BjSEZIRmtBWlpPa3o2ODMwV0trem9qWGh3NXJ6akZlUmRwNW9UU0U3LXpRUEhHYzNIS1FDbF95Wk9JWVB3TjdPcnpWSVIyOWN0U2tsWms3Y0xCYWFqZnoxLWxqRUF6aGh4Rl96WTVDTzN1TWt6M005MVhfUGh3TQ?oc=5",
+        "hook": "This is huge. Ukraine and Russia just kicked off the biggest prisoner swap of the entire war, brokered directly by the US!",
         "strict_photo": true,
-        "prepared_at": "2026-12-15T11:40:06.511343+00:00"
+        "prepared_at": "2026-12-15T15:26:15.799179+00:00"
       }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 2525,
-      "failures": 1,
+    "pixabay": {
+      "success": 2322,
+      "failures": 174,
       "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-15T11:39:05.521603+00:00",
-      "last_check": "2026-12-15T11:39:05.521620+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-15T15:23:41.593101+00:00",
+      "last_check": "2026-12-15T15:23:41.593113+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "openverse": {
-      "success": 2117,
-      "failures": 31,
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-15T11:39:05.166208+00:00",
-      "last_check": "2026-12-15T11:39:05.166220+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "article_images": {
       "success": 12,
-      "failures": 733,
-      "consecutive": 24,
+      "failures": 739,
+      "consecutive": 30,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-15T03:34:20.475144+00:00",
-      "last_check": "2026-12-15T11:38:33.777391+00:00",
+      "last_check": "2026-12-15T15:19:35.441379+00:00",
       "disabled_until": "2026-12-16T04:08:15.874685+00:00",
       "status": "down"
     },
-    "wikimedia": {
-      "success": 76,
-      "failures": 52,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-15T03:34:11.794460+00:00",
-      "disabled_until": "2026-12-15T14:45:18.850926+00:00",
-      "status": "down"
+    "google_images": {
+      "success": 2553,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-15T15:23:48.139734+00:00",
+      "last_check": "2026-12-15T15:23:48.139745+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "og_image": {
       "success": 12,
@@ -814,23 +844,33 @@
       "disabled_until": "",
       "status": "down"
     },
-    "pixabay": {
-      "success": 2295,
-      "failures": 173,
+    "wikimedia": {
+      "success": 76,
+      "failures": 55,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-15T15:02:01.048788+00:00",
+      "disabled_until": "2026-12-16T15:02:01.048802+00:00",
+      "status": "disabled"
+    },
+    "bing": {
+      "success": 2552,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-15T11:39:05.118836+00:00",
-      "last_check": "2026-12-15T11:39:05.118850+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-15T15:23:48.484169+00:00",
+      "last_check": "2026-12-15T15:23:48.484184+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "google_images": {
-      "success": 2526,
-      "failures": 0,
+    "openverse": {
+      "success": 2144,
+      "failures": 31,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-15T11:39:05.347828+00:00",
-      "last_check": "2026-12-15T11:39:05.347843+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-15T15:23:47.961564+00:00",
+      "last_check": "2026-12-15T15:23:47.961579+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -841,16 +881,6 @@
       "last_error": "",
       "last_success": "",
       "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
     }
