@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 792,
-  "last_run": "2026-12-15T17:57:47.179642+00:00",
+  "runs": 793,
+  "last_run": "2026-12-15T18:00:38.279571+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 21,
+      "success": 22,
       "fail": 208,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-15T16:37:47.299608+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-15T18:01:50.187526+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -330,27 +330,27 @@
       "last_run": "2026-12-03T06:32:44.477476+00:00"
     },
     "Ethan Mendoza": {
-      "success": 19,
+      "success": 20,
       "fail": 205,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-15T16:37:50.865341+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-15T18:01:52.558383+00:00"
     },
     "bbk177944": {
-      "success": 39,
+      "success": 40,
       "fail": 184,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-15T16:37:55.018747+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-15T18:01:55.186864+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-15T16:37:47.299614+00:00",
+    "Marko XD": "2026-12-15T18:01:50.187532+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-15T16:37:50.865346+00:00",
-    "bbk177944": "2026-12-15T16:37:55.018752+00:00"
+    "Ethan Mendoza": "2026-12-15T18:01:52.558390+00:00",
+    "bbk177944": "2026-12-15T18:01:55.186870+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-15T17:57:47.181431+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-15T18:00:38.280888+00:00"
     }
   ],
   "posted_urls": [],
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Pope Leo warns world leaders against using AI in warfare - CBS News",
-        "photo_url": "https://people.com/thmb/OFjhsX_vXRJOLW1gDwXJLxj3oW4=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(999x0:1001x2)/pope-leo-xiv-050825-9-1f856aa9fabd4f97a913fde4974eb4f7.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Pope Leo warns world leaders against using AI in warfare - CBS News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
-        "hook": "The Pope just dropped a massive warning to world leaders about AI in warfare. You need to see what he said.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-15T15:12:32.040561+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "https://cdn.enjoytravel.com/img/travel-news/saint-basils-cathedral.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWRMazdLZzJYZkhtdGl6S1BpT1NNTEdoT2RqOGN0a0pJblE2OWF4dC1TLWp4R3FwVlVWd2h2S0FjTWI1WTd3N3BfcmlRWFoyaktXOG1JWUdyQkZMOXk2WmN1TW9yMEpDTlMyVVRpRXZvelBISTgxNEtDTFZaWFQ3cGI0OU9ZbVlTNUVzMktOeXlDVWtTaXB5a2Q0WThhTjRacXgyNlM5QmRYSmNCd2fSAbMBQVVfeXFMTm9LNFNGYU5feXZaNTdGLUNXamdmV0xJbVNTWDktSmlGMHRQc0NIYUZiTlVOM2g3czRQOURNNjZiOFR2TVBXaXpFdHdSN2xETUFrNW1ENlhvX05IMU1DcmFwWWtORk5jTlhnY28tMjl0dDJQcWdydHJELTF2TndtWml2Q2MwUzdPcThvdW5QNkdHYVEwQy1tSm9hSEJqNDNGcGJtVHluRl9XUEtwcll0NDY3dDg?oc=5",
-        "hook": "History is unfolding right now. The largest prisoner swap of the entire Russia-Ukraine war is officially underway in Belarus. You need to see this.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-15T15:16:12.841553+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "USA political news",
@@ -791,16 +765,42 @@
         "strict_photo": true,
         "prepared_at": "2026-12-15T15:12:12.028686+00:00"
       }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Pope Leo warns world leaders against using AI in warfare - CBS News",
+        "photo_url": "https://people.com/thmb/OFjhsX_vXRJOLW1gDwXJLxj3oW4=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(999x0:1001x2)/pope-leo-xiv-050825-9-1f856aa9fabd4f97a913fde4974eb4f7.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Pope Leo warns world leaders against using AI in warfare - CBS News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
+        "hook": "The Pope just dropped a massive warning to world leaders about AI in warfare. You need to see what he said.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T15:12:32.040561+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://cdn.enjoytravel.com/img/travel-news/saint-basils-cathedral.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWRMazdLZzJYZkhtdGl6S1BpT1NNTEdoT2RqOGN0a0pJblE2OWF4dC1TLWp4R3FwVlVWd2h2S0FjTWI1WTd3N3BfcmlRWFoyaktXOG1JWUdyQkZMOXk2WmN1TW9yMEpDTlMyVVRpRXZvelBISTgxNEtDTFZaWFQ3cGI0OU9ZbVlTNUVzMktOeXlDVWtTaXB5a2Q0WThhTjRacXgyNlM5QmRYSmNCd2fSAbMBQVVfeXFMTm9LNFNGYU5feXZaNTdGLUNXamdmV0xJbVNTWDktSmlGMHRQc0NIYUZiTlVOM2g3czRQOURNNjZiOFR2TVBXaXpFdHdSN2xETUFrNW1ENlhvX05IMU1DcmFwWWtORk5jTlhnY28tMjl0dDJQcWdydHJELTF2TndtWml2Q2MwUzdPcThvdW5QNkdHYVEwQy1tSm9hSEJqNDNGcGJtVHluRl9XUEtwcll0NDY3dDg?oc=5",
+        "hook": "History is unfolding right now. The largest prisoner swap of the entire Russia-Ukraine war is officially underway in Belarus. You need to see this.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T15:16:12.841553+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 2553,
-      "failures": 0,
+    "pixabay": {
+      "success": 2322,
+      "failures": 174,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-15T15:23:48.139734+00:00",
-      "last_check": "2026-12-15T15:23:48.139745+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-15T15:23:41.593101+00:00",
+      "last_check": "2026-12-15T15:23:41.593113+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -813,26 +813,6 @@
       "last_check": "2026-12-15T06:02:06.894591+00:00",
       "disabled_until": "",
       "status": "down"
-    },
-    "bing": {
-      "success": 2552,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-15T15:23:48.484169+00:00",
-      "last_check": "2026-12-15T15:23:48.484184+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "wikimedia": {
       "success": 76,
@@ -854,26 +834,6 @@
       "disabled_until": "2026-12-16T04:08:15.874685+00:00",
       "status": "down"
     },
-    "openverse": {
-      "success": 2144,
-      "failures": 31,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-15T15:23:47.961564+00:00",
-      "last_check": "2026-12-15T15:23:47.961579+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2322,
-      "failures": 174,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-15T15:23:41.593101+00:00",
-      "last_check": "2026-12-15T15:23:41.593113+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -883,6 +843,46 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "google_images": {
+      "success": 2553,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-15T15:23:48.139734+00:00",
+      "last_check": "2026-12-15T15:23:48.139745+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 2552,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-15T15:23:48.484169+00:00",
+      "last_check": "2026-12-15T15:23:48.484184+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 2144,
+      "failures": 31,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-15T15:23:47.961564+00:00",
+      "last_check": "2026-12-15T15:23:47.961579+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
