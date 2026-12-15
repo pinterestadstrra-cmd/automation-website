@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 799,
-  "last_run": "2026-12-15T22:14:36.834353+00:00",
+  "runs": 800,
+  "last_run": "2026-12-15T23:29:07.612177+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 210,
+      "fail": 211,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-15T22:08:37.596206+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-15T23:29:18.359542+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 207,
+      "fail": 208,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-15T22:08:39.760181+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-15T23:29:19.589593+00:00"
     },
     "bbk177944": {
       "success": 40,
-      "fail": 187,
+      "fail": 188,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-15T22:08:41.778433+00:00"
+      "last_run": "2026-12-15T23:33:03.170582+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-15T22:08:37.596207+00:00",
+    "Marko XD": "2026-12-15T23:29:18.359543+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-15T22:08:39.760183+00:00",
-    "bbk177944": "2026-12-15T22:08:41.778435+00:00"
+    "Ethan Mendoza": "2026-12-15T23:29:19.589595+00:00",
+    "bbk177944": "2026-12-15T23:33:03.170584+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-15",
-      "count": 12
+      "count": 13
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-15",
-      "count": 12
+      "count": 13
     },
     "bbk177944": {
       "date": "2026-12-15",
-      "count": 12
+      "count": 13
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-15T22:14:36.835816+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-15T23:29:07.613161+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 2,
-      "next_retry": "2026-12-15T22:38:37.595242+00:00"
+      "fails": 3,
+      "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 2,
-      "next_retry": "2026-12-15T22:38:39.759145+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -714,30 +714,56 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine - The New York Times",
+        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWR6WVNwZzRDZjd4VlV1ZDlEVnFzYUdDVS1vbThJUC1EZGZ1eEpqMXVCcVl3QjVOYUZpZFdwTXJqNUdUcFdreFF2WDNYbzhybzRrWTQtU2pOakItQ0I1dzYxLV9xdHM1UUtLZFNVekJGZTNsbG83cjljMWRiVUdMdjY2R2VNczRvR1NEdlJHUTBUM3YtR3lIeWREYXU1WlowMjhDcQ?oc=5",
+        "hook": "AI catfishing, fake promises, and a one-way ticket to the front lines. This NYT investigation into how Russian operators are trapping foreigners is wild. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T20:53:29.782225+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC",
+        "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5",
+        "hook": "Putin just told the G20 the Ukraine war \"isn't an invasion\" 🤯 \n\nAnd Andy Burnham’s fiery response? Absolute chills. You need to read this right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T20:54:40.158041+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
         "headline": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh - Al Jazeera",
-        "photo_url": "https://www.al-monitor.com/sites/default/files/styles/article_header/public/2026-12/000_897k6ja.jpg?h=199d8c1f&itok=JJWzy5s_",
+        "photo_url": "http://img2.chinadaily.com.cn/images/202612/07/6b15e702e4b03ebf746508be.jpeg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh - Al Jazeera",
+        "photo_alt": "Iran war live",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?oc=5",
-        "hook": "This",
+        "hook": "SHOCKING: Multiple vessels just hit in the Strait of Hormuz and a missile intercepted near Riyadh. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-15T19:30:56.948168+00:00"
+        "prepared_at": "2026-12-15T23:31:49.304989+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Russia and Ukraine say a major prisoner swap, is underway, exchanging 500 from each side - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "http://i.huffpost.com/gen/4977388/images/o-UKRAINE-facebook.jpg",
+        "headline": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War - Bloomberg",
+        "photo_url": "https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2023/01/31130741/Great-Wall-Of-China-Length.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Ukraine",
+        "photo_alt": "China",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWRMazdLZzJYZkhtdGl6S1BpT1NNTEdoT2RqOGN0a0pJblE2OWF4dC1TLWp4R3FwVlVWd2h2S0FjTWI1WTd3N3BfcmlRWFoyaktXOG1JWUdyQkZMOXk2WmN1TW9yMEpDTlMyVVRpRXZvelBISTgxNEtDTFZaWFQ3cGI0OU9ZbVlTNUVzMktOeXlDVWtTaXB5a2Q0WThhTjRacXgyNlM5QmRYSmNCd2fSAbMBQVVfeXFMTm9LNFNGYU5feXZaNTdGLUNXamdmV0xJbVNTWDktSmlGMHRQc0NIYUZiTlVOM2g3czRQOURNNjZiOFR2TVBXaXpFdHdSN2xETUFrNW1ENlhvX05IMU1DcmFwWWtORk5jTlhnY28tMjl0dDJQcWdydHJELTF2TndtWml2Q2MwUzdPcThvdW5QNkdHYVEwQy1tSm9hSEJqNDNGcGJtVHluRl9XUEtwcll0NDY3dDg?oc=5",
-        "hook": "500 for 500. This is massive. \n\nA huge prisoner swap is happening right now between Russia and Ukraine.",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWlmemZEMVhoUWpvZ3lXaVkwbm1ETUZRSVFLUmdMUTNzbkR6bEh2WUt2cmZaQm8ybHM0ZjRSa3RPZGNwMWRiX0RSSVNKTHdOVzJvc2R4eVNFUW1ScjJyUUVaSUQ0ZXdOWm52WVhUbUlmbmo0Z1M0X3BHMjNXdVI0NzFaUndrc2Z2NGNvcFZ1Z2ppX3Z3WEZKREdRVHphR24zbkZQUk1TVHdMNlA0MlE?oc=5",
+        "hook": "No invasions. No missiles. How is China quietly trying to choke and break Taiwan without firing a single shot? This is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-15T19:33:16.557716+00:00"
+        "prepared_at": "2026-12-15T23:33:01.390416+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -765,102 +791,26 @@
         "strict_photo": true,
         "prepared_at": "2026-12-15T20:58:01.093535+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine - The New York Times",
-        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWR6WVNwZzRDZjd4VlV1ZDlEVnFzYUdDVS1vbThJUC1EZGZ1eEpqMXVCcVl3QjVOYUZpZFdwTXJqNUdUcFdreFF2WDNYbzhybzRrWTQtU2pOakItQ0I1dzYxLV9xdHM1UUtLZFNVekJGZTNsbG83cjljMWRiVUdMdjY2R2VNczRvR1NEdlJHUTBUM3YtR3lIeWREYXU1WlowMjhDcQ?oc=5",
-        "hook": "AI catfishing, fake promises, and a one-way ticket to the front lines. This NYT investigation into how Russian operators are trapping foreigners is wild. 🤯",
-        "strict_photo": true,
-        "prepared_at": "2026-12-15T20:53:29.782225+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC",
-        "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5",
-        "hook": "Putin just told the G20 the Ukraine war \"isn't an invasion\" 🤯 \n\nAnd Andy Burnham’s fiery response? Absolute chills. You need to read this right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-15T20:54:40.158041+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 12,
-      "failures": 745,
-      "consecutive": 36,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-15T03:34:20.475144+00:00",
-      "last_check": "2026-12-15T20:56:16.089607+00:00",
-      "disabled_until": "2026-12-16T04:08:15.874685+00:00",
-      "status": "down"
-    },
-    "wikimedia": {
-      "success": 76,
-      "failures": 55,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-15T15:02:01.048788+00:00",
-      "disabled_until": "2026-12-16T15:02:01.048802+00:00",
-      "status": "disabled"
-    },
-    "pixabay": {
-      "success": 2350,
-      "failures": 175,
+    "openverse": {
+      "success": 2181,
+      "failures": 31,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-15T20:56:22.224012+00:00",
-      "last_check": "2026-12-15T20:56:22.224030+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-15T23:32:34.403439+00:00",
+      "last_check": "2026-12-15T23:32:34.403458+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "bing": {
-      "success": 2580,
+      "success": 2589,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-15T20:56:23.854740+00:00",
-      "last_check": "2026-12-15T20:56:23.854759+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 2581,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-15T20:56:23.703417+00:00",
-      "last_check": "2026-12-15T20:56:23.703432+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "openverse": {
-      "success": 2172,
-      "failures": 31,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-15T20:56:23.547438+00:00",
-      "last_check": "2026-12-15T20:56:23.547455+00:00",
+      "last_success": "2026-12-15T23:32:34.643753+00:00",
+      "last_check": "2026-12-15T23:32:34.643776+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -874,6 +824,16 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "article_images": {
+      "success": 12,
+      "failures": 747,
+      "consecutive": 38,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-15T03:34:20.475144+00:00",
+      "last_check": "2026-12-15T23:31:50.189314+00:00",
+      "disabled_until": "2026-12-16T04:08:15.874685+00:00",
+      "status": "down"
+    },
     "og_image": {
       "success": 12,
       "failures": 27,
@@ -883,6 +843,46 @@
       "last_check": "2026-12-15T06:02:06.894591+00:00",
       "disabled_until": "",
       "status": "down"
+    },
+    "pixabay": {
+      "success": 2358,
+      "failures": 176,
+      "consecutive": 1,
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-15T23:32:12.412003+00:00",
+      "last_check": "2026-12-15T23:32:33.007761+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 2590,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-15T23:32:34.509505+00:00",
+      "last_check": "2026-12-15T23:32:34.509521+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 76,
+      "failures": 55,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-15T15:02:01.048788+00:00",
+      "disabled_until": "2026-12-16T15:02:01.048802+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
