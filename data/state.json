@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 834,
-  "last_run": "2026-12-16T16:38:42.505356+00:00",
+  "last_run": "2026-12-16T16:39:57.669483+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 229,
+      "fail": 230,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T16:00:31.695271+00:00"
+      "last_run": "2026-12-16T16:45:02.045418+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 226,
+      "fail": 227,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T16:00:34.671876+00:00"
+      "last_run": "2026-12-16T16:45:06.088471+00:00"
     },
     "bbk177944": {
       "success": 40,
-      "fail": 206,
+      "fail": 207,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T16:00:36.483681+00:00"
+      "last_run": "2026-12-16T16:55:57.957802+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-16T16:00:31.695280+00:00",
+    "Marko XD": "2026-12-16T16:45:02.045420+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-16T16:00:34.671883+00:00",
-    "bbk177944": "2026-12-16T16:00:36.483685+00:00"
+    "Ethan Mendoza": "2026-12-16T16:45:06.088473+00:00",
+    "bbk177944": "2026-12-16T16:55:57.957804+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-16T16:38:42.507185+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-16T16:39:57.670634+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 24,
+      "fails": 25,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     }
   },
@@ -714,19 +714,33 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-        "photo_url": "https://images.inkl.com/s3/article/lead_image/24163076/donald-trump.jpg",
+        "headline": "G20 declaration makes no mention of Ukraine war after Lavrov controversy - The Guardian",
+        "photo_url": "https://img.rtvonline.com/resize?w=&h=&q=100&cmp=RM&img=/media/images/2026/12/16/E-1-1797391320-277934_1797391438.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_alt": "G20 declaration makes no mention of Ukraine war after Lavrov controversy - The Guardian",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
-        "hook": "Wait, did Trump seriously just claim PUTIN wants peace while ZELENSKY doesn't?! 🤯 This interview is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfc0V0VTl6TXcyYnM4Q1AtQUVMbS1pRkF0QkFQQ2MzWFN3M3pyU08tNDdHVlcyWFhKcWx4emFXaFN1TTNDb29hRGRVMlF3MmpiTGtDWU5zd2sxaFY5VFdYWDk2dHZoWUhLQXpxck9Dc0R1dw?oc=5",
+        "hook": "Absolute chaos at the G20! 🤯 The final declaration completely drops any mention of the Ukraine war after massive clashes behind the scenes. How did this even happen?!",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T13:28:31.835917+00:00"
+        "prepared_at": "2026-12-16T16:48:16.736567+00:00"
       },
+      {
+        "topic": "war news",
+        "headline": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’ - The New York Times",
+        "photo_url": "https://wallpapers.com/images/hd/scandal-new-episode-poster-wrr245zjgwxjh8x1.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Scandal",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbTNpYmNJSEpKRUpDY3VLV2VZbE04cXc2VkgxS1R4d3pmZUk2RUY1SnVTX0dYMEFKaHpuMmZCdWxGOE5oaXZBUlhBeDFpaE5zVXdmOXp1eHpWMU1sRjUzMGtjXzkwMnBsZzViVWFWSzluRVBBZEQ1UGlZNTdnYVdCT0lJNi13bzJkTjVrUWJjMS1uTUcwbmRtak5OUzBpUQ?oc=5",
+        "hook": "Absolute bombshell out of Brazil. Their top court—reeling from a massive scandal—just pulled the plug on its controversial war against \"fake news.\" The fallout from this is going to be massive.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T16:55:52.198906+00:00"
+      }
+    ],
+    "Marko XD": [
       {
         "topic": "war news",
         "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war - The Guardian",
@@ -738,32 +752,18 @@
         "hook": "UK diplomats just triggered a diplomatic fire",
         "strict_photo": true,
         "prepared_at": "2026-12-16T15:20:56.542055+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War - Bloomberg.com",
-        "photo_url": "https://images.travelandleisureasia.com/wp-content/uploads/sites/3/2023/02/02192004/history-great-wall-of-china.jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWlmemZEMVhoUWpvZ3lXaVkwbm1ETUZRSVFLUmdMUTNzbkR6bEh2WUt2cmZaQm8ybHM0ZjRSa3RPZGNwMWRiX0RSSVNKTHdOVzJvc2R4eVNFUW1ScjJyUUVaSUQ0ZXdOWm52WVhUbUlmbmo0Z1M0X3BHMjNXdVI0NzFaUndrc2Z2NGNvcFZ1Z2ppX3Z3WEZKREdRVHphR24zbkZQUk1TVHdMNlA0MlE?oc=5",
-        "hook": "Beijing isn't launching missiles. Instead, they're using a chilling new playbook to quietly strangle Taiwan's defenses without firing a single shot. This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T13:32:25.582163+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Sudanese mothers despair as hungry children die in a country upended by war - NBC News",
-        "photo_url": "https://media.nbcmiami.com/2022/01/Breaking-News-2022.jpg?quality=85&strip=all",
-        "photo_source": "bing-images",
-        "photo_alt": "News",
+        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_url": "https://pixabay.com/get/ge4468ea78f16d96b573b182af1fe630d66ec94f44d7791da2d3e42bc5d30ed486a2398b51d25de5b82fe021ad32f12db831c00b76ccb10e1c79f3d5f6d33db71_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "putin, politics, russia, government, the president, camera, putin, putin, putin, putin, putin",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0tGN25XOERmazlaZDh6NU5GSTZrTkQ3ZU11cUwteUJMa3MwVGtLOFRlWGxtdk1BNkcxUDhVcjkwaENXTTd5NXQyS1hjeWJXQnBQMVJOS2hoRUZ2QnFNSkhuNl9hQWtFVk9BYi1FaDdEdjVLVTdBa2NBOTl1RHBQd1BONmF0OFp0aTlVTnNzQkljenBmUlJDNEJUaFNyeVYxNDV5VkI3U2VCRlk5QmRxMmFB?oc=5",
-        "hook": "This is the heartbreak the world is looking",
+        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
+        "hook": "Wait, WHAT?! Trump just claimed Putin actually wants the Ukraine war to end—and pointed the finger at Zelensky instead. This is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T13:34:51.242814+00:00"
+        "prepared_at": "2026-12-16T16:44:56.648679+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -794,24 +794,44 @@
     ]
   },
   "photo_sources": {
-    "openverse": {
-      "success": 2406,
-      "failures": 31,
+    "bing": {
+      "success": 2845,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-16T15:24:30.826291+00:00",
-      "last_check": "2026-12-16T15:24:30.826307+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-16T16:54:04.365884+00:00",
+      "last_check": "2026-12-16T16:54:04.365904+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "article_images": {
       "success": 13,
-      "failures": 814,
-      "consecutive": 59,
+      "failures": 822,
+      "consecutive": 67,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-16T02:40:13.776573+00:00",
-      "last_check": "2026-12-16T15:24:30.303832+00:00",
+      "last_check": "2026-12-16T16:52:00.077242+00:00",
       "disabled_until": "2026-12-17T03:17:25.019517+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 2846,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-16T16:54:04.066168+00:00",
+      "last_check": "2026-12-16T16:54:04.066186+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 13,
+      "failures": 29,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-16T02:40:13.730854+00:00",
+      "last_check": "2026-12-16T15:16:46.969925+00:00",
+      "disabled_until": "",
       "status": "down"
     },
     "pexels": {
@@ -824,55 +844,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
+    "openverse": {
+      "success": 2437,
+      "failures": 31,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "bing": {
-      "success": 2814,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-16T15:24:31.109082+00:00",
-      "last_check": "2026-12-16T15:24:31.109090+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-16T16:54:03.857599+00:00",
+      "last_check": "2026-12-16T16:54:03.857618+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "google_images": {
-      "success": 2815,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-16T15:24:30.923923+00:00",
-      "last_check": "2026-12-16T15:24:30.923931+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2698,
-      "failures": 182,
-      "consecutive": 1,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-16T15:24:29.287335+00:00",
-      "last_check": "2026-12-16T15:24:30.380936+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 13,
-      "failures": 29,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-16T02:40:13.730854+00:00",
-      "last_check": "2026-12-16T15:16:46.969925+00:00",
-      "disabled_until": "",
-      "status": "down"
     },
     "wikimedia": {
       "success": 76,
@@ -883,6 +863,26 @@
       "last_check": "2026-12-16T15:17:06.946905+00:00",
       "disabled_until": "2026-12-17T15:17:06.946915+00:00",
       "status": "disabled"
+    },
+    "pixabay": {
+      "success": 2739,
+      "failures": 183,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-16T16:54:03.309064+00:00",
+      "last_check": "2026-12-16T16:54:03.309081+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
