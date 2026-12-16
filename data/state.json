@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 830,
-  "last_run": "2026-12-16T14:50:13.421757+00:00",
+  "runs": 831,
+  "last_run": "2026-12-16T15:15:42.187590+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 227,
+      "fail": 228,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T14:23:01.057215+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-16T15:21:00.021983+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 224,
+      "fail": 225,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T14:23:01.903375+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-16T15:24:44.114802+00:00"
     },
     "bbk177944": {
       "success": 40,
-      "fail": 204,
+      "fail": 205,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T14:23:02.702469+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-16T15:24:45.882994+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-16T14:23:01.057221+00:00",
+    "Marko XD": "2026-12-16T15:21:00.021989+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-16T14:23:01.903381+00:00",
-    "bbk177944": "2026-12-16T14:23:02.702472+00:00"
+    "Ethan Mendoza": "2026-12-16T15:24:44.114805+00:00",
+    "bbk177944": "2026-12-16T15:24:45.882997+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-16",
-      "count": 15
+      "count": 16
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-16",
-      "count": 15
+      "count": 16
     },
     "bbk177944": {
       "date": "2026-12-16",
-      "count": 15
+      "count": 16
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-16T14:50:13.423729+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-16T15:15:42.189094+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 22,
+      "fails": 23,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_url": "https://images.inkl.com/s3/article/lead_image/24163076/donald-trump.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
+        "hook": "Wait, did Trump seriously just claim PUTIN wants peace while ZELENSKY doesn't?! 🤯 This interview is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T13:28:31.835917+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war - The Guardian",
+        "photo_url": "https://ow-prayer-api.info/files/en/images/main-maps/suda-02.png",
+        "photo_source": "bing-images",
+        "photo_alt": "Sudan",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlA3X1FGRDRwUV93SjFNUU1HZ3pmQ1Qwd2FJVEZhS1pJbFU4Zl9iTEpERmgwaHA5WUIzZU5yYUdyZW9YdE9Hd1FFRTJoRW5yek84Uy1zaFlhTDBUMElTZFpkVklfLWZDS1pJTzhfY3M5ODlLSjlmc3ItSTNaajZ5cjBaLXNmODBUN0thdUVNWjg0eExiQ2JSMzc0QjMtZXpsMEE?oc=5",
+        "hook": "UK diplomats just triggered a diplomatic fire",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T15:20:56.542055+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -740,129 +766,63 @@
         "prepared_at": "2026-12-16T13:34:51.242814+00:00"
       }
     ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 - BBC",
-        "photo_url": "https://pixabay.com/get/g9bd218538b0100f68847efaca315fe112f7664659f6fdb116964c7ffec263643758de40583e56fbc8cc96a3a510c786eb96ba06c3889e081a6094522498eb7b7_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "trump, political, protest, resistance, dark, resist, donald trump, freedom, liberty, politics, government, usa, authority, country, social, united states, america, revolution, war, state, regime, revolt, movement, democracy, trump, trump, trump, trump, donald trump, donald trump, donald trump, donald trump, donald trump, regime",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
-        "hook": "Trump just dropped",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T11:27:51.287331+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-        "photo_url": "https://images.inkl.com/s3/article/lead_image/24163076/donald-trump.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
-        "hook": "Wait, did Trump seriously just claim PUTIN wants peace while ZELENSKY doesn't?! 🤯 This interview is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T13:28:31.835917+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change - CNBC",
-        "photo_url": "https://pixabay.com/get/g088a00061527545fa6bea23daa7b0f9a8f9ddae635119bc4e28aaf9ad7c0f5e415716245f1951b2f4157704448513f7c83a74d935ce4315a3e72c4138394f7bc_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "trump, political, protest, resistance, dark, resist, donald trump, freedom, liberty, politics, government, usa, authority, country, social, united states, america, revolution, war, state, regime, revolt, movement, democracy, trump, trump, trump, trump, donald trump, donald trump, donald trump, donald trump, donald trump, regime",
+        "headline": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
+        "photo_url": "https://theiier.org/PLACE-IMAGE/Moscow,Russia.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3UzNURBQVhORFpuV2VpNlpRMmMzb3dNNmhHQTREMW9YOWZWRGFwZllqZzJSbVYtZnZ1WTBRSVZiYV9SclpyRHloVFBXeVFob0xOdkpMaFJzZ0ZBeE54QTZXTWZ5aTVmSzFpbjd1NHBMbVpOdmtqbWFLZzRCU1R5b0N4M0w2bEHSAYwBQVVfeXFMT05zZUUtaFZwak93al9HczJhZmlTYkhjTlZsc0RfdlZnZkM1TTVpZ2RNcVhvZXpNdEhZRGlSUVhFRnhDd1BOQkdDSEFwX2YxNlM1T1JMWENlU29IcVN6OE1MaG1uejBCdldpOE5SN3Zldk9YQlJEa0U3bnhyZXJxZEhqbnh6d2pXUkc5UjI?oc=5",
-        "hook": "Wait, Trump's exact AI phrasing just made it into the official G20 declaration?! 🤯 And get this—climate change and the Ukraine war were completely left out. Wild plot twist at the summit.",
+        "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+        "hook": "Wait, did Zelenskiy just drop this bombshell?! 🤯 He’s officially said he’d step down IF it actually stops the war. Reuters with the massive exclusive:",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T11:29:36.748535+00:00"
+        "prepared_at": "2026-12-16T15:22:41.969656+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian",
-        "photo_url": "https://pixabay.com/get/g7418e9271fefcb38e1244db9d013fe344398ef615dff39b0ed139c55131b1da69d3f23f600df0c7642bd38c019dc6af5e434d0919a600d5c4660c155c127c6aa_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "headline": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News",
+        "photo_url": "https://i.abcnewsfe.com/a/4b2ec873-4b5c-42bd-a1f7-7c9ad1c65d87/trump-fbi-rt-jt-261210_1796926806946_hpMain_4x3.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3?oc=5",
-        "hook": "Wait, did Zelenskyy just drop this bombshell?! 🤯 He’s actually said he'd step down IF it stops the war. This changes everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
+        "hook": "Trump envo",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T11:30:55.247525+00:00"
+        "prepared_at": "2026-12-16T15:24:39.614116+00:00"
       }
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 76,
-      "failures": 56,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-16T02:40:11.954913+00:00",
-      "disabled_until": "2026-12-16T15:02:01.048802+00:00",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 2639,
-      "failures": 180,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-16T13:33:25.830223+00:00",
-      "last_check": "2026-12-16T13:33:25.830232+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2364,
-      "failures": 31,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-16T13:33:30.593371+00:00",
-      "last_check": "2026-12-16T13:33:30.593384+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 2773,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-16T13:33:30.701838+00:00",
-      "last_check": "2026-12-16T13:33:30.701849+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "article_images": {
       "success": 13,
-      "failures": 803,
-      "consecutive": 48,
+      "failures": 814,
+      "consecutive": 59,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-16T02:40:13.776573+00:00",
-      "last_check": "2026-12-16T13:32:32.629384+00:00",
+      "last_check": "2026-12-16T15:24:30.303832+00:00",
       "disabled_until": "2026-12-17T03:17:25.019517+00:00",
       "status": "down"
     },
-    "bing": {
-      "success": 2772,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-16T13:33:30.857340+00:00",
-      "last_check": "2026-12-16T13:33:30.857357+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 13,
-      "failures": 28,
-      "consecutive": 1,
+      "failures": 29,
+      "consecutive": 2,
       "last_error": "HTTP 429",
       "last_success": "2026-12-16T02:40:13.730854+00:00",
-      "last_check": "2026-12-16T06:23:06.051561+00:00",
+      "last_check": "2026-12-16T15:16:46.969925+00:00",
       "disabled_until": "",
       "status": "down"
+    },
+    "google_images": {
+      "success": 2815,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-16T15:24:30.923923+00:00",
+      "last_check": "2026-12-16T15:24:30.923931+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "pexels": {
       "success": 0,
@@ -883,6 +843,46 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 76,
+      "failures": 59,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-16T15:17:06.946905+00:00",
+      "disabled_until": "2026-12-17T15:17:06.946915+00:00",
+      "status": "disabled"
+    },
+    "openverse": {
+      "success": 2406,
+      "failures": 31,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-16T15:24:30.826291+00:00",
+      "last_check": "2026-12-16T15:24:30.826307+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 2814,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-16T15:24:31.109082+00:00",
+      "last_check": "2026-12-16T15:24:31.109090+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 2698,
+      "failures": 182,
+      "consecutive": 1,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-16T15:24:29.287335+00:00",
+      "last_check": "2026-12-16T15:24:30.380936+00:00",
+      "disabled_until": "",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
