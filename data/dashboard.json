@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T08:32:43.376899+00:00",
-  "last_run": "2026-12-16T08:32:32.696654+00:00",
-  "runs": 817,
+  "generated_at": "2026-12-16T08:55:31.573453+00:00",
+  "last_run": "2026-12-16T08:55:29.048729+00:00",
+  "runs": 818,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T14:47:41.820209+06:00",
         "2026-12-16T15:02:41.820209+06:00",
         "2026-12-16T15:17:41.820209+06:00",
         "2026-12-16T15:32:41.820209+06:00",
-        "2026-12-16T15:47:41.820209+06:00"
+        "2026-12-16T15:47:41.820209+06:00",
+        "2026-12-16T16:02:41.820209+06:00"
       ],
       "next_post_times": [
         "2026-12-16T15:56:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T14:47:42.725438+06:00",
         "2026-12-16T15:02:42.725438+06:00",
         "2026-12-16T15:17:42.725438+06:00",
         "2026-12-16T15:32:42.725438+06:00",
-        "2026-12-16T15:47:42.725438+06:00"
+        "2026-12-16T15:47:42.725438+06:00",
+        "2026-12-16T16:02:42.725438+06:00"
       ],
       "next_post_times": [
         "2026-12-16T15:52:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 9,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T14:47:43.327102+06:00",
         "2026-12-16T15:02:43.327102+06:00",
         "2026-12-16T15:17:43.327102+06:00",
         "2026-12-16T15:32:43.327102+06:00",
-        "2026-12-16T15:47:43.327102+06:00"
+        "2026-12-16T15:47:43.327102+06:00",
+        "2026-12-16T16:02:43.327102+06:00"
       ],
       "next_post_times": [
         "2026-12-16T15:47:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-16T02:40:11.640120+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-16T08:32:32.698364+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-16T08:55:29.050314+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "BBC funding debate",
-    "Jensen Huang discloses more affairs",
     "Arrest warrant for Border Patrol agent",
     "Trump says he dislikes some world leaders",
     "Russian missiles strike Kyiv",
     "Steam Replay 2026 recaps",
     "Avengers: Doomsday critic reviews",
-    "Bluesky launches post editing beta",
+    "Jensen Huang discloses more affairs",
     "Scott gives Feeding America $1B",
+    "Bluesky launches post editing beta",
     "Doomsday post-credits scene exclusivity"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-16T08:55:31.489034+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-16T08:55:31.487470+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-16T08:55:31.124418+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-16T08:55:29.051652+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-16T08:55:29.050323+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #818 started (--only blogger)",
+      "created_at": "2026-12-16T08:55:29.048752+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-16T08:32:43.378592+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['BBC funding debate', 'Jensen Huang discloses more affairs', 'Arrest warrant for Border Patrol agent', 'Trump says he dislikes some world leaders', 'Russian missiles strike Kyiv']",
+      "created_at": "2026-12-16T08:32:43.374261+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
       "created_at": "2026-12-16T07:41:31.127722+00:00",
       "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "card 'bbk177944': Bluesky account bbk177944.bsky.social looks blocked/suspended - login refused",
-      "created_at": "2026-12-16T07:41:31.126646+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-16T07:41:31.125176+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 1280x853 (ratio 1.50) - unchanged",
-      "created_at": "2026-12-16T07:41:30.968671+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 1280x853 (ratio 1.50) - kept, no crop",
-      "created_at": "2026-12-16T07:41:30.967618+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': posted from ready queue - 'U.S. government presses forward with deportations to Iran am'",
-      "created_at": "2026-12-16T07:41:30.965868+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': settings type=bluesky_post posts/day=6 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=30m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-16T07:41:30.620693+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-16T07:41:30.619356+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-16T07:41:30.617676+00:00",
-      "card": ""
     }
   ]
 }
