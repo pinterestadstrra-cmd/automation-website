@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 805,
-  "last_run": "2026-12-16T02:20:42.799740+00:00",
+  "runs": 806,
+  "last_run": "2026-12-16T02:29:03.327017+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 213,
+      "fail": 214,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T01:48:11.527360+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-16T02:29:09.839891+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 210,
+      "fail": 211,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T01:48:15.563727+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-16T02:29:11.762398+00:00"
     },
     "bbk177944": {
       "success": 40,
-      "fail": 190,
+      "fail": 191,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T01:48:19.870504+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-16T02:29:14.537813+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-16T01:48:11.527363+00:00",
+    "Marko XD": "2026-12-16T02:29:09.839895+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-16T01:48:15.563730+00:00",
-    "bbk177944": "2026-12-16T01:48:19.870506+00:00"
+    "Ethan Mendoza": "2026-12-16T02:29:11.762402+00:00",
+    "bbk177944": "2026-12-16T02:29:14.537820+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-16",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-16",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-16",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-16T02:20:42.801530+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-16T02:29:03.329468+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh - Al Jazeera",
-        "photo_url": "http://img2.chinadaily.com.cn/images/202612/07/6b15e702e4b03ebf746508be.jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?oc=5",
-        "hook": "SHOCKING: Multiple vessels just hit in the Strait of Hormuz and a missile intercepted near Riyadh. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-15T23:31:49.304989+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War - Bloomberg",
-        "photo_url": "https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2023/01/31130741/Great-Wall-Of-China-Length.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "China",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWlmemZEMVhoUWpvZ3lXaVkwbm1ETUZRSVFLUmdMUTNzbkR6bEh2WUt2cmZaQm8ybHM0ZjRSa3RPZGNwMWRiX0RSSVNKTHdOVzJvc2R4eVNFUW1ScjJyUUVaSUQ0ZXdOWm52WVhUbUlmbmo0Z1M0X3BHMjNXdVI0NzFaUndrc2Z2NGNvcFZ1Z2ppX3Z3WEZKREdRVHphR24zbkZQUk1TVHdMNlA0MlE?oc=5",
-        "hook": "No invasions. No missiles. How is China quietly trying to choke and break Taiwan without firing a single shot? This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-15T23:33:01.390416+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -764,6 +738,32 @@
         "hook": "This is huge. Russia and Ukraine just pulled off the absolute largest prisoner swap of the entire war. Details are coming in fast—you need to see this.",
         "strict_photo": true,
         "prepared_at": "2026-12-16T00:40:24.417617+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh - Al Jazeera",
+        "photo_url": "http://img2.chinadaily.com.cn/images/202612/07/6b15e702e4b03ebf746508be.jpeg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?oc=5",
+        "hook": "SHOCKING: Multiple vessels just hit in the Strait of Hormuz and a missile intercepted near Riyadh. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T23:31:49.304989+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War - Bloomberg",
+        "photo_url": "https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2023/01/31130741/Great-Wall-Of-China-Length.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "China",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWlmemZEMVhoUWpvZ3lXaVkwbm1ETUZRSVFLUmdMUTNzbkR6bEh2WUt2cmZaQm8ybHM0ZjRSa3RPZGNwMWRiX0RSSVNKTHdOVzJvc2R4eVNFUW1ScjJyUUVaSUQ0ZXdOWm52WVhUbUlmbmo0Z1M0X3BHMjNXdVI0NzFaUndrc2Z2NGNvcFZ1Z2ppX3Z3WEZKREdRVHphR24zbkZQUk1TVHdMNlA0MlE?oc=5",
+        "hook": "No invasions. No missiles. How is China quietly trying to choke and break Taiwan without firing a single shot? This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-15T23:33:01.390416+00:00"
       }
     ],
     "Marko XD": [
@@ -794,6 +794,26 @@
     ]
   },
   "photo_sources": {
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "openverse": {
+      "success": 2201,
+      "failures": 31,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-16T00:40:03.725182+00:00",
+      "last_check": "2026-12-16T00:40:03.725188+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "wikimedia": {
       "success": 76,
       "failures": 55,
@@ -824,26 +844,6 @@
       "disabled_until": "",
       "status": "down"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "article_images": {
       "success": 12,
       "failures": 755,
@@ -854,15 +854,25 @@
       "disabled_until": "2026-12-16T04:08:15.874685+00:00",
       "status": "down"
     },
-    "openverse": {
-      "success": 2201,
-      "failures": 31,
+    "pixabay": {
+      "success": 2396,
+      "failures": 176,
       "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-16T00:40:03.725182+00:00",
-      "last_check": "2026-12-16T00:40:03.725188+00:00",
+      "last_error": "HTTP 500",
+      "last_success": "2026-12-16T00:40:02.073330+00:00",
+      "last_check": "2026-12-16T00:40:02.073335+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     },
     "google_images": {
       "success": 2610,
@@ -871,16 +881,6 @@
       "last_error": "",
       "last_success": "2026-12-16T00:40:03.854871+00:00",
       "last_check": "2026-12-16T00:40:03.854877+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2396,
-      "failures": 176,
-      "consecutive": 0,
-      "last_error": "HTTP 500",
-      "last_success": "2026-12-16T00:40:02.073330+00:00",
-      "last_check": "2026-12-16T00:40:02.073335+00:00",
       "disabled_until": "",
       "status": "up"
     }
