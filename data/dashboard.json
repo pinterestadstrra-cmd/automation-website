@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T04:50:29.399007+00:00",
-  "last_run": "2026-12-16T04:50:21.388179+00:00",
-  "runs": 811,
+  "generated_at": "2026-12-16T05:14:48.874946+00:00",
+  "last_run": "2026-12-16T05:14:46.990680+00:00",
+  "runs": 812,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T11:05:26.300721+06:00",
         "2026-12-16T11:20:26.300721+06:00",
         "2026-12-16T11:35:26.300721+06:00",
         "2026-12-16T11:50:26.300721+06:00",
-        "2026-12-16T12:05:26.300721+06:00"
+        "2026-12-16T12:05:26.300721+06:00",
+        "2026-12-16T12:20:26.300721+06:00"
       ],
       "next_post_times": [
         "2026-12-16T12:05:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T11:05:27.941549+06:00",
         "2026-12-16T11:20:27.941549+06:00",
         "2026-12-16T11:35:27.941549+06:00",
         "2026-12-16T11:50:27.941549+06:00",
-        "2026-12-16T12:05:27.941549+06:00"
+        "2026-12-16T12:05:27.941549+06:00",
+        "2026-12-16T12:20:27.941549+06:00"
       ],
       "next_post_times": [
         "2026-12-16T12:01:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 6,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T11:05:29.231547+06:00",
         "2026-12-16T11:20:29.231547+06:00",
         "2026-12-16T11:35:29.231547+06:00",
         "2026-12-16T11:50:29.231547+06:00",
-        "2026-12-16T12:05:29.231547+06:00"
+        "2026-12-16T12:05:29.231547+06:00",
+        "2026-12-16T12:20:29.231547+06:00"
       ],
       "next_post_times": [
         "2026-12-16T11:51:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-16T02:40:11.640120+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-16T04:50:21.390209+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-16T05:14:46.992293+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Scott gives Feeding America $1B",
     "Jensen Huang discloses more affairs",
-    "Cynthia Lummis farewell speech",
     "Arrest warrant for Border Patrol agent",
-    "Doomsday post-credits scene exclusivity",
-    "Bluesky launches post editing beta",
+    "Cynthia Lummis farewell speech",
     "Trump says he dislikes some world leaders",
     "Avengers: Doomsday critic reviews",
-    "Scott gives Feeding America $1B",
     "Trump calls Kaitlan Collins corrupt",
+    "Doomsday post-credits scene exclusivity",
+    "Bluesky launches post editing beta",
     "The Last Jedi turns nine"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-16T05:14:48.621990+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-16T05:14:48.620248+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-16T05:14:48.274616+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-16T05:14:46.993272+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-16T05:14:46.992301+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #812 started (--only blogger)",
+      "created_at": "2026-12-16T05:14:46.990710+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-16T04:50:29.400565+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Jensen Huang discloses more affairs', 'Cynthia Lummis farewell speech', 'Arrest warrant for Border Patrol agent', 'Doomsday post-credits scene exclusivity', 'Bluesky launches post editing beta']",
+      "created_at": "2026-12-16T04:50:29.384222+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "worker run finished",
       "created_at": "2026-12-16T04:17:03.480724+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Scott gives Feeding America $1B', 'Trump calls Kaitlan Collins corrupt', 'Jensen Huang discloses more affairs', 'Arrest warrant for Border Patrol agent', 'Doomsday post-credits scene exclusivity']",
-      "created_at": "2026-12-16T04:17:03.474361+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-12-16T04:17:03.195356+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-16T04:17:03.187304+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-      "created_at": "2026-12-16T04:17:02.875218+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-16T04:16:56.692213+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "[health] No Bluesky accounts - posts and replies are skipped",
-      "created_at": "2026-12-16T04:16:56.691240+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #810 started (--only blogger)",
-      "created_at": "2026-12-16T04:16:56.689814+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-16T04:16:10.217957+00:00",
       "card": ""
     }
   ]
