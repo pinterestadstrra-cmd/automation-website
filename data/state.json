@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 838,
-  "last_run": "2026-12-16T18:10:12.914557+00:00",
+  "runs": 839,
+  "last_run": "2026-12-16T18:38:10.824728+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 232,
+      "fail": 233,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T17:57:31.181001+00:00"
+      "last_run": "2026-12-16T18:39:53.490600+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 229,
+      "fail": 230,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T17:57:36.787209+00:00"
+      "last_run": "2026-12-16T18:41:11.742987+00:00"
     },
     "bbk177944": {
-      "success": 40,
+      "success": 41,
       "fail": 209,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T17:57:42.135706+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-16T18:41:13.760835+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-16T17:57:31.181005+00:00",
+    "Marko XD": "2026-12-16T18:39:53.490603+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-16T17:57:36.787213+00:00",
-    "bbk177944": "2026-12-16T17:57:42.135709+00:00"
+    "Ethan Mendoza": "2026-12-16T18:41:11.742990+00:00",
+    "bbk177944": "2026-12-16T18:41:13.760837+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-16",
-      "count": 19
+      "count": 20
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-16",
-      "count": 19
+      "count": 20
     },
     "bbk177944": {
       "date": "2026-12-16",
-      "count": 19
+      "count": 20
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-16T18:10:12.915534+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-16T18:38:10.826592+00:00"
     }
   ],
   "posted_urls": [],
@@ -645,16 +645,12 @@
       "fails": 1,
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
-    "bbk177944": {
-      "fails": 27,
-      "next_retry": ""
-    },
     "Marko XD": {
-      "fails": 24,
+      "fails": 25,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 24,
+      "fails": 25,
       "next_retry": ""
     }
   },
@@ -714,6 +710,46 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Russia accused of using AI to lure foreigners into Ukraine war - BBC",
+        "photo_url": "https://inews.co.uk/wp-content/uploads/2026/12/SEI_323125193.jpg?crop=0px,99px,1920px,1085px&resize=1200,675",
+        "photo_source": "bing-images",
+        "photo_alt": "BBC",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uaTV6UTdOSHVSU1R4N3IwWWc0bFVZYkdiNjFQNDdobE0zQ1lWRXdYRnVGazF6Q2VyMDdWNUc2X0ZXOUk0YndjaS05Wk5XbVFnQ2V3ZHZzSFI?oc=5",
+        "hook": "Wait, are they really using deepfakes for this?! 🤯 Russia is now reportedly deploying AI to trick foreigners right onto the front lines in Ukraine. This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T18:41:06.930690+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_url": "https://pixabay.com/get/ge4468ea78f16d96b573b182af1fe630d66ec94f44d7791da2d3e42bc5d30ed486a2398b51d25de5b82fe021ad32f12db831c00b76ccb10e1c79f3d5f6d33db71_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "putin, politics, russia, government, the president, camera, putin, putin, putin, putin, putin",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
+        "hook": "Wait, WHAT?! Trump just claimed Putin actually wants the Ukraine war to end—and pointed the finger at Zelensky instead. This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T16:44:56.648679+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Tanker hit, sinks off Djibouti as vessels attacked in Gulf - Al Jazeera",
+        "photo_url": "https://cdn.face2faceafrica.com/www/wp-content/uploads/2018/06/djibouti.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Djibouti",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
+        "hook": "A tanker just went down off Djibouti and multiple vessels are under attack in the Gulf right now. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T18:39:49.360078+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -739,110 +775,18 @@
         "strict_photo": true,
         "prepared_at": "2026-12-16T16:55:52.198906+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war - The Guardian",
-        "photo_url": "https://ow-prayer-api.info/files/en/images/main-maps/suda-02.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Sudan",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlA3X1FGRDRwUV93SjFNUU1HZ3pmQ1Qwd2FJVEZhS1pJbFU4Zl9iTEpERmgwaHA5WUIzZU5yYUdyZW9YdE9Hd1FFRTJoRW5yek84Uy1zaFlhTDBUMElTZFpkVklfLWZDS1pJTzhfY3M5ODlLSjlmc3ItSTNaajZ5cjBaLXNmODBUN0thdUVNWjg0eExiQ2JSMzc0QjMtZXpsMEE?oc=5",
-        "hook": "UK diplomats just triggered a diplomatic fire",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T15:20:56.542055+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-        "photo_url": "https://pixabay.com/get/ge4468ea78f16d96b573b182af1fe630d66ec94f44d7791da2d3e42bc5d30ed486a2398b51d25de5b82fe021ad32f12db831c00b76ccb10e1c79f3d5f6d33db71_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "putin, politics, russia, government, the president, camera, putin, putin, putin, putin, putin",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
-        "hook": "Wait, WHAT?! Trump just claimed Putin actually wants the Ukraine war to end—and pointed the finger at Zelensky instead. This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T16:44:56.648679+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
-        "photo_url": "https://theiier.org/PLACE-IMAGE/Moscow,Russia.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-        "hook": "Wait, did Zelenskiy just drop this bombshell?! 🤯 He’s officially said he’d step down IF it actually stops the war. Reuters with the massive exclusive:",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T15:22:41.969656+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News",
-        "photo_url": "https://i.abcnewsfe.com/a/4b2ec873-4b5c-42bd-a1f7-7c9ad1c65d87/trump-fbi-rt-jt-261210_1796926806946_hpMain_4x3.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
-        "hook": "Trump envo",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T15:24:39.614116+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 2846,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-16T16:54:04.066168+00:00",
-      "last_check": "2026-12-16T16:54:04.066186+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 2845,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-16T16:54:04.365884+00:00",
-      "last_check": "2026-12-16T16:54:04.365904+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 76,
-      "failures": 59,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-16T15:17:06.946905+00:00",
-      "disabled_until": "2026-12-17T15:17:06.946915+00:00",
-      "status": "disabled"
-    },
     "article_images": {
       "success": 13,
-      "failures": 822,
-      "consecutive": 67,
+      "failures": 824,
+      "consecutive": 69,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-16T02:40:13.776573+00:00",
-      "last_check": "2026-12-16T16:52:00.077242+00:00",
+      "last_check": "2026-12-16T18:39:54.401522+00:00",
       "disabled_until": "2026-12-17T03:17:25.019517+00:00",
       "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "pexels": {
       "success": 0,
@@ -854,13 +798,33 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "bing": {
+      "success": 2857,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-16T18:40:50.035654+00:00",
+      "last_check": "2026-12-16T18:40:50.035675+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "pixabay": {
-      "success": 2739,
+      "success": 2751,
       "failures": 183,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-16T16:54:03.309064+00:00",
-      "last_check": "2026-12-16T16:54:03.309081+00:00",
+      "last_success": "2026-12-16T18:40:47.636625+00:00",
+      "last_check": "2026-12-16T18:40:47.636641+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -875,12 +839,32 @@
       "status": "down"
     },
     "openverse": {
-      "success": 2437,
+      "success": 2449,
       "failures": 31,
       "consecutive": 0,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-16T16:54:03.857599+00:00",
-      "last_check": "2026-12-16T16:54:03.857618+00:00",
+      "last_success": "2026-12-16T18:40:49.572933+00:00",
+      "last_check": "2026-12-16T18:40:49.572950+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 76,
+      "failures": 59,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-16T15:17:06.946905+00:00",
+      "disabled_until": "2026-12-17T15:17:06.946915+00:00",
+      "status": "disabled"
+    },
+    "google_images": {
+      "success": 2858,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-16T18:40:49.807028+00:00",
+      "last_check": "2026-12-16T18:40:49.807042+00:00",
       "disabled_until": "",
       "status": "up"
     }
