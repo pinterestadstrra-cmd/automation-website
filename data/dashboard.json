@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T22:12:53.118954+00:00",
-  "last_run": "2026-12-16T22:11:22.566645+00:00",
-  "runs": 847,
+  "generated_at": "2026-12-16T22:36:20.409201+00:00",
+  "last_run": "2026-12-16T22:35:15.424459+00:00",
+  "runs": 848,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T04:26:47.863171+06:00",
         "2026-12-17T04:41:47.863171+06:00",
         "2026-12-17T04:56:47.863171+06:00",
         "2026-12-17T05:11:47.863171+06:00",
-        "2026-12-17T05:26:47.863171+06:00"
+        "2026-12-17T05:26:47.863171+06:00",
+        "2026-12-17T05:41:47.863171+06:00"
       ],
       "next_post_times": [
         "2026-12-17T05:58:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T04:27:11.330087+06:00",
         "2026-12-17T04:42:11.330087+06:00",
         "2026-12-17T04:57:11.330087+06:00",
         "2026-12-17T05:12:11.330087+06:00",
-        "2026-12-17T05:27:11.330087+06:00"
+        "2026-12-17T05:27:11.330087+06:00",
+        "2026-12-17T05:42:11.330087+06:00"
       ],
       "next_post_times": [
         "2026-12-17T05:54:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T04:27:52.764253+06:00",
         "2026-12-17T04:42:52.764253+06:00",
         "2026-12-17T04:57:52.764253+06:00",
         "2026-12-17T05:12:52.764253+06:00",
-        "2026-12-17T05:27:52.764253+06:00"
+        "2026-12-17T05:27:52.764253+06:00",
+        "2026-12-17T05:42:52.764253+06:00"
       ],
       "next_post_times": [
         "2026-12-17T07:33:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-16T02:40:11.640120+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-16T22:11:22.568134+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-16T22:35:15.425903+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Anna's Archive announces likely shutdown",
+    "Mega Man anniversary special",
     "Randall Munroe's \"Internet Friends\" comic",
     "Trump says Putin wants deal",
     "Sam Altman proposes AI token income",
-    "Mitch McConnell's Senate legacy",
     "Trump bans visas for trans rights supporters",
     "Supreme Court weighs Carroll defamation appeal",
+    "Media blackout of Trump's naps",
     "Google FTC AI mode case",
-    "Temperatures plunge after record warmth",
-    "Jensen Huang congressional hearing testimony"
+    "NBA Las Vegas, Seattle expansion"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-16T22:36:20.080564+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-16T22:36:19.889466+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-16T22:36:19.611753+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-16T22:35:15.427956+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-16T22:35:15.425910+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #848 started (--only blogger)",
+      "created_at": "2026-12-16T22:35:15.424502+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-16T22:12:53.120925+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Anna's Archive announces likely shutdown\", 'Randall Munroe\\'s \"Internet Friends\" comic', 'Trump says Putin wants deal', 'Sam Altman proposes AI token income', \"Mitch McConnell's Senate legacy\"]",
+      "created_at": "2026-12-16T22:12:53.115466+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "openverse: 0 result(s) for 'Trump says Putin wants to end Ukraine war and Zelensky doesn'",
       "created_at": "2026-12-16T22:12:12.612297+00:00",
       "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Trump says Putin wants to end Ukraine war and Zelensky doesn'",
-      "created_at": "2026-12-16T22:12:12.076410+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5 (Google News page did not resolve)",
-      "created_at": "2026-12-16T22:12:11.881939+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Trump says Putin wants to end Ukraine war and Zelensky doesn' - rejected (no og:image)",
-      "created_at": "2026-12-16T22:12:11.717527+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1h) - skipping, og:image would be the logo",
-      "created_at": "2026-12-16T22:12:11.714886+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Air Force officer gets first conscientious objector discharg' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-16T22:12:11.423845+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Pentagon approves first conscientious objector discharge of ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-16T22:12:11.422342+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Tanker hit, sinks off Djibouti; Saudi power p' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-16T22:12:11.420372+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza' ran (skipped: Bluesky account blocked/suspended - login refused)",
-      "created_at": "2026-12-16T22:12:11.330118+00:00",
-      "card": "Ethan Mendoza"
     }
   ]
 }
