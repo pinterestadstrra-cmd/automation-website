@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 848,
-  "last_run": "2026-12-16T22:35:15.424459+00:00",
+  "runs": 849,
+  "last_run": "2026-12-16T22:53:20.710624+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 238,
+      "fail": 239,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T22:11:47.863167+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-16T22:53:28.139425+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 235,
+      "fail": 236,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T22:12:11.330081+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-16T22:53:53.389007+00:00"
     },
     "bbk177944": {
       "success": 45,
-      "fail": 210,
+      "fail": 211,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T22:12:52.764249+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-16T22:53:55.997375+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-16T22:11:47.863171+00:00",
+    "Marko XD": "2026-12-16T22:53:28.139429+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-16T22:12:11.330087+00:00",
-    "bbk177944": "2026-12-16T22:12:52.764253+00:00"
+    "Ethan Mendoza": "2026-12-16T22:53:53.389011+00:00",
+    "bbk177944": "2026-12-16T22:53:55.997378+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-16",
-      "count": 25
+      "count": 26
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-16",
-      "count": 25
+      "count": 26
     },
     "bbk177944": {
       "date": "2026-12-16",
-      "count": 25
+      "count": 26
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-16T22:35:15.425903+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-16T22:53:20.712115+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 30,
+      "fails": 31,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 30,
+      "fails": 31,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 1,
-      "next_retry": "2026-12-16T22:42:52.763118+00:00"
+      "fails": 2,
+      "next_retry": "2026-12-16T23:23:55.996305+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -740,6 +740,32 @@
         "prepared_at": "2026-12-16T22:12:47.956234+00:00"
       }
     ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
+        "photo_url": "https://pbs.twimg.com/media/HDKhFmAWwAA1iaD.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
+        "hook": "A tanker just sank off Djibouti",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T22:12:07.307567+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
+        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
+        "photo_source": "bing-images",
+        "photo_alt": "Senate",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
+        "hook": "The Iran war fallout just claimed a top general. The Senate completely derailed his promotion behind closed doors. Wow.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T22:53:50.699859+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -765,62 +791,36 @@
         "strict_photo": true,
         "prepared_at": "2026-12-16T22:11:43.850135+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Air Force officer gets first conscientious objector discharge in Iran war - The Hill",
-        "photo_url": "https://1.bp.blogspot.com/-5ERc1-SBVu0/XugnAX4_RGI/AAAAAAAAKzM/HmTO-grsltwNVIWyhuc4v7UXdMfcIKPAACK4BGAsYHg/s1280/Force.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Force",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0Z5ckg2M2RrVi01MUhQOVhHaWlhUVpDVlcxUzEyS05idVNXZl9ydkd3WFRjT3hEcmFSYjNzZ2ZfTjgyOUZxcFpqeTVJazluN0pWQWhrSW4teDRsOFoxX3RCMHBTUVRvbEkzZFNGMXJfa05NZGVFQmtRVXIyZXRtem5qRU5VXzN5bEZDNV9ObzJNb3h5aWtUYXB2NHlFVXFFbjZXSEdR0gGrAUFVX3lxTE5PY3o4d1pSYmFIVkZMUGw4TW9VVGI3UzR0SkhNU1gtbkR1UVFqZ1JsWDVuWHF5OVRrQ3VEb2NNTHFiOG5EcTczaFBwdnB0aWN2aWZnc3FDa3EwZXphc0d5ckhRQ0RjNmpkdXQ2RFQ2VTB5NzhJbFN2OG1Fa0xPdG9IdHVkQlcxTWZYUm92QVR6dGx6WWw2aTd3Ymd3bzRJSG1MdFVHSGQ3Tko5WQ?oc=5",
-        "hook": "An active-duty Air Force officer just got a conscientious objector discharge over the Iran war. This is unprecedented. 🤯",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T19:26:38.430805+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
-        "photo_url": "https://pbs.twimg.com/media/HDKhFmAWwAA1iaD.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
-        "hook": "A tanker just sank off Djibouti",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T22:12:07.307567+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "openverse": {
-      "success": 2459,
-      "failures": 31,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-16T22:12:38.283557+00:00",
-      "last_check": "2026-12-16T22:12:38.283571+00:00",
+    "og_image": {
+      "success": 13,
+      "failures": 29,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-16T02:40:13.730854+00:00",
+      "last_check": "2026-12-16T15:16:46.969925+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "down"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     },
     "bing": {
-      "success": 2867,
+      "success": 2872,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-16T22:12:38.797848+00:00",
-      "last_check": "2026-12-16T22:12:38.797866+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2760,
-      "failures": 184,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-16T22:12:37.247999+00:00",
-      "last_check": "2026-12-16T22:12:37.248014+00:00",
+      "last_success": "2026-12-16T22:53:33.371178+00:00",
+      "last_check": "2026-12-16T22:53:33.371195+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -836,43 +836,13 @@
     },
     "article_images": {
       "success": 13,
-      "failures": 830,
-      "consecutive": 75,
+      "failures": 831,
+      "consecutive": 76,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-16T02:40:13.776573+00:00",
-      "last_check": "2026-12-16T22:12:37.080965+00:00",
+      "last_check": "2026-12-16T22:53:29.185465+00:00",
       "disabled_until": "2026-12-17T03:17:25.019517+00:00",
       "status": "down"
-    },
-    "og_image": {
-      "success": 13,
-      "failures": 29,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-16T02:40:13.730854+00:00",
-      "last_check": "2026-12-16T15:16:46.969925+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 2868,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-16T22:12:38.400356+00:00",
-      "last_check": "2026-12-16T22:12:38.400369+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "wikimedia": {
       "success": 76,
@@ -883,6 +853,36 @@
       "last_check": "2026-12-16T15:17:06.946905+00:00",
       "disabled_until": "2026-12-17T15:17:06.946915+00:00",
       "status": "disabled"
+    },
+    "google_images": {
+      "success": 2873,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-16T22:53:33.235747+00:00",
+      "last_check": "2026-12-16T22:53:33.235762+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2464,
+      "failures": 31,
+      "consecutive": 0,
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-16T22:53:33.106975+00:00",
+      "last_check": "2026-12-16T22:53:33.106991+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 2764,
+      "failures": 185,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-16T22:53:32.208757+00:00",
+      "last_check": "2026-12-16T22:53:32.208774+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
