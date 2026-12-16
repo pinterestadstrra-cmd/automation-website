@@ -1,6 +1,78 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-16T02:40:14.597815+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-16T02:40:14.596917+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-16T02:40:14.596005+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-16T02:40:14.595033+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-16T02:40:14.594046+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-16T02:40:14.593112+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-16T02:40:14.592224+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-16T02:40:14.591249+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-16T02:40:14.590212+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-16T02:40:14.588948+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-16T02:40:13.897623+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-16T02:40:13.776587+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-16T02:29:14.758253+00:00",
     "card": ""
@@ -2925,78 +2997,6 @@
     "level": "info",
     "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://live.staticflickr.com/5284/5373468786_70bc11688b_b.jpg (page: https://www.flickr.com/photos/25554263@N04/5373468786 | Soviet Tank T-28. Parola. Советский танк Т-2 - only 0 of 10 key entities in the source page)",
     "created_at": "2026-12-16T00:39:13.991837+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://live.staticflickr.com/7273/7665212966_edae77befb_b.jpg (page: https://www.flickr.com/photos/44124348109@N01/7665212966 | Flown Soyuz TMA-6 Navigation Window - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-16T00:39:13.990828+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://live.staticflickr.com/7811/31602932767_07599d831a_b.jpg (page: https://www.flickr.com/photos/47430793@N08/31602932767 | Refueling during a combat power exercise No - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-16T00:39:13.989720+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://pixabay.com/get/g89b89aee7495d8a1af5f546465217df2ab8e09fc077e6f86c4e7d2f37253b65683fc7904d21 (page: https://pixabay.com/photos/books-stack-book-store-1163695/ | books, stack, book store, stack of book - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-16T00:39:13.988694+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'Russian Operators Used' (4 result(s))",
-    "created_at": "2026-12-16T00:39:13.987419+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'Russian Operators Used' (0 result(s))",
-    "created_at": "2026-12-16T00:39:13.986470+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: openverse 'Russian Operators Used' (5 result(s))",
-    "created_at": "2026-12-16T00:39:13.985451+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Russian Operators Used'",
-    "created_at": "2026-12-16T00:39:13.984134+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/2PD59CE/the-dashboard-and-steering-wheel-of-a-1950-plymouth-coupe-is-seen-",
-    "created_at": "2026-12-16T00:39:13.928518+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/2PD59CE/the-dashboard-and-steering-wheel-of-a-1950-plymouth-coupe-is-seen-at-the-massachusetts-chapter-of-the-wheels-of-time REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-16T00:39:13.927561+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.alamy.com)): https://barnfinds.com/wp-content/uploads/2023/08/1964-Chrysler-dash-e1691631036480-630x390.jpg",
-    "created_at": "2026-12-16T00:39:13.926600+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://barnfinds.com/wp-content/uploads/2023/08/1964-Chrysler-dash-e1691631036480-630x390.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-16T00:39:13.925637+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://assets.rebelmouse.io/media-library/color-closeup-of-the-square-steering-wheel-and-dash-clust (page: https://barnfinds.com/square-steering-wheel-1964-chrysler-300/ | Credit the Lawrence Welk Show for t - only 0 of 10 key entities in the source page)",
-    "created_at": "2026-12-16T00:39:13.924682+00:00",
     "card": ""
   }
 ]
