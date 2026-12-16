@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 812,
-  "last_run": "2026-12-16T05:14:46.990680+00:00",
+  "runs": 813,
+  "last_run": "2026-12-16T05:38:29.492071+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 217,
+      "fail": 218,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T04:50:26.300718+00:00"
+      "last_run": "2026-12-16T05:40:40.724496+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 214,
+      "fail": 215,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T04:50:27.941546+00:00"
+      "last_run": "2026-12-16T05:40:43.049225+00:00"
     },
     "bbk177944": {
       "success": 40,
-      "fail": 194,
+      "fail": 195,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-16T04:50:29.231544+00:00"
+      "last_run": "2026-12-16T05:40:44.358090+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-16T04:50:26.300721+00:00",
+    "Marko XD": "2026-12-16T05:40:40.724499+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-16T04:50:27.941549+00:00",
-    "bbk177944": "2026-12-16T04:50:29.231547+00:00"
+    "Ethan Mendoza": "2026-12-16T05:40:43.049226+00:00",
+    "bbk177944": "2026-12-16T05:40:44.358092+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-16",
-      "count": 6
+      "count": 7
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-16",
-      "count": 6
+      "count": 7
     },
     "bbk177944": {
       "date": "2026-12-16",
-      "count": 6
+      "count": 7
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-16T05:14:46.992293+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-16T05:38:29.493531+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "bbk177944": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
@@ -714,30 +714,18 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
+    "Marko XD": [
       {
         "topic": "war news",
-        "headline": "U.S. presses forward with deportations to Iran amid ongoing war - NBC4 Washington",
-        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0Qwal9zZUtabk1Cam1taU5Odktva2t5Z0hkejB6N3VPaE1EclpSdl8xUFl5Z0RJd1UzM3ppYXpYSE9fSzNmYWc2NzZjMFJ3VlFBQmw1czMzTmZxZnFlcUFJWkFOSi1BYkxGVGZ1c2F6dnBPaEVySWlHenlsRk9WYkNwMnZXNnM5MXpqdDdjX2hvbUQ3bkREYmkzanNqR1FV0gGoAUFVX3lxTE1abG5sU25KaGY5QzNHMDNCRXpBd21nNkd2WU40MzBXNnRJSFA5VG1RbHo3a1p5VndBeWpVNmtpb2RYMW1IeFg2djdwR2hZSkt0VlA5MGJ0R3RYU2JiY3J3SUh1dXpZcnNab3NxempKUlFJeUJKWEVabWk3M0pkTGswVXFkR0tGbEFIdjhXSzVFNldld19UVlVORzdQb2h1anBmZHB6ZC1Qcw?oc=5",
-        "hook": "Wait, what?! The US is actively deporting people *to Iran* right now in the middle of an active war?! This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T03:17:24.398116+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Russia and Ukraine to exchange record 3,400 prisoners over two days - The Guardian",
+        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 - BBC",
         "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Ukraine",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnR6YmZibHBySEVsV1ZWSmJiTXRKckIxSDgwaFVMU1VuOHBlbElxY0VsS2pUY3RTRll3ZTFFb3BZdWxkTmZNU1FWMmdpamI1cE9LazdXT09DMlptMURzbWJCUm1EWTlDYTlQX09XQUpiQWptNUZWZkR6Ni1tenhXVVF6cGw?oc=5",
-        "hook": "3,400 prisoners. Over just two days. This is happening right now, and it’s the biggest exchange of the war so far. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
+        "hook": "Wait, did Trump just shift his tone on Ukraine?! 😳 Drop everything—he just said \"it takes two to tango\" right after Putin's G20 address. This changes EVERYTHING.",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T03:21:08.105397+00:00"
+        "prepared_at": "2026-12-16T04:06:07.337670+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -766,34 +754,74 @@
         "prepared_at": "2026-12-16T04:16:00.560313+00:00"
       }
     ],
-    "Marko XD": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh - Al Jazeera",
-        "photo_url": "https://timeskuwait.com/wp-content/uploads/2026/12/hormuz-e1796463302610.jpeg",
+        "headline": "U.S. presses forward with deportations to Iran amid ongoing war - NBC4 Washington",
+        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Hormuz",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?oc=5",
-        "hook": "Ships hit in the Strait of Hormuz and a missile intercepted near Riyadh. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0Qwal9zZUtabk1Cam1taU5Odktva2t5Z0hkejB6N3VPaE1EclpSdl8xUFl5Z0RJd1UzM3ppYXpYSE9fSzNmYWc2NzZjMFJ3VlFBQmw1czMzTmZxZnFlcUFJWkFOSi1BYkxGVGZ1c2F6dnBPaEVySWlHenlsRk9WYkNwMnZXNnM5MXpqdDdjX2hvbUQ3bkREYmkzanNqR1FV0gGoAUFVX3lxTE1abG5sU25KaGY5QzNHMDNCRXpBd21nNkd2WU40MzBXNnRJSFA5VG1RbHo3a1p5VndBeWpVNmtpb2RYMW1IeFg2djdwR2hZSkt0VlA5MGJ0R3RYU2JiY3J3SUh1dXpZcnNab3NxempKUlFJeUJKWEVabWk3M0pkTGswVXFkR0tGbEFIdjhXSzVFNldld19UVlVORzdQb2h1anBmZHB6ZC1Qcw?oc=5",
+        "hook": "Wait, what?! The US is actively deporting people *to Iran* right now in the middle of an active war?! This is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T04:04:18.388747+00:00"
+        "prepared_at": "2026-12-16T03:17:24.398116+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 - BBC",
+        "headline": "Russia and Ukraine to exchange record 3,400 prisoners over two days - The Guardian",
         "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Ukraine",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
-        "hook": "Wait, did Trump just shift his tone on Ukraine?! 😳 Drop everything—he just said \"it takes two to tango\" right after Putin's G20 address. This changes EVERYTHING.",
+        "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnR6YmZibHBySEVsV1ZWSmJiTXRKckIxSDgwaFVMU1VuOHBlbElxY0VsS2pUY3RTRll3ZTFFb3BZdWxkTmZNU1FWMmdpamI1cE9LazdXT09DMlptMURzbWJCUm1EWTlDYTlQX09XQUpiQWptNUZWZkR6Ni1tenhXVVF6cGw?oc=5",
+        "hook": "3,400 prisoners. Over just two days. This is happening right now, and it’s the biggest exchange of the war so far. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T04:06:07.337670+00:00"
+        "prepared_at": "2026-12-16T03:21:08.105397+00:00"
       }
     ]
   },
   "photo_sources": {
+    "bing": {
+      "success": 2668,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-16T04:14:57.479027+00:00",
+      "last_check": "2026-12-16T04:14:57.479047+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 2459,
+      "failures": 179,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-16T04:14:57.675509+00:00",
+      "last_check": "2026-12-16T04:14:57.675525+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 2669,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-16T04:14:57.326657+00:00",
+      "last_check": "2026-12-16T04:14:57.326673+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "openverse": {
       "success": 2260,
       "failures": 31,
@@ -814,46 +842,6 @@
       "disabled_until": "2026-12-16T15:02:01.048802+00:00",
       "status": "down"
     },
-    "bing": {
-      "success": 2668,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-16T04:14:57.479027+00:00",
-      "last_check": "2026-12-16T04:14:57.479047+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2459,
-      "failures": 179,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-16T04:14:57.675509+00:00",
-      "last_check": "2026-12-16T04:14:57.675525+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 13,
-      "failures": 27,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-16T02:40:13.730854+00:00",
-      "last_check": "2026-12-16T02:40:13.730867+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 2669,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-16T04:14:57.326657+00:00",
-      "last_check": "2026-12-16T04:14:57.326673+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "article_images": {
       "success": 13,
       "failures": 767,
@@ -864,15 +852,15 @@
       "disabled_until": "2026-12-17T03:17:25.019517+00:00",
       "status": "down"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
+    "og_image": {
+      "success": 13,
+      "failures": 27,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-16T02:40:13.730854+00:00",
+      "last_check": "2026-12-16T02:40:13.730867+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     },
     "unsplash": {
       "success": 0,
