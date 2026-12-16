@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T20:04:11.072353+00:00",
-  "last_run": "2026-12-16T20:00:29.402697+00:00",
-  "runs": 842,
+  "generated_at": "2026-12-16T20:44:39.107130+00:00",
+  "last_run": "2026-12-16T20:44:28.596843+00:00",
+  "runs": 843,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 22,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T02:19:08.049767+06:00",
-        "2026-12-17T02:34:08.049767+06:00",
         "2026-12-17T02:49:08.049767+06:00",
         "2026-12-17T03:04:08.049767+06:00",
-        "2026-12-17T03:19:08.049767+06:00"
+        "2026-12-17T03:19:08.049767+06:00",
+        "2026-12-17T03:34:08.049767+06:00",
+        "2026-12-17T03:49:08.049767+06:00"
       ],
       "next_post_times": [
-        "2026-12-17T02:09:00+06:00",
         "2026-12-17T03:53:00+06:00",
         "2026-12-17T05:58:00+06:00",
         "2026-12-17T08:05:00+06:00",
-        "2026-12-17T10:10:00+06:00"
+        "2026-12-17T10:10:00+06:00",
+        "2026-12-17T11:54:00+06:00"
       ],
       "success": 23,
       "fail": 235,
@@ -175,18 +175,18 @@
       "runs_today": 22,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T02:19:09.573840+06:00",
-        "2026-12-17T02:34:09.573840+06:00",
         "2026-12-17T02:49:09.573840+06:00",
         "2026-12-17T03:04:09.573840+06:00",
-        "2026-12-17T03:19:09.573840+06:00"
+        "2026-12-17T03:19:09.573840+06:00",
+        "2026-12-17T03:34:09.573840+06:00",
+        "2026-12-17T03:49:09.573840+06:00"
       ],
       "next_post_times": [
-        "2026-12-17T02:05:00+06:00",
         "2026-12-17T04:10:00+06:00",
         "2026-12-17T05:54:00+06:00",
         "2026-12-17T08:01:00+06:00",
-        "2026-12-17T10:06:00+06:00"
+        "2026-12-17T10:06:00+06:00",
+        "2026-12-17T11:50:00+06:00"
       ],
       "success": 21,
       "fail": 232,
@@ -247,11 +247,11 @@
       "runs_today": 22,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T02:19:10.985649+06:00",
-        "2026-12-17T02:34:10.985649+06:00",
         "2026-12-17T02:49:10.985649+06:00",
         "2026-12-17T03:04:10.985649+06:00",
-        "2026-12-17T03:19:10.985649+06:00"
+        "2026-12-17T03:19:10.985649+06:00",
+        "2026-12-17T03:34:10.985649+06:00",
+        "2026-12-17T03:49:10.985649+06:00"
       ],
       "next_post_times": [
         "2026-12-17T03:45:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-16T02:40:11.640120+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-16T20:00:29.404446+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-16T20:44:28.598193+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Altman pitches AI basic income",
     "Trump bans visas for trans rights supporters",
+    "Mitch McConnell's Senate legacy",
+    "Israeli artillery hits UN outpost",
     "Supreme Court weighs Carroll defamation appeal",
-    "Trump offers Xi more chip exports",
     "Google FTC AI mode case",
-    "Putin sets terms for Ukraine peace",
-    "Avengers: Doomsday critic reviews",
+    "Home Christmas tree decorating",
     "Jensen Huang congressional hearing testimony",
     "Nvidia chips recovered in Fontana",
     "Keighley asked Saber to pay for trailer slot"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-16T20:44:39.004917+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-16T20:44:39.003378+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-16T20:44:38.743049+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-16T20:44:28.599220+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-16T20:44:28.598201+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #843 started (--only blogger)",
+      "created_at": "2026-12-16T20:44:28.596868+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-16T20:04:11.074098+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Altman pitches AI basic income', 'Trump bans visas for trans rights supporters', 'Supreme Court weighs Carroll defamation appeal', 'Trump offers Xi more chip exports', 'Google FTC AI mode case']",
+      "created_at": "2026-12-16T20:04:11.068513+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Trump envoys oversee war’s largest prisoner swap e' (\n\nReason: The image shows Donald Trump, who is referenced in the news headline as the leader of the U.S. administration overseeing the events describe)",
       "created_at": "2026-12-16T20:02:42.317803+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://images.inkl.com/s3/article/lead_image/24163076/donald-trump.jpg",
-      "created_at": "2026-12-16T20:00:58.346536+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://images.inkl.com/s3/article/lead_image/24163076/donald-trump.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-16T20:00:58.337106+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Trump envoys oversee war’s largest prisoner swap e' (. The photo shows Donald Trump at a public event, whereas the headline is about \"Trump envoys\" overseeing a specific prisoner swap involving Russia an)",
-      "created_at": "2026-12-16T20:00:58.279927+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://insidepolitic.co.za/wp-content/uploads/2026/12/Donald-Trump.jpg",
-      "created_at": "2026-12-16T20:00:47.379335+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://insidepolitic.co.za/wp-content/uploads/2026/12/Donald-Trump.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-16T20:00:47.377759+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Trump envoys oversee war’s largest prisoner swap e' (. The photo shows Donald Trump, but the headline refers to his envoys overseeing a prisoner swap, which is a different event.)",
-      "created_at": "2026-12-16T20:00:47.359053+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump envoys oversee war’s largest prisoner swap e'): https://www.coloradopolitics.com/wp-content/uploads/2026/12/Trump_fa594f.jpg (page: https://insidepolitic.co.za/trump-seeks-g20-breakthrough-after-bruising-midterm-election-defeat/ | D - only 1 of 14 key entities in the source page)",
-      "created_at": "2026-12-16T20:00:34.776613+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Trump envoys oversee war’s largest prisoner swap even as U.S'",
-      "created_at": "2026-12-16T20:00:34.773206+00:00",
       "card": ""
     }
   ]
