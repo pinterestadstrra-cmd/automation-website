@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T12:13:27.637709+00:00",
-  "last_run": "2026-12-16T12:13:21.012403+00:00",
-  "runs": 825,
+  "generated_at": "2026-12-16T12:52:17.696125+00:00",
+  "last_run": "2026-12-16T12:51:43.543075+00:00",
+  "runs": 826,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T18:28:25.396678+06:00",
-        "2026-12-16T18:43:25.396678+06:00",
         "2026-12-16T18:58:25.396678+06:00",
         "2026-12-16T19:13:25.396678+06:00",
-        "2026-12-16T19:28:25.396678+06:00"
+        "2026-12-16T19:28:25.396678+06:00",
+        "2026-12-16T19:43:25.396678+06:00",
+        "2026-12-16T19:58:25.396678+06:00"
       ],
       "next_post_times": [
         "2026-12-16T20:09:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T18:28:26.479558+06:00",
-        "2026-12-16T18:43:26.479558+06:00",
         "2026-12-16T18:58:26.479558+06:00",
         "2026-12-16T19:13:26.479558+06:00",
-        "2026-12-16T19:28:26.479558+06:00"
+        "2026-12-16T19:28:26.479558+06:00",
+        "2026-12-16T19:43:26.479558+06:00",
+        "2026-12-16T19:58:26.479558+06:00"
       ],
       "next_post_times": [
         "2026-12-16T20:00:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 13,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T18:28:27.526866+06:00",
-        "2026-12-16T18:43:27.526866+06:00",
         "2026-12-16T18:58:27.526866+06:00",
         "2026-12-16T19:13:27.526866+06:00",
-        "2026-12-16T19:28:27.526866+06:00"
+        "2026-12-16T19:28:27.526866+06:00",
+        "2026-12-16T19:43:27.526866+06:00",
+        "2026-12-16T19:58:27.526866+06:00"
       ],
       "next_post_times": [
         "2026-12-16T19:43:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-16T02:40:11.640120+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-16T12:13:21.013379+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-16T12:51:43.545583+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Russian missiles strike Kyiv",
-    "Arrest warrant for Border Patrol agent",
     "BBC bias and licence fee",
-    "Trump says he dislikes some world leaders",
-    "Avengers: Doomsday critic reviews",
+    "Tommy Robinson harassment case",
+    "Arrest warrant for Border Patrol agent",
     "Jensen Huang discloses more affairs",
+    "Cynthia Lummis farewell speech",
+    "Avengers: Doomsday critic reviews",
     "Steam Replay 2026 recaps",
     "Boreen daily trivia scores",
-    "Advent calendar days 14 and 15",
-    "Nvidia Megaspeed chip diversion allegations"
+    "Nvidia Megaspeed chip diversion allegations",
+    "Advent calendar days 14 and 15"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-16T12:52:17.515445+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-16T12:52:17.511139+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-16T12:52:17.226008+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-16T12:51:43.547526+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-16T12:51:43.545593+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #826 started (--only blogger)",
+      "created_at": "2026-12-16T12:51:43.543103+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-16T12:13:27.639287+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Russian missiles strike Kyiv', 'Arrest warrant for Border Patrol agent', 'BBC bias and licence fee', 'Trump says he dislikes some world leaders', 'Avengers: Doomsday critic reviews']",
+      "created_at": "2026-12-16T12:13:27.634307+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
       "created_at": "2026-12-16T12:13:21.014055+00:00",
-      "card": ""
-    },
-    {
-      "level": "error",
-      "message": "[health] Blogger refresh token missing - cannot publish",
-      "created_at": "2026-12-16T12:13:21.013386+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #825 started (--only bluesky)",
-      "created_at": "2026-12-16T12:13:21.012425+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-16T11:44:56.513640+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Arrest warrant for Border Patrol agent', 'Jensen Huang discloses more affairs', 'Rubio and Vance party with Lavrov', 'Trump says he dislikes some world leaders', 'BBC funding debate']",
-      "created_at": "2026-12-16T11:44:56.509600+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-12-16T11:44:56.240353+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-16T11:44:56.238701+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-12-16T11:44:56.019507+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-16T11:44:46.008715+00:00",
       "card": ""
     }
   ]
