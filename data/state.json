@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 846,
-  "last_run": "2026-12-16T21:38:19.305945+00:00",
+  "runs": 847,
+  "last_run": "2026-12-16T22:11:22.566645+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 237,
+      "fail": 238,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T21:26:20.776117+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-16T22:11:47.863167+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 234,
+      "fail": 235,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-16T21:26:23.787342+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-16T22:12:11.330081+00:00"
     },
     "bbk177944": {
       "success": 45,
-      "fail": 209,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-16T21:26:26.572908+00:00"
+      "fail": 210,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-16T22:12:52.764249+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-16T21:26:20.776118+00:00",
+    "Marko XD": "2026-12-16T22:11:47.863171+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-16T21:26:23.787344+00:00",
-    "bbk177944": "2026-12-16T21:26:26.572909+00:00"
+    "Ethan Mendoza": "2026-12-16T22:12:11.330087+00:00",
+    "bbk177944": "2026-12-16T22:12:52.764253+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-16",
-      "count": 24
+      "count": 25
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-16",
-      "count": 24
+      "count": 25
     },
     "bbk177944": {
       "date": "2026-12-16",
-      "count": 24
+      "count": 25
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-16T21:38:19.307624+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-16T22:11:22.568134+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,12 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 29,
+      "fails": 30,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 29,
+      "fails": 30,
       "next_retry": ""
+    },
+    "bbk177944": {
+      "fails": 1,
+      "next_retry": "2026-12-16T22:42:52.763118+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -710,45 +714,33 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Russia accused of using AI to lure foreigners into Ukraine war - BBC",
-        "photo_url": "https://inews.co.uk/wp-content/uploads/2026/12/SEI_323125193.jpg?crop=0px,99px,1920px,1085px&resize=1200,675",
+        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/02/1200/675/zelensly-trump-putin.jpg?ve=1&tl=1",
         "photo_source": "bing-images",
-        "photo_alt": "BBC",
+        "photo_alt": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uaTV6UTdOSHVSU1R4N3IwWWc0bFVZYkdiNjFQNDdobE0zQ1lWRXdYRnVGazF6Q2VyMDdWNUc2X0ZXOUk0YndjaS05Wk5XbVFnQ2V3ZHZzSFI?oc=5",
-        "hook": "Wait, are they really using deepfakes for this?! 🤯 Russia is now reportedly deploying AI to trick foreigners right onto the front lines in Ukraine. This is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
+        "hook": "Wait, did Trump actually just claim PUTIN wants peace in Ukraine and ZELENSKY doesn't?! 🤯 This interview is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T18:41:06.930690+00:00"
+        "prepared_at": "2026-12-16T22:12:36.578759+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Air Force officer gets first conscientious objector discharge in Iran war - The Hill",
-        "photo_url": "https://1.bp.blogspot.com/-5ERc1-SBVu0/XugnAX4_RGI/AAAAAAAAKzM/HmTO-grsltwNVIWyhuc4v7UXdMfcIKPAACK4BGAsYHg/s1280/Force.jpg",
+        "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war? - Al Jazeera",
+        "photo_url": "https://www.ft.com/__origami/service/image/v2/images/raw/https://d1e00ek4ebabms.cloudfront.net/production/e28c67d3-c830-4a9f-89e1-fe813c67c08f.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
         "photo_source": "bing-images",
-        "photo_alt": "Force",
+        "photo_alt": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war? - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0Z5ckg2M2RrVi01MUhQOVhHaWlhUVpDVlcxUzEyS05idVNXZl9ydkd3WFRjT3hEcmFSYjNzZ2ZfTjgyOUZxcFpqeTVJazluN0pWQWhrSW4teDRsOFoxX3RCMHBTUVRvbEkzZFNGMXJfa05NZGVFQmtRVXIyZXRtem5qRU5VXzN5bEZDNV9ObzJNb3h5aWtUYXB2NHlFVXFFbjZXSEdR0gGrAUFVX3lxTE5PY3o4d1pSYmFIVkZMUGw4TW9VVGI3UzR0SkhNU1gtbkR1UVFqZ1JsWDVuWHF5OVRrQ3VEb2NNTHFiOG5EcTczaFBwdnB0aWN2aWZnc3FDa3EwZXphc0d5ckhRQ0RjNmpkdXQ2RFQ2VTB5NzhJbFN2OG1Fa0xPdG9IdHVkQlcxTWZYUm92QVR6dGx6WWw2aTd3Ymd3bzRJSG1MdFVHSGQ3Tko5WQ?oc=5",
-        "hook": "An active-duty Air Force officer just got a conscientious objector discharge over the Iran war. This is unprecedented. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmlKTlUxVk5TY1VxY29kcnZrdDhocnc1NTFZcU90MVZxU3VPSVdiMXJxQ3FnU0hNTTJJcHV2ZzdKU1BGUk1FOF9HNWVYaW81dGMxeWxNN3NoblJZckNGTUZZV01HWGlqeE9OMlptTHNva25KOHUyUFN4QjRkOC0yd2poTUVuRVZfMTRDcHhqVVdUYUdFWUJQVUhjSFRjRHZJRWtEVWgwNUdCbkJKa3RFSjEzRXN2QdIBuwFBVV95cUxPVS1CSXYzUGpVbkhfZFhDU2M3WEJ4ZlNLLVVqVEp2eFV1a1ZweUwyRURDcUJrUWlUemJpSjRhZ0dRdVZWdkQ5NkZiVzNmR2dfLWNhSGNwR1EtcGNrVW1PNlh1U0l1V0lPaEQ5dGU1VTFHUHZ3dlUzY25IazZ0X3N0S1lScGQyRW1rN29qa3JWaWszZjU3d0JUU1packpjT1h4WnVnck03cVZ2VDhDemFvY1R0MjNiWlNnanA4?oc=5",
+        "hook": "Wait, did Zelenskyy just offer to step down?! 🤯 Everything we know about ending the war just shifted. You need to read this right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T19:26:38.430805+00:00"
+        "prepared_at": "2026-12-16T22:12:47.956234+00:00"
       }
     ],
     "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Tanker hit, sinks off Djibouti as vessels attacked in Gulf - Al Jazeera",
-        "photo_url": "https://cdn.face2faceafrica.com/www/wp-content/uploads/2018/06/djibouti.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Djibouti",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
-        "hook": "A tanker just went down off Djibouti and multiple vessels are under attack in the Gulf right now. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T18:39:49.360078+00:00"
-      },
       {
         "topic": "war news",
         "headline": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News",
@@ -760,17 +752,75 @@
         "hook": "Trump's envoys just pulled off the biggest prisoner swap of the war—while Kyiv is panicking over secret US-Russia warmth. This changes everything.",
         "strict_photo": true,
         "prepared_at": "2026-12-16T20:04:05.136456+00:00"
+      },
+      {
+        "topic": "USA political news",
+        "headline": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
+        "photo_url": "https://static01.nyt.com/images/2025/09/10/multimedia/10kirk-shooting-turning-point2-vhgb/10kirk-shooting-turning-point2-vhgb-facebookJumbo.jpg?year=2025&h=550&w=1050&s=2e2c3c8cbcb55ce64b31d6b735b0ddf68ab93e77fe121805844b7e0a4793aa1d&k=ZQJBKqZ0VN",
+        "photo_source": "bing-images",
+        "photo_alt": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
+        "hook": "Wait, is Turning Point USA actually collapsing from the inside?! 🤯 This NYT deep dive is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T22:11:43.850135+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Air Force officer gets first conscientious objector discharge in Iran war - The Hill",
+        "photo_url": "https://1.bp.blogspot.com/-5ERc1-SBVu0/XugnAX4_RGI/AAAAAAAAKzM/HmTO-grsltwNVIWyhuc4v7UXdMfcIKPAACK4BGAsYHg/s1280/Force.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Force",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0Z5ckg2M2RrVi01MUhQOVhHaWlhUVpDVlcxUzEyS05idVNXZl9ydkd3WFRjT3hEcmFSYjNzZ2ZfTjgyOUZxcFpqeTVJazluN0pWQWhrSW4teDRsOFoxX3RCMHBTUVRvbEkzZFNGMXJfa05NZGVFQmtRVXIyZXRtem5qRU5VXzN5bEZDNV9ObzJNb3h5aWtUYXB2NHlFVXFFbjZXSEdR0gGrAUFVX3lxTE5PY3o4d1pSYmFIVkZMUGw4TW9VVGI3UzR0SkhNU1gtbkR1UVFqZ1JsWDVuWHF5OVRrQ3VEb2NNTHFiOG5EcTczaFBwdnB0aWN2aWZnc3FDa3EwZXphc0d5ckhRQ0RjNmpkdXQ2RFQ2VTB5NzhJbFN2OG1Fa0xPdG9IdHVkQlcxTWZYUm92QVR6dGx6WWw2aTd3Ymd3bzRJSG1MdFVHSGQ3Tko5WQ?oc=5",
+        "hook": "An active-duty Air Force officer just got a conscientious objector discharge over the Iran war. This is unprecedented. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T19:26:38.430805+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
+        "photo_url": "https://pbs.twimg.com/media/HDKhFmAWwAA1iaD.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
+        "hook": "A tanker just sank off Djibouti",
+        "strict_photo": true,
+        "prepared_at": "2026-12-16T22:12:07.307567+00:00"
       }
     ]
   },
   "photo_sources": {
     "openverse": {
-      "success": 2455,
+      "success": 2459,
       "failures": 31,
       "consecutive": 0,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-16T20:00:34.233069+00:00",
-      "last_check": "2026-12-16T20:00:34.233084+00:00",
+      "last_success": "2026-12-16T22:12:38.283557+00:00",
+      "last_check": "2026-12-16T22:12:38.283571+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 2867,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-16T22:12:38.797848+00:00",
+      "last_check": "2026-12-16T22:12:38.797866+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 2760,
+      "failures": 184,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-16T22:12:37.247999+00:00",
+      "last_check": "2026-12-16T22:12:37.248014+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -784,55 +834,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 2864,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-16T20:00:34.427672+00:00",
-      "last_check": "2026-12-16T20:00:34.427689+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2756,
-      "failures": 184,
-      "consecutive": 1,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-16T19:25:39.565591+00:00",
-      "last_check": "2026-12-16T20:00:33.695725+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "article_images": {
       "success": 13,
-      "failures": 826,
-      "consecutive": 71,
+      "failures": 830,
+      "consecutive": 75,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-16T02:40:13.776573+00:00",
-      "last_check": "2026-12-16T20:00:33.442686+00:00",
+      "last_check": "2026-12-16T22:12:37.080965+00:00",
       "disabled_until": "2026-12-17T03:17:25.019517+00:00",
       "status": "down"
-    },
-    "wikimedia": {
-      "success": 76,
-      "failures": 59,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-16T15:17:06.946905+00:00",
-      "disabled_until": "2026-12-17T15:17:06.946915+00:00",
-      "status": "disabled"
     },
     "og_image": {
       "success": 13,
@@ -844,15 +854,35 @@
       "disabled_until": "",
       "status": "down"
     },
-    "bing": {
-      "success": 2863,
-      "failures": 1,
+    "google_images": {
+      "success": 2868,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-16T20:00:34.769351+00:00",
-      "last_check": "2026-12-16T20:00:34.769373+00:00",
+      "last_error": "",
+      "last_success": "2026-12-16T22:12:38.400356+00:00",
+      "last_check": "2026-12-16T22:12:38.400369+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 76,
+      "failures": 59,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-16T15:17:06.946905+00:00",
+      "disabled_until": "2026-12-17T15:17:06.946915+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
