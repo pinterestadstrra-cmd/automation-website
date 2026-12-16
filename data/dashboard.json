@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T14:23:02.733548+00:00",
-  "last_run": "2026-12-16T14:20:51.653135+00:00",
-  "runs": 829,
+  "generated_at": "2026-12-16T14:53:15.090155+00:00",
+  "last_run": "2026-12-16T14:50:13.421757+00:00",
+  "runs": 830,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T20:38:01.057221+06:00",
-        "2026-12-16T20:53:01.057221+06:00",
         "2026-12-16T21:08:01.057221+06:00",
         "2026-12-16T21:23:01.057221+06:00",
-        "2026-12-16T21:38:01.057221+06:00"
+        "2026-12-16T21:38:01.057221+06:00",
+        "2026-12-16T21:53:01.057221+06:00",
+        "2026-12-16T22:08:01.057221+06:00"
       ],
       "next_post_times": [
         "2026-12-16T21:53:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T20:38:01.903381+06:00",
-        "2026-12-16T20:53:01.903381+06:00",
         "2026-12-16T21:08:01.903381+06:00",
         "2026-12-16T21:23:01.903381+06:00",
-        "2026-12-16T21:38:01.903381+06:00"
+        "2026-12-16T21:38:01.903381+06:00",
+        "2026-12-16T21:53:01.903381+06:00",
+        "2026-12-16T22:08:01.903381+06:00"
       ],
       "next_post_times": [
         "2026-12-16T22:05:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-16T20:38:02.702472+06:00",
-        "2026-12-16T20:53:02.702472+06:00",
         "2026-12-16T21:08:02.702472+06:00",
         "2026-12-16T21:23:02.702472+06:00",
-        "2026-12-16T21:38:02.702472+06:00"
+        "2026-12-16T21:38:02.702472+06:00",
+        "2026-12-16T21:53:02.702472+06:00",
+        "2026-12-16T22:08:02.702472+06:00"
       ],
       "next_post_times": [
         "2026-12-16T23:41:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-16T02:40:11.640120+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-16T14:20:51.654917+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-16T14:50:13.423729+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "ICE immigration detentions",
-    "Trump approval poll results",
     "BBC bias and licence fee",
-    "Arrest warrant for Border Patrol agent",
-    "Jensen Huang discloses more affairs",
-    "Scott gives Feeding America $1B",
+    "Sheinbaum's ballerina reply to Trump",
+    "ICE immigration detentions",
+    "Canada urges emergency cash amid cyberattacks",
     "Doomsday post-credits scene exclusivity",
     "Steam Replay 2026 recaps",
     "Avengers: Doomsday critic reviews",
-    "Dow falls below 50,000"
+    "Unseasonably warm December weather",
+    "Dow falls below 50,000",
+    "Scott gives Feeding America $1B"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-16T14:53:14.835180+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-16T14:53:14.832633+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-16T14:53:14.605255+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-16T14:50:13.425132+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-16T14:50:13.423739+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #830 started (--only blogger)",
+      "created_at": "2026-12-16T14:50:13.421782+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-16T14:23:02.735893+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['ICE immigration detentions', 'Trump approval poll results', 'BBC bias and licence fee', 'Arrest warrant for Border Patrol agent', 'Jensen Huang discloses more affairs']",
+      "created_at": "2026-12-16T14:23:02.729620+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-16T14:23:00.872174+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-16T14:23:00.121194+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-16T14:23:00.043090+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-16T14:22:59.945373+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-16T14:22:59.532404+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-16T14:22:59.339112+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-16T14:22:58.312927+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-16T14:22:58.310886+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-      "created_at": "2026-12-16T14:22:57.924565+00:00",
       "card": ""
     }
   ]
