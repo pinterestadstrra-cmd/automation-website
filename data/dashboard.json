@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T05:07:56.922720+00:00",
-  "last_run": "2026-12-17T05:04:53.487345+00:00",
-  "runs": 862,
+  "generated_at": "2026-12-17T05:42:48.001959+00:00",
+  "last_run": "2026-12-17T05:42:34.678772+00:00",
+  "runs": 863,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T11:21:21.633231+06:00",
-        "2026-12-17T11:36:21.633231+06:00",
         "2026-12-17T11:51:21.633231+06:00",
         "2026-12-17T12:06:21.633231+06:00",
-        "2026-12-17T12:21:21.633231+06:00"
+        "2026-12-17T12:21:21.633231+06:00",
+        "2026-12-17T12:36:21.633231+06:00",
+        "2026-12-17T12:51:21.633231+06:00"
       ],
       "next_post_times": [
         "2026-12-17T11:54:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T11:22:03.182840+06:00",
-        "2026-12-17T11:37:03.182840+06:00",
         "2026-12-17T11:52:03.182840+06:00",
         "2026-12-17T12:07:03.182840+06:00",
-        "2026-12-17T12:22:03.182840+06:00"
+        "2026-12-17T12:22:03.182840+06:00",
+        "2026-12-17T12:37:03.182840+06:00",
+        "2026-12-17T12:52:03.182840+06:00"
       ],
       "next_post_times": [
         "2026-12-17T11:50:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T11:22:56.821442+06:00",
-        "2026-12-17T11:37:56.821442+06:00",
         "2026-12-17T11:52:56.821442+06:00",
         "2026-12-17T12:07:56.821442+06:00",
-        "2026-12-17T12:22:56.821442+06:00"
+        "2026-12-17T12:22:56.821442+06:00",
+        "2026-12-17T12:37:56.821442+06:00",
+        "2026-12-17T12:52:56.821442+06:00"
       ],
       "next_post_times": [
-        "2026-12-17T11:37:00+06:00",
         "2026-12-17T16:26:00+06:00",
         "2026-12-17T20:30:00+06:00",
         "2026-12-18T00:11:00+06:00",
-        "2026-12-18T04:07:00+06:00"
+        "2026-12-18T04:07:00+06:00",
+        "2026-12-18T08:19:00+06:00"
       ],
       "success": 45,
       "fail": 219,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T05:04:53.488338+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T05:42:34.680308+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Trump delays signing second Epstein bill",
-    "XKCD's \"Internet Friends\" comic",
-    "Media blackout of Trump's naps",
-    "Arrest warrant for Border Patrol agent",
-    "Harris 2028 poll results",
-    "Avengers: Doomsday anticipation",
-    "Anna's Archive announces likely shutdown",
     "Sam Altman proposes AI token income",
-    "Nuggets trade Aaron Gordon",
-    "Favorite opening credits sequences"
+    "XKCD's \"Internet Friends\" comic",
+    "Avengers: Doomsday anticipation",
+    "Trump delays signing second Epstein bill",
+    "Rick Scott criticizes Canadian healthcare",
+    "Anna's Archive announces likely shutdown",
+    "Media blackout of Trump's naps",
+    "Supreme Court weighs Carroll defamation appeal",
+    "Favorite opening credits sequences",
+    "Nuggets trade Aaron Gordon"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T05:42:47.795841+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T05:42:47.793826+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-17T05:42:47.423296+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T05:42:34.681566+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T05:42:34.680316+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #863 started (--only blogger)",
+      "created_at": "2026-12-17T05:42:34.678790+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to '‘Life’s victory over death’: the IVF children born'): https://pixabay.com/get/g592f9c2b43eaa23df16e7487b23f1c3acaaca9df664397647d095abb34af15f882f1d81ef37 (page: https://pixabay.com/photos/europe-countries-map-continent-3483539/ | europe, countries, map, contine - page does not name the entity (Ukraine))",
       "created_at": "2026-12-17T05:07:19.230930+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: bing-images 'Ukraine' (4 result(s))",
-      "created_at": "2026-12-17T05:07:19.230082+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'Ukraine' (0 result(s))",
-      "created_at": "2026-12-17T05:07:19.229413+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: openverse 'Ukraine' (5 result(s))",
-      "created_at": "2026-12-17T05:07:19.228715+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Ukraine'",
-      "created_at": "2026-12-17T05:07:19.227495+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for '‘Life’s victory over death’: the IVF children born' - trying entity search 'Ukraine'",
-      "created_at": "2026-12-17T05:07:19.186514+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '‘Life’s victory over death’: the IVF children born'): https://static1.cbrimages.com/wordpress/wp-content/uploads/2022/10/light-yagami-1.jpg (page: https://fandomwire.com/light-yagami-was-more-of-a-villain-than-fans-realise-with-the-amount-of-innoc - page does not name the entity (IVF))",
-      "created_at": "2026-12-17T05:07:19.185826+00:00",
       "card": ""
     }
   ]
