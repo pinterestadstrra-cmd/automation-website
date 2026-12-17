@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T20:58:22.026770+00:00",
-  "last_run": "2026-12-17T20:57:57.086476+00:00",
-  "runs": 897,
+  "generated_at": "2026-12-17T21:39:42.350717+00:00",
+  "last_run": "2026-12-17T21:37:47.760821+00:00",
+  "runs": 898,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 23,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T03:13:09.877176+06:00",
-        "2026-12-18T03:28:09.877176+06:00",
         "2026-12-18T03:43:09.877176+06:00",
         "2026-12-18T03:58:09.877176+06:00",
-        "2026-12-18T04:13:09.877176+06:00"
+        "2026-12-18T04:13:09.877176+06:00",
+        "2026-12-18T04:28:09.877176+06:00",
+        "2026-12-18T04:43:09.877176+06:00"
       ],
       "next_post_times": [
         "2026-12-18T03:50:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 23,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T03:13:15.966266+06:00",
-        "2026-12-18T03:28:15.966266+06:00",
         "2026-12-18T03:43:15.966266+06:00",
         "2026-12-18T03:58:15.966266+06:00",
-        "2026-12-18T04:13:15.966266+06:00"
+        "2026-12-18T04:13:15.966266+06:00",
+        "2026-12-18T04:28:15.966266+06:00",
+        "2026-12-18T04:43:15.966266+06:00"
       ],
       "next_post_times": [
         "2026-12-18T04:07:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 23,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T03:13:21.689064+06:00",
-        "2026-12-18T03:28:21.689064+06:00",
         "2026-12-18T03:43:21.689064+06:00",
         "2026-12-18T03:58:21.689064+06:00",
-        "2026-12-18T04:13:21.689064+06:00"
+        "2026-12-18T04:13:21.689064+06:00",
+        "2026-12-18T04:28:21.689064+06:00",
+        "2026-12-18T04:43:21.689064+06:00"
       ],
       "next_post_times": [
         "2026-12-18T04:07:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T20:57:57.087614+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T21:37:47.762553+00:00"
     }
   ],
   "dry_run": false,
@@ -468,11 +445,11 @@
   },
   "trending": [
     "Epstein files release",
-    "Chinese car ban Senate vote",
-    "Andy Ogles House ethics case",
     "Logos better than Oreo's new logo",
     "Paradox makes AI use mandatory",
-    "Burnham's House of Lords plan",
+    "Andy Ogles House ethics case",
+    "Chinese car ban Senate vote",
+    "US population growth hits record low",
     "Like a Dragon head's remarks on women fans",
     "\"Internet Friends\" webcomic",
     "Avengers: Doomsday anticipation",
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T21:39:42.292528+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T21:39:42.290577+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-17T21:39:41.930826+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T21:37:47.764074+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T21:37:47.762563+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #898 started (--only blogger)",
+      "created_at": "2026-12-17T21:37:47.760846+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T20:58:22.028232+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Epstein files release', 'Chinese car ban Senate vote', 'Andy Ogles House ethics case', \"Logos better than Oreo's new logo\", 'Paradox makes AI use mandatory']",
+      "created_at": "2026-12-17T20:58:22.023857+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-17T20:58:17.527647+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:17.391663+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:17.301770+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:17.193099+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:17.096462+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:16.980250+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:16.906981+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:16.789626+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T20:58:16.670906+00:00",
       "card": ""
     }
   ]
