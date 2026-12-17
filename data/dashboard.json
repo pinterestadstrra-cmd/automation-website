@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T20:28:54.301926+00:00",
-  "last_run": "2026-12-17T20:12:34.872725+00:00",
-  "runs": 895,
+  "generated_at": "2026-12-17T20:42:20.353519+00:00",
+  "last_run": "2026-12-17T20:42:19.052481+00:00",
+  "runs": 896,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 22,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T02:32:38.780759+06:00",
         "2026-12-18T02:47:38.780759+06:00",
         "2026-12-18T03:02:38.780759+06:00",
         "2026-12-18T03:17:38.780759+06:00",
-        "2026-12-18T03:32:38.780759+06:00"
+        "2026-12-18T03:32:38.780759+06:00",
+        "2026-12-18T03:47:38.780759+06:00"
       ],
       "next_post_times": [
         "2026-12-18T03:50:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T20:12:34.873833+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T20:42:19.054058+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Paradox makes AI use mandatory",
-    "Five Republicans' Epstein-related vote",
+    "Andy Ogles House ethics case",
+    "Chinese car ban Senate vote",
     "Oreo updates its logo",
     "Epstein files release",
-    "Warren questions Lutnick on trade role",
-    "Chinese car ban Senate vote",
-    "\"Internet Friends\" webcomic",
+    "Paradox makes AI use mandatory",
+    "Burnham's House of Lords plan",
     "Like a Dragon head's remarks on women fans",
+    "\"Internet Friends\" webcomic",
     "Avengers: Doomsday anticipation",
     "Bluesky launches post editing beta"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T20:42:20.305195+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T20:42:20.303336+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-17T20:42:20.100382+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T20:42:19.055221+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T20:42:19.054067+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #896 started (--only blogger)",
+      "created_at": "2026-12-17T20:42:19.052500+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T20:28:54.303365+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Paradox makes AI use mandatory', \"Five Republicans' Epstein-related vote\", 'Oreo updates its logo', 'Epstein files release', 'Warren questions Lutnick on trade role']",
+      "created_at": "2026-12-17T20:28:54.299185+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: ACCEPTED relevant photo for 'Top general’s promotion is derailed by Senate amid Iran war ': https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg (from bing-images, query 'Senate', page: https://www.c-span.org/event/us-senate/us-senate/437853 | Arizona Mirror • Insightful. Investigative - page names the entity (Senate))",
       "created_at": "2026-12-17T20:28:39.837019+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg ACCEPTED vision_ok",
-      "created_at": "2026-12-17T20:28:39.836277+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Top general’s promotion is derailed by Senate amid' (\n\nReason: The photo)",
-      "created_at": "2026-12-17T20:28:39.834884+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (duplicate_photo - already posted): https://cdn.britannica.com/97/149697-050-05A96268/Chamber-US-Senate-Washington-DC.jpg",
-      "created_at": "2026-12-17T20:28:27.092434+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://cdn.britannica.com/97/149697-050-05A96268/Chamber-US-Senate-Washington-DC.jpg REJECTED duplicate_photo",
-      "created_at": "2026-12-17T20:28:27.091788+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/g5a25c3f22a2926ef8f8ec77164985996dc856714b082d9520ef22d4fdb735f0c1e3805b4e18",
-      "created_at": "2026-12-17T20:28:27.090889+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g5a25c3f22a2926ef8f8ec77164985996dc856714b082d9520ef22d4fdb735f0c1e3805b4e18aaae011f78f9645f5d5f310e589307e391ba66e993a251c969 REJECTED topic_mismatch",
-      "created_at": "2026-12-17T20:28:27.090086+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Top general’s promotion is derailed by Senate amid' (The image shows the French Senate (Palais du Luxembourg in Paris) rather than the U.S. Senate or related)",
-      "created_at": "2026-12-17T20:28:27.088934+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Senate'",
-      "created_at": "2026-12-17T20:26:50.926662+00:00",
       "card": ""
     }
   ]
