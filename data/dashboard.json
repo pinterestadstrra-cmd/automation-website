@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T10:30:52.796159+00:00",
-  "last_run": "2026-12-17T10:17:47.888828+00:00",
-  "runs": 872,
+  "generated_at": "2026-12-17T10:42:51.336320+00:00",
+  "last_run": "2026-12-17T10:42:48.594248+00:00",
+  "runs": 873,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T16:42:41.365575+06:00",
         "2026-12-17T16:57:41.365575+06:00",
         "2026-12-17T17:12:41.365575+06:00",
         "2026-12-17T17:27:41.365575+06:00",
-        "2026-12-17T17:42:41.365575+06:00"
+        "2026-12-17T17:42:41.365575+06:00",
+        "2026-12-17T17:57:41.365575+06:00"
       ],
       "next_post_times": [
         "2026-12-17T18:07:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T10:17:47.890978+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T10:42:48.595164+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T10:42:51.138399+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T10:42:51.137374+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-17T10:42:50.864238+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T10:42:48.595798+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T10:42:48.595170+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #873 started (--only blogger)",
+      "created_at": "2026-12-17T10:42:48.594263+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T10:30:52.798290+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Sara Duterte impeachment trial verdict', 'Burnham to cut public spending', 'xkcd\\'s \"Internet Friends\" comic', 'Trump says Putin wants deal', 'BBC bias and licence fee']",
+      "created_at": "2026-12-17T10:30:52.791817+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'BBC'",
       "created_at": "2026-12-17T10:29:28.587424+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'BBC'",
-      "created_at": "2026-12-17T10:29:28.437034+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'BBC'",
-      "created_at": "2026-12-17T10:29:28.286417+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 3 result(s) for 'BBC'",
-      "created_at": "2026-12-17T10:29:26.036953+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Russia and Ukraine begin largest prisoner exchange' - trying entity search 'BBC'",
-      "created_at": "2026-12-17T10:29:25.855976+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine begin largest prisoner exchange'): https://i.etsystatic.com/11305567/r/il/27d4a8/4051020312/il_fullxfull.4051020312_9uik.jpg (page: https://tv.apple.com/us/show/superjail/umc.cmc.195qv8qtnfq1nsgnnf9bliopj | 2013 Trip Collage Superja - page does not name the entity (Ukraine))",
-      "created_at": "2026-12-17T10:29:25.854274+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine begin largest prisoner exchange'): https://m.media-amazon.com/images/M/MV5BMjA3OTA0NDU0OF5BMl5BanBnXkFtZTgwOTcxMzg5MjE@._V1_QL75_UX582_ (page: https://www.etsy.com/listing/1264423830/2013-trip-collage-superjail-show-style | Superjail! (Serie d - page does not name the entity (Ukraine))",
-      "created_at": "2026-12-17T10:29:25.852315+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine begin largest prisoner exchange'): https://image.tmdb.org/t/p/original/uGud6aNNrKzplH1qGBEQlYYX9e5.jpg (page: https://play.google.com/store/tv/show/Superjail?cdid=tvseason-yXSsgGMQqAI.P&gdid=tvepisode-__waIbYkS - page does not name the entity (Ukraine))",
-      "created_at": "2026-12-17T10:29:25.850409+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russia and Ukraine begin largest prisoner exchange'): https://m.media-amazon.com/images/S/pv-target-images/3580e2d643807763cc5f50791f16539df2015e01cd70d0e (page: https://www.themoviedb.org/tv/3108-superjail/images/posters | Prime Video: Superjail! - Season 1 - page does not name the entity (Ukraine))",
-      "created_at": "2026-12-17T10:29:25.848477+00:00",
       "card": ""
     }
   ]
