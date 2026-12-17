@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T01:01:12.089038+00:00",
-  "last_run": "2026-12-17T01:00:55.331040+00:00",
-  "runs": 854,
+  "generated_at": "2026-12-17T01:53:17.207088+00:00",
+  "last_run": "2026-12-17T01:52:12.262441+00:00",
+  "runs": 855,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T07:16:03.263932+06:00",
-        "2026-12-17T07:31:03.263932+06:00",
-        "2026-12-17T07:46:03.263932+06:00",
         "2026-12-17T08:01:03.263932+06:00",
-        "2026-12-17T08:16:03.263932+06:00"
+        "2026-12-17T08:16:03.263932+06:00",
+        "2026-12-17T08:31:03.263932+06:00",
+        "2026-12-17T08:46:03.263932+06:00",
+        "2026-12-17T09:01:03.263932+06:00"
       ],
       "next_post_times": [
         "2026-12-17T08:05:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T07:16:08.128328+06:00",
-        "2026-12-17T07:31:08.128328+06:00",
-        "2026-12-17T07:46:08.128328+06:00",
         "2026-12-17T08:01:08.128328+06:00",
-        "2026-12-17T08:16:08.128328+06:00"
+        "2026-12-17T08:16:08.128328+06:00",
+        "2026-12-17T08:31:08.128328+06:00",
+        "2026-12-17T08:46:08.128328+06:00",
+        "2026-12-17T09:01:08.128328+06:00"
       ],
       "next_post_times": [
         "2026-12-17T08:01:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T07:16:12.025525+06:00",
-        "2026-12-17T07:31:12.025525+06:00",
-        "2026-12-17T07:46:12.025525+06:00",
         "2026-12-17T08:01:12.025525+06:00",
-        "2026-12-17T08:16:12.025525+06:00"
+        "2026-12-17T08:16:12.025525+06:00",
+        "2026-12-17T08:31:12.025525+06:00",
+        "2026-12-17T08:46:12.025525+06:00",
+        "2026-12-17T09:01:12.025525+06:00"
       ],
       "next_post_times": [
-        "2026-12-17T07:33:00+06:00",
         "2026-12-17T11:37:00+06:00",
         "2026-12-17T16:26:00+06:00",
         "2026-12-17T20:30:00+06:00",
-        "2026-12-18T00:11:00+06:00"
+        "2026-12-18T00:11:00+06:00",
+        "2026-12-18T04:07:00+06:00"
       ],
       "success": 45,
       "fail": 214,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-16T02:40:11.640120+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T01:00:55.332785+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T01:52:12.263782+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Trump says Putin wants deal",
+    "Howard Lutnick faces Senate scrutiny",
     "Avengers: Doomsday anticipation",
+    "Anna's Archive announces likely shutdown",
     "Sam Altman proposes AI token income",
     "Trump bans visas for trans rights supporters",
     "Randall Munroe's \"Internet Friends\" comic",
     "Booker, Padilla urge ICE training",
     "Media blackout of Trump's naps",
-    "Google FTC AI mode case",
     "Mega Man anniversary special",
-    "Anna's Archive announces likely shutdown"
+    "Google FTC AI mode case"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T01:53:16.976189+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T01:53:16.974458+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-17T01:53:16.641319+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T01:52:12.264705+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T01:52:12.263789+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #855 started (--only blogger)",
+      "created_at": "2026-12-17T01:52:12.262470+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T01:01:12.091150+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump says Putin wants deal', 'Avengers: Doomsday anticipation', 'Sam Altman proposes AI token income', 'Trump bans visas for trans rights supporters', 'Randall Munroe\\'s \"Internet Friends\" comic']",
+      "created_at": "2026-12-17T01:01:12.085873+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-17T01:01:04.011304+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T01:01:03.510611+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-17T01:01:03.265274+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD' ran (skipped: Bluesky login failed - check account / app password)",
-      "created_at": "2026-12-17T01:01:03.263983+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-17T01:01:03.262721+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-      "created_at": "2026-12-17T01:01:03.261510+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T01:01:03.259785+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 1050x550 (ratio 1.91) - unchanged",
-      "created_at": "2026-12-17T01:01:03.040649+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 1050x550 (ratio 1.91) - kept, no crop",
-      "created_at": "2026-12-17T01:01:03.039461+00:00",
       "card": ""
     }
   ]
