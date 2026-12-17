@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 855,
-  "last_run": "2026-12-17T01:52:12.262441+00:00",
+  "runs": 856,
+  "last_run": "2026-12-17T01:56:57.049484+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 242,
+      "fail": 243,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-17T01:01:03.263928+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-17T01:58:35.369246+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 239,
+      "fail": 240,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-17T01:01:08.128324+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-17T01:59:46.210646+00:00"
     },
     "bbk177944": {
       "success": 45,
-      "fail": 214,
+      "fail": 215,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-17T01:01:12.025522+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-17T02:02:04.058996+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-17T01:01:03.263932+00:00",
+    "Marko XD": "2026-12-17T01:58:35.369249+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-17T01:01:08.128328+00:00",
-    "bbk177944": "2026-12-17T01:01:12.025525+00:00"
+    "Ethan Mendoza": "2026-12-17T01:59:46.210650+00:00",
+    "bbk177944": "2026-12-17T02:02:04.059000+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     },
     "bbk177944": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-17T01:52:12.263782+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-17T01:56:57.051059+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 34,
+      "fails": 35,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 34,
+      "fails": 35,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -714,45 +714,7 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
-        "photo_url": "https://pbs.twimg.com/media/HDKhFmAWwAA1iaD.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
-        "hook": "A tanker just sank off Djibouti",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T22:12:07.307567+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
-        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "Senate",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
-        "hook": "The Iran war fallout just claimed a top general. The Senate completely derailed his promotion behind closed doors. Wow.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T22:53:50.699859+00:00"
-      }
-    ],
     "Marko XD": [
-      {
-        "topic": "USA political news",
-        "headline": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
-        "photo_url": "https://static01.nyt.com/images/2025/09/10/multimedia/10kirk-shooting-turning-point2-vhgb/10kirk-shooting-turning-point2-vhgb-facebookJumbo.jpg?year=2025&h=550&w=1050&s=2e2c3c8cbcb55ce64b31d6b735b0ddf68ab93e77fe121805844b7e0a4793aa1d&k=ZQJBKqZ0VN",
-        "photo_source": "bing-images",
-        "photo_alt": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
-        "hook": "Wait, is Turning Point USA actually collapsing from the inside?! 🤯 This NYT deep dive is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-16T22:11:43.850135+00:00"
-      },
       {
         "topic": "war news",
         "headline": "G20 declaration makes no mention of Ukraine war after Lavrov controversy - The Guardian",
@@ -764,45 +726,123 @@
         "hook": "Wait, they actually left it OUT?! 🤯 The new G20 declaration completely skips mentioning the war in Ukraine after that massive Lavrov showdown. This is wild.",
         "strict_photo": true,
         "prepared_at": "2026-12-16T23:29:37.687458+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
+        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
+        "photo_source": "bing-images",
+        "photo_alt": "Senate",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
+        "hook": "Wait, a top general's promotion just got completely BLOCKED by the Senate?! The Iran war fallout is hitting Washington hard right now. This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T01:58:31.376564+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Tanker hit, sinks off Djibouti; Saudi power plant struck - Al Jazeera",
+        "photo_url": "https://cdn.face2faceafrica.com/www/wp-content/uploads/2018/06/djibouti.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Djibouti",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
+        "hook": "A tanker just sank off Djibouti and a Saudi power plant was hit. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T01:59:15.938665+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap - BBC",
+        "photo_url": "https://s.abcnews.com/images/Politics/kushner-ap-hb-180814_hpMain.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Kushner",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6STNoT2NEYnNNV1Z3OHlRb19CLUk0NWVySjBqUy1jR1gwNlRtYlJlZnJhTTRUYzk1V09sYUlBSG5PX09zcWExcHlrVzJQUFd2bzZ4UGVqcWNCcGs?oc=5",
+        "hook": "Wait, Kushner and Witkoff were just at the biggest Ukraine-Russia prisoner swap yet?! 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T01:59:44.107005+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/02/1200/675/zelensly-trump-putin.jpg?ve=1&tl=1",
+        "headline": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
+        "photo_url": "https://s.abcnews.com/images/Politics/kushner-ap-hb-180814_hpMain.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_alt": "Kushner",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
-        "hook": "Wait, did Trump actually just claim PUTIN wants peace in Ukraine and ZELENSKY doesn't?! 🤯 This interview is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXJkTUctLUpDZzN1VEo0eDRNVTVFSkh3SjItRHpFS1lEZHBtMUhIa0RqMVNhQVRvRXoyZFJSbE81Sm5ZQ0F4cU5ab1k2QXE5WkNmczJjTGlXemR0dDRicEJzeGM0MzlDMFBMcnNMdXNiN1MwVFluWjE2V2FOVlNiZk90UG53ME5sYktQR19VeWhlM2pNNWlBVnNLQUw0QmtvYjlMd0o3TEd4WHBOSExIYWszNUtsWlVpVHlvdU12VnAwVHpsWGpYZTZ1S2g5XzNrVEs2VEhzWV9UdTg?oc=5",
+        "hook": "Wait, WHAT?! US envoys just flew straight into Belarus for a prisoner exchange?! This is getting wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T22:12:36.578759+00:00"
+        "prepared_at": "2026-12-17T02:00:55.791130+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war? - Al Jazeera",
-        "photo_url": "https://www.ft.com/__origami/service/image/v2/images/raw/https://d1e00ek4ebabms.cloudfront.net/production/e28c67d3-c830-4a9f-89e1-fe813c67c08f.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+        "headline": "Ukraine war latest: France announces testing of alternative to US Patriot system - as Moscow and Kyiv exchange prisoners - Sky News",
+        "photo_url": "https://images.inkl.com/s3/article/lead_image/24139640/1000.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war? - Al Jazeera",
+        "photo_alt": "Ukraine war latest",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmlKTlUxVk5TY1VxY29kcnZrdDhocnc1NTFZcU90MVZxU3VPSVdiMXJxQ3FnU0hNTTJJcHV2ZzdKU1BGUk1FOF9HNWVYaW81dGMxeWxNN3NoblJZckNGTUZZV01HWGlqeE9OMlptTHNva25KOHUyUFN4QjRkOC0yd2poTUVuRVZfMTRDcHhqVVdUYUdFWUJQVUhjSFRjRHZJRWtEVWgwNUdCbkJKa3RFSjEzRXN2QdIBuwFBVV95cUxPVS1CSXYzUGpVbkhfZFhDU2M3WEJ4ZlNLLVVqVEp2eFV1a1ZweUwyRURDcUJrUWlUemJpSjRhZ0dRdVZWdkQ5NkZiVzNmR2dfLWNhSGNwR1EtcGNrVW1PNlh1U0l1V0lPaEQ5dGU1VTFHUHZ3dlUzY25IazZ0X3N0S1lScGQyRW1rN29qa3JWaWszZjU3d0JUU1packpjT1h4WnVnck03cVZ2VDhDemFvY1R0MjNiWlNnanA4?oc=5",
-        "hook": "Wait, did Zelenskyy just offer to step down?! 🤯 Everything we know about ending the war just shifted. You need to read this right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU1djTVY1cjRYdU9XbGpTZWNTVFZoaTRCVmg3SlhQOVFXZTB6VE1wMl9xMFFFSjBzd1FpekZuOWxUTGpxTlhvU0hiOGRVRGhzNDJndV8ybUl5cTFpQ3M0dHY1RVh2OV9vUUZVSTd3X1loRjVyczFleU42RXBEaFdjUm0wOW5scTF5YWlYSEJpSHdNaGhGSVZGSTZRdTBZTEJTNkMzc0p6eEVPeEhyZ2Jxem1CUDR5ZGQ0ODJHckk1VWZJYS1BU0tqNFpaWVh0OEQwaDFHOGExcGlhV0l6SVMw?oc=5",
+        "hook": "France is actually testing a Patriot alternative right now?! Plus",
         "strict_photo": true,
-        "prepared_at": "2026-12-16T22:12:47.956234+00:00"
+        "prepared_at": "2026-12-17T02:02:01.450324+00:00"
       }
     ]
   },
   "photo_sources": {
     "article_images": {
       "success": 13,
-      "failures": 832,
-      "consecutive": 77,
-      "last_error": "Google News page did not resolve",
+      "failures": 839,
+      "consecutive": 84,
+      "last_error": "HTTP 429",
       "last_success": "2026-12-16T02:40:13.776573+00:00",
-      "last_check": "2026-12-16T23:28:29.003414+00:00",
+      "last_check": "2026-12-17T02:01:45.422170+00:00",
       "disabled_until": "2026-12-17T03:17:25.019517+00:00",
       "status": "down"
+    },
+    "pixabay": {
+      "success": 2800,
+      "failures": 188,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-17T02:01:49.609739+00:00",
+      "last_check": "2026-12-17T02:01:49.609754+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 13,
+      "failures": 29,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-16T02:40:13.730854+00:00",
+      "last_check": "2026-12-16T15:16:46.969925+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 76,
+      "failures": 59,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-13T14:18:11.418988+00:00",
+      "last_check": "2026-12-16T15:17:06.946905+00:00",
+      "disabled_until": "2026-12-17T15:17:06.946915+00:00",
+      "status": "disabled"
     },
     "unsplash": {
       "success": 0,
@@ -815,74 +855,34 @@
       "status": "not_configured"
     },
     "google_images": {
-      "success": 2874,
+      "success": 2905,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-16T23:28:29.476653+00:00",
-      "last_check": "2026-12-16T23:28:29.476668+00:00",
+      "last_success": "2026-12-17T02:01:50.346061+00:00",
+      "last_check": "2026-12-17T02:01:50.346075+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "bing": {
-      "success": 2873,
+      "success": 2904,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-16T23:28:29.639937+00:00",
-      "last_check": "2026-12-16T23:28:29.639956+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2765,
-      "failures": 185,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-16T23:28:29.222497+00:00",
-      "last_check": "2026-12-16T23:28:29.222511+00:00",
+      "last_success": "2026-12-17T02:01:50.539119+00:00",
+      "last_check": "2026-12-17T02:01:50.539136+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "openverse": {
-      "success": 2465,
+      "success": 2496,
       "failures": 31,
       "consecutive": 0,
       "last_error": "HTTP 504",
-      "last_success": "2026-12-16T23:28:29.303400+00:00",
-      "last_check": "2026-12-16T23:28:29.303412+00:00",
+      "last_success": "2026-12-17T02:01:50.213464+00:00",
+      "last_check": "2026-12-17T02:01:50.213478+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "og_image": {
-      "success": 13,
-      "failures": 29,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-16T02:40:13.730854+00:00",
-      "last_check": "2026-12-16T15:16:46.969925+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "wikimedia": {
-      "success": 76,
-      "failures": 59,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-13T14:18:11.418988+00:00",
-      "last_check": "2026-12-16T15:17:06.946905+00:00",
-      "disabled_until": "2026-12-17T15:17:06.946915+00:00",
-      "status": "disabled"
     }
   },
   "posted_photo_urls": [
