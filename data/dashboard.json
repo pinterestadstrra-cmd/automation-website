@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T22:30:01.739629+00:00",
-  "last_run": "2026-12-17T22:14:17.098388+00:00",
-  "runs": 899,
+  "generated_at": "2026-12-17T22:36:00.333570+00:00",
+  "last_run": "2026-12-17T22:35:57.856814+00:00",
+  "runs": 900,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T22:14:17.099852+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T22:35:57.858257+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Senators question Howard Lutnick",
     "Happiest moments leaving a movie theater",
-    "Epstein files release",
+    "Joe Russo addresses Doomsday reviews",
     "Logos better than Oreo's new logo",
+    "Epstein files release",
     "Paradox makes AI use mandatory",
     "Andy Ogles House ethics case",
     "Trump claims big-city crime wave",
-    "\"Internet Friends\" webcomic",
-    "Joe Russo addresses Doomsday reviews",
+    "Senators question Howard Lutnick",
+    "Elder millennials meme",
     "Bluesky launches post editing beta"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T22:36:00.172806+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T22:36:00.171117+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-17T22:35:59.726730+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T22:35:57.859278+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T22:35:57.858266+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #900 started (--only blogger)",
+      "created_at": "2026-12-17T22:35:57.856843+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T22:30:01.741548+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Senators question Howard Lutnick', 'Happiest moments leaving a movie theater', 'Epstein files release', \"Logos better than Oreo's new logo\", 'Paradox makes AI use mandatory']",
+      "created_at": "2026-12-17T22:30:01.735895+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg (page: https://civilisable.com/traditional-russian-clothing/ | From Russia with love - remarkable tales of  - only 1 of 10 key entities in the source page)",
       "created_at": "2026-12-17T22:28:09.085939+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://i.etsystatic.com/39161595/r/il/90a35f/7995641995/il_fullxfull.7995641995_n7uz.jpg (page: https://www.thecourier.co.uk/fp/news/uk-world/273283/russia-love-remarkable-tales-east-coast-scots-t - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-17T22:28:09.084813+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://images.squarespace-cdn.com/content/v1/5954229fa5790add5f5c0b37/ac3e54a2-674e-4b31-b0f5-07368 (page: https://www.etsy.com/listing/4494006060/russian-alphabet-poster-cyrillic-chart | Russian Folk Music  - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-17T22:28:09.083494+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://www.publicdomainpictures.net/pictures/250000/velka/russian-flag-151947920021T.jpg (page: https://www.polyglottistlanguageacademy.com/language-culture-travelling-blog/2025/4/17/russian-folk- - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-17T22:28:09.082282+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://pixabay.com/get/g3ea141a4be0bf8f0760f54adaa118f0d26d4187727a762f8f65ab5ffe3d5bd6d9b88f2d072d (page: https://pixabay.com/photos/books-stack-book-store-1163695/ | book, bookshelf, bookstore, stack, pile - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-17T22:28:09.081100+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Russian Operators Used'",
-      "created_at": "2026-12-17T22:28:09.078630+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Russian Operators Used'",
-      "created_at": "2026-12-17T22:28:08.935248+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Russian Operators Used'",
-      "created_at": "2026-12-17T22:28:07.654883+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'How Russian Operators Used AI to Lure Foreigners I'): https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg (page: https://civilisable.com/traditional-russian-clothing/ | From Russia with love - remarkable tales of  - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-17T22:28:07.427526+00:00",
       "card": ""
     }
   ]
