@@ -1,6 +1,78 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-17T02:41:12.947326+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-17T02:41:12.946374+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-17T02:41:12.945467+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-17T02:41:12.944497+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-17T02:41:12.928402+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-17T02:41:12.918411+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-17T02:41:12.878218+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-17T02:41:12.698540+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-17T02:41:12.648499+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-17T02:41:12.577704+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-17T02:41:11.993974+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-17T02:41:11.747576+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
     "created_at": "2026-12-17T02:02:04.059038+00:00",
     "card": "bbk177944"
@@ -2925,78 +2997,6 @@
     "level": "info",
     "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/5305/5663823448_73cc78977f_b.jpg",
     "created_at": "2026-12-17T01:57:33.395498+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/5292/5576516417_eabc43076e_b.jpg",
-    "created_at": "2026-12-17T01:57:33.394182+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g1db5bc298c150398e29b29e60d5ca32c3e9d633f9607e7e28c1eaceb948aff38e144e7ba59e",
-    "created_at": "2026-12-17T01:57:33.392784+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g1db5bc298c150398e29b29e60d5ca32c3e9d633f9607e7e28c1eaceb948aff38e144e7ba59e83899bb558b27430b3c7b_1280.jpg REJECTED topic_mismatch",
-    "created_at": "2026-12-17T01:57:33.391480+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'Iran war updates: Tanker hit, sinks off Djibouti; ' (. The photo shows a young child receiving an injection, which is unrelated to the war updates about a tanker off Djibouti or a Saudi power plant.)",
-    "created_at": "2026-12-17T01:57:33.389639+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Djibouti'",
-    "created_at": "2026-12-17T01:57:28.949293+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Djibouti'",
-    "created_at": "2026-12-17T01:57:28.742546+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "openverse: 5 result(s) for 'Djibouti'",
-    "created_at": "2026-12-17T01:57:28.535092+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Djibouti'",
-    "created_at": "2026-12-17T01:57:27.981709+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Iran war updates: Tanker hit, sinks off Djibouti; ' - trying entity search 'Djibouti'",
-    "created_at": "2026-12-17T01:57:27.735543+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war updates: Tanker hit, sinks off Djibouti; '): https://www.socialchamp.com/wp-content/uploads/2023/02/Popular-TikTok-Trends-To-Watch-in-2023.jpg (page: https://www.rainmaker.in.th/tiktok-trends-2023-prepare-for-creators-brands-and-agencies/ | Latest Ti - page does not name the entity (Tanker))",
-    "created_at": "2026-12-17T01:57:27.734229+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war updates: Tanker hit, sinks off Djibouti; '): https://www.rainmaker.in.th/wp-content/uploads/2022/11/Tiktok-trends-2023-01-768x960.jpg (page: https://www.socialchamp.com/blog/tiktok-trends/ | TikTok Trends 2023 แนวโน้มเทรนด์ต่อไป ที่ครีเอเตอร - page does not name the entity (Tanker))",
-    "created_at": "2026-12-17T01:57:27.732914+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war updates: Tanker hit, sinks off Djibouti; '): https://www.stndigital.com/wp-content/uploads/2023/01/STN_TikTok_PDF-1x1-1.jpg (page: https://www.rainmaker.in.th/tiktok-trends-2023-prepare-for-creators-brands-and-agencies/ | Tiktok Fi - page does not name the entity (Tanker))",
-    "created_at": "2026-12-17T01:57:27.731798+00:00",
     "card": ""
   }
 ]
