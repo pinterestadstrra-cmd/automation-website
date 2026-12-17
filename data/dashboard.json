@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T15:29:38.810302+00:00",
-  "last_run": "2026-12-17T15:16:18.017177+00:00",
-  "runs": 883,
+  "generated_at": "2026-12-17T15:39:42.696544+00:00",
+  "last_run": "2026-12-17T15:39:39.736066+00:00",
+  "runs": 884,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T21:38:36.691454+06:00",
         "2026-12-17T21:53:36.691454+06:00",
         "2026-12-17T22:08:36.691454+06:00",
         "2026-12-17T22:23:36.691454+06:00",
-        "2026-12-17T22:38:36.691454+06:00"
+        "2026-12-17T22:38:36.691454+06:00",
+        "2026-12-17T22:53:36.691454+06:00"
       ],
       "next_post_times": [
         "2026-12-17T21:54:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T15:16:18.018707+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T15:39:39.737437+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Burnham's council housing plan",
+    "House defense bill vote",
     "Anna's Archive announces likely shutdown",
     "Burnham's House of Lords plan",
     "Sara Duterte impeachment trial verdict",
     "EU TikTok addictive design case",
     "\"Internet Friends\" webcomic",
-    "Trump says Putin wants deal",
-    "Burnham's council housing plan",
     "Avengers: Doomsday anticipation",
     "Jensen Huang congressional hearing testimony",
     "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T15:39:42.493735+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T15:39:42.492069+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-17T15:39:42.267778+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T15:39:39.738358+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T15:39:39.737442+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #884 started (--only blogger)",
+      "created_at": "2026-12-17T15:39:39.736089+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T15:29:38.812018+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Anna's Archive announces likely shutdown\", \"Burnham's House of Lords plan\", 'Sara Duterte impeachment trial verdict', 'EU TikTok addictive design case', '\"Internet Friends\" webcomic']",
+      "created_at": "2026-12-17T15:29:38.806848+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'USA'",
       "created_at": "2026-12-17T15:26:39.503081+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: 5 result(s) for 'USA'",
-      "created_at": "2026-12-17T15:26:39.318570+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'USA'",
-      "created_at": "2026-12-17T15:26:38.667168+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Is Turning Point USA at Its Own Turning Point? - T' - trying entity search 'USA'",
-      "created_at": "2026-12-17T15:26:38.475367+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Is Turning Point USA at Its Own Turning Point? - T'): https://stylefrizz.com/img/jennifer-lawrence-dior-dress-back-necklace-2013-oscars.jpg (page: https://www.huffpost.com/entry/jennifer-lawrence-oscar-dress-2013-photos_n_2711966 | 2013 Oscars Fas - page does not name the entity (Point))",
-      "created_at": "2026-12-17T15:26:38.474498+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Is Turning Point USA at Its Own Turning Point? - T'): https://i.pinimg.com/originals/a8/b1/c8/a8b1c8f6a1e1e7c8ab632fd9214c63ff.jpg (page: https://stylefrizz.com/201302/2013-oscars-fashion-jennifer-lawrence-light-pink-dior-couture-dress/ - page does not name the entity (Point))",
-      "created_at": "2026-12-17T15:26:38.473152+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Is Turning Point USA at Its Own Turning Point? - T'): https://media1.popsugar-assets.com/files/thumbor/aGAYS7Unveve7HopZiuGU1iamGY/fit-in/728xorig/filters (page: https://www.pinterest.com/pin/246572148321067354/ | Jennifer Lawrence in Dior Dress at the Oscars |  - page does not name the entity (Point))",
-      "created_at": "2026-12-17T15:26:38.471923+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Is Turning Point USA at Its Own Turning Point? - T'): https://tomandlorenzo.com/wp-content/uploads/2024/03/Jennifer-Lawrence-Oscars-2024-Vanity-Fair-Party (page: https://www.popsugar.com/fashion/photo-gallery/26988352/image/28286158/Jennifer-Lawrence-Dior-Dress- - page does not name the entity (Point))",
-      "created_at": "2026-12-17T15:26:38.470433+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/8120/8620923073_323b6a3a76_b.jpg",
-      "created_at": "2026-12-17T15:26:38.458885+00:00",
       "card": ""
     }
   ]
