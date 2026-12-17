@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T19:33:01.706293+00:00",
-  "last_run": "2026-12-17T19:32:07.241099+00:00",
-  "runs": 893,
+  "generated_at": "2026-12-17T20:06:26.084376+00:00",
+  "last_run": "2026-12-17T20:04:28.540447+00:00",
+  "runs": 894,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 21,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T01:47:54.250612+06:00",
-        "2026-12-18T02:02:54.250612+06:00",
         "2026-12-18T02:17:54.250612+06:00",
         "2026-12-18T02:32:54.250612+06:00",
-        "2026-12-18T02:47:54.250612+06:00"
+        "2026-12-18T02:47:54.250612+06:00",
+        "2026-12-18T03:02:54.250612+06:00",
+        "2026-12-18T03:17:54.250612+06:00"
       ],
       "next_post_times": [
-        "2026-12-18T01:55:00+06:00",
         "2026-12-18T03:50:00+06:00",
         "2026-12-18T06:06:00+06:00",
         "2026-12-18T07:59:00+06:00",
-        "2026-12-18T09:54:00+06:00"
+        "2026-12-18T09:54:00+06:00",
+        "2026-12-18T12:10:00+06:00"
       ],
       "success": 23,
       "fail": 265,
@@ -175,18 +175,18 @@
       "runs_today": 21,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T01:47:57.797432+06:00",
-        "2026-12-18T02:02:57.797432+06:00",
         "2026-12-18T02:17:57.797432+06:00",
         "2026-12-18T02:32:57.797432+06:00",
-        "2026-12-18T02:47:57.797432+06:00"
+        "2026-12-18T02:47:57.797432+06:00",
+        "2026-12-18T03:02:57.797432+06:00",
+        "2026-12-18T03:17:57.797432+06:00"
       ],
       "next_post_times": [
-        "2026-12-18T01:51:00+06:00",
         "2026-12-18T04:07:00+06:00",
         "2026-12-18T06:02:00+06:00",
         "2026-12-18T07:55:00+06:00",
-        "2026-12-18T09:50:00+06:00"
+        "2026-12-18T09:50:00+06:00",
+        "2026-12-18T12:06:00+06:00"
       ],
       "success": 24,
       "fail": 259,
@@ -247,11 +247,11 @@
       "runs_today": 21,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T01:48:01.527398+06:00",
-        "2026-12-18T02:03:01.527398+06:00",
         "2026-12-18T02:18:01.527398+06:00",
         "2026-12-18T02:33:01.527398+06:00",
-        "2026-12-18T02:48:01.527398+06:00"
+        "2026-12-18T02:48:01.527398+06:00",
+        "2026-12-18T03:03:01.527398+06:00",
+        "2026-12-18T03:18:01.527398+06:00"
       ],
       "next_post_times": [
         "2026-12-18T04:07:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T19:32:07.242692+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T20:04:28.541511+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Paradox makes AI use mandatory",
     "Avengers: Doomsday anticipation",
-    "Oreo updates its logo",
     "Epstein files release",
-    "Like a Dragon head's remarks on women fans",
+    "Oreo updates its logo",
+    "Five Republicans' Epstein-related vote",
     "US population growth hits record low",
     "Warren questions Lutnick on trade role",
-    "Chinese car ban Senate vote",
+    "Paradox makes AI use mandatory",
     "\"Internet Friends\" webcomic",
+    "Like a Dragon head's remarks on women fans",
     "Bluesky launches post editing beta"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T20:06:25.947063+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T20:06:25.945820+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-17T20:06:25.650077+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T20:04:28.542207+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T20:04:28.541521+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #894 started (--only blogger)",
+      "created_at": "2026-12-17T20:04:28.540473+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T19:33:01.708075+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Paradox makes AI use mandatory', 'Avengers: Doomsday anticipation', 'Oreo updates its logo', 'Epstein files release', \"Like a Dragon head's remarks on women fans\"]",
+      "created_at": "2026-12-17T19:33:01.702984+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
       "created_at": "2026-12-17T19:32:57.314858+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:57.209524+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:57.062659+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:56.956200+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:56.843788+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:56.599389+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:56.479782+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:56.361993+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T19:32:56.222723+00:00",
       "card": ""
     }
   ]
