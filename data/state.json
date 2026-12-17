@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 857,
-  "last_run": "2026-12-17T02:45:02.938557+00:00",
+  "last_run": "2026-12-17T02:44:40.549637+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 243,
+      "fail": 244,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-17T01:58:35.369246+00:00"
+      "last_run": "2026-12-17T02:49:18.094447+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 240,
+      "fail": 241,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-17T01:59:46.210646+00:00"
+      "last_run": "2026-12-17T02:49:20.320196+00:00"
     },
     "bbk177944": {
       "success": 45,
-      "fail": 215,
+      "fail": 216,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-17T02:02:04.058996+00:00"
+      "last_run": "2026-12-17T02:49:23.313323+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-17T01:58:35.369249+00:00",
+    "Marko XD": "2026-12-17T02:49:18.094451+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-17T01:59:46.210650+00:00",
-    "bbk177944": "2026-12-17T02:02:04.059000+00:00"
+    "Ethan Mendoza": "2026-12-17T02:49:20.320201+00:00",
+    "bbk177944": "2026-12-17T02:49:23.313326+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-17T02:45:02.940281+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-17T02:44:40.551139+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 35,
+      "fails": 36,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 35,
+      "fails": 36,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -714,20 +714,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
-        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "Senate",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
-        "hook": "Wait, a top general's promotion just got completely BLOCKED by the Senate?! The Iran war fallout is hitting Washington hard right now. This is huge.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T01:58:31.376564+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -779,9 +765,45 @@
         "strict_photo": true,
         "prepared_at": "2026-12-17T02:02:01.450324+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
+        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
+        "photo_source": "bing-images",
+        "photo_alt": "Senate",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
+        "hook": "Wait, a top general's promotion just got completely BLOCKED by the Senate?! The Iran war fallout is hitting Washington hard right now. This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T01:58:31.376564+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill",
+        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/trump-zelensky-wh.jpg?ve=1&tl=1",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNldmaUN4NTBxUkU0WjlteE12a2hZamFXSFVISkVvMXk5Z3M4ZmUwYmF2RGVxNnFoa0VZQ3M5MzBIRmNWRWNQdF9aeW41Wl9yX3BoUHc3UmVlMTFNYmg2X1d3UGM3WUY5OGYxa1VOaGNGV0kyb2NyZS1TVjZzVjhFaXF3dW4xYWtzSUZ3akZMb2cwNVhFTjFN0gGcAUFVX3lxTE54Umt1VzMteUtuOEtuMUxIRlpWa2M2UXB5bWlkWkU0TXJ3ekRRaEtibHNsSmtkM0VfN0dsdFZMNDlJUTlidmxiMjE5M0VKbGpSanFFQzF6S1Z2V3djTllvUWU5WUJvOWhWd2VUUjhYZ19wQ1hvdUdtMzNQcjJoS0ZTNUhQVjRraWJiczkzZmpPbHBfbW5mcmR3N09sSA?oc=5",
+        "hook": "Trump just thanked BOTH Putin and Zelensky?! 🤯 \n\nIn a massive diplomatic breakthrough, the biggest prisoner swap of the Ukraine war just went down. You will not believe who brokered the thanks.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T02:49:15.075991+00:00"
+      }
     ]
   },
   "photo_sources": {
+    "bing": {
+      "success": 2906,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-17T02:45:46.709943+00:00",
+      "last_check": "2026-12-17T02:45:46.709962+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "og_image": {
       "success": 14,
       "failures": 29,
@@ -789,6 +811,36 @@
       "last_error": "HTTP 429",
       "last_success": "2026-12-17T02:41:11.680419+00:00",
       "last_check": "2026-12-17T02:41:11.680430+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 2907,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-17T02:45:46.247266+00:00",
+      "last_check": "2026-12-17T02:45:46.247281+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -802,73 +854,33 @@
       "disabled_until": "2026-12-17T15:17:06.946915+00:00",
       "status": "down"
     },
-    "openverse": {
-      "success": 2497,
-      "failures": 31,
-      "consecutive": 0,
-      "last_error": "HTTP 504",
-      "last_success": "2026-12-17T02:41:11.118202+00:00",
-      "last_check": "2026-12-17T02:41:11.118215+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 2800,
-      "failures": 189,
+    "article_images": {
+      "success": 14,
+      "failures": 840,
       "consecutive": 1,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-17T02:01:49.609739+00:00",
-      "last_check": "2026-12-17T02:41:09.579113+00:00",
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-17T02:41:11.747562+00:00",
+      "last_check": "2026-12-17T02:45:45.388778+00:00",
       "disabled_until": "",
       "status": "down"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
+    "pixabay": {
+      "success": 2801,
+      "failures": 189,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 2906,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-17T02:41:11.241627+00:00",
-      "last_check": "2026-12-17T02:41:11.241639+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-17T02:45:45.542070+00:00",
+      "last_check": "2026-12-17T02:45:45.542086+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 14,
-      "failures": 839,
+    "openverse": {
+      "success": 2498,
+      "failures": 31,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T02:41:11.747562+00:00",
-      "last_check": "2026-12-17T02:41:11.747572+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "bing": {
-      "success": 2905,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-17T02:41:11.448883+00:00",
-      "last_check": "2026-12-17T02:41:11.448898+00:00",
+      "last_error": "HTTP 504",
+      "last_success": "2026-12-17T02:45:45.921215+00:00",
+      "last_check": "2026-12-17T02:45:45.921240+00:00",
       "disabled_until": "",
       "status": "up"
     }
