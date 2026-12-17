@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T11:04:13.137354+00:00",
-  "last_run": "2026-12-17T11:02:02.686353+00:00",
-  "runs": 874,
+  "generated_at": "2026-12-17T11:38:59.629694+00:00",
+  "last_run": "2026-12-17T11:37:51.736239+00:00",
+  "runs": 875,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T17:19:10.051906+06:00",
-        "2026-12-17T17:34:10.051906+06:00",
         "2026-12-17T17:49:10.051906+06:00",
         "2026-12-17T18:04:10.051906+06:00",
-        "2026-12-17T18:19:10.051906+06:00"
+        "2026-12-17T18:19:10.051906+06:00",
+        "2026-12-17T18:34:10.051906+06:00",
+        "2026-12-17T18:49:10.051906+06:00"
       ],
       "next_post_times": [
         "2026-12-17T18:07:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T17:19:11.419793+06:00",
-        "2026-12-17T17:34:11.419793+06:00",
         "2026-12-17T17:49:11.419793+06:00",
         "2026-12-17T18:04:11.419793+06:00",
-        "2026-12-17T18:19:11.419793+06:00"
+        "2026-12-17T18:19:11.419793+06:00",
+        "2026-12-17T18:34:11.419793+06:00",
+        "2026-12-17T18:49:11.419793+06:00"
       ],
       "next_post_times": [
         "2026-12-17T18:03:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T17:19:12.953502+06:00",
-        "2026-12-17T17:34:12.953502+06:00",
         "2026-12-17T17:49:12.953502+06:00",
         "2026-12-17T18:04:12.953502+06:00",
-        "2026-12-17T18:19:12.953502+06:00"
+        "2026-12-17T18:19:12.953502+06:00",
+        "2026-12-17T18:34:12.953502+06:00",
+        "2026-12-17T18:49:12.953502+06:00"
       ],
       "next_post_times": [
         "2026-12-17T20:30:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T11:02:02.688033+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T11:37:51.737794+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Sara Duterte impeachment trial verdict",
-    "Sam Altman proposes AI token income",
     "xkcd's \"Internet Friends\" comic",
     "Trump says Putin wants deal",
-    "Chris Mason's Burnham speech coverage",
+    "Nandy announces £150 BBC levy",
+    "Burnham unveils 10-year plan",
     "Avengers: Doomsday anticipation",
     "Trump delays signing second Epstein bill",
+    "Sam Altman proposes AI token income",
+    "Google FTC AI mode case",
     "Boreen daily trivia scores",
-    "Anna's Archive announces likely shutdown",
-    "Falcom announces two Trails remakes"
+    "Anna's Archive announces likely shutdown"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T11:38:59.405063+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T11:38:59.403324+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-17T11:38:59.200169+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T11:37:51.739003+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T11:37:51.737825+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #875 started (--only blogger)",
+      "created_at": "2026-12-17T11:37:51.736258+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T11:04:13.139716+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Sara Duterte impeachment trial verdict', 'Sam Altman proposes AI token income', 'xkcd\\'s \"Internet Friends\" comic', 'Trump says Putin wants deal', \"Chris Mason's Burnham speech coverage\"]",
+      "created_at": "2026-12-17T11:04:13.132689+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
       "created_at": "2026-12-17T11:02:02.689034+00:00",
-      "card": ""
-    },
-    {
-      "level": "error",
-      "message": "[health] Blogger refresh token missing - cannot publish",
-      "created_at": "2026-12-17T11:02:02.688044+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #874 started (--only bluesky)",
-      "created_at": "2026-12-17T11:02:02.686406+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-17T10:42:51.337603+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Sara Duterte impeachment trial verdict', 'Burnham to cut public spending', 'xkcd\\'s \"Internet Friends\" comic', 'Trump says Putin wants deal', 'BBC bias and licence fee']",
-      "created_at": "2026-12-17T10:42:51.334300+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "no card due - nothing published this run",
-      "created_at": "2026-12-17T10:42:51.138399+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-17T10:42:51.137374+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-4-hydrogen)",
-      "created_at": "2026-12-17T10:42:50.864238+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-17T10:42:48.595798+00:00",
       "card": ""
     }
   ]
