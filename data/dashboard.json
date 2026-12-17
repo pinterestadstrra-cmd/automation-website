@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T14:26:40.605660+00:00",
-  "last_run": "2026-12-17T14:26:30.181013+00:00",
-  "runs": 881,
+  "generated_at": "2026-12-17T14:48:24.532617+00:00",
+  "last_run": "2026-12-17T14:47:20.600775+00:00",
+  "runs": 882,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T20:41:38.439211+06:00",
         "2026-12-17T20:56:38.439211+06:00",
         "2026-12-17T21:11:38.439211+06:00",
         "2026-12-17T21:26:38.439211+06:00",
-        "2026-12-17T21:41:38.439211+06:00"
+        "2026-12-17T21:41:38.439211+06:00",
+        "2026-12-17T21:56:38.439211+06:00"
       ],
       "next_post_times": [
         "2026-12-17T21:54:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T20:41:39.600914+06:00",
         "2026-12-17T20:56:39.600914+06:00",
         "2026-12-17T21:11:39.600914+06:00",
         "2026-12-17T21:26:39.600914+06:00",
-        "2026-12-17T21:41:39.600914+06:00"
+        "2026-12-17T21:41:39.600914+06:00",
+        "2026-12-17T21:56:39.600914+06:00"
       ],
       "next_post_times": [
         "2026-12-17T21:56:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 15,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T20:41:40.581502+06:00",
         "2026-12-17T20:56:40.581502+06:00",
         "2026-12-17T21:11:40.581502+06:00",
         "2026-12-17T21:26:40.581502+06:00",
-        "2026-12-17T21:41:40.581502+06:00"
+        "2026-12-17T21:41:40.581502+06:00",
+        "2026-12-17T21:56:40.581502+06:00"
       ],
       "next_post_times": [
-        "2026-12-17T20:30:00+06:00",
         "2026-12-18T00:11:00+06:00",
         "2026-12-18T04:07:00+06:00",
         "2026-12-18T08:19:00+06:00",
-        "2026-12-18T12:15:00+06:00"
+        "2026-12-18T12:15:00+06:00",
+        "2026-12-18T16:27:00+06:00"
       ],
       "success": 45,
       "fail": 230,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T14:26:30.182355+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T14:47:20.603835+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Howard Lutnick faces Senate scrutiny",
-    "Rick Scott criticizes Canadian healthcare",
+    "Congress plans Trump veto override vote",
+    "Howard Lutnick testifies at hearing",
     "Burnham's House of Lords plan",
     "Sara Duterte impeachment trial verdict",
     "\"Internet Friends\" webcomic",
     "Avengers: Doomsday anticipation",
     "Temperatures plunge after record warmth",
-    "Jensen Huang congressional hearing testimony",
     "Anna's Archive announces likely shutdown",
-    "EU TikTok addictive design case"
+    "EU TikTok addictive design case",
+    "Jensen Huang congressional hearing testimony"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T14:48:24.170039+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T14:48:24.149635+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-17T14:48:23.854643+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T14:47:20.605378+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T14:47:20.603848+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #882 started (--only blogger)",
+      "created_at": "2026-12-17T14:47:20.600803+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T14:26:40.606934+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Howard Lutnick faces Senate scrutiny', 'Rick Scott criticizes Canadian healthcare', \"Burnham's House of Lords plan\", 'Sara Duterte impeachment trial verdict', '\"Internet Friends\" webcomic']",
+      "created_at": "2026-12-17T14:26:40.603209+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-17T14:26:38.435123+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 1250x833 (ratio 1.50) - shrunk to fit 950KB, ratio preserved",
-      "created_at": "2026-12-17T14:26:38.369220+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 2500x1667 (ratio 1.50) - kept, no crop",
-      "created_at": "2026-12-17T14:26:38.298025+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'Iran war live: Children among casualties in fighting near Ye'",
-      "created_at": "2026-12-17T14:26:38.296302+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-17T14:26:38.228504+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-17T14:26:38.227257+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T14:26:38.225670+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T14:26:38.087280+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-17T14:26:37.791285+00:00",
       "card": ""
     }
   ]
