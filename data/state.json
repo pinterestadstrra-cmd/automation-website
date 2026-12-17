@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 890,
-  "last_run": "2026-12-17T18:08:46.234316+00:00",
+  "runs": 891,
+  "last_run": "2026-12-17T18:50:05.863074+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 263,
+      "fail": 264,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-17T18:01:50.155858+00:00"
+      "last_run": "2026-12-17T18:55:25.838718+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -330,27 +330,27 @@
       "last_run": "2026-12-03T06:32:44.477476+00:00"
     },
     "Ethan Mendoza": {
-      "success": 22,
+      "success": 23,
       "fail": 259,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-17T18:01:52.524060+00:00"
+      "last_run": "2026-12-17T18:55:28.982509+00:00"
     },
     "bbk177944": {
       "success": 46,
-      "fail": 234,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-17T18:01:55.247773+00:00"
+      "fail": 235,
+      "last_ok": false,
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-17T19:01:58.766778+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-17T18:01:50.155860+00:00",
+    "Marko XD": "2026-12-17T18:55:25.838720+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-17T18:01:52.524061+00:00",
-    "bbk177944": "2026-12-17T18:01:55.247775+00:00"
+    "Ethan Mendoza": "2026-12-17T18:55:28.982512+00:00",
+    "bbk177944": "2026-12-17T19:01:58.766780+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-17",
-      "count": 19
+      "count": 20
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-17",
-      "count": 19
+      "count": 20
     },
     "bbk177944": {
       "date": "2026-12-17",
-      "count": 19
+      "count": 20
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-17T18:08:46.235822+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-17T18:50:05.864483+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,8 +646,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 55,
+      "fails": 56,
       "next_retry": ""
+    },
+    "bbk177944": {
+      "fails": 1,
+      "next_retry": "2026-12-17T19:31:58.765620+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -709,18 +713,6 @@
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
-        "photo_url": "https://pixabay.com/get/g8b181a95594ba4762e3dd7eedf40cfb0696837f2f9c298e2a955595a6953d43b85ad61c136433de3dd061a03622e2cf2a35e8eea31eaa214c747baf9e31b12f2_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "peace, nature, symbol, beautiful flowers, flower background, petals, ukraine, flower wallpaper, flag colors, yellow petals, freedom, independence, design, flower, daisy",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
-        "hook": "Zelenskyy is firing back at Trump’s peace claims! 🔥 He just called it \"nonsense\" while demanding a fair compromise to end the war. This is huge.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T15:25:34.079049+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera",
         "photo_url": "https://pixabay.com/get/g89c9cf9938777db04e2fc3244d17958ac213f544367c6e0880a7baeba8cba3e24b9a6393efe07a93bc47cede62848cbc2babd1ce63aea369dec35066bfdafc27_1280.jpg",
         "photo_source": "pixabay",
@@ -732,19 +724,33 @@
         "prepared_at": "2026-12-17T16:54:17.193258+00:00"
       }
     ],
-    "Marko XD": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Children among casualties in fighting near Yemen’s Taiz - Al Jazeera",
-        "photo_url": "https://s.yimg.com/lo/mysterio/api/64667d7e7b76c86269ff8ac8a8e1b0729a561d4e7a87c9a816e2e7341673873a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/france_24_english_articles_100/78cd299e012a09cad0e1daf82ca5c53d.jpg_up.jpg",
+        "headline": "Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
+        "photo_url": "https://d.ibtimes.com/en/full/4654990/another-shutdown-iran.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Children among casualties in fighting near Yemen’s Taiz",
+        "photo_alt": "Iran says has begun break",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR0gHDAUFVX3lxTE1YU0NwdTh5WUNSVXpsWFN4SkxRamkyR2J5THI4cEtMWjlrMzdvektuTkI0QnhTd3A2Vlc3YVJkWkF2VUJwdVRsSjFWNmdjV0g1bkZ1MF91V2NnR3d2Sk1SU2FGVTdFNFI4VURvMjBUa0VMdzQ5Q2ZqQ2Y1U1Q4cFV1dndVUnF2a2hUVDdSbFI3V1dpWFB6djFhdGVnTFFVWFhhMmRfZHRRM1pEa1lBNWpSTFlwYjZYNUF6ZUVZYUM1TDNjaw?oc=5",
-        "hook": "Al Jazeera is reporting tragic developments near Yemen’s Taiz, where intense fighting",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
+        "hook": "Wait, Iran is actually trying to break the US naval blockade right now?! 😳 This is huge. Here is what they could possibly do next:",
         "strict_photo": true,
-        "prepared_at": "2026-12-17T15:23:32.411136+00:00"
+        "prepared_at": "2026-12-17T19:00:11.462758+00:00"
       },
+      {
+        "topic": "war news",
+        "headline": "Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war - NBC News",
+        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/steve-witkoff-heads-to-russia.jpg?ve=1&tl=1",
+        "photo_source": "bing-images",
+        "photo_alt": "Steve Witkoff",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXg0RWhsSHNsQ0JQVWhyTjh2d0VucDNBTzd6N0RLWnp0bWg1VlIzYzVKQ01obWxTX1M0TG12Z0FuMTZ3VHdDdGRCaGpuYXZCOG1wX1JpdUZLVUpLSDdxSldCa3lzcUxWbGZDUkdzUlRhWGhzbjV5QXA5V3UwVHloRHRudi1zRThFa25OUVVwaDIxTEZpa2plOFlXVjc0NmlsZVRsTEdCaW40aFZUeG5xV1NScGRKUlNnSUNQOGNjQVhVNGg4LVdtZHRDOTY?oc=5",
+        "hook": "Trump sent his inner circle to broker a Russia-Ukraine deal. It’s not going well.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T19:01:47.303647+00:00"
+      }
+    ],
+    "Marko XD": [
       {
         "topic": "war news",
         "headline": "Pentagon approves first conscientious objector discharge of the Iran war - Al Jazeera",
@@ -756,43 +762,79 @@
         "hook": "The Pentagon just approved its VERY FIRST conscientious objector discharge of the Iran war. History is happening right now.",
         "strict_photo": true,
         "prepared_at": "2026-12-17T16:48:34.813303+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "USA political news",
-        "headline": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
-        "photo_url": "https://pixabay.com/get/g2ff765d0f7d17c6634a291650a6fcc23ff56b25c77e775d5d10c95181cc9a486bf58f685625a9cece0fcc273d02f9f48f6ce30f0e76e5c1975e948e18de8faaf_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "nyc, new york city, america, usa, city, cityscape, building, skyline, new york, manhattan, united states, architecture, downtown, metropolis, towers, landmark, modern, ny, skyscraper, empire state building, view, famous, city, building, building, new york, new york, new york, new york, new york, united states",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
-        "hook": "Is this the beginning of the end for Turning Point USA? 😳 The NYT just dropped a massive inside look at where the organization goes from here. Wild read:",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T15:26:46.768940+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
-        "photo_url": "https://i2-prod.mirror.co.uk/article5971209.ece/ALTERNATES/s1200b/Donald-Trump-Main.jpg",
+        "headline": "Iran war live: Children among casualties in fighting near Yemen’s Taiz - Al Jazeera",
+        "photo_url": "https://d.ibtimes.com/en/full/4654990/another-shutdown-iran.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t - The Washington Post",
+        "photo_alt": "Iran war live",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
-        "hook": "Wait, did Trump seriously just claim PUTIN wants peace while ZELENSKY doesn't?! 🤯 This interview",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR0gHDAUFVX3lxTE1YU0NwdTh5WUNSVXpsWFN4SkxRamkyR2J5THI4cEtMWjlrMzdvektuTkI0QnhTd3A2Vlc3YVJkWkF2VUJwdVRsSjFWNmdjV0g1bkZ1MF91V2NnR3d2Sk1SU2FGVTdFNFI4VURvMjBUa0VMdzQ5Q2ZqQ2Y1U1Q4cFV1dndVUnF2a2hUVDdSbFI3V1dpWFB6djFhdGVnTFFVWFhhMmRfZHRRM1pEa1lBNWpSTFlwYjZYNUF6ZUVZYUM1TDNjaw?oc=5",
+        "hook": "This is heartbreaking. Children are among the casualties in brutal new fighting near Yemen’s Taiz. The situation is escalating fast—read the live updates before it hits the mainstream news.",
         "strict_photo": true,
-        "prepared_at": "2026-12-17T15:29:32.772918+00:00"
+        "prepared_at": "2026-12-17T18:55:20.000864+00:00"
       }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 3063,
+    "bing": {
+      "success": 3074,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-17T19:00:17.982791+00:00",
+      "last_check": "2026-12-17T19:00:17.982807+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2663,
+      "failures": 34,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T19:00:15.583747+00:00",
+      "last_check": "2026-12-17T19:00:17.566795+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "og_image": {
+      "success": 14,
+      "failures": 30,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T02:41:11.680419+00:00",
+      "last_check": "2026-12-17T05:07:05.555203+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "article_images": {
+      "success": 14,
+      "failures": 883,
+      "consecutive": 44,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-17T02:41:11.747562+00:00",
+      "last_check": "2026-12-17T19:00:12.705561+00:00",
+      "disabled_until": "2026-12-18T05:06:22.180718+00:00",
+      "status": "down"
+    },
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-17T16:53:10.995282+00:00",
-      "last_check": "2026-12-17T16:53:10.995290+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 3075,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-17T19:00:17.766778+00:00",
+      "last_check": "2026-12-17T19:00:17.766792+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -806,26 +848,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 14,
-      "failures": 880,
-      "consecutive": 41,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-17T02:41:11.747562+00:00",
-      "last_check": "2026-12-17T16:48:39.568943+00:00",
-      "disabled_until": "2026-12-18T05:06:22.180718+00:00",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 2653,
-      "failures": 32,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T16:53:10.789260+00:00",
-      "last_check": "2026-12-17T16:53:10.789271+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "wikimedia": {
       "success": 77,
       "failures": 65,
@@ -837,44 +859,14 @@
       "status": "disabled"
     },
     "pixabay": {
-      "success": 2980,
-      "failures": 199,
+      "success": 2991,
+      "failures": 200,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-17T16:53:10.223619+00:00",
-      "last_check": "2026-12-17T16:53:10.223626+00:00",
+      "last_success": "2026-12-17T19:00:17.042425+00:00",
+      "last_check": "2026-12-17T19:00:17.042440+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "bing": {
-      "success": 3062,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-17T16:53:11.223254+00:00",
-      "last_check": "2026-12-17T16:53:11.223262+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "og_image": {
-      "success": 14,
-      "failures": 30,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T02:41:11.680419+00:00",
-      "last_check": "2026-12-17T05:07:05.555203+00:00",
-      "disabled_until": "",
-      "status": "down"
     }
   },
   "posted_photo_urls": [
