@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T22:54:05.566420+00:00",
-  "last_run": "2026-12-17T22:51:51.586923+00:00",
-  "runs": 901,
+  "generated_at": "2026-12-17T23:32:29.104425+00:00",
+  "last_run": "2026-12-17T23:31:27.624275+00:00",
+  "runs": 902,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T05:09:00.300944+06:00",
-        "2026-12-18T05:24:00.300944+06:00",
         "2026-12-18T05:39:00.300944+06:00",
         "2026-12-18T05:54:00.300944+06:00",
-        "2026-12-18T06:09:00.300944+06:00"
+        "2026-12-18T06:09:00.300944+06:00",
+        "2026-12-18T06:24:00.300944+06:00",
+        "2026-12-18T06:39:00.300944+06:00"
       ],
       "next_post_times": [
         "2026-12-18T06:06:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T05:09:02.674756+06:00",
-        "2026-12-18T05:24:02.674756+06:00",
         "2026-12-18T05:39:02.674756+06:00",
         "2026-12-18T05:54:02.674756+06:00",
-        "2026-12-18T06:09:02.674756+06:00"
+        "2026-12-18T06:09:02.674756+06:00",
+        "2026-12-18T06:24:02.674756+06:00",
+        "2026-12-18T06:39:02.674756+06:00"
       ],
       "next_post_times": [
         "2026-12-18T06:02:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T05:09:05.391156+06:00",
-        "2026-12-18T05:24:05.391156+06:00",
         "2026-12-18T05:39:05.391156+06:00",
         "2026-12-18T05:54:05.391156+06:00",
-        "2026-12-18T06:09:05.391156+06:00"
+        "2026-12-18T06:09:05.391156+06:00",
+        "2026-12-18T06:24:05.391156+06:00",
+        "2026-12-18T06:39:05.391156+06:00"
       ],
       "next_post_times": [
         "2026-12-18T08:19:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T22:51:51.588525+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T23:31:27.626461+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Elder millennials meme",
     "Happiest moments leaving a movie theater",
-    "Joe Russo addresses Doomsday reviews",
     "Senators question Howard Lutnick",
+    "Joe Russo addresses Doomsday reviews",
     "Logos better than Oreo's new logo",
     "Epstein files release",
-    "Paradox makes AI use mandatory",
+    "Elder millennials meme",
     "Trump claims big-city crime wave",
-    "Andy Ogles House ethics case",
-    "Bluesky launches post editing beta"
+    "Burnham's council housing plan",
+    "Bluesky launches post editing beta",
+    "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T23:32:28.871040+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T23:32:28.869402+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-17T23:32:28.606109+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T23:31:27.627830+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T23:31:27.626474+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #902 started (--only blogger)",
+      "created_at": "2026-12-17T23:31:27.624313+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T22:54:05.568151+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Elder millennials meme', 'Happiest moments leaving a movie theater', 'Joe Russo addresses Doomsday reviews', 'Senators question Howard Lutnick', \"Logos better than Oreo's new logo\"]",
+      "created_at": "2026-12-17T22:54:05.562771+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -731,54 +756,6 @@
       "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-12-17T22:54:00.302355+00:00",
       "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD' ran (skipped: Bluesky login failed - check account / app password)",
-      "created_at": "2026-12-17T22:54:00.300983+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-17T22:54:00.299785+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-      "created_at": "2026-12-17T22:54:00.298310+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-17T22:54:00.296597+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 900x596 (ratio 1.51) - unchanged",
-      "created_at": "2026-12-17T22:54:00.192368+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 900x596 (ratio 1.51) - kept, no crop",
-      "created_at": "2026-12-17T22:54:00.191080+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'How Iran Uses Billions in Gold to Evade U.S. Sanctions - The'",
-      "created_at": "2026-12-17T22:54:00.188887+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-17T22:53:59.555095+00:00",
-      "card": "Marko XD"
     }
   ]
 }
