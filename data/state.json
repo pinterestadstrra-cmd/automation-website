@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 886,
-  "last_run": "2026-12-17T16:40:37.344754+00:00",
+  "last_run": "2026-12-17T16:42:05.934340+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 260,
+      "fail": 261,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-17T15:59:06.403528+00:00"
+      "last_run": "2026-12-17T16:48:38.235989+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 21,
-      "fail": 257,
+      "fail": 258,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-17T15:59:09.254170+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-17T16:54:19.916825+00:00"
     },
     "bbk177944": {
       "success": 45,
-      "fail": 232,
+      "fail": 233,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-17T15:59:11.764717+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-17T16:54:21.316619+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-17T15:59:06.403531+00:00",
+    "Marko XD": "2026-12-17T16:48:38.235992+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-17T15:59:09.254173+00:00",
-    "bbk177944": "2026-12-17T15:59:11.764720+00:00"
+    "Ethan Mendoza": "2026-12-17T16:54:19.916828+00:00",
+    "bbk177944": "2026-12-17T16:54:21.316622+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-17T16:40:37.346602+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-17T16:42:05.936257+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 52,
+      "fails": 53,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 52,
+      "fails": 53,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     }
   },
@@ -717,18 +717,6 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Former World War Two bunker in Guernsey could be turned into home - BBC",
-        "photo_url": "https://pixabay.com/get/gd0c861fc7211b0f3870dc7c103416664339849062ca436719356bbf0bbc56032995698742881304e42e2b0dac53ffd1f5cd0ecc34ef0424afbd92f623701a590_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "war, soldier, paratrooper, parachute, military, army, battle, combat, weapon, rifle, fire, explosion, smoke, flame, sky, uniform, helmet, airborne, dramatic, conflict",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yS3pwc2lKb2pHbW55NUp0YkFQVDR0a08wR1FzN0xjbGdXZXBmdGpsa2NTNjNHY1YyMV93WVc4Y0w3RUtpTFcwaWUxdEtrU29qajhsa19LMk4?oc=5",
-        "hook": "Wait,",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T13:37:56.070732+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran war live: Children among casualties in fighting near Yemen’s Taiz - Al Jazeera",
         "photo_url": "https://s.yimg.com/lo/mysterio/api/64667d7e7b76c86269ff8ac8a8e1b0729a561d4e7a87c9a816e2e7341673873a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/france_24_english_articles_100/78cd299e012a09cad0e1daf82ca5c53d.jpg_up.jpg",
         "photo_source": "bing-images",
@@ -738,32 +726,18 @@
         "hook": "Al Jazeera is reporting tragic developments near Yemen’s Taiz, where intense fighting",
         "strict_photo": true,
         "prepared_at": "2026-12-17T15:23:32.411136+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
-        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "Senate",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
-        "hook": "Iran war fallout just claimed a top general's promotion. The Senate just slammed the brakes behind closed doors—you won't believe who's caught in the crossfire.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T13:39:29.372480+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
-        "photo_url": "https://pixabay.com/get/g8b181a95594ba4762e3dd7eedf40cfb0696837f2f9c298e2a955595a6953d43b85ad61c136433de3dd061a03622e2cf2a35e8eea31eaa214c747baf9e31b12f2_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "peace, nature, symbol, beautiful flowers, flower background, petals, ukraine, flower wallpaper, flag colors, yellow petals, freedom, independence, design, flower, daisy",
+        "headline": "Pentagon approves first conscientious objector discharge of the Iran war - Al Jazeera",
+        "photo_url": "https://s.yimg.com/lo/mysterio/api/64667d7e7b76c86269ff8ac8a8e1b0729a561d4e7a87c9a816e2e7341673873a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/france_24_english_articles_100/78cd299e012a09cad0e1daf82ca5c53d.jpg_up.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
-        "hook": "Zelenskyy is firing back at Trump’s peace claims! 🔥 He just called it \"nonsense\" while demanding a fair compromise to end the war. This is huge.",
+        "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
+        "hook": "The Pentagon just approved its VERY FIRST conscientious objector discharge of the Iran war. History is happening right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-17T15:25:34.079049+00:00"
+        "prepared_at": "2026-12-17T16:48:34.813303+00:00"
       }
     ],
     "bbk177944": [
@@ -791,46 +765,62 @@
         "strict_photo": true,
         "prepared_at": "2026-12-17T15:29:32.772918+00:00"
       }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
+        "photo_url": "https://pixabay.com/get/g8b181a95594ba4762e3dd7eedf40cfb0696837f2f9c298e2a955595a6953d43b85ad61c136433de3dd061a03622e2cf2a35e8eea31eaa214c747baf9e31b12f2_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "peace, nature, symbol, beautiful flowers, flower background, petals, ukraine, flower wallpaper, flag colors, yellow petals, freedom, independence, design, flower, daisy",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
+        "hook": "Zelenskyy is firing back at Trump’s peace claims! 🔥 He just called it \"nonsense\" while demanding a fair compromise to end the war. This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T15:25:34.079049+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g89c9cf9938777db04e2fc3244d17958ac213f544367c6e0880a7baeba8cba3e24b9a6393efe07a93bc47cede62848cbc2babd1ce63aea369dec35066bfdafc27_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "fighter-jet, jet, aircraft, military, aviation, silhouette, moon, cloud, night, sky, flight, aerospace, cockpit, pilot, dramatic, orange, sunset, patrol, air-force, warfare",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeUpVTzc3ajZ4SS1Lc0pjbXhnTlEtd2JrVXc3UGVMbC1nb242ZUNuZEtJVnd2R0k2RTBGamozeVFxcUYzVVJwdnpBZjdaVUlZT01KUkx6WGNkSzRmaUozaGE0XzVfb3hmQk8wZFZ5V2lCMDhTVzd6V1dFYnUyNkpPdFBOV0JkMFVGMDJKTzdxV0V2OVViLXFvMmdRS25BWXNRVWxZTGVVNVBfQmlOdUdzby1qY09QakxQ0gG-AUFVX3lxTFBWdXZxaks1S24xQmV2N2QtZV9EdWlSczR4N3MzNlV1dWxUcXJMSnpmOVlxR3NaVFd1NkVwdDZGUVJpbnpqNGFORjhwQUNBazE2aHlvSEkzZ2dYZ2k4ZHpCeTBWRW91bjJNT2duZ2ZTVzhOazdyUXVQVk9VNTEwenhxbkw4a0RkQlJJZHA4ZU5DZGoxdDktZGRHZVhSdm5JV2czQWRjWS1vS3lHY25CLVMtc0g4Y3UtWm5hRWFmM0E?oc=5",
+        "hook": "An active-duty US Air Force officer just became the very first to be discharged for refusing to fight in Iran. This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T16:54:17.193258+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 2970,
-      "failures": 199,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-17T15:26:48.179762+00:00",
-      "last_check": "2026-12-17T15:26:48.179777+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 14,
-      "failures": 30,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T02:41:11.680419+00:00",
-      "last_check": "2026-12-17T05:07:05.555203+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
     "google_images": {
-      "success": 3053,
+      "success": 3063,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-17T15:26:48.580625+00:00",
-      "last_check": "2026-12-17T15:26:48.580645+00:00",
+      "last_success": "2026-12-17T16:53:10.995282+00:00",
+      "last_check": "2026-12-17T16:53:10.995290+00:00",
       "disabled_until": "",
       "status": "up"
     },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "bing": {
-      "success": 3052,
+      "success": 3062,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-17T15:26:48.744675+00:00",
-      "last_check": "2026-12-17T15:26:48.744697+00:00",
+      "last_success": "2026-12-17T16:53:11.223254+00:00",
+      "last_check": "2026-12-17T16:53:11.223262+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -844,33 +834,23 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 14,
-      "failures": 878,
-      "consecutive": 39,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-17T02:41:11.747562+00:00",
-      "last_check": "2026-12-17T15:26:48.022488+00:00",
-      "disabled_until": "2026-12-18T05:06:22.180718+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "openverse": {
-      "success": 2643,
+      "success": 2653,
       "failures": 32,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T16:53:10.789260+00:00",
+      "last_check": "2026-12-17T16:53:10.789271+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 14,
+      "failures": 30,
       "consecutive": 1,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:26:39.318486+00:00",
-      "last_check": "2026-12-17T15:26:48.385995+00:00",
+      "last_success": "2026-12-17T02:41:11.680419+00:00",
+      "last_check": "2026-12-17T05:07:05.555203+00:00",
       "disabled_until": "",
       "status": "down"
     },
@@ -883,6 +863,26 @@
       "last_check": "2026-12-17T15:26:23.910774+00:00",
       "disabled_until": "2026-12-18T15:26:23.910792+00:00",
       "status": "disabled"
+    },
+    "pixabay": {
+      "success": 2980,
+      "failures": 199,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-17T16:53:10.223619+00:00",
+      "last_check": "2026-12-17T16:53:10.223626+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 14,
+      "failures": 880,
+      "consecutive": 41,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-17T02:41:11.747562+00:00",
+      "last_check": "2026-12-17T16:48:39.568943+00:00",
+      "disabled_until": "2026-12-18T05:06:22.180718+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
