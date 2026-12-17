@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T13:39:38.470116+00:00",
-  "last_run": "2026-12-17T13:34:32.481540+00:00",
-  "runs": 879,
+  "generated_at": "2026-12-17T13:56:07.295084+00:00",
+  "last_run": "2026-12-17T13:56:00.639501+00:00",
+  "runs": 880,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T19:53:02.695972+06:00",
         "2026-12-17T20:08:02.695972+06:00",
         "2026-12-17T20:23:02.695972+06:00",
         "2026-12-17T20:38:02.695972+06:00",
-        "2026-12-17T20:53:02.695972+06:00"
+        "2026-12-17T20:53:02.695972+06:00",
+        "2026-12-17T21:08:02.695972+06:00"
       ],
       "next_post_times": [
         "2026-12-17T19:59:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T19:54:34.487222+06:00",
         "2026-12-17T20:09:34.487222+06:00",
         "2026-12-17T20:24:34.487222+06:00",
         "2026-12-17T20:39:34.487222+06:00",
-        "2026-12-17T20:54:34.487222+06:00"
+        "2026-12-17T20:54:34.487222+06:00",
+        "2026-12-17T21:09:34.487222+06:00"
       ],
       "next_post_times": [
         "2026-12-17T20:01:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 14,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-17T19:54:38.219523+06:00",
         "2026-12-17T20:09:38.219523+06:00",
         "2026-12-17T20:24:38.219523+06:00",
         "2026-12-17T20:39:38.219523+06:00",
-        "2026-12-17T20:54:38.219523+06:00"
+        "2026-12-17T20:54:38.219523+06:00",
+        "2026-12-17T21:09:38.219523+06:00"
       ],
       "next_post_times": [
         "2026-12-17T20:30:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-17T13:34:32.483104+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-17T13:56:00.641329+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "Howard Lutnick faces Senate scrutiny",
     "EU TikTok addictive design case",
     "Burnham's House of Lords plan",
-    "Sara Duterte impeachment trial verdict",
-    "Anna's Archive announces likely shutdown",
     "xkcd's \"Internet Friends\" comic",
     "Trump says Putin wants deal",
     "Arrest warrant for Border Patrol agent",
     "Avengers: Doomsday anticipation",
-    "Temperatures plunge after record warmth",
-    "Jensen Huang congressional hearing testimony"
+    "Jensen Huang congressional hearing testimony",
+    "Sam Altman proposes AI token income",
+    "Anna's Archive announces likely shutdown"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-17T13:56:07.197841+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-17T13:56:07.195954+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-17T13:56:06.863376+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-17T13:56:00.642718+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-17T13:56:00.641339+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #880 started (--only blogger)",
+      "created_at": "2026-12-17T13:56:00.639520+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-17T13:39:38.472426+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['EU TikTok addictive design case', \"Burnham's House of Lords plan\", 'Sara Duterte impeachment trial verdict', \"Anna's Archive announces likely shutdown\", 'xkcd\\'s \"Internet Friends\" comic']",
+      "created_at": "2026-12-17T13:39:38.466569+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: YES - photo matches 'Top general’s promotion is derailed by Senate amid' (. This photo shows the United States Senate chamber, which is the exact setting mentioned in the headline regarding the Senate's action on a promotion)",
       "created_at": "2026-12-17T13:39:17.592122+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (duplicate_photo - already posted): https://cdn.britannica.com/97/149697-050-05A96268/Chamber-US-Senate-Washington-DC.jpg",
-      "created_at": "2026-12-17T13:39:09.194832+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://cdn.britannica.com/97/149697-050-05A96268/Chamber-US-Senate-Washington-DC.jpg REJECTED duplicate_photo",
-      "created_at": "2026-12-17T13:39:09.193668+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/7028/6437340615_2dc8394650_b.jpg",
-      "created_at": "2026-12-17T13:39:09.192378+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3937/15333510560_0fd6d4057e_b.jpg",
-      "created_at": "2026-12-17T13:39:09.190977+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Top general’s promotion is derailed by Senate amid'): https://live.staticflickr.com/243/446607873_201f57a728_b.jpg (page: https://www.flickr.com/photos/7633598@N05/446607873 | Senator Obama in Keene - page does not name the entity (Senate))",
-      "created_at": "2026-12-17T13:39:09.189627+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Top general’s promotion is derailed by Senate amid'): https://live.staticflickr.com/32/100304503_ebed714cda.jpg (page: https://www.flickr.com/photos/31181425@N00/100304503 | Senator Pia Cayetano - page does not name the entity (Senate))",
-      "created_at": "2026-12-17T13:39:09.187857+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Top general’s promotion is derailed by Senate amid'): https://live.staticflickr.com/3282/2923659934_dbee235d5d_b.jpg (page: https://www.flickr.com/photos/11304375@N07/2923659934 | U.S. Senator Barack Obama (Il) - page does not name the entity (Senate))",
-      "created_at": "2026-12-17T13:39:09.186547+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/gda5b4b58aa0567d92458b706cc956e7ca37489dc79ab7b1da608aafe8aaba6c6e13ae451606",
-      "created_at": "2026-12-17T13:39:09.184950+00:00",
       "card": ""
     }
   ]
