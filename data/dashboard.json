@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T03:23:59.184260+00:00",
-  "last_run": "2026-12-18T03:22:53.568307+00:00",
-  "runs": 909,
+  "generated_at": "2026-12-18T03:45:24.342237+00:00",
+  "last_run": "2026-12-18T03:45:22.260417+00:00",
+  "runs": 910,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T09:38:57.272972+06:00",
         "2026-12-18T09:53:57.272972+06:00",
         "2026-12-18T10:08:57.272972+06:00",
         "2026-12-18T10:23:57.272972+06:00",
-        "2026-12-18T10:38:57.272972+06:00"
+        "2026-12-18T10:38:57.272972+06:00",
+        "2026-12-18T10:53:57.272972+06:00"
       ],
       "next_post_times": [
         "2026-12-18T09:54:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T09:38:58.346294+06:00",
         "2026-12-18T09:53:58.346294+06:00",
         "2026-12-18T10:08:58.346294+06:00",
         "2026-12-18T10:23:58.346294+06:00",
-        "2026-12-18T10:38:58.346294+06:00"
+        "2026-12-18T10:38:58.346294+06:00",
+        "2026-12-18T10:53:58.346294+06:00"
       ],
       "next_post_times": [
         "2026-12-18T09:50:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 3,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T09:38:59.076636+06:00",
         "2026-12-18T09:53:59.076636+06:00",
         "2026-12-18T10:08:59.076636+06:00",
         "2026-12-18T10:23:59.076636+06:00",
-        "2026-12-18T10:38:59.076636+06:00"
+        "2026-12-18T10:38:59.076636+06:00",
+        "2026-12-18T10:53:59.076636+06:00"
       ],
       "next_post_times": [
         "2026-12-18T12:15:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-18T02:41:26.307890+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-18T03:22:53.570032+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-18T03:45:22.262213+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Avengers: Doomsday reviews",
-    "Dune: Part Three hits theaters",
     "Epstein files release",
+    "Avengers: Doomsday reviews",
     "Senators question Howard Lutnick",
-    "Bluesky launches post editing beta",
+    "Dune: Part Three hits theaters",
+    "Arrest warrant for Border Patrol agent",
     "Six Republicans cast no votes",
-    "Ted Cruz blocks Valkyries resolution",
+    "Home Christmas tree decorating",
     "Elder millennials meme",
     "Logos better than Oreo's new logo",
     "Happiest moments leaving a movie theater"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-18T03:45:24.164601+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-18T03:45:24.162698+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-18T03:45:23.740860+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-18T03:45:22.263558+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-18T03:45:22.262223+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #910 started (--only blogger)",
+      "created_at": "2026-12-18T03:45:22.260441+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-18T03:23:59.186661+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Avengers: Doomsday reviews', 'Dune: Part Three hits theaters', 'Epstein files release', 'Senators question Howard Lutnick', 'Bluesky launches post editing beta']",
+      "created_at": "2026-12-18T03:23:59.180307+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-18T03:23:57.090930+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T03:23:56.661992+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T03:23:56.596610+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T03:23:56.139029+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T03:23:55.805055+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-18T03:23:54.791410+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-18T03:23:54.789502+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-      "created_at": "2026-12-18T03:23:54.542727+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-18T03:22:53.571246+00:00",
       "card": ""
     }
   ]
