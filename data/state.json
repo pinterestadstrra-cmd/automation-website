@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 933,
-  "last_run": "2026-12-18T14:45:40.138121+00:00",
+  "runs": 934,
+  "last_run": "2026-12-18T15:14:25.482102+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 289,
+      "fail": 290,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T14:27:58.489757+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-18T15:15:39.023197+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 283,
+      "fail": 284,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T14:32:47.869173+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-18T15:15:47.404105+00:00"
     },
     "bbk177944": {
       "success": 46,
-      "fail": 260,
+      "fail": 261,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T14:32:50.032093+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-18T15:15:52.631741+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-18T14:27:58.489761+00:00",
+    "Marko XD": "2026-12-18T15:15:39.023203+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-18T14:32:47.869176+00:00",
-    "bbk177944": "2026-12-18T14:32:50.032095+00:00"
+    "Ethan Mendoza": "2026-12-18T15:15:47.404109+00:00",
+    "bbk177944": "2026-12-18T15:15:52.631745+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-18",
-      "count": 15
+      "count": 16
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-18",
-      "count": 15
+      "count": 16
     },
     "bbk177944": {
       "date": "2026-12-18",
-      "count": 15
+      "count": 16
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-18T14:45:40.139672+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-18T15:14:25.483758+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 81,
+      "fails": 82,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 26,
+      "fails": 27,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 24,
+      "fails": 25,
       "next_retry": ""
     }
   },
@@ -740,32 +740,6 @@
         "prepared_at": "2026-12-18T12:29:51.318808+00:00"
       }
     ],
-    "Marko XD": [
-      {
-        "topic": "USA political news",
-        "headline": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress | Donald Trump - The Guardian",
-        "photo_url": "https://pixabay.com/get/g2d3c8d16f5cf8d0f751e2c5ed334dfb3180f091eab69c17319c966f46ed91f427c525b00e0161b35cfc4b077a111b5b6b4e736c0ab47c514a6c7e5c8c6c87605_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "donald-trump, trump, president, politician, speech, campaign, podium, microphone, flag, american-flag, usa, america, patriotism, politics, republican, leadership, gesture, suit, outdoor, public-speaking",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdDNBMzI0Ym5IX0ZGWHEzS3l0Y3ljNDJORHpfUWFXaUMxOXhEUG13VEkzaW1oS1FKUnZUSC1sVnFlTGtoRGNCWlhET1lmLS02V2t4YnNETHZRVGZlSkIyMWdVTncxSnlPMWVNcFB1VXcyNjFMenZIM0lKcHZzV095cVdKUHBvMXNEMXczclVJNlFiZw?oc=5",
-        "hook": "Trump’s billionaire backers just walked into a buzzsaw. The new Congress is coming for them—and the fallout is going to be explosive.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-18T11:48:05.065903+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/gb6ac06f9f27332a3d18ab56f91a62cf127afd0ad4666d9eced9f5fe6e0f5a3d0756f9525c55c838306b358ef04b75c53d0cf09ec79d62870a2d1b69d2f3fb0b9_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "sea, coast, cliff, bay, cape, shore, water, landscape, seascape, panorama, summer, sky, cloud, rock, mountain, travel, vacation, nature, yacht, crimea",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
-        "hook": "THIS IS HUGE. Ukraine just took out the vital bridge connecting Russia to Crimea! 💥 This changes everything on the front lines.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-18T14:27:55.707938+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,29 +765,35 @@
         "strict_photo": true,
         "prepared_at": "2026-12-18T14:32:42.789220+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/gb6ac06f9f27332a3d18ab56f91a62cf127afd0ad4666d9eced9f5fe6e0f5a3d0756f9525c55c838306b358ef04b75c53d0cf09ec79d62870a2d1b69d2f3fb0b9_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "sea, coast, cliff, bay, cape, shore, water, landscape, seascape, panorama, summer, sky, cloud, rock, mountain, travel, vacation, nature, yacht, crimea",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
+        "hook": "THIS IS HUGE. Ukraine just took out the vital bridge connecting Russia to Crimea! 💥 This changes everything on the front lines.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T14:27:55.707938+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com",
+        "photo_url": "https://s.abcnews.com/images/International/war-one-y_hpMain_20230221-151418.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "War",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHRvdWRFNE9pOUY2YnY3V2ZGTXotZ2g5OVVzSmFySmNKQnZ2OV9pWXR2QVItOXBJQUJNRWt6dWVWRFo1a2x3UlRDS3pRQkx3VlZaRlctcVREbzQzNEhNT01ZSng4eUpzbFZjOFk3TjF6UkFRaTNjYmUzNzRWdnhxblY0eGhpbS1iSERFalJ1YmtzcU9MZ0d5VkI4aWNlSVpZcFZ0ME9ieEpqemRQaTlwTQ?oc=5",
+        "hook": "War risk insurance in the Strait of Hormuz just spiked after a brutal new wave of attacks. This is about to hit global markets hard.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T15:15:32.500802+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "openverse": {
       "success": 2663,
       "failures": 36,
@@ -825,32 +805,42 @@
       "status": "down"
     },
     "google_images": {
-      "success": 3248,
+      "success": 3259,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-18T14:32:12.960927+00:00",
-      "last_check": "2026-12-18T14:32:12.960945+00:00",
+      "last_success": "2026-12-18T15:14:56.587975+00:00",
+      "last_check": "2026-12-18T15:14:56.587988+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
-      "success": 3247,
-      "failures": 1,
+    "pexels": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-18T14:32:13.150847+00:00",
-      "last_check": "2026-12-18T14:32:13.150866+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 15,
+      "failures": 32,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-18T02:41:27.480258+00:00",
+      "last_check": "2026-12-18T14:32:06.265271+00:00",
+      "disabled_until": "",
+      "status": "down"
     },
     "article_images": {
       "success": 15,
-      "failures": 931,
-      "consecutive": 29,
+      "failures": 933,
+      "consecutive": 31,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-18T02:41:27.532354+00:00",
-      "last_check": "2026-12-18T14:32:07.645292+00:00",
+      "last_check": "2026-12-18T15:14:35.643840+00:00",
       "disabled_until": "2026-12-19T05:08:42.189142+00:00",
       "status": "down"
     },
@@ -865,24 +855,34 @@
       "status": "down"
     },
     "pixabay": {
-      "success": 3169,
+      "success": 3180,
       "failures": 213,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-18T14:32:12.725644+00:00",
-      "last_check": "2026-12-18T14:32:12.725661+00:00",
+      "last_success": "2026-12-18T15:14:56.426514+00:00",
+      "last_check": "2026-12-18T15:14:56.426527+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "og_image": {
-      "success": 15,
-      "failures": 32,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-18T02:41:27.480258+00:00",
-      "last_check": "2026-12-18T14:32:06.265271+00:00",
+    "bing": {
+      "success": 3258,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-18T15:14:56.712476+00:00",
+      "last_check": "2026-12-18T15:14:56.712490+00:00",
       "disabled_until": "",
-      "status": "down"
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
