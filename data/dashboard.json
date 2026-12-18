@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T15:15:52.802573+00:00",
-  "last_run": "2026-12-18T15:14:25.482102+00:00",
-  "runs": 934,
+  "generated_at": "2026-12-18T15:37:54.863040+00:00",
+  "last_run": "2026-12-18T15:37:49.987008+00:00",
+  "runs": 935,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T21:30:39.023203+06:00",
         "2026-12-18T21:45:39.023203+06:00",
         "2026-12-18T22:00:39.023203+06:00",
         "2026-12-18T22:15:39.023203+06:00",
-        "2026-12-18T22:30:39.023203+06:00"
+        "2026-12-18T22:30:39.023203+06:00",
+        "2026-12-18T22:45:39.023203+06:00"
       ],
       "next_post_times": [
         "2026-12-18T22:10:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T21:30:47.404109+06:00",
         "2026-12-18T21:45:47.404109+06:00",
         "2026-12-18T22:00:47.404109+06:00",
         "2026-12-18T22:15:47.404109+06:00",
-        "2026-12-18T22:30:47.404109+06:00"
+        "2026-12-18T22:30:47.404109+06:00",
+        "2026-12-18T22:45:47.404109+06:00"
       ],
       "next_post_times": [
         "2026-12-18T21:57:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T21:30:52.631745+06:00",
         "2026-12-18T21:45:52.631745+06:00",
         "2026-12-18T22:00:52.631745+06:00",
         "2026-12-18T22:15:52.631745+06:00",
-        "2026-12-18T22:30:52.631745+06:00"
+        "2026-12-18T22:30:52.631745+06:00",
+        "2026-12-18T22:45:52.631745+06:00"
       ],
       "next_post_times": [
         "2026-12-19T00:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -393,12 +370,12 @@
     {
       "name": "wikimedia",
       "label": "Wikimedia Commons",
-      "status": "disabled",
+      "status": "up",
       "success": 77,
       "failures": 66,
       "last_error": "HTTP 429",
       "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "disabled_until": "2026-12-18T15:26:23.910792+00:00"
+      "disabled_until": ""
     },
     {
       "name": "openverse",
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-18T02:41:26.307890+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-18T15:14:25.483758+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-18T15:37:49.988933+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,72 @@
   },
   "trending": [
     "Tom Holland's \"Umbrella\" lip sync",
-    "Alberta government data breach",
-    "Anthropic launches Claude Conjectures",
     "Epstein files release",
     "Nintendo announces Zelda Movie Direct",
     "Avengers: Doomsday reviews",
     "Zelensky calls Trump claim nonsense",
+    "007 First Light sequel announced",
     "Senators question Howard Lutnick",
-    "Dune: Part Three hits theaters",
-    "Bluesky launches post editing beta"
+    "Burnham's House of Lords plan",
+    "Bluesky launches post editing beta",
+    "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-18T15:37:54.547493+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: wikimedia - 24h cooldown over, retrying",
+      "created_at": "2026-12-18T15:37:54.545774+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-18T15:37:54.523232+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-18T15:37:54.271058+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-18T15:37:49.990339+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-18T15:37:49.988955+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #935 started (--only blogger)",
+      "created_at": "2026-12-18T15:37:49.987030+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-18T15:15:52.804922+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Tom Holland\\'s \"Umbrella\" lip sync', 'Alberta government data breach', 'Anthropic launches Claude Conjectures', 'Epstein files release', 'Nintendo announces Zelda Movie Direct']",
+      "created_at": "2026-12-18T15:15:52.798881+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -724,60 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
       "created_at": "2026-12-18T15:15:43.192478+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:43.004778+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:42.826201+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:42.480939+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:42.300737+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:42.102103+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:41.910287+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:41.716447+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T15:15:41.519480+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T15:15:41.312451+00:00",
       "card": ""
     }
   ]
