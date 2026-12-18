@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 904,
-  "last_run": "2026-12-18T00:54:48.663090+00:00",
+  "runs": 905,
+  "last_run": "2026-12-18T00:55:12.212952+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 272,
+      "fail": 273,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-17T23:59:50.741594+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-18T00:58:17.023267+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 266,
+      "fail": 267,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-17T23:59:52.928195+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-18T00:58:19.476131+00:00"
     },
     "bbk177944": {
       "success": 46,
-      "fail": 243,
+      "fail": 244,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-17T23:59:54.604581+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-18T00:58:22.601670+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-17T23:59:50.741597+00:00",
+    "Marko XD": "2026-12-18T00:58:17.023269+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-17T23:59:52.928198+00:00",
-    "bbk177944": "2026-12-17T23:59:54.604583+00:00"
+    "Ethan Mendoza": "2026-12-18T00:58:19.476132+00:00",
+    "bbk177944": "2026-12-18T00:58:22.601672+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-17",
-      "count": 25
+      "date": "2026-12-18",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-17",
-      "count": 25
+      "date": "2026-12-18",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-17",
-      "count": 25
+      "date": "2026-12-18",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-18T00:54:48.665014+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-18T00:55:12.214098+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 64,
+      "fails": 65,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 7,
+      "fails": 8,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "USA political news",
+        "headline": "Mitch McConnell portrait unveiled as veteran US senator leaves politics - BBC",
+        "photo_url": "https://cms.thesun.my/wp-content/uploads/2026/12/FILES-BRITAIN-POLITICS-MEDIA-BBC-090139-scaled.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "BBC",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNEdzTzNTRUF2MkRvNllEa1dhdmpHQVZnX0VSLWQyUVBXdEtHZEdqWHBHNWlucFBZRFUxbWNqTzlJcXM3dGIwMlM3TG1xY1pOaXdyMWs3Q01TT1U?oc=5",
+        "hook": "An era is officially over. Mitch McConnell’s official portrait just dropped as he walks away from the US Senate for good. End of an absolute political dynasty.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T22:22:23.800137+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
+        "photo_url": "https://pixabay.com/get/gca8bd9d23296120389df7e5821ba68d5d4673bd5531377c86770cb7a07c909dc32bcf0d2911264cc43523393e76762e684530b159edce12fdb00734b0febcef3_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "peace, nature, symbol, beautiful flowers, flower background, petals, ukraine, flower wallpaper, flag colors, yellow petals, freedom, independence, design, flower, daisy",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
+        "hook": "Zelenskyy just fired back at Trump's \"nonsense\" claim that Ukraine doesn't want peace—and he’s demanding a \"fair compromise\" right now. 🤯🇺🇦",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T23:29:57.280296+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -765,35 +791,19 @@
         "strict_photo": true,
         "prepared_at": "2026-12-17T23:34:18.275841+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "USA political news",
-        "headline": "Mitch McConnell portrait unveiled as veteran US senator leaves politics - BBC",
-        "photo_url": "https://cms.thesun.my/wp-content/uploads/2026/12/FILES-BRITAIN-POLITICS-MEDIA-BBC-090139-scaled.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "BBC",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNEdzTzNTRUF2MkRvNllEa1dhdmpHQVZnX0VSLWQyUVBXdEtHZEdqWHBHNWlucFBZRFUxbWNqTzlJcXM3dGIwMlM3TG1xY1pOaXdyMWs3Q01TT1U?oc=5",
-        "hook": "An era is officially over. Mitch McConnell’s official portrait just dropped as he walks away from the US Senate for good. End of an absolute political dynasty.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T22:22:23.800137+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
-        "photo_url": "https://pixabay.com/get/gca8bd9d23296120389df7e5821ba68d5d4673bd5531377c86770cb7a07c909dc32bcf0d2911264cc43523393e76762e684530b159edce12fdb00734b0febcef3_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "peace, nature, symbol, beautiful flowers, flower background, petals, ukraine, flower wallpaper, flag colors, yellow petals, freedom, independence, design, flower, daisy",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
-        "hook": "Zelenskyy just fired back at Trump's \"nonsense\" claim that Ukraine doesn't want peace—and he’s demanding a \"fair compromise\" right now. 🤯🇺🇦",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T23:29:57.280296+00:00"
-      }
     ]
   },
   "photo_sources": {
+    "google_images": {
+      "success": 3122,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-17T23:31:44.297478+00:00",
+      "last_check": "2026-12-17T23:31:44.297493+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "bing": {
       "success": 3121,
       "failures": 1,
@@ -803,16 +813,6 @@
       "last_check": "2026-12-17T23:31:44.466672+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "openverse": {
-      "success": 2663,
-      "failures": 35,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T19:00:15.583747+00:00",
-      "last_check": "2026-12-17T20:14:45.719369+00:00",
-      "disabled_until": "2026-12-18T20:14:45.719386+00:00",
-      "status": "disabled"
     },
     "og_image": {
       "success": 14,
@@ -824,26 +824,6 @@
       "disabled_until": "",
       "status": "down"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "wikimedia": {
-      "success": 77,
-      "failures": 65,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-17T15:26:23.910774+00:00",
-      "disabled_until": "2026-12-18T15:26:23.910792+00:00",
-      "status": "disabled"
-    },
     "article_images": {
       "success": 14,
       "failures": 895,
@@ -853,16 +833,6 @@
       "last_check": "2026-12-17T23:30:08.155214+00:00",
       "disabled_until": "2026-12-18T05:06:22.180718+00:00",
       "status": "down"
-    },
-    "google_images": {
-      "success": 3122,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-17T23:31:44.297478+00:00",
-      "last_check": "2026-12-17T23:31:44.297493+00:00",
-      "disabled_until": "",
-      "status": "up"
     },
     "unsplash": {
       "success": 0,
@@ -874,6 +844,16 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "openverse": {
+      "success": 2663,
+      "failures": 35,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T19:00:15.583747+00:00",
+      "last_check": "2026-12-17T20:14:45.719369+00:00",
+      "disabled_until": "2026-12-18T20:14:45.719386+00:00",
+      "status": "disabled"
+    },
     "pixabay": {
       "success": 3039,
       "failures": 205,
@@ -883,6 +863,26 @@
       "last_check": "2026-12-17T23:31:44.163553+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "wikimedia": {
+      "success": 77,
+      "failures": 65,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-17T15:26:23.910774+00:00",
+      "disabled_until": "2026-12-18T15:26:23.910792+00:00",
+      "status": "disabled"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
