@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 906,
-  "last_run": "2026-12-18T01:52:07.104155+00:00",
+  "last_run": "2026-12-18T01:49:48.400005+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 273,
+      "fail": 274,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-18T00:58:17.023267+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-18T01:54:12.932183+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 267,
+      "fail": 268,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-18T00:58:19.476131+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-18T01:54:17.485278+00:00"
     },
     "bbk177944": {
       "success": 46,
-      "fail": 244,
+      "fail": 245,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-18T00:58:22.601670+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-18T01:59:49.760318+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-18T00:58:17.023269+00:00",
+    "Marko XD": "2026-12-18T01:54:12.932187+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-18T00:58:19.476132+00:00",
-    "bbk177944": "2026-12-18T00:58:22.601672+00:00"
+    "Ethan Mendoza": "2026-12-18T01:54:17.485281+00:00",
+    "bbk177944": "2026-12-18T01:59:49.760322+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-18T01:52:07.105878+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-18T01:49:48.401500+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 65,
+      "fails": 66,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 10,
+      "fails": 11,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     }
   },
@@ -714,58 +714,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "USA political news",
-        "headline": "Mitch McConnell portrait unveiled as veteran US senator leaves politics - BBC",
-        "photo_url": "https://cms.thesun.my/wp-content/uploads/2026/12/FILES-BRITAIN-POLITICS-MEDIA-BBC-090139-scaled.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "BBC",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNEdzTzNTRUF2MkRvNllEa1dhdmpHQVZnX0VSLWQyUVBXdEtHZEdqWHBHNWlucFBZRFUxbWNqTzlJcXM3dGIwMlM3TG1xY1pOaXdyMWs3Q01TT1U?oc=5",
-        "hook": "An era is officially over. Mitch McConnell’s official portrait just dropped as he walks away from the US Senate for good. End of an absolute political dynasty.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T22:22:23.800137+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
-        "photo_url": "https://pixabay.com/get/gca8bd9d23296120389df7e5821ba68d5d4673bd5531377c86770cb7a07c909dc32bcf0d2911264cc43523393e76762e684530b159edce12fdb00734b0febcef3_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "peace, nature, symbol, beautiful flowers, flower background, petals, ukraine, flower wallpaper, flag colors, yellow petals, freedom, independence, design, flower, daisy",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
-        "hook": "Zelenskyy just fired back at Trump's \"nonsense\" claim that Ukraine doesn't want peace—and he’s demanding a \"fair compromise\" right now. 🤯🇺🇦",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T23:29:57.280296+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Children among casualties in fighting near Yemen’s Taiz - Al Jazeera",
-        "photo_url": "https://i2.wp.com/cdn.britannica.com/23/1723-050-55ED5D3F/Iran.jpg?w=800&strip=all",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live Children among",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR0gHDAUFVX3lxTE1YU0NwdTh5WUNSVXpsWFN4SkxRamkyR2J5THI4cEtMWjlrMzdvektuTkI0QnhTd3A2Vlc3YVJkWkF2VUJwdVRsSjFWNmdjV0g1bkZ1MF91V2NnR3d2Sk1SU2FGVTdFNFI4VURvMjBUa0VMdzQ5Q2ZqQ2Y1U1Q4cFV1dndVUnF2a2hUVDdSbFI3V1dpWFB6djFhdGVnTFFVWFhhMmRfZHRRM1pEa1lBNWpSTFlwYjZYNUF6ZUVZYUM1TDNjaw?oc=5",
-        "hook": "This is heartbreaking. Children are among the casualties in brutal new clashes near Taiz, Yemen. The situation is escalating fast—read the live updates now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T22:28:04.144698+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine - The New York Times",
-        "photo_url": "https://images.squarespace-cdn.com/content/v1/5954229fa5790add5f5c0b37/ac3e54a2-674e-4b31-b0f5-07368cd3a978/Russian-dance-Russian-classes-Polyglottist.jpg?format=1000w",
-        "photo_source": "bing-images",
-        "photo_alt": "Russian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWR6WVNwZzRDZjd4VlV1ZDlEVnFzYUdDVS1vbThJUC1EZGZ1eEpqMXVCcVl3QjVOYUZpZFdwTXJqNUdUcFdreFF2WDNYbzhybzRrWTQtU2pOakItQ0I1dzYxLV9xdHM1UUtLZFNVekJGZTNsbG83cjljMWRiVUdMdjY2R2VNczRvR1NEdlJHUTBUM3YtR3lIeWREYXU1WlowMjhDcQ?oc=5",
-        "hook": "AI catfish, fake promises, and a one-way ticket to the front lines. Russian handlers are using artificial intelligence to trick foreigners into the Ukraine war—and the details are wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-17T22:29:54.228607+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,29 +739,61 @@
         "strict_photo": true,
         "prepared_at": "2026-12-17T23:34:18.275841+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
+        "photo_url": "https://pixabay.com/get/gca8bd9d23296120389df7e5821ba68d5d4673bd5531377c86770cb7a07c909dc32bcf0d2911264cc43523393e76762e684530b159edce12fdb00734b0febcef3_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "peace, nature, symbol, beautiful flowers, flower background, petals, ukraine, flower wallpaper, flag colors, yellow petals, freedom, independence, design, flower, daisy",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
+        "hook": "Zelenskyy just fired back at Trump's \"nonsense\" claim that Ukraine doesn't want peace—and he’s demanding a \"fair compromise\" right now. 🤯🇺🇦",
+        "strict_photo": true,
+        "prepared_at": "2026-12-17T23:29:57.280296+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g9aa2cb28a95fc0e133d918659f367cddd930f8d62a5fcc6c39ef9222214acc0c7e54cbbfc662a3d00ba715d342de95ff239c714d39136c65fc2265a69366d837_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "iranian architecture, isfahan city, tourism, travel, tourist, iranian, humanism, life, day, lifestyle, window, monument, tourist attractions, amazing, iran, person, human, mustafa meraji, persian, art, architectural, photojournalism, street photography, success, asia, life, life, amazing, success, success, success, success, success, Iran, Isfahan, Isfahan Province",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmONIBxAFBVV95cUxQbTRCZHN1ck5xWWpac0pBSkxBb1cwdzlZdTVCWllLX0M0a0pLbmhQZ1dTVmVSQjlWME9aYXVZTFMwM1ozWWlDQnJsc2YtZmplQzZmR2xIQVV1d2NJU1EyMGU2UGJUdDJ1TTYwXzNjTi1WT0l3SGltQW1SelpON0FNMzZYY0ZxNi1uMHd5NXNsSnZDbzVIcWZWeEZrdTY1VjdsTkt3UjJ2cmphWHUtQlY3ZkF3cWR5NEMtTE1CRElseDF5UWVt?oc=5",
+        "hook": "8 oil tankers hit in the Strait of Hormuz TODAY in a record-shattering single-day attack. This is an absolute turning point.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T01:54:07.327079+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Children among casualties in fighting near Yemen’s Taiz | US-Israel war on Iran News - Al Jazeera",
+        "photo_url": "https://cdn.globalinfo.az/2026/11/Tehran-Iran-Skyline-scaled-1-900x596.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war updates: Children among casualties in fighting near Yemen’s Taiz | US-Israel war on Iran News - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR?oc=5",
+        "hook": "Tragic breaking news out of Yemen. Children are among the casualties in brutal new fighting near Taiz. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T01:57:10.722632+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
+        "photo_url": "https://greekreporter.com/wp-content/uploads/2025/03/Ukraine-soldiers-military-credit-defense-ministry-ukraine.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5",
+        "hook": "AI is officially taking over the frontline. Putin just announced a massive rollout of artificial intelligence on the battlefield in Ukraine. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T01:59:45.818093+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 3122,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-17T23:31:44.297478+00:00",
-      "last_check": "2026-12-17T23:31:44.297493+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3121,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-17T23:31:44.466653+00:00",
-      "last_check": "2026-12-17T23:31:44.466672+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 14,
       "failures": 30,
@@ -823,46 +803,6 @@
       "last_check": "2026-12-17T05:07:05.555203+00:00",
       "disabled_until": "",
       "status": "down"
-    },
-    "article_images": {
-      "success": 14,
-      "failures": 895,
-      "consecutive": 56,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-17T02:41:11.747562+00:00",
-      "last_check": "2026-12-17T23:30:08.155214+00:00",
-      "disabled_until": "2026-12-18T05:06:22.180718+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "openverse": {
-      "success": 2663,
-      "failures": 35,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T19:00:15.583747+00:00",
-      "last_check": "2026-12-17T20:14:45.719369+00:00",
-      "disabled_until": "2026-12-18T20:14:45.719386+00:00",
-      "status": "disabled"
-    },
-    "pixabay": {
-      "success": 3039,
-      "failures": 205,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-17T23:31:44.163538+00:00",
-      "last_check": "2026-12-17T23:31:44.163553+00:00",
-      "disabled_until": "",
-      "status": "up"
     },
     "wikimedia": {
       "success": 77,
@@ -883,6 +823,66 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "google_images": {
+      "success": 3127,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-18T01:57:12.145383+00:00",
+      "last_check": "2026-12-18T01:57:12.145398+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2663,
+      "failures": 35,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T19:00:15.583747+00:00",
+      "last_check": "2026-12-17T20:14:45.719369+00:00",
+      "disabled_until": "2026-12-18T20:14:45.719386+00:00",
+      "status": "disabled"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 3043,
+      "failures": 206,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-18T01:57:11.845656+00:00",
+      "last_check": "2026-12-18T01:57:11.845671+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 14,
+      "failures": 898,
+      "consecutive": 59,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-17T02:41:11.747562+00:00",
+      "last_check": "2026-12-18T01:57:11.672922+00:00",
+      "disabled_until": "2026-12-18T05:06:22.180718+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 3126,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-18T01:57:12.317495+00:00",
+      "last_check": "2026-12-18T01:57:12.317512+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
