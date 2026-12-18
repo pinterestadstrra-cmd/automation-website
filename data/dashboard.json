@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T23:27:06.676747+00:00",
-  "last_run": "2026-12-18T23:25:22.012718+00:00",
-  "runs": 954,
+  "generated_at": "2026-12-18T23:31:34.694184+00:00",
+  "last_run": "2026-12-18T23:31:28.787146+00:00",
+  "runs": 955,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-18T02:41:26.307890+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-18T23:25:22.013818+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-18T23:31:28.788611+00:00"
     }
   ],
   "dry_run": false,
@@ -467,8 +444,8 @@
     "open": false
   },
   "trending": [
-    "MLB bans Pride Night uniforms",
     "AI avatars of dead loved ones",
+    "MLB bans Pride Night uniforms",
     "Hegseth's \"four Bs\" speech",
     "Geneviève Bujold dies at 84",
     "Schumer outlines Senate Democratic agenda",
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-18T23:31:34.478487+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-18T23:31:34.476674+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-18T23:31:34.154766+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-18T23:31:28.789643+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-18T23:31:28.788619+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #955 started (--only blogger)",
+      "created_at": "2026-12-18T23:31:28.787170+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-18T23:27:06.678158+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['MLB bans Pride Night uniforms', 'AI avatars of dead loved ones', 'Hegseth\\'s \"four Bs\" speech', 'Geneviève Bujold dies at 84', 'Schumer outlines Senate Democratic agenda']",
+      "created_at": "2026-12-18T23:27:06.674778+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -731,54 +756,6 @@
       "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-18T23:27:05.195586+00:00",
       "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T23:27:05.115864+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T23:27:05.074074+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T23:27:05.021449+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T23:27:04.952027+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T23:27:04.898269+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-18T23:27:04.815037+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD' ran (skipped: Bluesky login failed - check account / app password)",
-      "created_at": "2026-12-18T23:27:04.814393+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-18T23:27:04.813764+00:00",
-      "card": "Marko XD"
     }
   ]
 }
