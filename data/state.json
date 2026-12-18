@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 940,
-  "last_run": "2026-12-18T17:35:40.083927+00:00",
+  "runs": 941,
+  "last_run": "2026-12-18T17:51:12.823411+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 293,
+      "fail": 294,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T17:16:41.592209+00:00"
+      "last_run": "2026-12-18T17:57:16.027720+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 287,
+      "fail": 288,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T17:16:46.964149+00:00"
+      "last_run": "2026-12-18T18:02:41.502036+00:00"
     },
     "bbk177944": {
-      "success": 46,
+      "success": 47,
       "fail": 264,
-      "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T17:16:49.128662+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-18T18:02:42.512178+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-18T17:16:41.592213+00:00",
+    "Marko XD": "2026-12-18T17:57:16.027722+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-18T17:16:46.964153+00:00",
-    "bbk177944": "2026-12-18T17:16:49.128666+00:00"
+    "Ethan Mendoza": "2026-12-18T18:02:41.502040+00:00",
+    "bbk177944": "2026-12-18T18:02:42.512181+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-18",
-      "count": 19
+      "count": 20
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-18",
-      "count": 19
+      "count": 20
     },
     "bbk177944": {
       "date": "2026-12-18",
-      "count": 19
+      "count": 20
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-18T17:35:40.086426+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-18T17:51:12.824687+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 85,
-      "next_retry": ""
-    },
-    "bbk177944": {
-      "fails": 30,
+      "fails": 86,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 28,
+      "fails": 29,
       "next_retry": ""
     }
   },
@@ -714,19 +710,33 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/gb6ac06f9f27332a3d18ab56f91a62cf127afd0ad4666d9eced9f5fe6e0f5a3d0756f9525c55c838306b358ef04b75c53d0cf09ec79d62870a2d1b69d2f3fb0b9_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "sea, coast, cliff, bay, cape, shore, water, landscape, seascape, panorama, summer, sky, cloud, rock, mountain, travel, vacation, nature, yacht, crimea",
+        "headline": "Iran attacks most tankers in single day since start of war - Al Jazeera",
+        "photo_url": "https://news.antiwar.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-12.14.21-PM-980x551.png",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran attacks most tankers in single day since start of war - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
-        "hook": "THIS IS HUGE. Ukraine just took out the vital bridge connecting Russia to Crimea! 💥 This changes everything on the front lines.",
+        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
+        "hook": "This is unprecedented. Iran just hit more oil tankers in a single day than at any point since this war began. The shipping crisis just entered a terrifying new phase.",
         "strict_photo": true,
-        "prepared_at": "2026-12-18T14:27:55.707938+00:00"
+        "prepared_at": "2026-12-18T17:58:16.755736+00:00"
       },
+      {
+        "topic": "war news",
+        "headline": "Rolling Stones' Keith Richards and Labour MP Ann Clwyd linked in declassified papers - BBC",
+        "photo_url": "https://www.rollingstone.com/wp-content/uploads/1971/08/keith-richards-RS-interview-1971.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Keith Richards",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IaVRrSDc1VHlGN2I4eGFrWDZQSDQ5LUF6eGJRUVpQZjZ1VVpGMXVHRzR3cF9TWk4xUzBYeEFxU2I2R0lBQXhzRk9vX3FMdDBXYVhQY3RmWkMtb28?oc=5",
+        "hook": "Wait, Keith Richards and a Labour MP are linked in newly declassified papers?! I did NOT have that on my 2024 bingo card. 🤯🎸",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T18:02:39.014998+00:00"
+      }
+    ],
+    "Marko XD": [
       {
         "topic": "war news",
         "headline": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com",
@@ -738,32 +748,18 @@
         "hook": "War risk insurance in the Strait of Hormuz just spiked after a brutal new wave of attacks. This is about to hit global markets hard.",
         "strict_photo": true,
         "prepared_at": "2026-12-18T15:15:32.500802+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Why Europe Struggles to Stop Russia’s Shadow War - The New York Times",
-        "photo_url": "http://www.maps-of-europe.net/maps/large-detailed-political-map-of-europe-with-relief-and-all-capitals.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Europe",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanRlbWgxRlZqQkctQUZpUFlJQ3l6UWRYYVBieEt5cVJNdnRfV1VfZXR2aTJiRVY3RkViY3hhTnhLcUI0TXZ4T1VEZWF3S0oyRzYtVVM3UWFGTS1VdDNnMVIxby1IREg4ME5oYzBieV9QSjd0UEtVbFRxZFVRcktGbEVFZVFpNXpnS1Y3VlhzZ2kzM04tbGFsWmwzaWVuZw?oc=5",
-        "hook": "Europe’s hands are tied. 🚨 Moscow is waging a silent war right under their noses—and experts say Western leaders are totally unprepared to stop it. How did it come to this?",
-        "strict_photo": true,
-        "prepared_at": "2026-12-18T14:32:04.784935+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Rolling Stones' Keith Richards and Labour MP Ann Clwyd linked in declassified papers - BBC",
-        "photo_url": "https://www.rollingstone.com/wp-content/uploads/1971/08/keith-richards-RS-interview-1971.jpg",
+        "headline": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera",
+        "photo_url": "https://s.yimg.com/lo/mysterio/api/e7a7b8062673a79de641cab95cf7da427728a51e72c56c58997b02c3fbc9bc72/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/bbc_us_articles_995/17c2f76266d5c25ace20984d9bb625be.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Keith Richards",
+        "photo_alt": "Crimea",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IaVRrSDc1VHlGN2I4eGFrWDZQSDQ5LUF6eGJRUVpQZjZ1VVpGMXVHRzR3cF9TWk4xUzBYeEFxU2I2R0lBQXhzRk9vX3FMdDBXYVhQY3RmWkMtb28?oc=5",
-        "hook": "Keith Richards and a",
+        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
+        "hook": "Ukraine just hit the vital bridge connecting Russia to Crimea! This is massive. Details are coming in fast—you need to see this now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-18T14:32:42.789220+00:00"
+        "prepared_at": "2026-12-18T17:57:13.168355+00:00"
       }
     ],
     "bbk177944": [
@@ -796,41 +792,21 @@
   "photo_sources": {
     "wikimedia": {
       "success": 77,
-      "failures": 68,
-      "consecutive": 2,
+      "failures": 69,
+      "consecutive": 3,
       "last_error": "HTTP 429",
       "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-18T15:59:01.468202+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+      "last_check": "2026-12-18T17:52:09.436608+00:00",
+      "disabled_until": "2026-12-19T17:52:09.436622+00:00",
+      "status": "disabled"
     },
     "pixabay": {
-      "success": 3182,
+      "success": 3206,
       "failures": 213,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-18T15:58:56.324573+00:00",
-      "last_check": "2026-12-18T15:58:56.324588+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3260,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-18T15:59:02.094656+00:00",
-      "last_check": "2026-12-18T15:59:02.094680+00:00",
+      "last_success": "2026-12-18T18:01:51.289814+00:00",
+      "last_check": "2026-12-18T18:01:51.289827+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -854,6 +830,36 @@
       "disabled_until": "2026-12-19T15:57:06.736558+00:00",
       "status": "disabled"
     },
+    "google_images": {
+      "success": 3285,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-18T18:01:51.439732+00:00",
+      "last_check": "2026-12-18T18:01:51.439746+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 3284,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-18T18:01:51.638292+00:00",
+      "last_check": "2026-12-18T18:01:51.638309+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "openverse": {
       "success": 2663,
       "failures": 36,
@@ -864,23 +870,13 @@
       "disabled_until": "2026-12-18T20:14:45.719386+00:00",
       "status": "down"
     },
-    "google_images": {
-      "success": 3261,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-18T15:59:01.625530+00:00",
-      "last_check": "2026-12-18T15:59:01.625544+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "article_images": {
       "success": 15,
-      "failures": 935,
-      "consecutive": 33,
+      "failures": 940,
+      "consecutive": 38,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-18T02:41:27.532354+00:00",
-      "last_check": "2026-12-18T15:58:56.225286+00:00",
+      "last_check": "2026-12-18T18:01:48.938947+00:00",
       "disabled_until": "2026-12-19T05:08:42.189142+00:00",
       "status": "down"
     }
