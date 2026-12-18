@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 944,
-  "last_run": "2026-12-18T19:43:11.486394+00:00",
+  "runs": 945,
+  "last_run": "2026-12-18T20:10:56.769485+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 296,
+      "fail": 297,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-18T19:28:40.121363+00:00"
+      "last_run": "2026-12-18T20:11:30.783495+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 290,
+      "fail": 291,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-18T19:28:42.557073+00:00"
+      "last_run": "2026-12-18T20:11:32.685094+00:00"
     },
     "bbk177944": {
       "success": 47,
-      "fail": 266,
+      "fail": 267,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-18T19:30:03.285930+00:00"
+      "last_run": "2026-12-18T20:11:34.341897+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-18T19:28:40.121365+00:00",
+    "Marko XD": "2026-12-18T20:11:30.783498+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-18T19:28:42.557075+00:00",
-    "bbk177944": "2026-12-18T19:30:03.285932+00:00"
+    "Ethan Mendoza": "2026-12-18T20:11:32.685098+00:00",
+    "bbk177944": "2026-12-18T20:11:34.341900+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-18",
-      "count": 22
+      "count": 23
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-18",
-      "count": 22
+      "count": 23
     },
     "bbk177944": {
       "date": "2026-12-18",
-      "count": 22
+      "count": 23
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-18T19:43:11.487710+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-18T20:10:56.771305+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 88,
+      "fails": 89,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 31,
+      "fails": 32,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 2,
-      "next_retry": "2026-12-18T20:00:03.285311+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran attacks most tankers in single day since start of war - Al Jazeera",
+        "photo_url": "https://news.antiwar.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-12.14.21-PM-980x551.png",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran attacks most tankers in single day since start of war - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
+        "hook": "This is unprecedented. Iran just hit more oil tankers in a single day than at any point since this war began. The shipping crisis just entered a terrifying new phase.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T17:58:16.755736+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Rolling Stones' Keith Richards and Labour MP Ann Clwyd linked in declassified papers - BBC",
+        "photo_url": "https://www.rollingstone.com/wp-content/uploads/1971/08/keith-richards-RS-interview-1971.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Keith Richards",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IaVRrSDc1VHlGN2I4eGFrWDZQSDQ5LUF6eGJRUVpQZjZ1VVpGMXVHRzR3cF9TWk4xUzBYeEFxU2I2R0lBQXhzRk9vX3FMdDBXYVhQY3RmWkMtb28?oc=5",
+        "hook": "Wait, Keith Richards and a Labour MP are linked in newly declassified papers?! I did NOT have that on my 2024 bingo card. 🤯🎸",
+        "strict_photo": true,
+        "prepared_at": "2026-12-18T18:02:39.014998+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -765,35 +791,29 @@
         "strict_photo": true,
         "prepared_at": "2026-12-18T18:44:41.316465+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Iran attacks most tankers in single day since start of war - Al Jazeera",
-        "photo_url": "https://news.antiwar.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-12.14.21-PM-980x551.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran attacks most tankers in single day since start of war - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
-        "hook": "This is unprecedented. Iran just hit more oil tankers in a single day than at any point since this war began. The shipping crisis just entered a terrifying new phase.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-18T17:58:16.755736+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Rolling Stones' Keith Richards and Labour MP Ann Clwyd linked in declassified papers - BBC",
-        "photo_url": "https://www.rollingstone.com/wp-content/uploads/1971/08/keith-richards-RS-interview-1971.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Keith Richards",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IaVRrSDc1VHlGN2I4eGFrWDZQSDQ5LUF6eGJRUVpQZjZ1VVpGMXVHRzR3cF9TWk4xUzBYeEFxU2I2R0lBQXhzRk9vX3FMdDBXYVhQY3RmWkMtb28?oc=5",
-        "hook": "Wait, Keith Richards and a Labour MP are linked in newly declassified papers?! I did NOT have that on my 2024 bingo card. 🤯🎸",
-        "strict_photo": true,
-        "prepared_at": "2026-12-18T18:02:39.014998+00:00"
-      }
     ]
   },
   "photo_sources": {
+    "google_images": {
+      "success": 3306,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-18T19:29:23.670530+00:00",
+      "last_check": "2026-12-18T19:29:23.670546+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2663,
+      "failures": 36,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T19:00:15.583747+00:00",
+      "last_check": "2026-12-18T02:41:26.938107+00:00",
+      "disabled_until": "2026-12-18T20:14:45.719386+00:00",
+      "status": "down"
+    },
     "og_image": {
       "success": 15,
       "failures": 33,
@@ -803,6 +823,26 @@
       "last_check": "2026-12-18T15:57:06.736541+00:00",
       "disabled_until": "2026-12-19T15:57:06.736558+00:00",
       "status": "disabled"
+    },
+    "bing": {
+      "success": 3305,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-18T19:29:23.821830+00:00",
+      "last_check": "2026-12-18T19:29:23.821849+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 3233,
+      "failures": 213,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-18T19:29:23.544822+00:00",
+      "last_check": "2026-12-18T19:29:23.544838+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "unsplash": {
       "success": 0,
@@ -824,16 +864,6 @@
       "disabled_until": "2026-12-19T17:52:09.436622+00:00",
       "status": "disabled"
     },
-    "openverse": {
-      "success": 2663,
-      "failures": 36,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T19:00:15.583747+00:00",
-      "last_check": "2026-12-18T02:41:26.938107+00:00",
-      "disabled_until": "2026-12-18T20:14:45.719386+00:00",
-      "status": "down"
-    },
     "article_images": {
       "success": 15,
       "failures": 945,
@@ -844,26 +874,6 @@
       "disabled_until": "2026-12-19T05:08:42.189142+00:00",
       "status": "down"
     },
-    "pixabay": {
-      "success": 3233,
-      "failures": 213,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-18T19:29:23.544822+00:00",
-      "last_check": "2026-12-18T19:29:23.544838+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3305,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-18T19:29:23.821830+00:00",
-      "last_check": "2026-12-18T19:29:23.821849+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -873,16 +883,6 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
-    },
-    "google_images": {
-      "success": 3306,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-18T19:29:23.670530+00:00",
-      "last_check": "2026-12-18T19:29:23.670546+00:00",
-      "disabled_until": "",
-      "status": "up"
     }
   },
   "posted_photo_urls": [
