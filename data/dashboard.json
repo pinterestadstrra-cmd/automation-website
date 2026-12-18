@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:32:57.758158+00:00",
-  "last_run": "2026-12-18T21:32:23.525866+00:00",
-  "runs": 949,
+  "generated_at": "2026-12-18T22:05:25.905664+00:00",
+  "last_run": "2026-12-18T22:05:22.616335+00:00",
+  "runs": 950,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T03:47:32.533630+06:00",
-        "2026-12-19T04:02:32.533630+06:00",
         "2026-12-19T04:17:32.533630+06:00",
         "2026-12-19T04:32:32.533630+06:00",
-        "2026-12-19T04:47:32.533630+06:00"
+        "2026-12-19T04:47:32.533630+06:00",
+        "2026-12-19T05:02:32.533630+06:00",
+        "2026-12-19T05:17:32.533630+06:00"
       ],
       "next_post_times": [
-        "2026-12-19T03:55:00+06:00",
         "2026-12-19T06:00:00+06:00",
         "2026-12-19T08:04:00+06:00",
         "2026-12-19T10:09:00+06:00",
-        "2026-12-19T11:54:00+06:00"
+        "2026-12-19T11:54:00+06:00",
+        "2026-12-19T13:59:00+06:00"
       ],
       "success": 23,
       "fail": 299,
@@ -175,18 +175,18 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T03:47:52.455053+06:00",
-        "2026-12-19T04:02:52.455053+06:00",
         "2026-12-19T04:17:52.455053+06:00",
         "2026-12-19T04:32:52.455053+06:00",
-        "2026-12-19T04:47:52.455053+06:00"
+        "2026-12-19T04:47:52.455053+06:00",
+        "2026-12-19T05:02:52.455053+06:00",
+        "2026-12-19T05:17:52.455053+06:00"
       ],
       "next_post_times": [
-        "2026-12-19T03:51:00+06:00",
         "2026-12-19T05:56:00+06:00",
         "2026-12-19T08:00:00+06:00",
         "2026-12-19T10:05:00+06:00",
-        "2026-12-19T11:50:00+06:00"
+        "2026-12-19T11:50:00+06:00",
+        "2026-12-19T13:55:00+06:00"
       ],
       "success": 24,
       "fail": 293,
@@ -247,11 +247,11 @@
       "runs_today": 25,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T03:47:57.570778+06:00",
-        "2026-12-19T04:02:57.570778+06:00",
         "2026-12-19T04:17:57.570778+06:00",
         "2026-12-19T04:32:57.570778+06:00",
-        "2026-12-19T04:47:57.570778+06:00"
+        "2026-12-19T04:47:57.570778+06:00",
+        "2026-12-19T05:02:57.570778+06:00",
+        "2026-12-19T05:17:57.570778+06:00"
       ],
       "next_post_times": [
         "2026-12-19T04:29:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-18T02:41:26.307890+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-18T21:32:23.527311+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-18T22:05:22.617606+00:00"
     }
   ],
   "dry_run": false,
@@ -467,9 +444,9 @@
     "open": false
   },
   "trending": [
+    "Schumer outlines Senate Democratic agenda",
     "Hegseth's \"four Bs\" speech",
     "Luigi Mangione federal court case",
-    "Schumer outlines Senate Democratic agenda",
     "Dave Bautista criticizes Trump",
     "Hegseth calls social studies fake",
     "Last sky photo in camera roll",
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-18T22:05:25.679510+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-18T22:05:25.677900+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-18T22:05:25.294309+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-18T22:05:22.618530+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-18T22:05:22.617613+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #950 started (--only blogger)",
+      "created_at": "2026-12-18T22:05:22.616357+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-18T21:32:57.760064+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Hegseth\\'s \"four Bs\" speech', 'Luigi Mangione federal court case', 'Schumer outlines Senate Democratic agenda', 'Dave Bautista criticizes Trump', 'Hegseth calls social studies fake']",
+      "created_at": "2026-12-18T21:32:57.755125+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-18T21:32:51.392708+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:51.166401+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:51.074166+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:50.951970+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:50.820903+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:50.732638+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:50.634611+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:50.414618+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T21:32:50.109998+00:00",
       "card": ""
     }
   ]
