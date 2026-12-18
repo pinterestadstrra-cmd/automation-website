@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T00:58:22.777191+00:00",
-  "last_run": "2026-12-18T00:55:12.212952+00:00",
-  "runs": 905,
+  "generated_at": "2026-12-18T01:52:10.418994+00:00",
+  "last_run": "2026-12-18T01:52:07.104155+00:00",
+  "runs": 906,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T07:13:17.023269+06:00",
-        "2026-12-18T07:28:17.023269+06:00",
-        "2026-12-18T07:43:17.023269+06:00",
         "2026-12-18T07:58:17.023269+06:00",
-        "2026-12-18T08:13:17.023269+06:00"
+        "2026-12-18T08:13:17.023269+06:00",
+        "2026-12-18T08:28:17.023269+06:00",
+        "2026-12-18T08:43:17.023269+06:00",
+        "2026-12-18T08:58:17.023269+06:00"
       ],
       "next_post_times": [
         "2026-12-18T07:59:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T07:13:19.476132+06:00",
-        "2026-12-18T07:28:19.476132+06:00",
-        "2026-12-18T07:43:19.476132+06:00",
         "2026-12-18T07:58:19.476132+06:00",
-        "2026-12-18T08:13:19.476132+06:00"
+        "2026-12-18T08:13:19.476132+06:00",
+        "2026-12-18T08:28:19.476132+06:00",
+        "2026-12-18T08:43:19.476132+06:00",
+        "2026-12-18T08:58:19.476132+06:00"
       ],
       "next_post_times": [
         "2026-12-18T07:55:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T07:13:22.601672+06:00",
-        "2026-12-18T07:28:22.601672+06:00",
-        "2026-12-18T07:43:22.601672+06:00",
         "2026-12-18T07:58:22.601672+06:00",
-        "2026-12-18T08:13:22.601672+06:00"
+        "2026-12-18T08:13:22.601672+06:00",
+        "2026-12-18T08:28:22.601672+06:00",
+        "2026-12-18T08:43:22.601672+06:00",
+        "2026-12-18T08:58:22.601672+06:00"
       ],
       "next_post_times": [
         "2026-12-18T08:19:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-17T02:41:09.368853+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-18T00:55:12.214098+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-18T01:52:07.105878+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Ted Cruz blocks Valkyries resolution",
-    "Logos better than Oreo's new logo",
-    "Epstein files release",
+    "Dune: Part Three hits theaters",
     "Elder millennials meme",
-    "Happiest moments leaving a movie theater",
-    "Senators question Howard Lutnick",
+    "Epstein files release",
+    "Ted Cruz blocks Valkyries resolution",
     "Avengers: Doomsday reviews",
-    "Franchises users are done with",
+    "Senators question Howard Lutnick",
     "Zelensky calls Trump claim nonsense",
-    "Bluesky launches post editing beta"
+    "Bluesky launches post editing beta",
+    "Logos better than Oreo's new logo",
+    "Happiest moments leaving a movie theater"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-18T01:52:10.050818+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-18T01:52:10.048988+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-18T01:52:09.670387+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-18T01:52:07.107028+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-18T01:52:07.105889+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #906 started (--only blogger)",
+      "created_at": "2026-12-18T01:52:07.104177+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-18T00:58:22.778502+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Ted Cruz blocks Valkyries resolution', \"Logos better than Oreo's new logo\", 'Epstein files release', 'Elder millennials meme', 'Happiest moments leaving a movie theater']",
+      "created_at": "2026-12-18T00:58:22.775136+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-18T00:58:17.756370+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-18T00:58:17.650559+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-18T00:58:17.024260+00:00",
-      "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD' ran (skipped: Bluesky login failed - check account / app password)",
-      "created_at": "2026-12-18T00:58:17.023299+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-18T00:58:17.022210+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-      "created_at": "2026-12-18T00:58:17.021258+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-18T00:58:17.020135+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 2560x1707 (ratio 1.50) - unchanged",
-      "created_at": "2026-12-18T00:58:16.932772+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 2560x1707 (ratio 1.50) - kept, no crop",
-      "created_at": "2026-12-18T00:58:16.931732+00:00",
       "card": ""
     }
   ]
