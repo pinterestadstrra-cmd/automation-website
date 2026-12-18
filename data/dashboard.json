@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T05:20:17.766219+00:00",
-  "last_run": "2026-12-18T05:07:37.654544+00:00",
-  "runs": 913,
+  "generated_at": "2026-12-18T05:41:30.784772+00:00",
+  "last_run": "2026-12-18T05:41:29.153248+00:00",
+  "runs": 914,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T11:27:39.748762+06:00",
         "2026-12-18T11:42:39.748762+06:00",
         "2026-12-18T11:57:39.748762+06:00",
         "2026-12-18T12:12:39.748762+06:00",
-        "2026-12-18T12:27:39.748762+06:00"
+        "2026-12-18T12:27:39.748762+06:00",
+        "2026-12-18T12:42:39.748762+06:00"
       ],
       "next_post_times": [
         "2026-12-18T12:10:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T11:27:41.219836+06:00",
         "2026-12-18T11:42:41.219836+06:00",
         "2026-12-18T11:57:41.219836+06:00",
         "2026-12-18T12:12:41.219836+06:00",
-        "2026-12-18T12:27:41.219836+06:00"
+        "2026-12-18T12:27:41.219836+06:00",
+        "2026-12-18T12:42:41.219836+06:00"
       ],
       "next_post_times": [
         "2026-12-18T12:06:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 5,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-18T11:35:17.669508+06:00",
         "2026-12-18T11:50:17.669508+06:00",
         "2026-12-18T12:05:17.669508+06:00",
         "2026-12-18T12:20:17.669508+06:00",
-        "2026-12-18T12:35:17.669508+06:00"
+        "2026-12-18T12:35:17.669508+06:00",
+        "2026-12-18T12:50:17.669508+06:00"
       ],
       "next_post_times": [
         "2026-12-18T12:15:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-18T02:41:26.307890+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-18T05:07:37.655560+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-18T05:41:29.155016+00:00"
     }
   ],
   "dry_run": false,
@@ -470,16 +447,64 @@
     "Epstein files release",
     "Avengers: Doomsday reviews",
     "Bluesky launches post editing beta",
-    "Ted Cruz blocks Valkyries resolution",
     "Elder millennials meme",
     "Antisemitism royal commission report tabled",
     "Senators question Howard Lutnick",
+    "Arrest warrant for Border Patrol agent",
     "Dune: Part Three hits theaters",
     "Thomas Castellanos sues NCAA",
     "49ers vs. Chargers"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-18T05:41:30.653187+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-18T05:41:30.648465+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-18T05:41:30.411719+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-18T05:41:29.156254+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-18T05:41:29.155026+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #914 started (--only blogger)",
+      "created_at": "2026-12-18T05:41:29.153278+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-18T05:20:17.767562+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Epstein files release', 'Avengers: Doomsday reviews', 'Bluesky launches post editing beta', 'Ted Cruz blocks Valkyries resolution', 'Elder millennials meme']",
+      "created_at": "2026-12-18T05:20:17.764199+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/97348837/photo/rapper-eminem-and-his-wife-at-club-151-for-his-album",
       "created_at": "2026-12-18T05:19:47.808972+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/97348837/photo/rapper-eminem-and-his-wife-at-club-151-for-his-album-launch-party.jpg?s=612x612&w=gi&k=20&c=ODTc_EcNjz REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-18T05:19:47.808274+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Russia to roll out more AI o'): https://ventmagazines.co.uk/wp-content/uploads/2025/10/Eminems-Wife-scaled.jpg (page: https://technewsinfoo.com/2025/10/14/eminems-wife/ | Eminem Wife: Complete Story of the Rap Icon’s R - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-18T05:19:47.807552+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Russia to roll out more AI o'): https://onlywikis.com/wp-content/uploads/2023/06/eminem-wife.jpg (page: https://ventmagazines.co.uk/eminem-wife/ | Eminem Music Wiki - Biography, Family, Net Worth - OnlyWi - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-18T05:19:47.806694+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: Russia to roll out more AI on battlefi'",
-      "created_at": "2026-12-18T05:19:47.805118+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: Russia to roll out more AI on battlefi'",
-      "created_at": "2026-12-18T05:19:47.673483+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Ukraine war briefing: Russia to roll out more AI on battlefi'",
-      "created_at": "2026-12-18T05:19:47.533282+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVB (Google News page did not resolve)",
-      "created_at": "2026-12-18T05:19:47.368629+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Russia to roll out more AI on battlefi' - rejected (no og:image)",
-      "created_at": "2026-12-18T05:19:47.220096+00:00",
       "card": ""
     }
   ]
