@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T14:46:40.116322+00:00",
-  "last_run": "2026-12-19T14:39:24.509558+00:00",
-  "runs": 992,
+  "generated_at": "2026-12-19T15:01:55.392786+00:00",
+  "last_run": "2026-12-19T15:01:37.836141+00:00",
+  "runs": 993,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T20:56:22.705956+06:00",
         "2026-12-19T21:11:22.705956+06:00",
         "2026-12-19T21:26:22.705956+06:00",
         "2026-12-19T21:41:22.705956+06:00",
-        "2026-12-19T21:56:22.705956+06:00"
+        "2026-12-19T21:56:22.705956+06:00",
+        "2026-12-19T22:11:22.705956+06:00"
       ],
       "next_post_times": [
         "2026-12-19T22:06:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T21:01:36.869070+06:00",
         "2026-12-19T21:16:36.869070+06:00",
         "2026-12-19T21:31:36.869070+06:00",
         "2026-12-19T21:46:36.869070+06:00",
-        "2026-12-19T22:01:36.869070+06:00"
+        "2026-12-19T22:01:36.869070+06:00",
+        "2026-12-19T22:16:36.869070+06:00"
       ],
       "next_post_times": [
         "2026-12-19T22:08:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 18,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T21:01:39.827320+06:00",
         "2026-12-19T21:16:39.827320+06:00",
         "2026-12-19T21:31:39.827320+06:00",
         "2026-12-19T21:46:39.827320+06:00",
-        "2026-12-19T22:01:39.827320+06:00"
+        "2026-12-19T22:01:39.827320+06:00",
+        "2026-12-19T22:16:39.827320+06:00"
       ],
       "next_post_times": [
         "2026-12-19T23:44:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T14:39:24.510828+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T15:01:37.837949+00:00"
     }
   ],
   "dry_run": false,
@@ -471,15 +448,63 @@
     "Epstein files",
     "Hegseth misspeaks at Turning Point",
     "Avengers: Doomsday reviews",
+    "Trump administration moves to deport Somali refugees",
     "FAA pushes AI for air traffic control",
     "MLB bans Pride Night uniforms",
-    "Zelensky gives up on Trump",
-    "2026 year in review",
+    "Brentford vs. Newcastle",
     "Dune: Part Three hits theaters",
-    "AI avatars of dead loved ones"
+    "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T15:01:55.232171+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T15:01:55.230376+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T15:01:54.897245+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T15:01:37.839196+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T15:01:37.837958+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #993 started (--only blogger)",
+      "created_at": "2026-12-19T15:01:37.836159+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T14:46:40.117745+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['UK PM proposes daily school PE', 'Epstein files', 'Hegseth misspeaks at Turning Point', 'Avengers: Doomsday reviews', 'FAA pushes AI for air traffic control']",
+      "created_at": "2026-12-19T14:46:40.113413+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -731,54 +756,6 @@
       "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-12-19T14:46:33.096676+00:00",
       "card": "Ethan Mendoza"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Ukraine war briefing: Zelenskyy says upcoming truces with Ru' for card 'Ethan Mendoza' (queue now 2)",
-      "created_at": "2026-12-19T14:46:33.095161+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Zelenskyy says upcoming truces with Ru' - ACCEPTED real photo (from pixabay)",
-      "created_at": "2026-12-19T14:46:23.950042+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-19T14:46:23.949092+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Ukraine war briefing: Zelenskyy says upcoming truces with Ru': https://pixabay.com/get/g4d8b48d7bffb4de9ab1d17b2fc6889cda089461e6da8d1efc74b398655d4038f16c91ef03b6 (from pixabay, query 'Ukraine war briefing Zelenskyy says', page: https://pixabay.com/photos/flag-ukraine-war-peace-soldier-7036018/ | flag, ukraine, war, peace, sold - matches 2 key entities (ukraine, war))",
-      "created_at": "2026-12-19T14:46:23.947983+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g4d8b48d7bffb4de9ab1d17b2fc6889cda089461e6da8d1efc74b398655d4038f16c91ef03b640a6ca8eef1d0a986599530ed68d2e449a7973f50643c3e1a2 ACCEPTED vision_ok",
-      "created_at": "2026-12-19T14:46:23.946914+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Ukraine war briefing: Zelenskyy says upcoming truc' (\n\nReason: The image portrays a Ukrainian soldier, directly representing the people involved in the Ukraine war mentioned in the headline.)",
-      "created_at": "2026-12-19T14:46:23.945371+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing Zelenskyy says'",
-      "created_at": "2026-12-19T14:46:18.530403+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing Zelenskyy says'",
-      "created_at": "2026-12-19T14:46:18.387512+00:00",
-      "card": ""
     }
   ]
 }
