@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T19:28:13.888692+00:00",
-  "last_run": "2026-12-19T19:25:22.832919+00:00",
-  "runs": 1007,
+  "generated_at": "2026-12-19T19:34:30.917839+00:00",
+  "last_run": "2026-12-19T19:33:50.039764+00:00",
+  "runs": 1008,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T19:25:22.834908+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T19:33:50.041233+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Epstein files",
-    "TV characters to the rescue",
-    "Serbia Prva Iskra plant explosions",
+    "Supreme Court memo on Dobbs leak inquiry",
     "Trump bypasses Congress on Israel arms",
-    "MLB bans Pride Night uniforms",
-    "UK PM proposes daily school PE",
+    "Epstein files",
+    "Serbia Prva Iskra plant explosions",
     "Avengers: Doomsday reviews",
+    "TV characters to the rescue",
     "Gen Z drives physical media comeback",
     "Iowa vs. Tennessee",
-    "A'ja Wilson pregnancy and engagement"
+    "Dune: Part Three hits theaters",
+    "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T19:34:30.362939+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T19:34:30.360715+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T19:34:30.101818+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T19:33:50.042335+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T19:33:50.041241+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1008 started (--only blogger)",
+      "created_at": "2026-12-19T19:33:50.039788+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T19:28:13.890703+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Epstein files', 'TV characters to the rescue', 'Serbia Prva Iskra plant explosions', 'Trump bypasses Congress on Israel arms', 'MLB bans Pride Night uniforms']",
+      "created_at": "2026-12-19T19:28:13.885177+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: no real photo found for 'Iran war live: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera' (0 download(s) tried)",
       "created_at": "2026-12-19T19:25:47.811991+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthis threaten Saudi ports after '): https://cdn.1min30.com/wp-content/uploads/2018/12/xHamster.jpg (page: https://logos-world.net/xhamster-logo/ | xHamster logo : histoire, signification et évolution, symbo - page does not name the entity (Saudi))",
-      "created_at": "2026-12-19T19:25:47.810830+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthis threaten Saudi ports after '): https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/XHamster_logo.svg/500px-XHamster_logo.svg. (page: https://www.1min30.com/logo/xhamster-logo-4506/amp | xHamster - Wikipedia - page does not name the entity (Saudi))",
-      "created_at": "2026-12-19T19:25:47.809637+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthis threaten Saudi ports after '): https://logos-world.net/wp-content/uploads/2023/01/xHamster-Logo-2007-500x281.png (page: https://en.wikipedia.org/wiki/XHamster | xHamster Logo, symbol, meaning, history, PNG, brand - page does not name the entity (Saudi))",
-      "created_at": "2026-12-19T19:25:47.808498+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthis threaten Saudi ports after '): https://cdn.1min30.com/wp-content/uploads/2018/12/Le-logo-xHamster.jpg (page: https://logos-world.net/xhamster-logo/ | xHamster logo : histoire, signification et évolution, symbo - page does not name the entity (Saudi))",
-      "created_at": "2026-12-19T19:25:47.807231+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Houthis threaten Saudi ports after '): https://pixabay.com/get/g9ee049a8a05b76935aa1a5e758c58a89a94237b6ea4d12a8ce21190438f6039b3422fa5c3d7 (page: https://pixabay.com/photos/mosque-crowd-worship-mecca-islam-4372296/ | mosque, crowd, worship, mecca - page does not name the entity (Saudi))",
-      "created_at": "2026-12-19T19:25:47.805621+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Saudi'",
-      "created_at": "2026-12-19T19:25:47.802990+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Saudi'",
-      "created_at": "2026-12-19T19:25:47.626304+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Saudi'",
-      "created_at": "2026-12-19T19:25:47.435134+00:00",
       "card": ""
     }
   ]
