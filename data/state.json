@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 987,
-  "last_run": "2026-12-19T12:47:08.572429+00:00",
+  "last_run": "2026-12-19T12:45:49.781525+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 320,
+      "fail": 321,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T12:01:08.990495+00:00"
+      "last_run": "2026-12-19T12:48:04.211137+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 314,
+      "fail": 315,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T12:01:10.906227+00:00"
+      "last_run": "2026-12-19T12:48:08.445468+00:00"
     },
     "bbk177944": {
       "success": 47,
-      "fail": 290,
+      "fail": 291,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T12:01:12.780614+00:00"
+      "last_run": "2026-12-19T12:52:46.660140+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-19T12:01:08.990498+00:00",
+    "Marko XD": "2026-12-19T12:48:04.211140+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-19T12:01:10.906232+00:00",
-    "bbk177944": "2026-12-19T12:01:12.780618+00:00"
+    "Ethan Mendoza": "2026-12-19T12:48:08.445471+00:00",
+    "bbk177944": "2026-12-19T12:52:46.660146+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-19T12:47:08.574239+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-19T12:45:49.783180+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 112,
+      "fails": 113,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 55,
+      "fails": 56,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 26,
+      "fails": 27,
       "next_retry": ""
     }
   },
@@ -714,45 +714,7 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "USA political news",
-        "headline": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1200/675/turning-point-signs.jpg?ve=1&tl=1",
-        "photo_source": "bing-images",
-        "photo_alt": "Turning Point USA",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
-        "hook": "Wait, is Turning Point USA actually collapsing from the inside right now?! The NYT just dropped a massive deep dive and things look WILD. 😳",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T09:02:43.371143+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera",
-        "photo_url": "http://i.huffpost.com/gen/4977388/images/o-UKRAINE-facebook.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
-        "hook": "Bro really thought he was safe. 💀 Putin defends",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T09:42:09.006857+00:00"
-      }
-    ],
     "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Prepare for possibility of war, top NATO official warns companies across alliance - Sky News",
-        "photo_url": "https://pixabay.com/get/gfc1ed1331e688ba61706c4a0f8d41d167415eafbfeecb393e276f3537e0cd0cbfa6c86e5ecc81e40519d998f764d239984ad56d5ff94dabc1d4b08c0e930ab3e_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "parachute, parachutist, the sky, skydiving, jump, the military, flying, person, nato flag, flag, nato, nato, nato, nato, nato, nato",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1BJYlI3MDNhQkVvVG1yeXdIeUFoUThJUWRFSWJMcnRqOWlob2tCdE9WMWtGZzYxTzE5OU9xOWE0TXNIZ1BCUEUwWWtpQndJWDR1ZXRRTzFpUzhvRy1jam1nNTNkMzRYUmVVUmtxRVl0cmE0UkxLdUZpODI0RDJ5d2Z2UkpJczk2Wl9LazBDRzY1dw?oc=5",
-        "hook": "Top NATO official just dropped a chilling warning to businesses everywhere",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T09:01:29.194129+00:00"
-      },
       {
         "topic": "war news",
         "headline": "Iran war live: IRGC says 2 tankers on fire in Hormuz after hitting mines - Al Jazeera",
@@ -764,6 +726,44 @@
         "hook": "Two oil tankers are burning in the Strait of Hormuz right now after hitting mines! The IRGC just confirmed it. This is escalating fast.",
         "strict_photo": true,
         "prepared_at": "2026-12-19T10:52:14.582795+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says - CNBC",
+        "photo_url": "https://pixabay.com/get/g7493fe11f3dc0ec42a8f83351010570b5f78a7d583634b699520e97faceab1ee455cf390ab979891cde832df7d37d4e543d92060b0e626c1835354708037a7ce_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "donald-trump, trump, president, politician, speech, campaign, podium, microphone, flag, american-flag, usa, america, patriotism, politics, republican, leadership, gesture, suit, outdoor, public-speaking",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
+        "hook": "The Senate is launching a full investigation into how Trump actually dragged the U.S. toward war with Iran. This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T12:47:59.587325+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Displaced by war, Ukrainian woman dreams of a family Christmas - Reuters",
+        "photo_url": "https://static.vecteezy.com/system/resources/thumbnails/054/437/819/small_2x/christmas-tree-in-a-winter-wonderland-photo.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Christmas",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPejVmRDk0TnJRUFIyR19UQV9XblB0dmhCcDBPejRYNmRsaFFDV0g1WXVmcDlwd01LVkVfOG1OTWo3SFZLME8zVzZUZlBkRVZ5bmZIN1dwYnU0dG1NOFVRY0lDTjVZMVk0T1JwTWl1M0pSLVRUT2R2cTgzUkNxWUd4WGVGZF9XTHFpSm10ZXZJa09UN0VGeFJUQmtvS29fZGM?oc=5",
+        "hook": "War took everything, but she refuses to let it steal their Christmas. 💔 This is heartbreaking and unforgettable.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T12:51:44.298140+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "USS George H.W. Bush's deployment extended, latest aircraft carrier to face months at sea amid Iran war - CBS News",
+        "photo_url": "https://pixabay.com/get/g46c950a5c6cabb53cc1fba9d78e3c8bbe9eea7da92dd70e7a6348c2f25d3a7fd9d2ae2b31cc6733845eab5290d699f5f0ddd86743f106fc93fdcdebcdc1424f7_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "zebra, pair, stripe, striped, equine, wildlife, savanna, bush, nature, outdoor, safari, portrait, animal, mammal, africa, kenya, green, grassland, herbivore, together",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0tFaWpjM20td3ZxUnEydXAwMHN0STc2ZWxXUzBWVDZUSHdTRklRXzFpUDhjdnpDVUJ1ZmlabmI4VTVna2xfdXRWclU0LUxoakJlNzVES2E1S2tsU1VSN09xZDdYaXp4S2F2MkctSC0zcDlSNjgzaW1wSl9CT01xRjlFZEtsenJ1M0t1bGxuMXhYREZHZXVfNS1Waw?oc=5",
+        "hook": "Another US aircraft",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T12:52:43.077849+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -794,33 +794,53 @@
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 3445,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-19T11:31:09.975707+00:00",
-      "last_check": "2026-12-19T11:31:09.975722+00:00",
+    "og_image": {
+      "success": 16,
+      "failures": 35,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T02:38:26.417717+00:00",
+      "last_check": "2026-12-19T10:51:48.456333+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "down"
+    },
+    "openverse": {
+      "success": 2698,
+      "failures": 42,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T04:46:45.825089+00:00",
+      "last_check": "2026-12-19T05:59:43.889847+00:00",
+      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
+      "status": "disabled"
     },
     "google_images": {
-      "success": 3446,
+      "success": 3475,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-19T11:31:09.844789+00:00",
-      "last_check": "2026-12-19T11:31:09.844800+00:00",
+      "last_success": "2026-12-19T12:52:39.423897+00:00",
+      "last_check": "2026-12-19T12:52:39.423925+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "pixabay": {
-      "success": 3373,
-      "failures": 225,
+      "success": 3400,
+      "failures": 227,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-19T11:31:09.747483+00:00",
-      "last_check": "2026-12-19T11:31:09.747498+00:00",
+      "last_success": "2026-12-19T12:52:39.284273+00:00",
+      "last_check": "2026-12-19T12:52:39.284287+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 3474,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-19T12:52:39.587281+00:00",
+      "last_check": "2026-12-19T12:52:39.587296+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -854,34 +874,14 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "openverse": {
-      "success": 2698,
-      "failures": 42,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T04:46:45.825089+00:00",
-      "last_check": "2026-12-19T05:59:43.889847+00:00",
-      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
-      "status": "disabled"
-    },
     "article_images": {
       "success": 16,
-      "failures": 983,
-      "consecutive": 21,
+      "failures": 988,
+      "consecutive": 26,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-19T02:38:26.475793+00:00",
-      "last_check": "2026-12-19T11:30:33.197632+00:00",
+      "last_check": "2026-12-19T12:52:28.052884+00:00",
       "disabled_until": "2026-12-20T04:41:21.339070+00:00",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 16,
-      "failures": 35,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T02:38:26.417717+00:00",
-      "last_check": "2026-12-19T10:51:48.456333+00:00",
-      "disabled_until": "",
       "status": "down"
     }
   },
