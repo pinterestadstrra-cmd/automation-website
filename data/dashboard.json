@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T04:05:14.343125+00:00",
-  "last_run": "2026-12-19T03:59:24.113513+00:00",
-  "runs": 965,
+  "generated_at": "2026-12-19T04:39:59.392750+00:00",
+  "last_run": "2026-12-19T04:39:17.490829+00:00",
+  "runs": 966,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T10:20:07.216519+06:00",
-        "2026-12-19T10:35:07.216519+06:00",
         "2026-12-19T10:50:07.216519+06:00",
         "2026-12-19T11:05:07.216519+06:00",
-        "2026-12-19T11:20:07.216519+06:00"
+        "2026-12-19T11:20:07.216519+06:00",
+        "2026-12-19T11:35:07.216519+06:00",
+        "2026-12-19T11:50:07.216519+06:00"
       ],
       "next_post_times": [
-        "2026-12-19T10:09:00+06:00",
         "2026-12-19T11:54:00+06:00",
         "2026-12-19T13:59:00+06:00",
         "2026-12-19T16:03:00+06:00",
-        "2026-12-19T18:08:00+06:00"
+        "2026-12-19T18:08:00+06:00",
+        "2026-12-19T19:50:00+06:00"
       ],
       "success": 23,
       "fail": 308,
@@ -175,11 +175,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T10:20:11.478488+06:00",
-        "2026-12-19T10:35:11.478488+06:00",
         "2026-12-19T10:50:11.478488+06:00",
         "2026-12-19T11:05:11.478488+06:00",
-        "2026-12-19T11:20:11.478488+06:00"
+        "2026-12-19T11:20:11.478488+06:00",
+        "2026-12-19T11:35:11.478488+06:00",
+        "2026-12-19T11:50:11.478488+06:00"
       ],
       "next_post_times": [
         "2026-12-19T11:50:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T10:20:14.154775+06:00",
-        "2026-12-19T10:35:14.154775+06:00",
         "2026-12-19T10:50:14.154775+06:00",
         "2026-12-19T11:05:14.154775+06:00",
-        "2026-12-19T11:20:14.154775+06:00"
+        "2026-12-19T11:20:14.154775+06:00",
+        "2026-12-19T11:35:14.154775+06:00",
+        "2026-12-19T11:50:14.154775+06:00"
       ],
       "next_post_times": [
         "2026-12-19T11:36:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T03:59:24.114957+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T04:39:17.492352+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
+    "BYU coach Kalani Sitake",
+    "Matt Turner's performance against Vancouver",
     "John Travolta's GQ photoshoot",
-    "MLB bans Pride Night uniforms",
     "AI avatars of dead loved ones",
-    "Epstein files",
     "Trump administration moves to deport Somali refugees",
+    "Epstein files",
     "Avengers: Doomsday reviews",
     "Hegseth misspeaks at Turning Point",
     "Last sky photo in camera roll",
-    "Dune: Part Three hits theaters",
-    "Whitecaps vs. Revolution in MLS Cup"
+    "Dune: Part Three hits theaters"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T04:39:59.338361+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T04:39:59.335864+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T04:39:58.982023+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T04:39:17.493630+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T04:39:17.492361+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #966 started (--only blogger)",
+      "created_at": "2026-12-19T04:39:17.490849+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T04:05:14.345011+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"John Travolta's GQ photoshoot\", 'MLB bans Pride Night uniforms', 'AI avatars of dead loved ones', 'Epstein files', 'Trump administration moves to deport Somali refugees']",
+      "created_at": "2026-12-19T04:05:14.340080+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-12-19T04:05:03.199104+00:00",
       "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Ukraine war briefing: Zelenskyy says upcoming truces with Ru' for card 'Marko XD' (queue now 2)",
-      "created_at": "2026-12-19T04:05:03.157908+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Zelenskyy says upcoming truces with Ru' - ACCEPTED real photo (from pixabay)",
-      "created_at": "2026-12-19T04:04:02.442394+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-19T04:04:02.417592+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Ukraine war briefing: Zelenskyy says upcoming truces with Ru': https://pixabay.com/get/geb976857e4da17799dd69b8950bc61a46b333ccdc28c93afe64d9f2e14ad4f2ee8d8c9399f1 (from pixabay, query 'Ukraine war briefing Zelenskyy says', page: https://pixabay.com/photos/flag-ukraine-war-peace-soldier-7036018/ | flag, ukraine, war, peace, sold - matches 2 key entities (ukraine, war))",
-      "created_at": "2026-12-19T04:04:02.416545+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/geb976857e4da17799dd69b8950bc61a46b333ccdc28c93afe64d9f2e14ad4f2ee8d8c9399f119cb0af7fe2d0772d15538fd6e9fe54c84dc1923c1790de5b8 ACCEPTED vision_ok",
-      "created_at": "2026-12-19T04:04:02.407716+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Ukraine war briefing: Zelenskyy says upcoming truc' (\n\nThe image depicts a Ukrainian soldier overlaid on the Ukrainian flag, which visually relates to the Ukraine war mentioned in the headline.)",
-      "created_at": "2026-12-19T04:04:02.394559+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing Zelenskyy says'",
-      "created_at": "2026-12-19T04:03:40.985684+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing Zelenskyy says'",
-      "created_at": "2026-12-19T04:03:40.850465+00:00",
-      "card": ""
     }
   ]
 }
