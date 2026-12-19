@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T18:07:25.930004+00:00",
-  "last_run": "2026-12-19T18:07:15.620815+00:00",
-  "runs": 1004,
+  "generated_at": "2026-12-19T18:37:47.492262+00:00",
+  "last_run": "2026-12-19T18:37:12.488416+00:00",
+  "runs": 1005,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 24,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T00:22:21.278458+06:00",
-        "2026-12-20T00:37:21.278458+06:00",
         "2026-12-20T00:52:21.278458+06:00",
         "2026-12-20T01:07:21.278458+06:00",
-        "2026-12-20T01:22:21.278458+06:00"
+        "2026-12-20T01:22:21.278458+06:00",
+        "2026-12-20T01:37:21.278458+06:00",
+        "2026-12-20T01:52:21.278458+06:00"
       ],
       "next_post_times": [
         "2026-12-20T02:07:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 24,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T00:22:23.530052+06:00",
-        "2026-12-20T00:37:23.530052+06:00",
         "2026-12-20T00:52:23.530052+06:00",
         "2026-12-20T01:07:23.530052+06:00",
-        "2026-12-20T01:22:23.530052+06:00"
+        "2026-12-20T01:22:23.530052+06:00",
+        "2026-12-20T01:37:23.530052+06:00",
+        "2026-12-20T01:52:23.530052+06:00"
       ],
       "next_post_times": [
         "2026-12-20T02:03:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 24,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T00:22:25.773821+06:00",
-        "2026-12-20T00:37:25.773821+06:00",
         "2026-12-20T00:52:25.773821+06:00",
         "2026-12-20T01:07:25.773821+06:00",
-        "2026-12-20T01:22:25.773821+06:00"
+        "2026-12-20T01:22:25.773821+06:00",
+        "2026-12-20T01:37:25.773821+06:00",
+        "2026-12-20T01:52:25.773821+06:00"
       ],
       "next_post_times": [
         "2026-12-20T03:48:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T18:07:15.622421+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T18:37:12.489998+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Protests against ICE operations",
-    "Trump bypasses Congress on Israel arms",
-    "TV characters to the rescue",
-    "Epstein files",
-    "MLB bans Pride Night uniforms",
-    "UK PM proposes daily school PE",
     "FAA pushes AI for air traffic control",
+    "Supreme Court memo on Dobbs leak inquiry",
+    "TV characters to the rescue",
+    "Trump bypasses Congress on Israel arms",
+    "Serbia Prva Iskra plant explosions",
+    "MLB bans Pride Night uniforms",
+    "Epstein files",
     "Avengers: Doomsday reviews",
     "Iowa vs. Tennessee",
-    "Dune: Part Three hits theaters"
+    "2026 year in review"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T18:37:47.305734+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T18:37:47.303862+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T18:37:47.134982+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T18:37:12.491224+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T18:37:12.490005+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1005 started (--only blogger)",
+      "created_at": "2026-12-19T18:37:12.488442+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T18:07:25.931504+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Protests against ICE operations', 'Trump bypasses Congress on Israel arms', 'TV characters to the rescue', 'Epstein files', 'MLB bans Pride Night uniforms']",
+      "created_at": "2026-12-19T18:07:25.925197+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -731,54 +756,6 @@
       "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
       "created_at": "2026-12-19T18:07:21.277276+00:00",
       "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-      "created_at": "2026-12-19T18:07:21.275788+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-19T18:07:21.274255+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 800x420 (ratio 1.90) - unchanged",
-      "created_at": "2026-12-19T18:07:21.209409+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 800x420 (ratio 1.90) - kept, no crop",
-      "created_at": "2026-12-19T18:07:21.208016+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': posted from ready queue - 'Iran war live: Pezeshkian says US seeking surrender via econ'",
-      "created_at": "2026-12-19T18:07:21.205958+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-19T18:07:21.070958+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-19T18:07:21.069643+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-19T18:07:21.068205+00:00",
-      "card": ""
     }
   ]
 }
