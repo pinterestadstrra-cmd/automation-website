@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1001,
-  "last_run": "2026-12-19T17:29:09.668987+00:00",
+  "runs": 1002,
+  "last_run": "2026-12-19T17:38:07.445756+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 328,
+      "fail": 329,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-19T17:08:09.255645+00:00"
+      "last_run": "2026-12-19T17:38:39.674224+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 322,
+      "fail": 323,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-19T17:08:11.468626+00:00"
+      "last_run": "2026-12-19T17:38:43.383597+00:00"
     },
     "bbk177944": {
       "success": 47,
-      "fail": 298,
+      "fail": 299,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-19T17:08:13.206338+00:00"
+      "last_run": "2026-12-19T17:38:45.214588+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-19T17:08:09.255646+00:00",
+    "Marko XD": "2026-12-19T17:38:39.674226+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-19T17:08:11.468628+00:00",
-    "bbk177944": "2026-12-19T17:08:13.206342+00:00"
+    "Ethan Mendoza": "2026-12-19T17:38:43.383598+00:00",
+    "bbk177944": "2026-12-19T17:38:45.214593+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-19",
-      "count": 22
+      "count": 23
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-19",
-      "count": 22
+      "count": 23
     },
     "bbk177944": {
       "date": "2026-12-19",
-      "count": 22
+      "count": 23
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-19T17:29:09.670331+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-19T17:38:07.455791+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 120,
+      "fails": 121,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 63,
+      "fails": 64,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 34,
+      "fails": 35,
       "next_retry": ""
     }
   },
@@ -740,32 +740,6 @@
         "prepared_at": "2026-12-19T14:46:33.095145+00:00"
       }
     ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
-        "photo_url": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/a583b006-0e4e-4ec1-81e0-7bd1a8451c1d.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
-        "hook": "WHOA. Iran's President just dropped a massive bombshell—accusing the US of trying to force total surrender through pure economic warfare. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T15:55:49.825575+00:00"
-      },
-      {
-        "topic": "USA political news",
-        "headline": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1200/675/turning-point-signs.jpg?ve=1&tl=1",
-        "photo_source": "bing-images",
-        "photo_alt": "Turning Point USA",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
-        "hook": "Is Turning Point USA actually imploding right now?! This NYT deep dive is wild. 😳",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T17:08:05.041182+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -791,9 +765,45 @@
         "strict_photo": true,
         "prepared_at": "2026-12-19T15:58:58.788688+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
+        "photo_url": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/a583b006-0e4e-4ec1-81e0-7bd1a8451c1d.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
+        "hook": "WHOA. Iran's President just dropped a massive bombshell—accusing the US of trying to force total surrender through pure economic warfare. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T15:55:49.825575+00:00"
+      },
+      {
+        "topic": "USA political news",
+        "headline": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
+        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1200/675/turning-point-signs.jpg?ve=1&tl=1",
+        "photo_source": "bing-images",
+        "photo_alt": "Turning Point USA",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
+        "hook": "Is Turning Point USA actually imploding right now?! This NYT deep dive is wild. 😳",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T17:08:05.041182+00:00"
+      }
     ]
   },
   "photo_sources": {
+    "pixabay": {
+      "success": 3449,
+      "failures": 229,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-19T17:07:35.751383+00:00",
+      "last_check": "2026-12-19T17:07:35.751391+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "openverse": {
       "success": 2698,
       "failures": 42,
@@ -803,6 +813,46 @@
       "last_check": "2026-12-19T05:59:43.889847+00:00",
       "disabled_until": "2026-12-20T05:59:43.889854+00:00",
       "status": "disabled"
+    },
+    "og_image": {
+      "success": 16,
+      "failures": 35,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T02:38:26.417717+00:00",
+      "last_check": "2026-12-19T10:51:48.456333+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 16,
+      "failures": 1000,
+      "consecutive": 38,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-19T02:38:26.475793+00:00",
+      "last_check": "2026-12-19T17:07:34.365392+00:00",
+      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
+      "status": "down"
     },
     "bing": {
       "success": 3513,
@@ -831,56 +881,6 @@
       "last_error": "",
       "last_success": "2026-12-19T17:07:35.895851+00:00",
       "last_check": "2026-12-19T17:07:35.895857+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "og_image": {
-      "success": 16,
-      "failures": 35,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T02:38:26.417717+00:00",
-      "last_check": "2026-12-19T10:51:48.456333+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "article_images": {
-      "success": 16,
-      "failures": 1000,
-      "consecutive": 38,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-19T02:38:26.475793+00:00",
-      "last_check": "2026-12-19T17:07:34.365392+00:00",
-      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 3449,
-      "failures": 229,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-19T17:07:35.751383+00:00",
-      "last_check": "2026-12-19T17:07:35.751391+00:00",
       "disabled_until": "",
       "status": "up"
     }
