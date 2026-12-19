@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T12:01:12.967292+00:00",
-  "last_run": "2026-12-19T11:59:56.113941+00:00",
-  "runs": 985,
+  "generated_at": "2026-12-19T12:04:17.901513+00:00",
+  "last_run": "2026-12-19T12:03:56.551515+00:00",
+  "runs": 986,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -182,11 +182,11 @@
         "2026-12-19T19:16:10.906232+06:00"
       ],
       "next_post_times": [
-        "2026-12-19T18:04:00+06:00",
         "2026-12-19T19:52:00+06:00",
         "2026-12-19T22:08:00+06:00",
         "2026-12-19T23:58:00+06:00",
-        "2026-12-20T02:03:00+06:00"
+        "2026-12-20T02:03:00+06:00",
+        "2026-12-20T04:09:00+06:00"
       ],
       "success": 24,
       "fail": 314,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T11:59:56.115423+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T12:03:56.553386+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T12:04:17.658103+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T12:04:17.655100+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T12:04:17.458383+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T12:03:56.555188+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T12:03:56.553394+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #986 started (--only blogger)",
+      "created_at": "2026-12-19T12:03:56.551536+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T12:01:12.969238+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Epstein files', 'Avengers: Doomsday reviews', 'AI avatars of dead loved ones', 'Hegseth misspeaks at Turning Point', \"Burnham's House of Lords plan\"]",
+      "created_at": "2026-12-19T12:01:12.963739+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-19T12:01:08.807077+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T12:01:08.537266+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T12:01:08.453049+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T12:01:07.862447+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T12:01:07.154131+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T12:01:07.008574+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-19T12:01:05.878382+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "ai health: groq ok (openai/gpt-oss-120b)",
-      "created_at": "2026-12-19T12:01:05.876676+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-      "created_at": "2026-12-19T12:01:05.526890+00:00",
       "card": ""
     }
   ]
