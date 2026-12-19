@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T08:25:52.951908+00:00",
-  "last_run": "2026-12-19T08:18:22.918181+00:00",
-  "runs": 975,
+  "generated_at": "2026-12-19T08:40:51.710883+00:00",
+  "last_run": "2026-12-19T08:38:37.385462+00:00",
+  "runs": 976,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T14:34:00.546699+06:00",
         "2026-12-19T14:49:00.546699+06:00",
         "2026-12-19T15:04:00.546699+06:00",
         "2026-12-19T15:19:00.546699+06:00",
-        "2026-12-19T15:34:00.546699+06:00"
+        "2026-12-19T15:34:00.546699+06:00",
+        "2026-12-19T15:49:00.546699+06:00"
       ],
       "next_post_times": [
         "2026-12-19T16:03:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 10,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-19T14:40:51.538624+06:00",
         "2026-12-19T14:55:51.538624+06:00",
         "2026-12-19T15:10:51.538624+06:00",
         "2026-12-19T15:25:51.538624+06:00",
-        "2026-12-19T15:40:51.538624+06:00"
+        "2026-12-19T15:40:51.538624+06:00",
+        "2026-12-19T15:55:51.538624+06:00"
       ],
       "next_post_times": [
         "2026-12-19T15:59:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T08:18:22.920366+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T08:38:37.386609+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Epstein files",
     "Avengers: Doomsday reviews",
-    "Advent calendar days 18 and 19",
     "John Travolta's GQ photoshoot",
     "MLB bans Pride Night uniforms",
     "Trump administration moves to deport Somali refugees",
     "AI avatars of dead loved ones",
     "FAA pushes AI for air traffic control",
     "Hegseth misspeaks at Turning Point",
-    "Last sky photo in camera roll"
+    "Last sky photo in camera roll",
+    "Age and number of homes lived in"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T08:40:51.321030+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T08:40:51.319630+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T08:40:51.046622+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T08:38:37.387498+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T08:38:37.386615+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #976 started (--only blogger)",
+      "created_at": "2026-12-19T08:38:37.385483+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T08:25:52.954027+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Epstein files', 'Avengers: Doomsday reviews', 'Advent calendar days 18 and 19', \"John Travolta's GQ photoshoot\", 'MLB bans Pride Night uniforms']",
+      "created_at": "2026-12-19T08:25:52.947705+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'Rolling Stones Keith'",
       "created_at": "2026-12-19T08:24:40.447249+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Rolling Stones Keith'",
-      "created_at": "2026-12-19T08:24:40.318362+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rolling Stones' Keith Richards and Labour MP Ann C'): https://media.lovelyish.com/wp-content/uploads/2026/04/20-Stunning-Loose-Perm-for-Medium-Hair-Styles (page: https://flawlesshair.com/best-hairstyles-to-make-you-look-younger-and-stylish/ | 20 Stunning Loose P - the named person is not in the source page (keith, richard))",
-      "created_at": "2026-12-19T08:24:40.072826+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rolling Stones' Keith Richards and Labour MP Ann C'): https://i.pinimg.com/originals/f7/81/fc/f781fcf9a30ccf74c0d68efb76a11a6f.png (page: https://www.lovelyish.com/20-loose-perm-for-medium-hair/ | 50 Best Perm Hairstyles for Natural Looki - the named person is not in the source page (keith, richard))",
-      "created_at": "2026-12-19T08:24:40.071093+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rolling Stones' Keith Richards and Labour MP Ann C'): https://i.pinimg.com/originals/a9/3e/81/a93e81f8333d435151c7dbe29ee04905.jpg (page: https://ca.pinterest.com/pin/482940760059732187/ | 45 Gorgeous Perm Hair Ideas | Loose perm long hai - the named person is not in the source page (keith, richard))",
-      "created_at": "2026-12-19T08:24:40.069411+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rolling Stones' Keith Richards and Labour MP Ann C'): https://flawlesshair.com/wp-content/uploads/2025/03/Soft-Wave-Perm.jpg (page: https://www.pinterest.com/pin/471329917269927874/ | 30 Perm Hairstyles For Short Hair - the named person is not in the source page (keith, richard))",
-      "created_at": "2026-12-19T08:24:40.067781+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rolling Stones' Keith Richards and Labour MP Ann C'): https://pixabay.com/get/g55762caf5ad5d2c3427e0e5c850822ceca4e27a66d47ecb9e530d57220b0c6ac8fcd6bea1d4 (page: https://pixabay.com/photos/cutting-granite-stones-bending-work-8028375/ | cutting granite stones, be - the named person is not in the source page (keith, richard))",
-      "created_at": "2026-12-19T08:24:40.065954+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Rolling Stones Keith Richards Labour'",
-      "created_at": "2026-12-19T08:24:40.062763+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Rolling Stones Keith Richards Labour'",
-      "created_at": "2026-12-19T08:24:39.934109+00:00",
       "card": ""
     }
   ]
