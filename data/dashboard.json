@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T15:59:03.045657+00:00",
-  "last_run": "2026-12-19T15:52:23.125128+00:00",
-  "runs": 996,
+  "generated_at": "2026-12-19T16:06:13.218686+00:00",
+  "last_run": "2026-12-19T16:04:48.549950+00:00",
+  "runs": 997,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -110,11 +110,11 @@
         "2026-12-19T23:10:54.570607+06:00"
       ],
       "next_post_times": [
-        "2026-12-19T22:06:00+06:00",
         "2026-12-20T00:02:00+06:00",
         "2026-12-20T02:07:00+06:00",
         "2026-12-20T03:52:00+06:00",
-        "2026-12-20T05:57:00+06:00"
+        "2026-12-20T05:57:00+06:00",
+        "2026-12-20T08:03:00+06:00"
       ],
       "success": 23,
       "fail": 326,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T15:52:23.126558+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T16:04:48.550936+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Trump bypasses Congress on Israel arms",
-    "FAA pushes AI for air traffic control",
-    "Protests against ICE operations",
+    "TV characters to the rescue",
     "Epstein files",
     "UK PM proposes daily school PE",
+    "FAA pushes AI for air traffic control",
+    "Hegseth misspeaks at Turning Point",
     "MLB bans Pride Night uniforms",
     "Avengers: Doomsday reviews",
     "2026 year in review",
-    "Last sky photo in camera roll",
-    "Dune: Part Three hits theaters"
+    "Last sky photo in camera roll"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T16:06:12.998480+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T16:06:12.996997+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T16:06:12.720098+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T16:04:48.551569+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T16:04:48.550942+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #997 started (--only blogger)",
+      "created_at": "2026-12-19T16:04:48.549975+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T15:59:03.048270+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump bypasses Congress on Israel arms', 'FAA pushes AI for air traffic control', 'Protests against ICE operations', 'Epstein files', 'UK PM proposes daily school PE']",
+      "created_at": "2026-12-19T15:59:03.041902+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'EXCLUSIVE: US Senate will probe how Trump took US '): https://static.vecteezy.com/system/resources/previews/026/516/067/original/glossy-exclusive-stamp-ex (page: https://www.vecteezy.com/vector-art/26516063-glossy-exclusive-stamp-exclusive-label-exclusive-icon-v - only 1 of 11 key entities in the source page)",
       "created_at": "2026-12-19T15:57:24.879864+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'EXCLUSIVE: US Senate will probe how Trump took US '): https://pixabay.com/get/ged60873c8d682ed5f645fb4746547696a2ba99f9d6fcac932db3efb87fac9ed344052bed503 (page: https://pixabay.com/photos/capitol-building-architecture-usa-516065/ | capitol, us-capitol, washingt - only 1 of 11 key entities in the source page)",
-      "created_at": "2026-12-19T15:57:24.878701+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'EXCLUSIVE US Senate'",
-      "created_at": "2026-12-19T15:57:24.872700+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'EXCLUSIVE US Senate'",
-      "created_at": "2026-12-19T15:57:24.700914+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'EXCLUSIVE US Senate'",
-      "created_at": "2026-12-19T15:57:24.489220+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock page host (depositphotos.com)): https://static.vecteezy.com/system/resources/previews/019/902/136/large_2x/exclusive-ribbon-banner-e",
-      "created_at": "2026-12-19T15:57:24.361839+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://static.vecteezy.com/system/resources/previews/019/902/136/large_2x/exclusive-ribbon-banner-exclusive-ribbon-icon-exclusive-illus-traction-vect REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-19T15:57:24.359070+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock host (www.shutterstock.com)): https://www.shutterstock.com/shutterstock/photos/360481895/display_1500/stock-vector-exclusive-limit",
-      "created_at": "2026-12-19T15:57:24.350272+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.shutterstock.com/shutterstock/photos/360481895/display_1500/stock-vector-exclusive-limited-edition-golden-retro-label-vector-illustration- REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-19T15:57:24.349112+00:00",
       "card": ""
     }
   ]
