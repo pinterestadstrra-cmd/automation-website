@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T20:35:13.273321+00:00",
-  "last_run": "2026-12-19T20:32:45.107009+00:00",
-  "runs": 1011,
+  "generated_at": "2026-12-19T20:36:50.405338+00:00",
+  "last_run": "2026-12-19T20:35:48.956628+00:00",
+  "runs": 1012,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T20:32:45.108874+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T20:35:48.979150+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T20:36:50.258166+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T20:36:50.255420+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T20:36:49.946219+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T20:35:48.980790+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T20:35:48.979160+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1012 started (--only blogger)",
+      "created_at": "2026-12-19T20:35:48.956651+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T20:35:13.275457+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Epstein files', 'JD Vance urges more babies', 'Calls to impeach Trump', 'Trump bypasses Congress on Israel arms', 'Gen Z drives physical media comeback']",
+      "created_at": "2026-12-19T20:35:13.269378+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-19T20:35:04.427967+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T20:35:04.257419+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T20:35:04.093118+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T20:35:03.274955+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T20:35:02.866469+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T20:35:02.730373+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T20:35:01.799141+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-19T20:35:00.271572+00:00",
-      "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'EXCLUSIVE: US Senate will probe how Trump took US to war in ' for card 'Marko XD' (queue now 2)",
-      "created_at": "2026-12-19T20:35:00.268630+00:00",
       "card": ""
     }
   ]
