@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T21:44:29.387730+00:00",
-  "last_run": "2026-12-19T21:40:38.491587+00:00",
-  "runs": 1015,
+  "generated_at": "2026-12-19T21:59:15.126271+00:00",
+  "last_run": "2026-12-19T21:59:13.514647+00:00",
+  "runs": 1016,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 30,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T03:55:44.484233+06:00",
         "2026-12-20T04:10:44.484233+06:00",
         "2026-12-20T04:25:44.484233+06:00",
         "2026-12-20T04:40:44.484233+06:00",
-        "2026-12-20T04:55:44.484233+06:00"
+        "2026-12-20T04:55:44.484233+06:00",
+        "2026-12-20T05:10:44.484233+06:00"
       ],
       "next_post_times": [
-        "2026-12-20T03:52:00+06:00",
         "2026-12-20T05:57:00+06:00",
         "2026-12-20T08:03:00+06:00",
         "2026-12-20T10:08:00+06:00",
-        "2026-12-20T11:53:00+06:00"
+        "2026-12-20T11:53:00+06:00",
+        "2026-12-20T13:58:00+06:00"
       ],
       "success": 23,
       "fail": 336,
@@ -175,11 +175,11 @@
       "runs_today": 30,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T03:55:47.131002+06:00",
         "2026-12-20T04:10:47.131002+06:00",
         "2026-12-20T04:25:47.131002+06:00",
         "2026-12-20T04:40:47.131002+06:00",
-        "2026-12-20T04:55:47.131002+06:00"
+        "2026-12-20T04:55:47.131002+06:00",
+        "2026-12-20T05:10:47.131002+06:00"
       ],
       "next_post_times": [
         "2026-12-20T04:09:00+06:00",
@@ -254,11 +254,11 @@
         "2026-12-20T04:59:29.263280+06:00"
       ],
       "next_post_times": [
-        "2026-12-20T03:48:00+06:00",
         "2026-12-20T07:52:00+06:00",
         "2026-12-20T11:56:00+06:00",
         "2026-12-20T16:29:00+06:00",
-        "2026-12-20T19:32:00+06:00"
+        "2026-12-20T19:32:00+06:00",
+        "2026-12-20T23:34:00+06:00"
       ],
       "success": 54,
       "fail": 299,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T21:40:38.493741+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T21:59:13.516289+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Vance's 1945 communism claim",
     "Gen Z drives physical media comeback",
-    "Protests against ICE operations",
     "Epstein files",
+    "Trump bypasses Congress on Israel arms",
     "Serbia Prva Iskra plant explosions",
     "Avengers: Doomsday reviews",
     "TV characters to the rescue",
     "Tennessee vs. Iowa",
     "Dune: Part Three hits theaters",
-    "MLB bans Pride Night uniforms"
+    "Home Christmas tree decorating"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T21:59:14.872349+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T21:59:14.870492+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T21:59:14.568236+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T21:59:13.517558+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T21:59:13.516299+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1016 started (--only blogger)",
+      "created_at": "2026-12-19T21:59:13.514671+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T21:44:29.389788+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Vance's 1945 communism claim\", 'Gen Z drives physical media comeback', 'Protests against ICE operations', 'Epstein files', 'Serbia Prva Iskra plant explosions']",
+      "created_at": "2026-12-19T21:44:29.383683+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'TPUSA crowd roars'",
       "created_at": "2026-12-19T21:42:06.942896+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'TPUSA crowd roars'",
-      "created_at": "2026-12-19T21:42:06.783062+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'TPUSA crowd roars'",
-      "created_at": "2026-12-19T21:42:06.545375+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'TPUSA crowd roars as ex-Trump aide John McEntee bl'): https://lyricstranslate.com/files/tate_mcrae_press_photo_credit_alvaro_beamud_cortes_m.jpg (page: https://www.hola.com/us/entertainment/20250410825798/tate-mcrae-bad-bunny-and-rosalia-collab/ | Tate - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-19T21:42:06.393379+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'TPUSA crowd roars as ex-Trump aide John McEntee bl'): https://www.billboard.com/wp-content/uploads/2023/11/EMBARGOED-BBMA-2023-02-Tate-McRae-2023-billboar (page: https://lyricstranslate.com/en/tate-mcrae-trying-shoes-lyrics | Tate McRae's 'Greedy' Lyrics - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-19T21:42:06.391305+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'TPUSA crowd roars as ex-Trump aide John McEntee bl'): https://www.nbc.com/sites/nbcblog/files/2025/02/ate.jpg (page: https://www.billboard.com/music/lyrics/tate-mcrae-greedy-lyrics-1235551793/ - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-19T21:42:06.388713+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'TPUSA crowd roars as ex-Trump aide John McEntee bl'): https://i8.amplience.net/i/naras/Tate_McRae_Press_Photo_Credit_Alvaro_Beamud_Cortes.jpg (page: https://www.nbc.com/nbc-insider/tate-mcrae-its-ok-im-ok-lyrics-meaning-about - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-19T21:42:06.386649+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'TPUSA crowd roars as ex-Trump aide John McEntee bl'): https://pixabay.com/get/g338292795bd2491cb50069faa549e360440f6f5c0e4fc2334f113e5ecc95912b74d0d17f1ff (page: https://pixabay.com/photos/trump-president-usa-america-flag-2546104/ | donald-trump, trump, presiden - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-19T21:42:06.384431+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'TPUSA crowd roars ex Trump'",
-      "created_at": "2026-12-19T21:42:06.380868+00:00",
       "card": ""
     }
   ]
