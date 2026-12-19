@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 997,
-  "last_run": "2026-12-19T16:04:48.549950+00:00",
+  "runs": 998,
+  "last_run": "2026-12-19T16:30:26.885659+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 326,
+      "fail": 327,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-19T15:55:54.570605+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-19T16:30:33.916681+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 320,
+      "fail": 321,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-19T15:55:57.286468+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-19T16:30:35.813972+00:00"
     },
     "bbk177944": {
       "success": 47,
-      "fail": 296,
+      "fail": 297,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-19T15:59:02.875255+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-19T16:30:38.351491+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-19T15:55:54.570607+00:00",
+    "Marko XD": "2026-12-19T16:30:33.916683+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-19T15:55:57.286470+00:00",
-    "bbk177944": "2026-12-19T15:59:02.875259+00:00"
+    "Ethan Mendoza": "2026-12-19T16:30:35.813975+00:00",
+    "bbk177944": "2026-12-19T16:30:38.351493+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-19",
-      "count": 20
+      "count": 21
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-19",
-      "count": 20
+      "count": 21
     },
     "bbk177944": {
       "date": "2026-12-19",
-      "count": 20
+      "count": 21
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-19T16:04:48.550936+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-19T16:30:26.886707+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 118,
+      "fails": 119,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 61,
+      "fails": 62,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 32,
+      "fails": 33,
       "next_retry": ""
     }
   },
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "USA political news",
-        "headline": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event - The New York Times",
-        "photo_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18pol-tpusa-speed-dating-04-zlpb/18pol-tpusa-speed-dating-04-zlpb-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
-        "photo_source": "bing-images",
-        "photo_alt": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event - The New York Times",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbnVEOW94UlNkdmJQbFNuc3FaWS1ua2VlN1EzV1FCX1lnT2tfeDBNSUk1Y1FVVkVkVWlMT0VuQmR6RkNEejZWNjN1V0Z1eGZiakdqVzgtczV4MUF3OVZqTThlb3RhbkFMMnJBbFRUZHVrM2RGczlqUkdDcGxLbC1wSjIzZnp4ZTd3Y0E?oc=5",
-        "hook": "Forget the apps—college kids are now hunting for ring-bearers at TPUSA conventions?! 💍 Wild NYT read on the latest way Gen Z is trying to lock it down.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T14:05:23.825779+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
-        "photo_url": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/a583b006-0e4e-4ec1-81e0-7bd1a8451c1d.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
-        "hook": "WHOA. Iran's President just dropped a massive bombshell—accusing the US of trying to force total surrender through pure economic warfare. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T15:55:49.825575+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,19 +765,35 @@
         "strict_photo": true,
         "prepared_at": "2026-12-19T15:58:58.788688+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "USA political news",
+        "headline": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event - The New York Times",
+        "photo_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18pol-tpusa-speed-dating-04-zlpb/18pol-tpusa-speed-dating-04-zlpb-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+        "photo_source": "bing-images",
+        "photo_alt": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event - The New York Times",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbnVEOW94UlNkdmJQbFNuc3FaWS1ua2VlN1EzV1FCX1lnT2tfeDBNSUk1Y1FVVkVkVWlMT0VuQmR6RkNEejZWNjN1V0Z1eGZiakdqVzgtczV4MUF3OVZqTThlb3RhbkFMMnJBbFRUZHVrM2RGczlqUkdDcGxLbC1wSjIzZnp4ZTd3Y0E?oc=5",
+        "hook": "Forget the apps—college kids are now hunting for ring-bearers at TPUSA conventions?! 💍 Wild NYT read on the latest way Gen Z is trying to lock it down.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T14:05:23.825779+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
+        "photo_url": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/a583b006-0e4e-4ec1-81e0-7bd1a8451c1d.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Pezeshkian says US seeking surrender via economic pressure - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
+        "hook": "WHOA. Iran's President just dropped a massive bombshell—accusing the US of trying to force total surrender through pure economic warfare. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T15:55:49.825575+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "google_images": {
       "success": 3510,
       "failures": 0,
@@ -811,26 +801,6 @@
       "last_error": "",
       "last_success": "2026-12-19T15:57:25.133692+00:00",
       "last_check": "2026-12-19T15:57:25.133707+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "og_image": {
-      "success": 16,
-      "failures": 35,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T02:38:26.417717+00:00",
-      "last_check": "2026-12-19T10:51:48.456333+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "bing": {
-      "success": 3509,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-19T15:57:25.252762+00:00",
-      "last_check": "2026-12-19T15:57:25.252779+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -843,16 +813,6 @@
       "last_check": "2026-12-19T15:57:22.623358+00:00",
       "disabled_until": "2026-12-20T04:41:21.339070+00:00",
       "status": "down"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "openverse": {
       "success": 2698,
@@ -874,6 +834,26 @@
       "disabled_until": "2026-12-19T17:52:09.436622+00:00",
       "status": "down"
     },
+    "og_image": {
+      "success": 16,
+      "failures": 35,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T02:38:26.417717+00:00",
+      "last_check": "2026-12-19T10:51:48.456333+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "pixabay": {
       "success": 3445,
       "failures": 229,
@@ -883,6 +863,26 @@
       "last_check": "2026-12-19T15:57:24.984234+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "bing": {
+      "success": 3509,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-19T15:57:25.252762+00:00",
+      "last_check": "2026-12-19T15:57:25.252779+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
