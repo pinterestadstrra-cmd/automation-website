@@ -1,6 +1,90 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-19T02:38:27.206664+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-19T02:38:27.205647+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-19T02:38:27.204565+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-19T02:38:27.203509+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-19T02:38:27.202530+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-19T02:38:27.201634+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-19T02:38:27.200640+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-19T02:38:27.199688+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-19T02:38:27.198647+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-19T02:38:27.183320+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-19T02:38:26.847185+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-19T02:38:26.475807+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-19T02:38:26.417734+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-19T02:38:25.690721+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-19T02:29:17.580582+00:00",
     "card": ""
@@ -2913,90 +2997,6 @@
     "level": "info",
     "message": "pixabay: 0 result(s) for 'IRGC'",
     "created_at": "2026-12-19T01:06:32.236282+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Iran war updates: IRGC says 2 tankers on fire in H' - trying entity search 'IRGC'",
-    "created_at": "2026-12-19T01:06:32.035043+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1075051358/vector/map-of-iran-vector.jpg?s=1024x1024&w=gi&k=20&c=bQ",
-    "created_at": "2026-12-19T01:06:32.033741+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1075051358/vector/map-of-iran-vector.jpg?s=1024x1024&w=gi&k=20&c=bQE1gdsPteOBWWEVBU8LRhM0cN9IdUmjG1vpiOVXAtw= REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-19T01:06:32.032497+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.gettyimages.com)): https://www.mapsofindia.com/world-map/iran/iran-states-and-capital-map.jpg",
-    "created_at": "2026-12-19T01:06:32.031137+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.mapsofindia.com/world-map/iran/iran-states-and-capital-map.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-19T01:06:32.029929+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
-    "created_at": "2026-12-19T01:06:32.028338+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-vector-map-of-iran-with-administrative-regions-mai REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-19T01:06:32.027020+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war updates: IRGC says 2 tankers on fire in H'): https://cdn.britannica.com/67/183667-004-9898273E/World-Data-Locator-Map-Iran.jpg (page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | Iran - Mountains, Plateau - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-19T01:06:32.025322+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war updates: IRGC says 2 tankers on fire in H'): https://pixabay.com/get/g9f0c400f21e91bdeb4ba5847c544e5f5a363a71ff351c8d661ebcb26b5ba02c5c4a5217b55e (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-19T01:06:32.023988+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Iran war updates'",
-    "created_at": "2026-12-19T01:06:32.021441+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Iran war updates'",
-    "created_at": "2026-12-19T01:06:31.835467+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Iran war updates'",
-    "created_at": "2026-12-19T01:06:31.699066+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1075051358/vector/map-of-iran-vector.jpg?s=1024x1024&w=gi&k=20&c=bQ",
-    "created_at": "2026-12-19T01:06:31.485701+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1075051358/vector/map-of-iran-vector.jpg?s=1024x1024&w=gi&k=20&c=bQE1gdsPteOBWWEVBU8LRhM0cN9IdUmjG1vpiOVXAtw= REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-19T01:06:31.484589+00:00",
     "card": ""
   }
 ]
