@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1012,
-  "last_run": "2026-12-19T20:35:48.956628+00:00",
+  "runs": 1013,
+  "last_run": "2026-12-19T21:08:04.027483+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 334,
+      "fail": 335,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T20:35:05.600668+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-19T21:08:55.778818+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 28,
-      "fail": 324,
+      "fail": 325,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T20:35:10.194748+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-19T21:08:58.763246+00:00"
     },
     "bbk177944": {
-      "success": 52,
+      "success": 53,
       "fail": 299,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-19T20:35:13.072615+00:00"
+      "last_run": "2026-12-19T21:09:00.846714+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-19T20:35:05.600672+00:00",
+    "Marko XD": "2026-12-19T21:08:55.778822+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-19T20:35:10.194755+00:00",
-    "bbk177944": "2026-12-19T20:35:13.072619+00:00"
+    "Ethan Mendoza": "2026-12-19T21:08:58.763250+00:00",
+    "bbk177944": "2026-12-19T21:09:00.846717+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-19",
-      "count": 28
+      "count": 29
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-19",
-      "count": 28
+      "count": 29
     },
     "bbk177944": {
       "date": "2026-12-19",
-      "count": 28
+      "count": 29
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-19T20:35:48.979150+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-19T21:08:04.029137+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,12 +646,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 126,
+      "fails": 127,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 1,
-      "next_retry": "2026-12-19T21:05:10.193133+00:00"
+      "fails": 2,
+      "next_retry": "2026-12-19T21:38:58.761964+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -764,6 +764,16 @@
     ]
   },
   "photo_sources": {
+    "article_images": {
+      "success": 16,
+      "failures": 1005,
+      "consecutive": 43,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-19T02:38:26.475793+00:00",
+      "last_check": "2026-12-19T20:32:48.192969+00:00",
+      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
+      "status": "down"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -774,24 +784,14 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 3472,
-      "failures": 230,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-19T20:32:56.305754+00:00",
-      "last_check": "2026-12-19T20:32:56.305770+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
+    "og_image": {
       "success": 16,
-      "failures": 1005,
-      "consecutive": 43,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-19T02:38:26.475793+00:00",
-      "last_check": "2026-12-19T20:32:48.192969+00:00",
-      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
+      "failures": 35,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T02:38:26.417717+00:00",
+      "last_check": "2026-12-19T10:51:48.456333+00:00",
+      "disabled_until": "",
       "status": "down"
     },
     "bing": {
@@ -814,16 +814,6 @@
       "disabled_until": "",
       "status": "up"
     },
-    "og_image": {
-      "success": 16,
-      "failures": 35,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T02:38:26.417717+00:00",
-      "last_check": "2026-12-19T10:51:48.456333+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
     "openverse": {
       "success": 2698,
       "failures": 42,
@@ -834,16 +824,6 @@
       "disabled_until": "2026-12-20T05:59:43.889854+00:00",
       "status": "disabled"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "wikimedia": {
       "success": 77,
       "failures": 73,
@@ -853,6 +833,26 @@
       "last_check": "2026-12-19T19:25:45.665399+00:00",
       "disabled_until": "2026-12-20T19:25:45.665414+00:00",
       "status": "disabled"
+    },
+    "pixabay": {
+      "success": 3472,
+      "failures": 230,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-19T20:32:56.305754+00:00",
+      "last_check": "2026-12-19T20:32:56.305770+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
