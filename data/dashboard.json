@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T06:46:33.872661+00:00",
-  "last_run": "2026-12-19T06:45:30.809007+00:00",
-  "runs": 971,
+  "generated_at": "2026-12-19T06:47:51.131570+00:00",
+  "last_run": "2026-12-19T06:47:49.365566+00:00",
+  "runs": 972,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-19T06:45:30.811914+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-19T06:47:49.366907+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-19T06:47:50.829186+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-19T06:47:50.827536+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-19T06:47:50.473825+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-19T06:47:49.367935+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-19T06:47:49.366917+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #972 started (--only blogger)",
+      "created_at": "2026-12-19T06:47:49.365591+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-19T06:46:33.874949+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Epstein files', 'Trump administration moves to deport Somali refugees', 'Avengers: Doomsday reviews', \"John Travolta's GQ photoshoot\", 'MLB bans Pride Night uniforms']",
+      "created_at": "2026-12-19T06:46:33.868547+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
       "created_at": "2026-12-19T06:03:32.956239+00:00",
       "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "card 'bbk177944': Bluesky account bbk177944.bsky.social looks blocked/suspended - login refused",
-      "created_at": "2026-12-19T06:03:32.955581+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T06:03:32.954861+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: published 800x420 (ratio 1.90) - unchanged",
-      "created_at": "2026-12-19T06:03:32.791919+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepare_bsky_image: original 800x420 (ratio 1.90) - kept, no crop",
-      "created_at": "2026-12-19T06:03:32.791302+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': posted from ready queue - 'Iran war updates: IRGC says 2 tankers on fire in Hormuz, Hou'",
-      "created_at": "2026-12-19T06:03:32.790382+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': settings type=bluesky_post posts/day=6 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=30m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-19T06:03:32.731992+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-      "created_at": "2026-12-19T06:03:32.731235+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-19T06:03:32.730456+00:00",
-      "card": ""
     }
   ]
 }
