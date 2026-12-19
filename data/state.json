@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1010,
-  "last_run": "2026-12-19T20:02:20.715911+00:00",
+  "runs": 1011,
+  "last_run": "2026-12-19T20:32:45.107009+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 333,
+      "fail": 334,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T19:58:06.596918+00:00"
+      "last_run": "2026-12-19T20:35:05.600668+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 28,
-      "fail": 323,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-19T20:00:26.776833+00:00"
+      "fail": 324,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-19T20:35:10.194748+00:00"
     },
     "bbk177944": {
-      "success": 51,
+      "success": 52,
       "fail": 299,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-19T20:00:28.573917+00:00"
+      "last_run": "2026-12-19T20:35:13.072615+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-19T19:58:06.596926+00:00",
+    "Marko XD": "2026-12-19T20:35:05.600672+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-19T20:00:26.776837+00:00",
-    "bbk177944": "2026-12-19T20:00:28.573922+00:00"
+    "Ethan Mendoza": "2026-12-19T20:35:10.194755+00:00",
+    "bbk177944": "2026-12-19T20:35:13.072619+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-19",
-      "count": 27
+      "count": 28
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-19",
-      "count": 27
+      "count": 28
     },
     "bbk177944": {
       "date": "2026-12-19",
-      "count": 27
+      "count": 28
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-19T20:02:20.717540+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-19T20:32:45.108874+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,8 +646,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 125,
+      "fails": 126,
       "next_retry": ""
+    },
+    "Ethan Mendoza": {
+      "fails": 1,
+      "next_retry": "2026-12-19T21:05:10.193133+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -706,6 +710,32 @@
     }
   },
   "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times",
+        "photo_url": "https://d.ibtimes.com/en/full/4653575/vladimir-putin.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2tGZTJwZHhXUHIzUFR5NEFIV1dkQUlob2RRNFdEVEJabjQ4T3hoSGFBN2dYbTNvQ2k4azh4c2s0UjNHSkxUQUFCRllEalloMVA3VjBzZFN3akFmc2RPN3BQcUZnd1RZaUx0NTFtTFVkdXQ3c2J3NzQ0d2swNy1MLU5GQ2NrU3FEQ0N1T1pwdHB0SVhsVEI3Tk1hQ1pMT0kybjRybC1vSQ?oc=5",
+        "hook": "Wait, Putin is lying about how much territory he’s actually taking?! 🤯 The NYT just exposed the massive, staggering truth behind Russia's so-called \"gains\" in Ukraine. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T19:28:09.485745+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+        "photo_url": "https://images.inkl.com/s3/article/lead_image/24183480/president-donald-trump-white-house.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+        "hook": "This is actually happening. The US Senate is officially launching a probe into how Trump dragged the country to the brink of war with Iran. \n\nThis is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T20:35:00.268612+00:00"
+      }
+    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -731,54 +761,58 @@
         "strict_photo": true,
         "prepared_at": "2026-12-19T20:00:22.950593+00:00"
       }
-    ],
-    "Marko XD": [
-      {
-        "topic": "USA political news",
-        "headline": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1200/675/turning-point-signs.jpg?ve=1&tl=1",
-        "photo_source": "bing-images",
-        "photo_alt": "Turning Point USA",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
-        "hook": "Is Turning Point USA actually imploding right now?! This NYT deep dive is wild. 😳",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T17:08:05.041182+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times",
-        "photo_url": "https://d.ibtimes.com/en/full/4653575/vladimir-putin.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2tGZTJwZHhXUHIzUFR5NEFIV1dkQUlob2RRNFdEVEJabjQ4T3hoSGFBN2dYbTNvQ2k4azh4c2s0UjNHSkxUQUFCRllEalloMVA3VjBzZFN3akFmc2RPN3BQcUZnd1RZaUx0NTFtTFVkdXQ3c2J3NzQ0d2swNy1MLU5GQ2NrU3FEQ0N1T1pwdHB0SVhsVEI3Tk1hQ1pMT0kybjRybC1vSQ?oc=5",
-        "hook": "Wait, Putin is lying about how much territory he’s actually taking?! 🤯 The NYT just exposed the massive, staggering truth behind Russia's so-called \"gains\" in Ukraine. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T19:28:09.485745+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "pexels": {
+    "unsplash": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
+    "pixabay": {
+      "success": 3472,
+      "failures": 230,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-19T20:32:56.305754+00:00",
+      "last_check": "2026-12-19T20:32:56.305770+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "article_images": {
       "success": 16,
-      "failures": 1004,
-      "consecutive": 42,
+      "failures": 1005,
+      "consecutive": 43,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-19T02:38:26.475793+00:00",
-      "last_check": "2026-12-19T19:58:38.983993+00:00",
+      "last_check": "2026-12-19T20:32:48.192969+00:00",
       "disabled_until": "2026-12-20T04:41:21.339070+00:00",
       "status": "down"
+    },
+    "bing": {
+      "success": 3537,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-19T20:32:56.692250+00:00",
+      "last_check": "2026-12-19T20:32:56.692269+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 3538,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-19T20:32:56.485940+00:00",
+      "last_check": "2026-12-19T20:32:56.485957+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "og_image": {
       "success": 16,
@@ -790,13 +824,23 @@
       "disabled_until": "",
       "status": "down"
     },
-    "unsplash": {
+    "openverse": {
+      "success": 2698,
+      "failures": 42,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T04:46:45.825089+00:00",
+      "last_check": "2026-12-19T05:59:43.889847+00:00",
+      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
+      "status": "disabled"
+    },
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
@@ -808,46 +852,6 @@
       "last_success": "2026-12-17T15:23:45.540062+00:00",
       "last_check": "2026-12-19T19:25:45.665399+00:00",
       "disabled_until": "2026-12-20T19:25:45.665414+00:00",
-      "status": "disabled"
-    },
-    "bing": {
-      "success": 3531,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-19T19:58:42.194114+00:00",
-      "last_check": "2026-12-19T19:58:42.194134+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 3466,
-      "failures": 230,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-19T19:58:41.795216+00:00",
-      "last_check": "2026-12-19T19:58:41.795231+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 3532,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-19T19:58:41.973366+00:00",
-      "last_check": "2026-12-19T19:58:41.973380+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2698,
-      "failures": 42,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T04:46:45.825089+00:00",
-      "last_check": "2026-12-19T05:59:43.889847+00:00",
-      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
       "status": "disabled"
     }
   },
