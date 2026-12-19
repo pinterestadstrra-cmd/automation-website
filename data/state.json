@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 958,
-  "last_run": "2026-12-19T00:53:33.145580+00:00",
+  "last_run": "2026-12-19T00:53:12.035352+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 303,
+      "fail": 304,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T23:58:23.889742+00:00"
+      "last_run": "2026-12-19T00:57:43.999130+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 24,
-      "fail": 297,
+      "fail": 298,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T23:58:24.820111+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-19T01:09:16.035022+00:00"
     },
     "bbk177944": {
       "success": 47,
-      "fail": 273,
+      "fail": 274,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-18T23:58:26.188940+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-19T01:09:18.599282+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-18T23:58:23.889745+00:00",
+    "Marko XD": "2026-12-19T00:57:43.999133+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-18T23:58:24.820114+00:00",
-    "bbk177944": "2026-12-18T23:58:26.188942+00:00"
+    "Ethan Mendoza": "2026-12-19T01:09:16.035025+00:00",
+    "bbk177944": "2026-12-19T01:09:18.599285+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-19T00:53:33.147067+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-19T00:53:12.037493+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 95,
+      "fails": 96,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 38,
+      "fails": 39,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
@@ -717,18 +717,6 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: IRGC says tanker explodes in Hormuz, Houthis attack Jazan - Al Jazeera",
-        "photo_url": "https://i.abcnewsfe.com/a/aeb373d1-a647-48b0-b607-327b5265b585/iran-1-ap-gmh-260312_1773321900813_hpMain.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: IRGC says tanker explodes in Hormuz, Houthis attack Jazan - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmONIBxAFBVV95cUxQbTRCZHN1ck5xWWpac0pBSkxBb1cwdzlZdTVCWllLX0M0a0pLbmhQZ1dTVmVSQjlWME9aYXVZTFMwM1ozWWlDQnJsc2YtZmplQzZmR2xIQVV1d2NJU1EyMGU2UGJUdDJ1TTYwXzNjTi1WT0l3SGltQW1SelpON0FNMzZYY0ZxNi1uMHd5NXNsSnZDbzVIcWZWeEZrdTY1VjdsTkt3UjJ2cmphWHUtQlY3ZkF3cWR5NEMtTE1CRElseDF5UWVt?oc=5",
-        "hook": "According to Al Jazeera, Iran’s Revolutionary Guard reports an oil tanker",
-        "strict_photo": true,
-        "prepared_at": "2026-12-18T20:58:46.802614+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera",
         "photo_url": "https://i.abcnewsfe.com/a/d765c8c6-64f4-4a56-ae48-958541b09b59/Putin-DB-261209_1796820662007_hpMain.jpg",
         "photo_source": "bing-images",
@@ -738,6 +726,18 @@
         "hook": "He literally just defended the war... and Ukraine didn't wait a second to make him pay for it. 💥",
         "strict_photo": true,
         "prepared_at": "2026-12-18T22:13:29.030508+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine strikes key bridge that connects Russia with Crimea - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/gf43636e4266ecda45ce5a61e8197b6ab51269caf385bb2dd69dfb45a7d27a204923cb0a1a6056a105110bd58d48e44e9acbe6e50e873b66eea8e0f5a270441d8_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "sea, coast, cliff, bay, cape, shore, water, landscape, seascape, panorama, summer, sky, cloud, rock, mountain, travel, vacation, nature, yacht, crimea",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
+        "hook": "WHOA. Ukraine just hit the main bridge connecting Russia to Crimea! 💥 This is massive. Details are coming in fast—you need to see this right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T00:57:40.293925+00:00"
       }
     ],
     "bbk177944": [
@@ -769,50 +769,40 @@
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "The chewed-up, World War I battlefield-looking turf certainly stole the show at the Boca Raton Bowl - Fox News",
-        "photo_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/boca-raton-bowl-turf.png?ve=1&tl=1",
+        "headline": "Drones hit three ships off Romania, leaving one captain missing - Al Jazeera",
+        "photo_url": "https://www.worldtravelguide.net/wp-content/uploads/2017/03/shu-Romania-Transylvania-Peles-494393290-1440x823.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "The chewed-up, World War I battlefield-looking turf certainly stole the show at the Boca Raton Bowl - Fox News",
+        "photo_alt": "Romania",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG1WYWcyZVJpZjVIdE1qRFZzSjJ2REhFUFZIQkRySC1WOE5nMkIyeHlpSGYzbmNWUXRXOG5IYXlxUGctTlZpd2FkNmlHV3ZIM0ZZVkNmZVpTZ0lJRmFvUEszSDdZdnVPTkJaZDh4NDdTcnJldlZJS3RlRmxQTVpYejRTQ09YSzRPTUdnQ2hhWW1yV0Y5d0hEQWtzRWoyQUNuRzdOdklLVzNkOVBtTUNKcVpB?oc=5",
-        "hook": "Are you seeing this?! The turf at the Boca Raton Bowl is getting completely shredded",
+        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
+        "hook": "Wait, WHAT?! Drones just struck THREE ships right off the coast of Romania, and a captain is missing?! This is escalating way too fast. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-18T20:59:58.268916+00:00"
+        "prepared_at": "2026-12-19T01:06:28.129609+00:00"
       },
       {
         "topic": "war news",
-        "headline": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
-        "photo_url": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/Offered_252-768x513.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
+        "headline": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g9af6790b674e15e2882ba3144e65422242b1127df7d0bf06541f36d2c5768bc020a08fab9f3b83ce2b54b633723e23a8b608351aae8ba821186e8895a4564430_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-        "hook": "They thought they were signing up for regular jobs abroad. Instead, they were handed a gun and sent straight to the front lines in Russia. This investigation is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
+        "hook": "Tehran is pointing the finger at the US, claiming American weapons are flooding in to arm dissidents—and they just seized a stash. This is escalating FAST.",
         "strict_photo": true,
-        "prepared_at": "2026-12-18T21:32:49.807480+00:00"
+        "prepared_at": "2026-12-19T01:09:12.048366+00:00"
       }
     ]
   },
   "photo_sources": {
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 3314,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-18T22:57:23.088690+00:00",
-      "last_check": "2026-12-18T22:57:23.088706+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "og_image": {
+      "success": 15,
+      "failures": 33,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-18T02:41:27.480258+00:00",
+      "last_check": "2026-12-18T15:57:06.736541+00:00",
+      "disabled_until": "2026-12-19T15:57:06.736558+00:00",
+      "status": "disabled"
     },
     "wikimedia": {
       "success": 77,
@@ -824,6 +814,66 @@
       "disabled_until": "2026-12-19T17:52:09.436622+00:00",
       "status": "disabled"
     },
+    "google_images": {
+      "success": 3340,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-19T01:06:38.923785+00:00",
+      "last_check": "2026-12-19T01:06:38.923794+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 3272,
+      "failures": 214,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-19T01:06:38.785868+00:00",
+      "last_check": "2026-12-19T01:06:38.785882+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2681,
+      "failures": 39,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T00:54:32.550889+00:00",
+      "last_check": "2026-12-19T00:57:50.750117+00:00",
+      "disabled_until": "2026-12-20T00:57:50.750131+00:00",
+      "status": "disabled"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 15,
+      "failures": 957,
+      "consecutive": 55,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-18T02:41:27.532354+00:00",
+      "last_check": "2026-12-19T01:06:37.426929+00:00",
+      "disabled_until": "2026-12-19T05:08:42.189142+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 3339,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-19T01:06:39.113402+00:00",
+      "last_check": "2026-12-19T01:06:39.113414+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -833,56 +883,6 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
-    },
-    "og_image": {
-      "success": 15,
-      "failures": 33,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-18T02:41:27.480258+00:00",
-      "last_check": "2026-12-18T15:57:06.736541+00:00",
-      "disabled_until": "2026-12-19T15:57:06.736558+00:00",
-      "status": "disabled"
-    },
-    "pixabay": {
-      "success": 3240,
-      "failures": 214,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-18T22:57:22.634528+00:00",
-      "last_check": "2026-12-18T22:57:22.634537+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 15,
-      "failures": 951,
-      "consecutive": 49,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-18T02:41:27.532354+00:00",
-      "last_check": "2026-12-18T22:56:46.283249+00:00",
-      "disabled_until": "2026-12-19T05:08:42.189142+00:00",
-      "status": "down"
-    },
-    "openverse": {
-      "success": 2671,
-      "failures": 36,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-18T22:57:22.892053+00:00",
-      "last_check": "2026-12-18T22:57:22.892069+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3313,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-18T22:57:23.306911+00:00",
-      "last_check": "2026-12-18T22:57:23.306927+00:00",
-      "disabled_until": "",
-      "status": "up"
     }
   },
   "posted_photo_urls": [
