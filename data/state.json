@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1024,
-  "last_run": "2026-12-19T23:55:18.561811+00:00",
+  "runs": 1025,
+  "last_run": "2026-12-20T00:10:42.758702+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 340,
+      "fail": 341,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-19T23:49:36.334675+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T00:11:47.901041+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 329,
+      "fail": 330,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T23:53:34.953518+00:00"
+      "last_run": "2026-12-20T00:11:49.578530+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 303,
+      "fail": 304,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-19T23:53:37.458845+00:00"
+      "last_run": "2026-12-20T00:11:52.584243+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-19T23:49:36.334678+00:00",
+    "Marko XD": "2026-12-20T00:11:47.901043+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-19T23:53:34.953524+00:00",
-    "bbk177944": "2026-12-19T23:53:37.458848+00:00"
+    "Ethan Mendoza": "2026-12-20T00:11:49.578532+00:00",
+    "bbk177944": "2026-12-20T00:11:52.584246+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-19",
-      "count": 34
+      "date": "2026-12-20",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-19",
-      "count": 34
+      "date": "2026-12-20",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-19",
-      "count": 34
+      "date": "2026-12-20",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-19T23:55:18.563861+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T00:10:42.759680+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 132,
+      "fails": 133,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 1,
-      "next_retry": "2026-12-20T00:23:34.952383+00:00"
+      "fails": 2,
+      "next_retry": "2026-12-20T00:41:49.577875+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage - The Guardian",
-        "photo_url": "https://www.travelandleisure.com/thmb/GSA4inEbHZSskoB-MjTmtRkjI98=/1800x0/filters:no_upscale():max_bytes(150000):strip_icc()/pigeon-point-tobago-CARIBBEACHES0721-dae12455e4ef49378f2386dd52f0c7fc.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Caribbean",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5",
-        "hook": "A crypto billionaire is literally trying to buy a Caribbean island to build his own sovereign state—and locals are calling it an act of war. This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T23:52:01.109428+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-        "photo_url": "https://www.chicagotribune.com/wp-content/uploads/2026/12/Trump_52778.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-        "hook": "Wait, the Senate is actually launching an inquiry into how Trump pushed us to the brink of war with Iran?! This is huge.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T23:53:32.027094+00:00"
-      }
-    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -764,6 +738,32 @@
         "hook": "The Red Sea is boiling over right now. Houthis just dropped a direct threat on Saudi ports after massive coalition airstrikes hit Ras Isa. This is escalating fast.",
         "strict_photo": true,
         "prepared_at": "2026-12-19T23:49:31.776190+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage - The Guardian",
+        "photo_url": "https://www.travelandleisure.com/thmb/GSA4inEbHZSskoB-MjTmtRkjI98=/1800x0/filters:no_upscale():max_bytes(150000):strip_icc()/pigeon-point-tobago-CARIBBEACHES0721-dae12455e4ef49378f2386dd52f0c7fc.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Caribbean",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5",
+        "hook": "A crypto billionaire is literally trying to buy a Caribbean island to build his own sovereign state—and locals are calling it an act of war. This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T23:52:01.109428+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+        "photo_url": "https://www.chicagotribune.com/wp-content/uploads/2026/12/Trump_52778.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+        "hook": "Wait, the Senate is actually launching an inquiry into how Trump pushed us to the brink of war with Iran?! This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T23:53:32.027094+00:00"
       }
     ],
     "bbk177944": [
@@ -794,16 +794,6 @@
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 16,
-      "failures": 36,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T02:38:26.417717+00:00",
-      "last_check": "2026-12-19T23:46:00.344128+00:00",
-      "disabled_until": "2026-12-20T23:46:00.344142+00:00",
-      "status": "disabled"
-    },
     "article_images": {
       "success": 16,
       "failures": 1011,
@@ -813,26 +803,6 @@
       "last_check": "2026-12-19T23:52:02.197607+00:00",
       "disabled_until": "2026-12-20T04:41:21.339070+00:00",
       "status": "down"
-    },
-    "pixabay": {
-      "success": 3495,
-      "failures": 232,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-19T23:52:09.727786+00:00",
-      "last_check": "2026-12-19T23:52:09.727796+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2698,
-      "failures": 42,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T04:46:45.825089+00:00",
-      "last_check": "2026-12-19T05:59:43.889847+00:00",
-      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
-      "status": "disabled"
     },
     "unsplash": {
       "success": 0,
@@ -854,16 +824,6 @@
       "disabled_until": "2026-12-20T19:25:45.665414+00:00",
       "status": "disabled"
     },
-    "bing": {
-      "success": 3562,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-19T23:52:10.120181+00:00",
-      "last_check": "2026-12-19T23:52:10.120189+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -873,6 +833,46 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "openverse": {
+      "success": 2698,
+      "failures": 42,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T04:46:45.825089+00:00",
+      "last_check": "2026-12-19T05:59:43.889847+00:00",
+      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
+      "status": "disabled"
+    },
+    "og_image": {
+      "success": 16,
+      "failures": 36,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T02:38:26.417717+00:00",
+      "last_check": "2026-12-19T23:46:00.344128+00:00",
+      "disabled_until": "2026-12-20T23:46:00.344142+00:00",
+      "status": "disabled"
+    },
+    "pixabay": {
+      "success": 3495,
+      "failures": 232,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-19T23:52:09.727786+00:00",
+      "last_check": "2026-12-19T23:52:09.727796+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 3562,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-19T23:52:10.120181+00:00",
+      "last_check": "2026-12-19T23:52:10.120189+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "google_images": {
       "success": 3563,
