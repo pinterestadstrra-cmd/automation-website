@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T22:32:08.358597+00:00",
-  "last_run": "2026-12-20T22:25:00.621518+00:00",
-  "runs": 1075,
+  "generated_at": "2026-12-20T22:43:56.898411+00:00",
+  "last_run": "2026-12-20T22:43:55.317469+00:00",
+  "runs": 1076,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 27,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T04:41:55.429224+06:00",
         "2026-12-21T04:56:55.429224+06:00",
         "2026-12-21T05:11:55.429224+06:00",
         "2026-12-21T05:26:55.429224+06:00",
-        "2026-12-21T05:41:55.429224+06:00"
+        "2026-12-21T05:41:55.429224+06:00",
+        "2026-12-21T05:56:55.429224+06:00"
       ],
       "next_post_times": [
         "2026-12-21T05:53:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 27,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T04:41:59.282927+06:00",
         "2026-12-21T04:56:59.282927+06:00",
         "2026-12-21T05:11:59.282927+06:00",
         "2026-12-21T05:26:59.282927+06:00",
-        "2026-12-21T05:41:59.282927+06:00"
+        "2026-12-21T05:41:59.282927+06:00",
+        "2026-12-21T05:56:59.282927+06:00"
       ],
       "next_post_times": [
         "2026-12-21T05:56:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T22:25:00.622964+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T22:43:55.319223+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Trump's classified election interference report",
-    "Calls to impeach Trump",
+    "Home Christmas tree decorating",
     "FDA approves bleach cancer trial",
     "Hbomberguy releases \"Adobe Must Die\"",
     "Netanyahu calls to topple Eisenkot",
+    "Epstein files disclosure",
     "Russia's war in Ukraine",
     "Avengers: Doomsday opening weekend",
     "2026 year in review",
-    "Dune: Part Three hits theaters",
-    "Home Christmas tree decorating"
+    "Grant cuts shrink cancer lab"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T22:43:56.794937+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T22:43:56.792857+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-20T22:43:56.388365+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T22:43:55.320389+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T22:43:55.319232+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1076 started (--only blogger)",
+      "created_at": "2026-12-20T22:43:55.317493+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T22:32:08.360557+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Trump's classified election interference report\", 'Calls to impeach Trump', 'FDA approves bleach cancer trial', 'Hbomberguy releases \"Adobe Must Die\"', 'Netanyahu calls to topple Eisenkot']",
+      "created_at": "2026-12-20T22:32:08.355477+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Ukraine war: latest strikes on Kerch Bridge 'compl'): https://printableshub.com/wp-content/uploads/2023/12/24-Unique-Male-Dog-Names-683x1024.jpg (page: https://stadiongucker.de/erling-haaland-song-lyrics/ | Ultimate List Of 500 Male Dog Names – Netzdot - only 0 of 12 key entities in the source page)",
       "created_at": "2026-12-20T22:29:53.451177+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war: latest strikes on Kerch Bridge 'compl'): https://i.pinimg.com/originals/c1/5a/7b/c15a7b6f8c458fe4198ef33b74c50fe0.jpg (page: https://www.netzdot.de/ultimate-list-of-500-male-dog-names/ | Hayal panosu için 640 fikir, 2025 | ha - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-20T22:29:53.450172+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war: latest strikes on Kerch Bridge 'compl'): https://7esl.com/wp-content/uploads/2020/02/Dog-names.jpg (page: https://www.pinterest.com/metinbingol65eh/hayal-panosu/ | Top 100 Male Dog Names English by lorenza  - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-20T22:29:53.449022+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war: latest strikes on Kerch Bridge 'completely halt'",
-      "created_at": "2026-12-20T22:29:53.384714+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war: latest strikes on Kerch Bridge 'completely halt'",
-      "created_at": "2026-12-20T22:29:53.265547+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Ukraine war: latest strikes on Kerch Bridge 'completely halt'",
-      "created_at": "2026-12-20T22:29:53.130551+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war: latest strikes on Kerch Bridge 'compl'): https://i.pinimg.com/736x/cf/f5/0e/cff50e739bad7e3d64f6c212cc6a92e1.jpg (page: https://www.pinterest.com/pin/426153183523577844/ | 45 Wholesome Pics Of Kittens Growing Into Cats,  - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-20T22:29:53.007791+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war: latest strikes on Kerch Bridge 'compl'): https://i.etsystatic.com/17927448/r/il/0d86b2/5712778798/il_1140xN.5712778798_jnzw.jpg (page: https://br.pinterest.com/pin/45-wholesome-pics-of-kittens-growing-into-cats-as-shared-on-this-cat-gr - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-20T22:29:53.006643+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war: latest strikes on Kerch Bridge 'compl'): https://i.pinimg.com/originals/42/35/4a/42354a601ff7c523fb74d1c6106e5dbd.jpg (page: https://www.meongnium.com/understanding-your-cats-breed/ | Cat Breeds Identification Poster Guide |  - only 0 of 12 key entities in the source page)",
-      "created_at": "2026-12-20T22:29:53.005438+00:00",
       "card": ""
     }
   ]
