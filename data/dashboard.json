@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T05:35:35.785703+00:00",
-  "last_run": "2026-12-20T05:34:46.757707+00:00",
-  "runs": 1037,
+  "generated_at": "2026-12-20T06:08:57.903451+00:00",
+  "last_run": "2026-12-20T06:08:56.371962+00:00",
+  "runs": 1038,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -100,21 +100,21 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-20T05:35:32.311396+00:00",
-      "runs_today": 8,
+      "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T11:50:32.311396+06:00",
-        "2026-12-20T12:05:32.311396+06:00",
         "2026-12-20T12:20:32.311396+06:00",
         "2026-12-20T12:35:32.311396+06:00",
-        "2026-12-20T12:50:32.311396+06:00"
+        "2026-12-20T12:50:32.311396+06:00",
+        "2026-12-20T13:05:32.311396+06:00",
+        "2026-12-20T13:20:32.311396+06:00"
       ],
       "next_post_times": [
-        "2026-12-20T11:53:00+06:00",
         "2026-12-20T13:58:00+06:00",
         "2026-12-20T16:00:00+06:00",
         "2026-12-20T18:05:00+06:00",
-        "2026-12-20T20:10:00+06:00"
+        "2026-12-20T20:10:00+06:00",
+        "2026-12-20T22:05:00+06:00"
       ],
       "success": 23,
       "fail": 348,
@@ -172,14 +172,14 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-20T05:35:34.351525+00:00",
-      "runs_today": 8,
+      "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T11:50:34.351525+06:00",
-        "2026-12-20T12:05:34.351525+06:00",
         "2026-12-20T12:20:34.351525+06:00",
         "2026-12-20T12:35:34.351525+06:00",
-        "2026-12-20T12:50:34.351525+06:00"
+        "2026-12-20T12:50:34.351525+06:00",
+        "2026-12-20T13:05:34.351525+06:00",
+        "2026-12-20T13:20:34.351525+06:00"
       ],
       "next_post_times": [
         "2026-12-20T12:10:00+06:00",
@@ -244,21 +244,21 @@
       "posts_per_day": 6,
       "schedule_times": [],
       "last_run": "2026-12-20T05:35:35.682880+00:00",
-      "runs_today": 8,
+      "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T11:50:35.682880+06:00",
-        "2026-12-20T12:05:35.682880+06:00",
         "2026-12-20T12:20:35.682880+06:00",
         "2026-12-20T12:35:35.682880+06:00",
-        "2026-12-20T12:50:35.682880+06:00"
+        "2026-12-20T12:50:35.682880+06:00",
+        "2026-12-20T13:05:35.682880+06:00",
+        "2026-12-20T13:20:35.682880+06:00"
       ],
       "next_post_times": [
-        "2026-12-20T11:56:00+06:00",
         "2026-12-20T16:29:00+06:00",
         "2026-12-20T19:32:00+06:00",
         "2026-12-20T23:34:00+06:00",
-        "2026-12-21T03:30:00+06:00"
+        "2026-12-21T03:30:00+06:00",
+        "2026-12-21T07:42:00+06:00"
       ],
       "success": 54,
       "fail": 311,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T05:34:46.758732+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T06:08:56.373360+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Netanyahu supporters' Knesset protests",
     "Hbomberguy releases \"Adobe Must Die\"",
+    "Netanyahu supporters' Knesset protests",
     "'How did y'all show up on Bluesky' meme",
     "Russia's war in Ukraine",
     "Avengers: Doomsday reviews",
-    "Miami fans locked out after leaving early",
     "JD Vance urges more babies",
-    "Moxley's AEW Worlds End promo",
+    "Thunder Rosa at AEW Worlds End",
     "Vance's 1945 communism claim",
-    "Costco tariff refunds cut prices"
+    "Costco tariff refunds cut prices",
+    "Josh Allen taunting without penalty"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T06:08:57.536436+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T06:08:57.534883+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-20T06:08:57.227983+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T06:08:56.374363+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T06:08:56.373369+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1038 started (--only blogger)",
+      "created_at": "2026-12-20T06:08:56.371990+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T05:35:35.787051+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Netanyahu supporters' Knesset protests\", 'Hbomberguy releases \"Adobe Must Die\"', \"'How did y'all show up on Bluesky' meme\", \"Russia's war in Ukraine\", 'Avengers: Doomsday reviews']",
+      "created_at": "2026-12-20T05:35:35.783440+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -731,54 +756,6 @@
       "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
       "created_at": "2026-12-20T05:35:29.870544+00:00",
       "card": "Marko XD"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Iran war live: Rubio says no closer to ending conflict, Horm' for card 'Marko XD' (queue now 2)",
-      "created_at": "2026-12-20T05:35:29.869394+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Rubio says no closer to ending conflict, Horm' - ACCEPTED real photo (from openverse)",
-      "created_at": "2026-12-20T05:35:27.148346+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-20T05:35:27.147688+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Iran war live: Rubio says no closer to ending conflict, Horm': https://upload.wikimedia.org/wikipedia/commons/5/5a/Hormuz_map.png (from openverse, query 'Hormuz', page: https://commons.wikimedia.org/w/index.php?curid=17987147 | Hormuz map - page names the entity (Hormuz))",
-      "created_at": "2026-12-20T05:35:27.146936+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=openverse url=https://upload.wikimedia.org/wikipedia/commons/5/5a/Hormuz_map.png ACCEPTED vision_ok",
-      "created_at": "2026-12-20T05:35:27.146082+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: YES - photo matches 'Iran war live: Rubio says no closer to ending conf' (\n\nReason: The map clearly shows the Strait of Hormuz (highlighted in the red box), which is the critical chokepoint referenced in the headline regardi)",
-      "created_at": "2026-12-20T05:35:27.144948+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/5124/5301246446_e6587fd1c3.jpg",
-      "created_at": "2026-12-20T05:35:23.799493+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/g8e3e97802aa99fe6048d81357f1f8ccc027827b1e0e07b2778a16163a8cbc367139b47bfb1f",
-      "created_at": "2026-12-20T05:35:23.798599+00:00",
-      "card": ""
     }
   ]
 }
