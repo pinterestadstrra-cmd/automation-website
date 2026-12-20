@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1030,
-  "last_run": "2026-12-20T02:39:40.259159+00:00",
+  "runs": 1031,
+  "last_run": "2026-12-20T02:41:37.053619+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 343,
+      "fail": 344,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T02:00:08.650048+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T02:41:46.806182+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 332,
+      "fail": 333,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T02:00:10.456374+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T02:41:50.237203+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 306,
+      "fail": 307,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T02:00:12.753020+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T02:41:53.865910+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T02:00:08.650051+00:00",
+    "Marko XD": "2026-12-20T02:41:46.806184+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T02:00:10.456377+00:00",
-    "bbk177944": "2026-12-20T02:00:12.753026+00:00"
+    "Ethan Mendoza": "2026-12-20T02:41:50.237205+00:00",
+    "bbk177944": "2026-12-20T02:41:53.865912+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-20",
-      "count": 3
+      "count": 4
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-20",
-      "count": 3
+      "count": 4
     },
     "bbk177944": {
       "date": "2026-12-20",
-      "count": 3
+      "count": 4
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T02:39:40.261195+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T02:41:37.054581+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 135,
+      "fails": 136,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 7,
+      "fails": 8,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g2c3f029286ab1f683db87576333623362f28d33d724635c5b3568809915e1c266a95f7744f88ab8326242252634300a7cefd6952ad86dd3ef67453053fb9cc39_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
-        "hook": "Tehran just sent a chilling warning to the US. If the fighting starts again, the risks will be \"greater.\" 🚨 This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T01:20:52.576857+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
-        "photo_url": "https://pixabay.com/get/gec9459217c944105690668247f5198fa2c84d7b8637f36979fd7ca738cd81943ac51639f6780332a9f9f6323238bad68d032071724f6b5d2423bf4e8d24b2afe_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "stained-glass, window, church, baptism, jesus, christ, john-the-baptist, saint, christian, religion, sacrament, biblical, gospel, halo, robe, cross-staff, worship, cathedral, religious-art, colorful",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
-        "hook": "Wait, did a Trump crowd just cheer for *anti-war* policy?! 🤯 Ex-aide John McEntee just called the Iran war a massive mistake at TPUSA and the room went wild. You have to see this!",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T01:24:04.912922+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,48 +765,44 @@
         "strict_photo": true,
         "prepared_at": "2026-12-20T02:00:04.886920+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g2c3f029286ab1f683db87576333623362f28d33d724635c5b3568809915e1c266a95f7744f88ab8326242252634300a7cefd6952ad86dd3ef67453053fb9cc39_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "Tehran just sent a chilling warning to the US. If the fighting starts again, the risks will be \"greater.\" 🚨 This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T01:20:52.576857+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
+        "photo_url": "https://pixabay.com/get/gec9459217c944105690668247f5198fa2c84d7b8637f36979fd7ca738cd81943ac51639f6780332a9f9f6323238bad68d032071724f6b5d2423bf4e8d24b2afe_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "stained-glass, window, church, baptism, jesus, christ, john-the-baptist, saint, christian, religion, sacrament, biblical, gospel, halo, robe, cross-staff, worship, cathedral, religious-art, colorful",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
+        "hook": "Wait, did a Trump crowd just cheer for *anti-war* policy?! 🤯 Ex-aide John McEntee just called the Iran war a massive mistake at TPUSA and the room went wild. You have to see this!",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T01:24:04.912922+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "pixabay": {
-      "success": 3504,
-      "failures": 234,
-      "consecutive": 2,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-20T01:23:03.393617+00:00",
-      "last_check": "2026-12-20T02:34:36.377848+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "og_image": {
+    "article_images": {
       "success": 17,
-      "failures": 36,
+      "failures": 1014,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-20T02:34:38.118575+00:00",
-      "last_check": "2026-12-20T02:34:38.118589+00:00",
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-20T02:34:38.299086+00:00",
+      "last_check": "2026-12-20T02:34:38.299107+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "openverse": {
-      "success": 2699,
-      "failures": 42,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-20T02:34:37.391902+00:00",
-      "last_check": "2026-12-20T02:34:37.391917+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "bing": {
       "success": 3573,
@@ -844,13 +814,33 @@
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 17,
-      "failures": 1014,
+    "pixabay": {
+      "success": 3504,
+      "failures": 234,
+      "consecutive": 2,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-20T01:23:03.393617+00:00",
+      "last_check": "2026-12-20T02:34:36.377848+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "last_check": "2026-12-20T02:34:38.299107+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 17,
+      "failures": 36,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-20T02:34:38.118575+00:00",
+      "last_check": "2026-12-20T02:34:38.118589+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -881,6 +871,16 @@
       "last_error": "",
       "last_success": "2026-12-20T02:34:37.521448+00:00",
       "last_check": "2026-12-20T02:34:37.521463+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2699,
+      "failures": 42,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-20T02:34:37.391902+00:00",
+      "last_check": "2026-12-20T02:34:37.391917+00:00",
       "disabled_until": "",
       "status": "up"
     }
