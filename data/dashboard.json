@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T07:23:53.034752+00:00",
-  "last_run": "2026-12-20T07:20:35.094953+00:00",
-  "runs": 1040,
+  "generated_at": "2026-12-20T07:29:32.912820+00:00",
+  "last_run": "2026-12-20T07:29:29.795702+00:00",
+  "runs": 1041,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T07:20:35.095957+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T07:29:29.797349+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T07:29:32.735277+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T07:29:32.733290+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-20T07:29:32.475635+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T07:29:29.798569+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T07:29:29.797357+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1041 started (--only blogger)",
+      "created_at": "2026-12-20T07:29:29.795722+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T07:23:53.036156+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Netanyahu supporters' Knesset protests\", \"'How did y'all show up on Bluesky' meme\", \"Russia's war in Ukraine\", 'Avengers: Doomsday reviews', 'JD Vance urges more babies']",
+      "created_at": "2026-12-20T07:23:53.032399+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJ) - skipping, og:image would be the logo",
       "created_at": "2026-12-20T07:22:31.083535+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'EXCLUSIVE: US Senate will probe how Trump took US to war in ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-20T07:22:30.762183+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: '‘An act of war’: why a crypto mogul’s plan for a private Car' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-20T07:22:30.761362+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-20T07:22:30.760368+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war live: Rubio says no closer to ending conflict, Horm' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-20T07:22:30.759040+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'EXCLUSIVE: US Senate will probe how Trump took US to war in ' for card 'Ethan Mendoza' (queue now 1)",
-      "created_at": "2026-12-20T07:22:30.675242+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'EXCLUSIVE: US Senate will probe how Trump took US to war in ' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-20T07:21:56.590746+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-20T07:21:56.590154+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'EXCLUSIVE: US Senate will probe how Trump took US to war in ': https://www.chicagotribune.com/wp-content/uploads/2026/12/Trump_52778.jpg (from bing-images, query 'Trump', page: https://www.usatoday.com/story/news/world/2026/12/11/putin-agrees-to-ukraine-ceasefire-over-holidays - page names the entity (Trump))",
-      "created_at": "2026-12-20T07:21:56.589515+00:00",
       "card": ""
     }
   ]
