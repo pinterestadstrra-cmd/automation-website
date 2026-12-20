@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1026,
-  "last_run": "2026-12-20T00:50:20.073739+00:00",
+  "runs": 1027,
+  "last_run": "2026-12-20T01:19:59.960336+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 341,
+      "fail": 342,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T00:11:47.901041+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T01:20:07.725580+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 330,
+      "fail": 331,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T00:11:49.578530+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T01:20:12.901720+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 304,
+      "fail": 305,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T00:11:52.584243+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T01:24:10.790537+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T00:11:47.901043+00:00",
+    "Marko XD": "2026-12-20T01:20:07.725583+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T00:11:49.578532+00:00",
-    "bbk177944": "2026-12-20T00:11:52.584246+00:00"
+    "Ethan Mendoza": "2026-12-20T01:20:12.901723+00:00",
+    "bbk177944": "2026-12-20T01:24:10.790540+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-20",
-      "count": 1
+      "count": 2
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-20",
-      "count": 1
+      "count": 2
     },
     "bbk177944": {
       "date": "2026-12-20",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T00:50:20.075062+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T01:19:59.961762+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 133,
+      "fails": 134,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 2,
-      "next_retry": "2026-12-20T00:41:49.577875+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -769,40 +769,40 @@
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
-        "photo_url": "https://cdn.defence24.pl/2026/06/29/1920x1080px/dDF2gAGizAOcT6cwa16Es45wvbM1ap6IcemJkovg.jje8.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
+        "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g2c3f029286ab1f683db87576333623362f28d33d724635c5b3568809915e1c266a95f7744f88ab8326242252634300a7cefd6952ad86dd3ef67453053fb9cc39_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
-        "hook": "Is this the turning point? Zelenskyy just said potential truces with Russia could finally open the door to a lasting ceasefire. This changes everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "Tehran just sent a chilling warning to the US. If the fighting starts again, the risks will be \"greater.\" 🚨 This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-19T21:41:48.785093+00:00"
+        "prepared_at": "2026-12-20T01:20:52.576857+00:00"
       },
       {
         "topic": "war news",
         "headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
-        "photo_url": "https://images.assettype.com/tribune/2026-12-19/3lbxeuzm/20261117-PPA-POOL-YUMMIE-DINGDING-AIRPORT-TRUMP-ARRIVAL-3-1.jpg?q=90&format=jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump",
+        "photo_url": "https://pixabay.com/get/gec9459217c944105690668247f5198fa2c84d7b8637f36979fd7ca738cd81943ac51639f6780332a9f9f6323238bad68d032071724f6b5d2423bf4e8d24b2afe_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "stained-glass, window, church, baptism, jesus, christ, john-the-baptist, saint, christian, religion, sacrament, biblical, gospel, halo, robe, cross-staff, worship, cathedral, religious-art, colorful",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
-        "hook": "Even Trump’s former inner circle is turning on a potential Iran war. TPUSA went WILD when John McEntee called it a massive mistake live on stage. You won't believe the shift happening right now.",
+        "hook": "Wait, did a Trump crowd just cheer for *anti-war* policy?! 🤯 Ex-aide John McEntee just called the Iran war a massive mistake at TPUSA and the room went wild. You have to see this!",
         "strict_photo": true,
-        "prepared_at": "2026-12-19T21:44:24.241945+00:00"
+        "prepared_at": "2026-12-20T01:24:04.912922+00:00"
       }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 16,
-      "failures": 1011,
-      "consecutive": 49,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-19T02:38:26.475793+00:00",
-      "last_check": "2026-12-19T23:52:02.197607+00:00",
-      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
-      "status": "down"
+    "openverse": {
+      "success": 2698,
+      "failures": 42,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T04:46:45.825089+00:00",
+      "last_check": "2026-12-19T05:59:43.889847+00:00",
+      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
+      "status": "disabled"
     },
     "unsplash": {
       "success": 0,
@@ -814,16 +814,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "wikimedia": {
-      "success": 77,
-      "failures": 73,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-19T19:25:45.665399+00:00",
-      "disabled_until": "2026-12-20T19:25:45.665414+00:00",
-      "status": "disabled"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -833,16 +823,6 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
-    },
-    "openverse": {
-      "success": 2698,
-      "failures": 42,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T04:46:45.825089+00:00",
-      "last_check": "2026-12-19T05:59:43.889847+00:00",
-      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
-      "status": "disabled"
     },
     "og_image": {
       "success": 16,
@@ -854,35 +834,55 @@
       "disabled_until": "2026-12-20T23:46:00.344142+00:00",
       "status": "disabled"
     },
-    "pixabay": {
-      "success": 3495,
-      "failures": 232,
+    "google_images": {
+      "success": 3572,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-19T23:52:09.727786+00:00",
-      "last_check": "2026-12-19T23:52:09.727796+00:00",
+      "last_error": "",
+      "last_success": "2026-12-20T01:23:03.497931+00:00",
+      "last_check": "2026-12-20T01:23:03.497944+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "bing": {
-      "success": 3562,
+      "success": 3571,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-19T23:52:10.120181+00:00",
-      "last_check": "2026-12-19T23:52:10.120189+00:00",
+      "last_success": "2026-12-20T01:23:03.704027+00:00",
+      "last_check": "2026-12-20T01:23:03.704044+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "google_images": {
-      "success": 3563,
-      "failures": 0,
+    "pixabay": {
+      "success": 3504,
+      "failures": 232,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-19T23:52:09.898713+00:00",
-      "last_check": "2026-12-19T23:52:09.898720+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-20T01:23:03.393617+00:00",
+      "last_check": "2026-12-20T01:23:03.393631+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "wikimedia": {
+      "success": 77,
+      "failures": 73,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-19T19:25:45.665399+00:00",
+      "disabled_until": "2026-12-20T19:25:45.665414+00:00",
+      "status": "disabled"
+    },
+    "article_images": {
+      "success": 16,
+      "failures": 1013,
+      "consecutive": 51,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-19T02:38:26.475793+00:00",
+      "last_check": "2026-12-20T01:20:53.576852+00:00",
+      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
