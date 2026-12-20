@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T08:09:33.684519+00:00",
-  "last_run": "2026-12-20T08:06:37.007838+00:00",
-  "runs": 1042,
+  "generated_at": "2026-12-20T08:13:58.077430+00:00",
+  "last_run": "2026-12-20T08:13:54.423933+00:00",
+  "runs": 1043,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T08:06:37.009448+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T08:13:54.425068+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Hbomberguy releases \"Adobe Must Die\"",
     "Netanyahu supporters' Knesset protests",
-    "'How did y'all show up on Bluesky' meme",
     "Russia's war in Ukraine",
-    "JD Vance urges more babies",
-    "Boreen daily trivia scores",
+    "'How did y'all show up on Bluesky' meme",
     "Melania Trump responds to Massie",
     "Avengers: Doomsday reviews",
+    "JD Vance urges more babies",
+    "TV characters to the rescue",
     "Josh Allen taunting without penalty",
     "Miami fans locked out after leaving early"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T08:13:57.888654+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T08:13:57.875844+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-20T08:13:57.666974+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T08:13:54.425940+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T08:13:54.425073+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1043 started (--only blogger)",
+      "created_at": "2026-12-20T08:13:54.423952+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T08:09:33.686784+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Hbomberguy releases \"Adobe Must Die\"', \"Netanyahu supporters' Knesset protests\", \"'How did y'all show up on Bluesky' meme\", \"Russia's war in Ukraine\", 'JD Vance urges more babies']",
+      "created_at": "2026-12-20T08:09:33.681670+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 0 result(s) for 'Ukraine war latest: EU gives Kyiv membership update - as new'",
       "created_at": "2026-12-20T08:09:03.949109+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzJiUmJTbExHeHRHUFJxNnp6MTFRd1oxWjlSWXZmTlZfd05 (Google News page did not resolve)",
-      "created_at": "2026-12-20T08:09:03.873152+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war latest: EU gives Kyiv membership update - as new' - rejected (no og:image)",
-      "created_at": "2026-12-20T08:09:03.718145+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzJiUmJTbExHeHRHUFJxNnp6MTFRd1oxWjlSWXZmTlZfd05UTVlmNEtqMkdtbzQ2cUl) - skipping, og:image would be the logo",
-      "created_at": "2026-12-20T08:09:03.715852+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: story 1/12 tried: 'Ukraine charges a suspect in the Kyiv car bomb that killed a' - no usable photo, trying the next story",
-      "created_at": "2026-12-20T08:09:03.324758+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine charges a suspect in the Kyiv car bomb that killed a' - rejected (no real photo found for this story)",
-      "created_at": "2026-12-20T08:09:03.323279+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: no real photo found for 'Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News' (4 download(s) tried)",
-      "created_at": "2026-12-20T08:09:03.321594+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://cdn.forumcomm.com/dims4/default/b8c98dc/2147483647/strip/true/crop/1080x720+0+0/resize/1680x",
-      "created_at": "2026-12-20T08:09:03.320353+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://cdn.forumcomm.com/dims4/default/b8c98dc/2147483647/strip/true/crop/1080x720+0+0/resize/1680x1120!/quality/90/?url=https:%2F%2Fforum-communicat REJECTED topic_mismatch",
-      "created_at": "2026-12-20T08:09:03.319186+00:00",
       "card": ""
     }
   ]
