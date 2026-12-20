@@ -1,6 +1,90 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-20T02:34:39.355113+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-20T02:34:39.354070+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-20T02:34:39.353057+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-20T02:34:39.352049+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-20T02:34:39.351101+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-20T02:34:39.349964+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-20T02:34:39.348814+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-20T02:34:39.347751+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-20T02:34:39.346737+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-20T02:34:39.345403+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-20T02:34:38.886295+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-20T02:34:38.299111+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-20T02:34:38.118595+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-20T02:34:37.391922+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-20T02:00:12.948106+00:00",
     "card": ""
@@ -2913,90 +2997,6 @@
     "level": "warning",
     "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
     "created_at": "2026-12-19T23:49:35.810103+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:35.674591+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:35.061733+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:34.915185+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:34.552357+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:33.760105+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:33.500926+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:33.251729+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:33.062884+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:32.902386+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-    "created_at": "2026-12-19T23:49:31.777896+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "prepared ready post: 'Iran war live: Houthis threaten Saudi ports after coalition ' for card 'Marko XD' (queue now 2)",
-    "created_at": "2026-12-19T23:49:31.776232+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Iran war live: Houthis threaten Saudi ports after coalition ' - ACCEPTED real photo (from bing-images)",
-    "created_at": "2026-12-19T23:48:31.052752+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo category: war news",
-    "created_at": "2026-12-19T23:48:31.051611+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: ACCEPTED relevant photo for 'Iran war live: Houthis threaten Saudi ports after coalition ': https://cdn.globalinfo.az/2026/11/Tehran-Iran-Skyline-scaled-1-900x596.jpg (from bing-images, query 'Iran war live Houthis threaten', page: https://www.ibtimes.com/iran-economy-contraction-sanctions-inflation-war-3810995 | Unexpected decisi - matches 2 key entities (iran, war))",
-    "created_at": "2026-12-19T23:48:31.050399+00:00",
     "card": ""
   }
 ]
