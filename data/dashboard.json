@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T20:59:19.320230+00:00",
-  "last_run": "2026-12-20T20:56:05.942927+00:00",
-  "runs": 1073,
+  "generated_at": "2026-12-20T21:46:58.237031+00:00",
+  "last_run": "2026-12-20T21:45:55.197319+00:00",
+  "runs": 1074,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 26,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T03:11:47.951280+06:00",
-        "2026-12-21T03:26:47.951280+06:00",
-        "2026-12-21T03:41:47.951280+06:00",
         "2026-12-21T03:56:47.951280+06:00",
-        "2026-12-21T04:11:47.951280+06:00"
+        "2026-12-21T04:11:47.951280+06:00",
+        "2026-12-21T04:26:47.951280+06:00",
+        "2026-12-21T04:41:47.951280+06:00",
+        "2026-12-21T04:56:47.951280+06:00"
       ],
       "next_post_times": [
         "2026-12-21T03:58:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 26,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T03:14:17.582727+06:00",
-        "2026-12-21T03:29:17.582727+06:00",
-        "2026-12-21T03:44:17.582727+06:00",
         "2026-12-21T03:59:17.582727+06:00",
-        "2026-12-21T04:14:17.582727+06:00"
+        "2026-12-21T04:14:17.582727+06:00",
+        "2026-12-21T04:29:17.582727+06:00",
+        "2026-12-21T04:44:17.582727+06:00",
+        "2026-12-21T04:59:17.582727+06:00"
       ],
       "next_post_times": [
         "2026-12-21T04:01:00+06:00",
@@ -247,18 +247,18 @@
       "runs_today": 26,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T03:14:19.138320+06:00",
-        "2026-12-21T03:29:19.138320+06:00",
-        "2026-12-21T03:44:19.138320+06:00",
         "2026-12-21T03:59:19.138320+06:00",
-        "2026-12-21T04:14:19.138320+06:00"
+        "2026-12-21T04:14:19.138320+06:00",
+        "2026-12-21T04:29:19.138320+06:00",
+        "2026-12-21T04:44:19.138320+06:00",
+        "2026-12-21T04:59:19.138320+06:00"
       ],
       "next_post_times": [
-        "2026-12-21T03:30:00+06:00",
         "2026-12-21T07:42:00+06:00",
         "2026-12-21T11:38:00+06:00",
         "2026-12-21T16:19:00+06:00",
-        "2026-12-21T20:15:00+06:00"
+        "2026-12-21T20:15:00+06:00",
+        "2026-12-22T00:01:00+06:00"
       ],
       "success": 58,
       "fail": 327,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T20:56:05.944694+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T21:45:55.198657+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Home Christmas tree decorating",
+    "Senate defense bill vote",
     "FDA approves bleach cancer trial",
     "Hbomberguy releases \"Adobe Must Die\"",
     "Netanyahu calls to topple Eisenkot",
     "Russia's war in Ukraine",
-    "Melania Trump responds to Massie",
+    "Calls to impeach Trump",
     "Avengers: Doomsday reviews",
-    "Timothée Chalamet urges AI guardrails on SNL",
-    "JD Vance heckled at Turning Point",
-    "2026 year in review"
+    "Dune: Part Three hits theaters",
+    "Home Christmas tree decorating",
+    "Grant cuts shrink cancer lab"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T21:46:58.018274+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T21:46:58.016713+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-20T21:46:57.778638+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T21:45:55.199630+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T21:45:55.198663+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1074 started (--only blogger)",
+      "created_at": "2026-12-20T21:45:55.197346+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T20:59:19.321761+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Home Christmas tree decorating', 'FDA approves bleach cancer trial', 'Hbomberguy releases \"Adobe Must Die\"', 'Netanyahu calls to topple Eisenkot', \"Russia's war in Ukraine\"]",
+      "created_at": "2026-12-20T20:59:19.317305+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Massie suggests 2028 GOP nominee must condemn Iran'): https://www.desicomments.com/wp-content/uploads/2022/03/Happy-Anniversary-My-Love.jpg (page: https://www.eventstodayz.com/happy-anniversary-my-love-images-wishes/ | 700+ Anniversary Images, Pic - page does not name the entity (GOP))",
       "created_at": "2026-12-20T20:58:27.725121+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Massie suggests 2028 GOP nominee must condemn Iran'): https://i.pinimg.com/originals/6a/e6/c8/6ae6c8f88c6cb28a41fcc8ee990be5b4.jpg (page: https://www.desicomments.com/desi/anniversary/page/5/ | Happy Anniversary My Love Images | Happy ann - page does not name the entity (GOP))",
-      "created_at": "2026-12-20T20:58:27.724035+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'GOP'",
-      "created_at": "2026-12-20T20:58:27.721791+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'GOP'",
-      "created_at": "2026-12-20T20:58:27.594283+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'GOP'",
-      "created_at": "2026-12-20T20:58:27.401705+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Massie suggests 2028 GOP nominee must condemn Iran' - trying entity search 'GOP'",
-      "created_at": "2026-12-20T20:58:27.271051+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Massie suggests 2028 GOP nominee must condemn Iran'): https://i.pinimg.com/originals/46/ca/61/46ca6184445974856c695572a4499968.jpg (page: Cardinal with Birch Trees Notepad | Birch tree art, Birch tree painting ... - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-20T20:58:27.269977+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Massie suggests 2028 GOP nominee must condemn Iran'): https://pixabay.com/get/gda4d06e2e3a95a985df0131312fd9d3c07a17f034519c2a02dc347f2fdd7fbb489fcd18b5a6 (page: https://pixabay.com/photos/hypnosis-clock-pocket-watch-4041583/ | hypnosis, clock, pocket watch, pen - only 0 of 11 key entities in the source page)",
-      "created_at": "2026-12-20T20:58:27.268883+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Massie suggests 2028'",
-      "created_at": "2026-12-20T20:58:27.266564+00:00",
       "card": ""
     }
   ]
