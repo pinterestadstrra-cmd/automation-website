@@ -1,6 +1,54 @@
 [
   {
     "level": "info",
+    "message": "worker run finished",
+    "created_at": "2026-12-20T02:40:08.692582+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "trending (bluesky): ['Hbomberguy releases \"Adobe Must Die\"', \"Netanyahu supporters' Knesset protests\", 'Costco tariff refunds cut prices', 'Melania Trump responds to Massie', \"Russia's war in Ukraine\"]",
+    "created_at": "2026-12-20T02:40:08.686412+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "no card due - nothing published this run",
+    "created_at": "2026-12-20T02:40:08.390658+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: groq ok (openai/gpt-oss-120b)",
+    "created_at": "2026-12-20T02:40:08.388486+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+    "created_at": "2026-12-20T02:40:08.113713+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+    "created_at": "2026-12-20T02:39:40.262887+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "[health] No Bluesky accounts - posts and replies are skipped",
+    "created_at": "2026-12-20T02:39:40.261206+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "worker run #1030 started (--only blogger)",
+    "created_at": "2026-12-20T02:39:40.259187+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
     "created_at": "2026-12-20T02:34:39.355113+00:00",
     "card": ""
@@ -2950,53 +2998,5 @@
     "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
     "created_at": "2026-12-19T23:49:36.333395+00:00",
     "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "card 'Marko XD': Bluesky login failed for markoxd.bsky.social - check the app password",
-    "created_at": "2026-12-19T23:49:36.332109+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-    "created_at": "2026-12-19T23:49:36.330745+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: published 1280x720 (ratio 1.78) - unchanged",
-    "created_at": "2026-12-19T23:49:36.067663+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: original 1280x720 (ratio 1.78) - kept, no crop",
-    "created_at": "2026-12-19T23:49:36.066340+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': posted from ready queue - 'Ukraine says it has identified suspect in Kyiv car bomb that'",
-    "created_at": "2026-12-19T23:49:36.064322+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-    "created_at": "2026-12-19T23:49:35.813108+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-    "created_at": "2026-12-19T23:49:35.811644+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-19T23:49:35.810103+00:00",
-    "card": ""
   }
 ]
