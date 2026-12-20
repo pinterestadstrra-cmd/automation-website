@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T10:02:11.274038+00:00",
-  "last_run": "2026-12-20T10:02:01.635481+00:00",
-  "runs": 1047,
+  "generated_at": "2026-12-20T10:06:04.425610+00:00",
+  "last_run": "2026-12-20T10:05:26.819608+00:00",
+  "runs": 1048,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T10:02:01.637123+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T10:05:26.821200+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T10:06:04.147441+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T10:06:04.145609+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-20T10:06:03.892678+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T10:05:26.822436+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T10:05:26.821208+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1048 started (--only blogger)",
+      "created_at": "2026-12-20T10:05:26.819627+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T10:02:11.276362+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Russia's war in Ukraine\", \"Netanyahu supporters' Knesset protests\", 'JD Vance urges more babies', 'TV characters to the rescue', 'Senate college sports bill vote']",
+      "created_at": "2026-12-20T10:02:11.270183+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -731,54 +756,6 @@
       "message": "ai health: groq ok (openai/gpt-oss-120b)",
       "created_at": "2026-12-20T10:02:06.295805+00:00",
       "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
-      "created_at": "2026-12-20T10:02:06.069024+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
-      "created_at": "2026-12-20T10:02:01.638266+00:00",
-      "card": ""
-    },
-    {
-      "level": "error",
-      "message": "[health] Blogger refresh token missing - cannot publish",
-      "created_at": "2026-12-20T10:02:01.637132+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run #1047 started (--only bluesky)",
-      "created_at": "2026-12-20T10:02:01.635504+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "worker run finished",
-      "created_at": "2026-12-20T09:24:09.357968+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "trending (bluesky): ['Hbomberguy releases \"Adobe Must Die\"', \"Netanyahu supporters' Knesset protests\", \"Russia's war in Ukraine\", 'Boreen daily trivia scores', 'Senate college sports bill vote']",
-      "created_at": "2026-12-20T09:24:09.353895+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
-      "created_at": "2026-12-20T09:24:09.222089+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
-      "created_at": "2026-12-20T09:24:09.221461+00:00",
-      "card": "bbk177944"
     }
   ]
 }
