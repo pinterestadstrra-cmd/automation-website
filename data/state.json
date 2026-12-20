@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 1037,
-  "last_run": "2026-12-20T05:34:42.828995+00:00",
+  "last_run": "2026-12-20T05:34:46.757707+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 347,
+      "fail": 348,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T04:57:53.493102+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T05:35:32.311394+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 336,
+      "fail": 337,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T04:57:54.371052+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T05:35:34.351524+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 310,
+      "fail": 311,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T05:00:14.420039+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-20T05:35:35.682878+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T04:57:53.493105+00:00",
+    "Marko XD": "2026-12-20T05:35:32.311396+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T04:57:54.371055+00:00",
-    "bbk177944": "2026-12-20T05:00:14.420045+00:00"
+    "Ethan Mendoza": "2026-12-20T05:35:34.351525+00:00",
+    "bbk177944": "2026-12-20T05:35:35.682880+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T05:34:42.831082+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T05:34:46.758732+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 139,
+      "fails": 140,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 11,
+      "fails": 12,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     }
   },
@@ -740,20 +740,6 @@
         "prepared_at": "2026-12-20T03:25:09.748151+00:00"
       }
     ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera",
-        "photo_url": "https://cdn.globalinfo.az/2026/11/Tehran-Iran-Skyline-scaled-1-900x596.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
-        "hook": "This is escalating fast. Houthis just dropped a direct threat on Saudi ports after coalition airstrikes hit Ras Isa.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T03:23:32.881038+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -779,26 +765,42 @@
         "strict_photo": true,
         "prepared_at": "2026-12-20T05:00:12.443052+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera",
+        "photo_url": "https://cdn.globalinfo.az/2026/11/Tehran-Iran-Skyline-scaled-1-900x596.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
+        "hook": "This is escalating fast. Houthis just dropped a direct threat on Saudi ports after coalition airstrikes hit Ras Isa.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T03:23:32.881038+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80% - Al Jazeera",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hormuz_map.png",
+        "photo_source": "openverse",
+        "photo_alt": "Hormuz map",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "Rubio just dropped a reality check on the Iran war—and things are NOT looking good. 🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T05:35:29.869380+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 77,
-      "failures": 74,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-20T02:34:36.582835+00:00",
-      "disabled_until": "2026-12-20T19:25:45.665414+00:00",
-      "status": "down"
-    },
     "pixabay": {
-      "success": 3517,
+      "success": 3523,
       "failures": 235,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-20T04:59:53.258437+00:00",
-      "last_check": "2026-12-20T04:59:53.258444+00:00",
+      "last_success": "2026-12-20T05:34:53.887054+00:00",
+      "last_check": "2026-12-20T05:34:53.887069+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -812,55 +814,55 @@
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 17,
-      "failures": 1019,
-      "consecutive": 5,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "last_check": "2026-12-20T04:59:53.158601+00:00",
-      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 3588,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-20T04:59:53.511729+00:00",
-      "last_check": "2026-12-20T04:59:53.511742+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "openverse": {
-      "success": 2713,
-      "failures": 42,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-20T04:59:53.402673+00:00",
-      "last_check": "2026-12-20T04:59:53.402686+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "bing": {
-      "success": 3587,
+      "success": 3593,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-20T04:59:53.625888+00:00",
-      "last_check": "2026-12-20T04:59:53.625895+00:00",
+      "last_success": "2026-12-20T05:34:54.617452+00:00",
+      "last_check": "2026-12-20T05:34:54.617471+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "wikimedia": {
+      "success": 77,
+      "failures": 74,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-20T02:34:36.582835+00:00",
+      "disabled_until": "2026-12-20T19:25:45.665414+00:00",
+      "status": "down"
+    },
+    "openverse": {
+      "success": 2719,
+      "failures": 42,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-20T05:34:54.333008+00:00",
+      "last_check": "2026-12-20T05:34:54.333036+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 3594,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-20T05:34:54.484684+00:00",
+      "last_check": "2026-12-20T05:34:54.484701+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 17,
+      "failures": 1020,
+      "consecutive": 6,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-20T02:34:38.299086+00:00",
+      "last_check": "2026-12-20T05:34:48.624820+00:00",
+      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
+      "status": "down"
     },
     "unsplash": {
       "success": 0,
@@ -869,6 +871,16 @@
       "last_error": "",
       "last_success": "",
       "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     }
