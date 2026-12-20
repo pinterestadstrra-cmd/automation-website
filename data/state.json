@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1038,
-  "last_run": "2026-12-20T06:08:56.371962+00:00",
+  "runs": 1039,
+  "last_run": "2026-12-20T06:12:30.453385+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 348,
+      "fail": 349,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T05:35:32.311394+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T06:12:33.862009+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 337,
+      "fail": 338,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T05:35:34.351524+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T06:12:35.337887+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 311,
+      "fail": 312,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T05:35:35.682878+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T06:12:37.065617+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T05:35:32.311396+00:00",
+    "Marko XD": "2026-12-20T06:12:33.862012+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T05:35:34.351525+00:00",
-    "bbk177944": "2026-12-20T05:35:35.682880+00:00"
+    "Ethan Mendoza": "2026-12-20T06:12:35.337890+00:00",
+    "bbk177944": "2026-12-20T06:12:37.065621+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-20",
-      "count": 7
+      "count": 8
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-20",
-      "count": 7
+      "count": 8
     },
     "bbk177944": {
       "date": "2026-12-20",
-      "count": 7
+      "count": 8
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T06:08:56.373360+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T06:12:30.454815+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 140,
+      "fails": 141,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     }
   },
@@ -804,15 +804,25 @@
       "disabled_until": "",
       "status": "up"
     },
-    "og_image": {
-      "success": 17,
-      "failures": 36,
+    "pexels": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-20T02:34:38.118575+00:00",
-      "last_check": "2026-12-20T02:34:38.118589+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 17,
+      "failures": 1020,
+      "consecutive": 6,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-20T02:34:38.299086+00:00",
+      "last_check": "2026-12-20T05:34:48.624820+00:00",
+      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
+      "status": "down"
     },
     "bing": {
       "success": 3593,
@@ -834,16 +844,6 @@
       "disabled_until": "2026-12-20T19:25:45.665414+00:00",
       "status": "down"
     },
-    "openverse": {
-      "success": 2719,
-      "failures": 42,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-20T05:34:54.333008+00:00",
-      "last_check": "2026-12-20T05:34:54.333036+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "google_images": {
       "success": 3594,
       "failures": 0,
@@ -853,16 +853,6 @@
       "last_check": "2026-12-20T05:34:54.484701+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "article_images": {
-      "success": 17,
-      "failures": 1020,
-      "consecutive": 6,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "last_check": "2026-12-20T05:34:48.624820+00:00",
-      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
-      "status": "down"
     },
     "unsplash": {
       "success": 0,
@@ -874,15 +864,25 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
+    "openverse": {
+      "success": 2719,
+      "failures": 42,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-20T05:34:54.333008+00:00",
+      "last_check": "2026-12-20T05:34:54.333036+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
+    },
+    "og_image": {
+      "success": 17,
+      "failures": 36,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-20T02:34:38.118575+00:00",
+      "last_check": "2026-12-20T02:34:38.118589+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
