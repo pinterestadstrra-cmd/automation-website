@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1062,
-  "last_run": "2026-12-20T15:36:31.792424+00:00",
+  "runs": 1063,
+  "last_run": "2026-12-20T15:55:56.991560+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 361,
+      "fail": 362,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T15:16:41.384674+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T16:00:41.654464+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 350,
+      "fail": 351,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T15:16:44.879960+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T16:00:43.140588+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 324,
+      "fail": 325,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T15:16:47.976684+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T16:00:44.615763+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T15:16:41.384680+00:00",
+    "Marko XD": "2026-12-20T16:00:41.654467+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T15:16:44.879967+00:00",
-    "bbk177944": "2026-12-20T15:16:47.976689+00:00"
+    "Ethan Mendoza": "2026-12-20T16:00:43.140592+00:00",
+    "bbk177944": "2026-12-20T16:00:44.615769+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-20",
-      "count": 20
+      "count": 21
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-20",
-      "count": 20
+      "count": 21
     },
     "bbk177944": {
       "date": "2026-12-20",
-      "count": 20
+      "count": 21
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T15:36:31.793970+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T15:55:56.993238+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 153,
+      "fails": 154,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 25,
+      "fails": 26,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 22,
+      "fails": 23,
       "next_retry": ""
     }
   },
@@ -717,18 +717,6 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti - The New York Times",
-        "photo_url": "https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTM0TlhmeGxodFk1UTFFY0Ryd0RBTmlETGlndmsyNGw0bWpfV0EwcVlEZUFqZXlQbGxXMElYZkZyOWRLd3JuTlo4VEJTNXRzZFJKRnNrNG1MX2pady1QX0g4YkdGMGR3VUc5Yk1oZFN6NnpXZkdIZWlmbU5ibjhlaHJDS2VOUnBrLVBj?oc=5",
-        "hook": "Wait, Russia is hiring TEENS to commit arson attacks and deface monuments in Poland?! This is getting wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T12:45:05.536849+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran war live: Car bomb ‘assassinates specialist’ in blast west of Tehran - Al Jazeera",
         "photo_url": "https://pixabay.com/get/g20f0ce71f7aa054513f7e4ff3b602ce055542821321d36386718d7554cd24900594ed5a06e23a3d0f1e5e0e2ad131f480be99d9797d2ef3b1cb58d6738a9c4b6_1280.jpg",
         "photo_source": "pixabay",
@@ -738,32 +726,18 @@
         "hook": "Wait, what?!",
         "strict_photo": true,
         "prepared_at": "2026-12-20T14:31:05.434246+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
-        "photo_url": "https://pixabay.com/get/ga48a47a6416b346a917f1e1a09f608d7d3ed2a04bab714f5d804039a339871563f272a36621e850d98ff2e5eb45194daf87316ed00967b1bac7fe80c1c77715a_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "donald-trump, trump, president, politician, speech, campaign, podium, microphone, flag, american-flag, usa, america, patriotism, politics, republican, leadership, gesture, suit, outdoor, public-speaking",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
-        "hook": "Wait, did a Trump crowd just cheer for an anti-war speech?! TPUSA audience went wild as ex-aide John McEntee called the Iran war a \"mistake.\"",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T14:35:53.838932+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
-        "photo_url": "https://www.chasingthedonkey.com/wp-content/uploads/2018/04/Corvin-Castle_Romania_shutterstock_5948273_6d3Al.jpg",
+        "headline": "Thomas Massie says the Republican presidential nominee must condemn Iran war to win in 2028 - NBC News",
+        "photo_url": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/2621/live/f408f7a0-fc35-11f0-a92b-d7b0082c10c4.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Romania",
+        "photo_alt": "Thomas Massie says",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
-        "hook": "Romania just confirmed it: Russian drones definitely hit NATO territory. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEVoNW9lOVRyUHU4eldrUTVWb051cFlKZVdoanU5eHhKTmtsc0t5eDhlY3hjcFhLQWJKQjh3dV9RNDAyX0pndzVjRExCRkhQbnlabHZmMC04MVJUdXZjT2lORVpLUXdzUGVwRzktRUtHMzRkdDlobnRhTklKM1hySnNoUURPSEZEWUVYMWRvZEN3Q2l2TUpXZ1JTYTZVbjM4Z2o5aGtwUnNfSEY0aTZfck9vS2FzcGpVRmF1RS1vc0V3UU04aVAxX2hQSzJuVEdZYTctM1UzdE4zMG4zS181bkJENA?oc=5",
+        "hook": "Massie just dropped a massive 2028 bombshell: GOP nominees MUST condemn an Iran war to win. Wow.",
         "strict_photo": true,
-        "prepared_at": "2026-12-20T14:36:54.677878+00:00"
+        "prepared_at": "2026-12-20T16:00:38.993990+00:00"
       }
     ],
     "Ethan Mendoza": [
@@ -791,6 +765,32 @@
         "strict_photo": true,
         "prepared_at": "2026-12-20T14:35:21.292412+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
+        "photo_url": "https://pixabay.com/get/ga48a47a6416b346a917f1e1a09f608d7d3ed2a04bab714f5d804039a339871563f272a36621e850d98ff2e5eb45194daf87316ed00967b1bac7fe80c1c77715a_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "donald-trump, trump, president, politician, speech, campaign, podium, microphone, flag, american-flag, usa, america, patriotism, politics, republican, leadership, gesture, suit, outdoor, public-speaking",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
+        "hook": "Wait, did a Trump crowd just cheer for an anti-war speech?! TPUSA audience went wild as ex-aide John McEntee called the Iran war a \"mistake.\"",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T14:35:53.838932+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
+        "photo_url": "https://www.chasingthedonkey.com/wp-content/uploads/2018/04/Corvin-Castle_Romania_shutterstock_5948273_6d3Al.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Romania",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
+        "hook": "Romania just confirmed it: Russian drones definitely hit NATO territory. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T14:36:54.677878+00:00"
+      }
     ]
   },
   "photo_sources": {
@@ -804,15 +804,25 @@
       "disabled_until": "2026-12-21T07:20:39.487474+00:00",
       "status": "disabled"
     },
-    "unsplash": {
-      "success": 0,
+    "article_images": {
+      "success": 17,
+      "failures": 1047,
+      "consecutive": 33,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-20T02:34:38.299086+00:00",
+      "last_check": "2026-12-20T15:57:44.017634+00:00",
+      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 3708,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_success": "2026-12-20T16:00:33.213514+00:00",
+      "last_check": "2026-12-20T16:00:33.213524+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     },
     "og_image": {
       "success": 17,
@@ -824,45 +834,15 @@
       "disabled_until": "",
       "status": "down"
     },
-    "pixabay": {
-      "success": 3652,
-      "failures": 239,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-20T14:36:34.838869+00:00",
-      "last_check": "2026-12-20T14:36:34.838884+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 17,
-      "failures": 1046,
-      "consecutive": 32,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "last_check": "2026-12-20T14:35:54.610590+00:00",
-      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
-      "status": "down"
-    },
-    "bing": {
-      "success": 3703,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-20T14:36:35.160443+00:00",
-      "last_check": "2026-12-20T14:36:35.160461+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 3704,
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-20T14:36:34.924661+00:00",
-      "last_check": "2026-12-20T14:36:34.924674+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "pexels": {
       "success": 0,
@@ -883,6 +863,26 @@
       "last_check": "2026-12-20T02:34:36.582835+00:00",
       "disabled_until": "2026-12-20T19:25:45.665414+00:00",
       "status": "down"
+    },
+    "pixabay": {
+      "success": 3655,
+      "failures": 240,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-20T16:00:33.105249+00:00",
+      "last_check": "2026-12-20T16:00:33.105263+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 3707,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-20T16:00:33.392603+00:00",
+      "last_check": "2026-12-20T16:00:33.392611+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
