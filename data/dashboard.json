@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T05:00:14.600509+00:00",
-  "last_run": "2026-12-20T04:57:50.679976+00:00",
-  "runs": 1036,
+  "generated_at": "2026-12-20T05:34:44.214256+00:00",
+  "last_run": "2026-12-20T05:34:42.828995+00:00",
+  "runs": 1037,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T11:12:53.493105+06:00",
-        "2026-12-20T11:27:53.493105+06:00",
         "2026-12-20T11:42:53.493105+06:00",
         "2026-12-20T11:57:53.493105+06:00",
-        "2026-12-20T12:12:53.493105+06:00"
+        "2026-12-20T12:12:53.493105+06:00",
+        "2026-12-20T12:27:53.493105+06:00",
+        "2026-12-20T12:42:53.493105+06:00"
       ],
       "next_post_times": [
         "2026-12-20T11:53:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T11:12:54.371055+06:00",
-        "2026-12-20T11:27:54.371055+06:00",
         "2026-12-20T11:42:54.371055+06:00",
         "2026-12-20T11:57:54.371055+06:00",
-        "2026-12-20T12:12:54.371055+06:00"
+        "2026-12-20T12:12:54.371055+06:00",
+        "2026-12-20T12:27:54.371055+06:00",
+        "2026-12-20T12:42:54.371055+06:00"
       ],
       "next_post_times": [
         "2026-12-20T12:10:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 7,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T11:15:14.420045+06:00",
-        "2026-12-20T11:30:14.420045+06:00",
         "2026-12-20T11:45:14.420045+06:00",
         "2026-12-20T12:00:14.420045+06:00",
-        "2026-12-20T12:15:14.420045+06:00"
+        "2026-12-20T12:15:14.420045+06:00",
+        "2026-12-20T12:30:14.420045+06:00",
+        "2026-12-20T12:45:14.420045+06:00"
       ],
       "next_post_times": [
         "2026-12-20T11:56:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T04:57:50.681672+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T05:34:42.831082+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Russia's war in Ukraine",
-    "Moxley's AEW Worlds End promo",
-    "'How did y'all show up on Bluesky' meme",
-    "Hbomberguy releases \"Adobe Must Die\"",
     "Netanyahu supporters' Knesset protests",
-    "Melania Trump responds to Massie",
+    "Hbomberguy releases \"Adobe Must Die\"",
+    "'How did y'all show up on Bluesky' meme",
+    "Russia's war in Ukraine",
     "Avengers: Doomsday reviews",
-    "DHS moves to deport Somali refugees",
-    "Josh Allen taunting without penalty",
-    "Miami fans locked out after leaving early"
+    "Miami fans locked out after leaving early",
+    "JD Vance urges more babies",
+    "Moxley's AEW Worlds End promo",
+    "Vance's 1945 communism claim",
+    "Costco tariff refunds cut prices"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T05:34:44.019173+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T05:34:44.016969+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-20T05:34:43.736516+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T05:34:42.832822+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T05:34:42.831091+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1037 started (--only blogger)",
+      "created_at": "2026-12-20T05:34:42.829021+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T05:00:14.602838+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Russia's war in Ukraine\", \"Moxley's AEW Worlds End promo\", \"'How did y'all show up on Bluesky' meme\", 'Hbomberguy releases \"Adobe Must Die\"', \"Netanyahu supporters' Knesset protests\"]",
+      "created_at": "2026-12-20T05:00:14.596897+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo_pick: source=bing-images url=https://www.thenews.pk/assets/uploads/akhbar/2026-12-13/1454004_9537121_Trump-putin_akhbar.jpg REJECTED topic_mismatch",
       "created_at": "2026-12-20T04:59:40.730794+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'TPUSA crowd roars as ex-Trump aide John McEntee bl' (. The photo shows Donald Trump and Vladimir Putin, whereas the headline is about John McEntee discussing Iran at a TPUSA event.)",
-      "created_at": "2026-12-20T04:59:40.729277+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://i2-prod.mirror.co.uk/article5971209.ece/ALTERNATES/s1200b/Donald-Trump-Main.jpg",
-      "created_at": "2026-12-20T04:59:37.053492+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://i2-prod.mirror.co.uk/article5971209.ece/ALTERNATES/s1200b/Donald-Trump-Main.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-20T04:59:37.052364+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'TPUSA crowd roars as ex-Trump aide John McEntee bl' (. The headline is about TPUSA (Turning Point USA) and John McEntee, whereas the photo shows Donald Trump at a different political event.)",
-      "created_at": "2026-12-20T04:59:37.050954+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://nationalsecurityjournal.org/wp-content/uploads/2026/11/Donald-Trump-GOP-Creative-Commons-Pho",
-      "created_at": "2026-12-20T04:58:34.845513+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://nationalsecurityjournal.org/wp-content/uploads/2026/11/Donald-Trump-GOP-Creative-Commons-Photo.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-20T04:58:34.844338+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'TPUSA crowd roars as ex-Trump aide John McEntee bl' (\n\nReason: The image shows Donald Trump, whereas the headline is about John McEntee, a former Trump aide, speaking at a TPUSA event.)",
-      "created_at": "2026-12-20T04:58:34.842811+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://mynorthwest.com/wp-content/uploads/2026/12/Trump__6_25.jpg",
-      "created_at": "2026-12-20T04:58:28.197778+00:00",
       "card": ""
     }
   ]
