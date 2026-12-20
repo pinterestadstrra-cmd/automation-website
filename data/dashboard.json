@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T01:24:10.841233+00:00",
-  "last_run": "2026-12-20T01:19:59.960336+00:00",
-  "runs": 1027,
+  "generated_at": "2026-12-20T01:47:06.032273+00:00",
+  "last_run": "2026-12-20T01:46:02.805895+00:00",
+  "runs": 1028,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T07:35:07.725583+06:00",
         "2026-12-20T07:50:07.725583+06:00",
         "2026-12-20T08:05:07.725583+06:00",
         "2026-12-20T08:20:07.725583+06:00",
-        "2026-12-20T08:35:07.725583+06:00"
+        "2026-12-20T08:35:07.725583+06:00",
+        "2026-12-20T08:50:07.725583+06:00"
       ],
       "next_post_times": [
         "2026-12-20T08:03:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T07:35:12.901723+06:00",
         "2026-12-20T07:50:12.901723+06:00",
         "2026-12-20T08:05:12.901723+06:00",
         "2026-12-20T08:20:12.901723+06:00",
-        "2026-12-20T08:35:12.901723+06:00"
+        "2026-12-20T08:35:12.901723+06:00",
+        "2026-12-20T08:50:12.901723+06:00"
       ],
       "next_post_times": [
         "2026-12-20T07:59:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-20T07:39:10.790540+06:00",
         "2026-12-20T07:54:10.790540+06:00",
         "2026-12-20T08:09:10.790540+06:00",
         "2026-12-20T08:24:10.790540+06:00",
-        "2026-12-20T08:39:10.790540+06:00"
+        "2026-12-20T08:39:10.790540+06:00",
+        "2026-12-20T08:54:10.790540+06:00"
       ],
       "next_post_times": [
         "2026-12-20T07:52:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-19T02:38:24.903362+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-20T01:19:59.961762+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-20T01:46:02.806875+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Netanyahu supporters' Knesset protests",
     "Protests against ICE operations",
-    "Costco tariff refunds cut prices",
+    "Russia's war in Ukraine",
     "Vance's 1945 communism claim",
     "Vance's \"three steps forward\" remark",
-    "Gen Z drives physical media comeback",
+    "Costco tariff refunds cut prices",
     "Avengers: Doomsday reviews",
     "TV characters to the rescue",
-    "2026 year in review",
-    "Dune: Part Three hits theaters"
+    "Dune: Part Three hits theaters",
+    "Thunder Rosa at AEW Worlds End",
+    "Gen Z drives physical media comeback"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-20T01:47:05.886788+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-20T01:47:05.885478+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-20T01:47:05.576601+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-20T01:46:02.807535+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-20T01:46:02.806882+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1028 started (--only blogger)",
+      "created_at": "2026-12-20T01:46:02.805911+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-20T01:24:10.843172+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Netanyahu supporters' Knesset protests\", 'Protests against ICE operations', 'Costco tariff refunds cut prices', \"Vance's 1945 communism claim\", 'Vance\\'s \"three steps forward\" remark']",
+      "created_at": "2026-12-20T01:24:10.838716+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (vision NO): https://www.chicagotribune.com/wp-content/uploads/2026/12/Trump_52778.jpg",
       "created_at": "2026-12-20T01:21:08.720735+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.chicagotribune.com/wp-content/uploads/2026/12/Trump_52778.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-20T01:21:08.719778+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'TPUSA crowd roars as ex-Trump aide John McEntee bl' (. The photo shows Donald Trump, whereas the headline is about former Trump aide John McEntee speaking at a TPUSA event about Iran.)",
-      "created_at": "2026-12-20T01:21:08.718476+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/gc2a7f344087b32de40865cf56868e7da1715f2f98fe30170e0b1cf24bd12924052f02c5d97f",
-      "created_at": "2026-12-20T01:21:04.272809+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/gc2a7f344087b32de40865cf56868e7da1715f2f98fe30170e0b1cf24bd12924052f02c5d97f8d37e4f419a0bdf608e7f81c677548d20987964a1fe5d6693e REJECTED topic_mismatch",
-      "created_at": "2026-12-20T01:21:04.271609+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'TPUSA crowd roars as ex-Trump aide John McEntee bl' (. The headline is about John McEntee at a TPUSA event discussing Iran, whereas the photo shows Donald Trump at an outdoor rally with an American flag.)",
-      "created_at": "2026-12-20T01:21:04.257488+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Trump'",
-      "created_at": "2026-12-20T01:21:00.031418+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Trump'",
-      "created_at": "2026-12-20T01:20:59.866445+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Trump'",
-      "created_at": "2026-12-20T01:20:59.765924+00:00",
       "card": ""
     }
   ]
