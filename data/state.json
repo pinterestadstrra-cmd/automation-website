@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1028,
-  "last_run": "2026-12-20T01:46:02.805895+00:00",
+  "runs": 1029,
+  "last_run": "2026-12-20T01:59:37.368074+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 342,
+      "fail": 343,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T01:20:07.725580+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T02:00:08.650048+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 331,
+      "fail": 332,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T01:20:12.901720+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T02:00:10.456374+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 305,
+      "fail": 306,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T01:24:10.790537+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T02:00:12.753020+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T01:20:07.725583+00:00",
+    "Marko XD": "2026-12-20T02:00:08.650051+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T01:20:12.901723+00:00",
-    "bbk177944": "2026-12-20T01:24:10.790540+00:00"
+    "Ethan Mendoza": "2026-12-20T02:00:10.456377+00:00",
+    "bbk177944": "2026-12-20T02:00:12.753026+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-20",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-20",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-20",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T01:46:02.806875+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T01:59:37.369661+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 134,
+      "fails": 135,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -717,18 +717,6 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general - BBC",
-        "photo_url": "https://images.news9live.com/wp-content/uploads/2026/12/Kyiv-attack.jpg?w=1280&enlarge=true",
-        "photo_source": "bing-images",
-        "photo_alt": "Kyiv",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82TmJHXzViTmNjbGhwZEw5X1VNbXB6dzhaSGxQMmRZMk9tSHRLNEFoblNJQ0tGaWxpa0JIUzhEX3NzR0tEQ0ROREQ4a1pJQk5ZNmFISF91VUkyNDg?oc=5",
-        "hook": "They actually found him. Kyiv just named the suspect in the brutal car bomb assassination of their senior general. This is moving fast. 🚨🇺🇦",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T22:55:45.390203+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Iran war live: Houthis threaten Saudi ports after coalition hits Ras Isa - Al Jazeera",
         "photo_url": "https://cdn.globalinfo.az/2026/11/Tehran-Iran-Skyline-scaled-1-900x596.jpg",
         "photo_source": "bing-images",
@@ -738,32 +726,18 @@
         "hook": "The Red Sea is boiling over right now. Houthis just dropped a direct threat on Saudi ports after massive coalition airstrikes hit Ras Isa. This is escalating fast.",
         "strict_photo": true,
         "prepared_at": "2026-12-19T23:49:31.776190+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage - The Guardian",
-        "photo_url": "https://www.travelandleisure.com/thmb/GSA4inEbHZSskoB-MjTmtRkjI98=/1800x0/filters:no_upscale():max_bytes(150000):strip_icc()/pigeon-point-tobago-CARIBBEACHES0721-dae12455e4ef49378f2386dd52f0c7fc.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Caribbean",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5",
-        "hook": "A crypto billionaire is literally trying to buy a Caribbean island to build his own sovereign state—and locals are calling it an act of war. This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-19T23:52:01.109428+00:00"
       },
       {
         "topic": "war news",
-        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-        "photo_url": "https://www.chicagotribune.com/wp-content/uploads/2026/12/Trump_52778.jpg",
+        "headline": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
+        "photo_url": "https://i.guim.co.uk/img/media/e2188d38fdec90b9c37971520c19aa1212ae8857/355_0_5245_4196/master/5245.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d4fd9896cab8d9852ba9c1366b2f1fcc",
         "photo_source": "bing-images",
-        "photo_alt": "Trump",
+        "photo_alt": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire - The Guardian",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-        "hook": "Wait, the Senate is actually launching an inquiry into how Trump pushed us to the brink of war with Iran?! This is huge.",
+        "article_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5",
+        "hook": "Zelenskyy just dropped a massive hint: upcoming truces could actually pave the way for a real, longer-lasting ceasefire with Russia. This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-19T23:53:32.027094+00:00"
+        "prepared_at": "2026-12-20T02:00:04.886920+00:00"
       }
     ],
     "bbk177944": [
@@ -791,18 +765,74 @@
         "strict_photo": true,
         "prepared_at": "2026-12-20T01:24:04.912922+00:00"
       }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage - The Guardian",
+        "photo_url": "https://www.travelandleisure.com/thmb/GSA4inEbHZSskoB-MjTmtRkjI98=/1800x0/filters:no_upscale():max_bytes(150000):strip_icc()/pigeon-point-tobago-CARIBBEACHES0721-dae12455e4ef49378f2386dd52f0c7fc.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Caribbean",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5",
+        "hook": "A crypto billionaire is literally trying to buy a Caribbean island to build his own sovereign state—and locals are calling it an act of war. This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T23:52:01.109428+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+        "photo_url": "https://www.chicagotribune.com/wp-content/uploads/2026/12/Trump_52778.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+        "hook": "Wait, the Senate is actually launching an inquiry into how Trump pushed us to the brink of war with Iran?! This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-19T23:53:32.027094+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "openverse": {
-      "success": 2698,
-      "failures": 42,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-19T04:46:45.825089+00:00",
-      "last_check": "2026-12-19T05:59:43.889847+00:00",
-      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
-      "status": "disabled"
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 3504,
+      "failures": 233,
+      "consecutive": 1,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-20T01:23:03.393617+00:00",
+      "last_check": "2026-12-20T01:59:39.573404+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "article_images": {
+      "success": 16,
+      "failures": 1014,
+      "consecutive": 52,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-19T02:38:26.475793+00:00",
+      "last_check": "2026-12-20T01:59:39.480444+00:00",
+      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 3573,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-20T01:59:39.700573+00:00",
+      "last_check": "2026-12-20T01:59:39.700579+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "unsplash": {
       "success": 0,
@@ -811,16 +841,6 @@
       "last_error": "",
       "last_success": "",
       "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
@@ -834,36 +854,6 @@
       "disabled_until": "2026-12-20T23:46:00.344142+00:00",
       "status": "disabled"
     },
-    "google_images": {
-      "success": 3572,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-20T01:23:03.497931+00:00",
-      "last_check": "2026-12-20T01:23:03.497944+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3571,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-20T01:23:03.704027+00:00",
-      "last_check": "2026-12-20T01:23:03.704044+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 3504,
-      "failures": 232,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-20T01:23:03.393617+00:00",
-      "last_check": "2026-12-20T01:23:03.393631+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "wikimedia": {
       "success": 77,
       "failures": 73,
@@ -874,15 +864,25 @@
       "disabled_until": "2026-12-20T19:25:45.665414+00:00",
       "status": "disabled"
     },
-    "article_images": {
-      "success": 16,
-      "failures": 1013,
-      "consecutive": 51,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-19T02:38:26.475793+00:00",
-      "last_check": "2026-12-20T01:20:53.576852+00:00",
-      "disabled_until": "2026-12-20T04:41:21.339070+00:00",
-      "status": "down"
+    "bing": {
+      "success": 3572,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-20T01:59:40.139346+00:00",
+      "last_check": "2026-12-20T01:59:40.139355+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2698,
+      "failures": 42,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-19T04:46:45.825089+00:00",
+      "last_check": "2026-12-19T05:59:43.889847+00:00",
+      "disabled_until": "2026-12-20T05:59:43.889854+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
