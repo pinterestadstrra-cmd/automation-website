@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1072,
-  "last_run": "2026-12-20T20:52:00.519967+00:00",
+  "runs": 1073,
+  "last_run": "2026-12-20T20:56:05.942927+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 367,
+      "fail": 368,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-20T20:01:29.115929+00:00"
+      "last_run": "2026-12-20T20:56:47.951275+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 32,
-      "fail": 353,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-20T20:01:30.721348+00:00"
+      "fail": 354,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T20:59:17.582725+00:00"
     },
     "bbk177944": {
-      "success": 57,
+      "success": 58,
       "fail": 327,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-20T20:01:32.342422+00:00"
+      "last_run": "2026-12-20T20:59:19.138317+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T20:01:29.115931+00:00",
+    "Marko XD": "2026-12-20T20:56:47.951280+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T20:01:30.721350+00:00",
-    "bbk177944": "2026-12-20T20:01:32.342424+00:00"
+    "Ethan Mendoza": "2026-12-20T20:59:17.582727+00:00",
+    "bbk177944": "2026-12-20T20:59:19.138320+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-20",
-      "count": 25
+      "count": 26
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-20",
-      "count": 25
+      "count": 26
     },
     "bbk177944": {
       "date": "2026-12-20",
-      "count": 25
+      "count": 26
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T20:52:00.521396+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T20:56:05.944694+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,8 +646,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 159,
+      "fails": 160,
       "next_retry": ""
+    },
+    "Ethan Mendoza": {
+      "fails": 1,
+      "next_retry": "2026-12-20T21:29:17.581700+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -706,19 +710,33 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Iran war live: ‘Specialist’ assassinated in Iran; 1 killed at Beirut rally - Al Jazeera",
-        "photo_url": "https://images.inkl.com/s3/article/lead_image/24160900/iran-flag.jpg",
+        "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
+        "photo_url": "https://hermes.media.static.aol.com/media/2026/12/01/e25b0a63-4a49-3d38-ab13-313c7caa1477/19a6d3a4-18f6-4b02-96c5-9e51948d0ff3.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: ‘Specialist’ assassinated in Iran; 1 killed at Beirut rally - Al Jazeera",
+        "photo_alt": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
-        "hook": "A high-ranking specialist has just been assassinated inside Iran, and a deadly strike hits Beirut. The region is on the absolute edge right now. This is moving fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
+        "hook": "Romania just dropped a bombshell: zero doubts left that Russia is behind those Black Sea drone attacks. Things are escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-20T17:48:05.860809+00:00"
+        "prepared_at": "2026-12-20T20:58:18.818526+00:00"
       },
+      {
+        "topic": "war news",
+        "headline": "Massie suggests 2028 GOP nominee must condemn Iran war to win - The Hill",
+        "photo_url": "https://d.ibtimes.com/en/full/4654990/another-shutdown-iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWUpHYmRBN0huX29vdzBBa29jbHZrbzB4UEc0TzlyR0Zucnp3UFRPamRMelhyOV9ra0FVUk54Yk9EMnFEVmFWYk0ySnVXSE51ZWRHaWZPdUgwaE50bjNyMUZtazUzNklqRWNkTFRCcHR0U1JvX3ZOT0hmbldlTHEwSmQ1RXNNMFVDYXp4QnZ3YnlCQ2_SAZgBQVVfeXFMT0ZFZ3NWYVR5cUpYRzl3SnEtR0lfVFRnYWNtdERaVzY5NjVhUzJLYnZUR1hNZ2lrVXlETVhpYjMyV1djbW82LURPRm9Ea1FYbTZEQmV5cVZrN0kxc0ota3hacnVqZVN6N3ZsWXVaVUVVWkp3R0FRVnI1a3RmSVhLcVJqOE5rUVVuV3VUa3FWdjVqc0xsaTROMVM?oc=5",
+        "hook": "Massie just drew a hard line for the GOP in 2028—and it’s a total game-changer for the party's future. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T20:59:14.269834+00:00"
+      }
+    ],
+    "Marko XD": [
       {
         "topic": "war news",
         "headline": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC",
@@ -730,58 +748,18 @@
         "hook": "The Kerch Bridge just got hit AGAIN. Rail traffic is COMPLETELY halted right now. This changes everything. 🚨",
         "strict_photo": true,
         "prepared_at": "2026-12-20T19:25:39.177673+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera",
-        "photo_url": "https://media.npr.org/assets/img/2022/08/21/ap22232656390574_custom-3f8e0e5dbc0f6a9d6a078def42318ff5a97910cb.jpg?s=1100&c=50&f=jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia Ukraine war",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
-        "hook": "The Black Sea is turning into a war zone. 🚨 Why are ship attacks suddenly skyrocketing right now? This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T17:55:31.855758+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe - Fox News",
-        "photo_url": "https://pixabay.com/get/ga863c4fc17d4162f1b2c8220171574ccfe076104de2635a4037fbc4e40bab0b74d1390294de307f4a20fc06d44bc30a3e9afc2d25691eb65bffc0a29177a29ff_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "politician, president, statesman, leader, government, security, suit, necktie, formal, media, cameraman, camera, videocamera, press, journalist, outdoor, event, official, public, russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVm5oVzRjaElEaUFmcWo1ZVhJWWhrVmcyYklDaDNnS1ExNmdLVWd4TDVxVFNNMVI0aVc3UGVQOXFPT0R6YnNQR2RxRUFtbk9CVU9jbTNYSC1nZHRRR1ExcWJJTGhqcG1ET3ltWDRTb3ltTDBLTmNoTDRNWl94R3N2bnA2LTlfRzNGRGtJV05iMVV2Wk5RWUtLVXYxSHU0WUlvdjhwZE5IcHNUT2FGRHfSAbMBQVVfeXFMTzBRTTVBZWJQOUdzdmZDUDFwUWEtY3NBWUxwaHhsaFFXV0ZOU2xidnVIU2dSQ3lKTXJSaWRQQmROYlh4SlAwc1FIN1QySUMxRTc4bjhTb05JYkx4bm8tWFp6NEk5cHp6OHV4b1RyMWxxbnNrMDFPSzRNWExlOGI1WnNua292YUZnMlFrMzQ5WTNhajM4bm9pSFN1SmkweHNuc2NhLWJzVGRqcUFjRHFmWmN0SU0?oc=5",
-        "hook": "Romania’s president just pointed the finger directly at Russia over the Black Sea drone strikes—and warned a wider war on Europe is looming. This is terrifying.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T17:56:26.994892+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - The Hill",
-        "photo_url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2022/12/john-wick-4-poster.jpeg",
+        "headline": "Iran war live: ‘Specialist assassinated’ in Iran; 1 killed at Beirut rally - Al Jazeera",
+        "photo_url": "https://www.reporterworldnews.com/storage/gallery/2026/11/24/iran-flag-pexels.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "John",
+        "photo_alt": "Iran war live: ‘Specialist assassinated’ in Iran; 1 killed at Beirut rally - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlSYm94QVVENjJXd24zZGtCNF9IcGJXV1BFMkJlUWpJLTdBZE1mZHNiRFZqejR1cWhlb2tsWXlqSXNMZEJ0MEgyLWtzVnFySE9LNksta2l3alJ1VFdiaWVuRHdGMDMxQjdsaExxNm9ZTXdBOTg3LXBjdkVfNXhGOUZvd3hNSk01cUtMQUV0RjNsUdIBlwFBVV95cUxPSjVVcElZbzYzTHo3alFVcFdnS0RDcHJxdnYzMkxCaEVhX0UyMUVlWjVYcjFINDdoN3NjcUEweDdkYThfeXlNVm4wcGhTSVdDVDM1cjVOTlF4dEpZd0JMeE5ZN1RaTHJvQXVHT2Rfd2dkMUxDYjdGSC1LMWIyT2hidklTa1J2bmNnY2liMmE4bEEtQVFSdjg4?oc=5",
-        "hook": "Wait, did a Trump crowd just cheer for an anti-war speech?! TPUSA audience went wild as ex-aide John McEntee called the Iran war a \"mistake.\"",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "An Iranian specialist has just been assassinated and a deadly attack has hit a Beirut rally. The situation is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-20T17:50:05.638735+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
-        "photo_url": "https://www.mapsland.com/maps/europe/romania/large-detailed-political-and-administrative-map-of-romania-with-relief-roads-railroads-and-major-cities-1996.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Romania",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
-        "hook": "Romania just dropped a bombshell: zero doubt Russia is behind those Black Sea drone strikes. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T17:52:09.804967+00:00"
+        "prepared_at": "2026-12-20T20:56:45.257083+00:00"
       }
     ]
   },
@@ -796,15 +774,25 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "openverse": {
-      "success": 2719,
-      "failures": 45,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-20T05:34:54.333008+00:00",
-      "last_check": "2026-12-20T07:20:39.487459+00:00",
-      "disabled_until": "2026-12-21T07:20:39.487474+00:00",
-      "status": "disabled"
+    "article_images": {
+      "success": 17,
+      "failures": 1056,
+      "consecutive": 42,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-20T02:34:38.299086+00:00",
+      "last_check": "2026-12-20T20:58:19.979332+00:00",
+      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
+      "status": "down"
+    },
+    "pixabay": {
+      "success": 3684,
+      "failures": 243,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-20T20:58:27.866968+00:00",
+      "last_check": "2026-12-20T20:58:27.866984+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "og_image": {
       "success": 17,
@@ -816,15 +804,15 @@
       "disabled_until": "",
       "status": "down"
     },
-    "article_images": {
-      "success": 17,
-      "failures": 1053,
-      "consecutive": 39,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "last_check": "2026-12-20T19:23:45.922004+00:00",
-      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
-      "status": "down"
+    "openverse": {
+      "success": 2719,
+      "failures": 45,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-20T05:34:54.333008+00:00",
+      "last_check": "2026-12-20T07:20:39.487459+00:00",
+      "disabled_until": "2026-12-21T07:20:39.487474+00:00",
+      "status": "disabled"
     },
     "pexels": {
       "success": 0,
@@ -836,45 +824,35 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 3677,
-      "failures": 242,
+    "bing": {
+      "success": 3739,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-20T19:25:24.958814+00:00",
-      "last_check": "2026-12-20T19:25:24.958824+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-20T20:58:28.336974+00:00",
+      "last_check": "2026-12-20T20:58:28.336995+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 3740,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-20T20:58:28.083184+00:00",
+      "last_check": "2026-12-20T20:58:28.083201+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "wikimedia": {
       "success": 77,
-      "failures": 74,
-      "consecutive": 0,
+      "failures": 77,
+      "consecutive": 3,
       "last_error": "HTTP 429",
       "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-20T02:34:36.582835+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3731,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-20T19:25:25.359684+00:00",
-      "last_check": "2026-12-20T19:25:25.359702+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 3732,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-20T19:25:25.151308+00:00",
-      "last_check": "2026-12-20T19:25:25.151323+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "last_check": "2026-12-20T20:58:25.311994+00:00",
+      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
