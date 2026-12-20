@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1033,
-  "last_run": "2026-12-20T03:39:35.463308+00:00",
+  "runs": 1034,
+  "last_run": "2026-12-20T04:13:40.203888+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 345,
+      "fail": 346,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T03:23:37.887230+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T04:13:47.937655+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 29,
-      "fail": 334,
+      "fail": 335,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T03:25:14.541754+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T04:13:50.753657+00:00"
     },
     "bbk177944": {
       "success": 54,
-      "fail": 308,
+      "fail": 309,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-20T03:25:17.057847+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-20T04:13:54.295373+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-20T03:23:37.887232+00:00",
+    "Marko XD": "2026-12-20T04:13:47.937660+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-20T03:25:14.541757+00:00",
-    "bbk177944": "2026-12-20T03:25:17.057850+00:00"
+    "Ethan Mendoza": "2026-12-20T04:13:50.753664+00:00",
+    "bbk177944": "2026-12-20T04:13:54.295376+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-20",
-      "count": 5
+      "count": 6
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-20",
-      "count": 5
+      "count": 6
     },
     "bbk177944": {
       "date": "2026-12-20",
-      "count": 5
+      "count": 6
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-20T03:39:35.465085+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-20T04:13:40.205596+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 137,
+      "fails": 138,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -714,6 +714,32 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
+        "photo_url": "https://www.rochester.edu/newscenter/wp-content/uploads/2022/10/inline-when-will-war-in-ukraine-end.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
+        "hook": "🇷🇴 Romania just dropped a bombshell: ZERO doubt Russia is behind those terrifying Black Sea drone attacks. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T03:23:48.646095+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
+        "photo_source": "bing-images",
+        "photo_alt": "Senate",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+        "hook": "🚨 BREAKING: The US Senate is officially launching an investigation into how Trump took the US to the brink of war with Iran. This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T03:25:09.748151+00:00"
+      }
+    ],
     "Marko XD": [
       {
         "topic": "war news",
@@ -765,54 +791,18 @@
         "strict_photo": true,
         "prepared_at": "2026-12-20T01:24:04.912922+00:00"
       }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
-        "photo_url": "https://www.rochester.edu/newscenter/wp-content/uploads/2022/10/inline-when-will-war-in-ukraine-end.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
-        "hook": "🇷🇴 Romania just dropped a bombshell: ZERO doubt Russia is behind those terrifying Black Sea drone attacks. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T03:23:48.646095+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-        "photo_url": "https://azmirror.com/wp-content/uploads/2021/09/us-senate-floor.jpeg",
-        "photo_source": "bing-images",
-        "photo_alt": "Senate",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-        "hook": "🚨 BREAKING: The US Senate is officially launching an investigation into how Trump took the US to the brink of war with Iran. This is huge.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T03:25:09.748151+00:00"
-      }
     ]
   },
   "photo_sources": {
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
+    "pixabay": {
+      "success": 3510,
+      "failures": 235,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-20T03:23:51.833378+00:00",
+      "last_check": "2026-12-20T03:23:51.833395+00:00",
       "disabled_until": "",
-      "status": "not_configured"
-    },
-    "wikimedia": {
-      "success": 77,
-      "failures": 74,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-20T02:34:36.582835+00:00",
-      "disabled_until": "2026-12-20T19:25:45.665414+00:00",
-      "status": "down"
+      "status": "up"
     },
     "og_image": {
       "success": 17,
@@ -824,35 +814,15 @@
       "disabled_until": "",
       "status": "up"
     },
-    "google_images": {
-      "success": 3581,
+    "unsplash": {
+      "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-20T03:23:52.199740+00:00",
-      "last_check": "2026-12-20T03:23:52.199758+00:00",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 3510,
-      "failures": 235,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-20T03:23:51.833378+00:00",
-      "last_check": "2026-12-20T03:23:51.833395+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3580,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-20T03:23:52.356937+00:00",
-      "last_check": "2026-12-20T03:23:52.356960+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "openverse": {
       "success": 2706,
@@ -883,6 +853,36 @@
       "last_check": "2026-12-20T03:23:49.218030+00:00",
       "disabled_until": "2026-12-21T03:23:49.218049+00:00",
       "status": "disabled"
+    },
+    "google_images": {
+      "success": 3581,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-20T03:23:52.199740+00:00",
+      "last_check": "2026-12-20T03:23:52.199758+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 77,
+      "failures": 74,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-20T02:34:36.582835+00:00",
+      "disabled_until": "2026-12-20T19:25:45.665414+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 3580,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-20T03:23:52.356937+00:00",
+      "last_check": "2026-12-20T03:23:52.356960+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
