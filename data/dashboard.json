@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T17:20:24.590121+00:00",
-  "last_run": "2026-12-21T17:10:29.622868+00:00",
-  "runs": 1109,
+  "generated_at": "2026-12-21T17:43:19.127750+00:00",
+  "last_run": "2026-12-21T17:41:17.323098+00:00",
+  "runs": 1110,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T23:27:35.610382+06:00",
-        "2026-12-21T23:42:35.610382+06:00",
         "2026-12-21T23:57:35.610382+06:00",
         "2026-12-22T00:12:35.610382+06:00",
-        "2026-12-22T00:27:35.610382+06:00"
+        "2026-12-22T00:27:35.610382+06:00",
+        "2026-12-22T00:42:35.610382+06:00",
+        "2026-12-22T00:57:35.610382+06:00"
       ],
       "next_post_times": [
         "2026-12-21T23:51:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T23:35:21.500024+06:00",
         "2026-12-21T23:50:21.500024+06:00",
         "2026-12-22T00:05:21.500024+06:00",
         "2026-12-22T00:20:21.500024+06:00",
-        "2026-12-22T00:35:21.500024+06:00"
+        "2026-12-22T00:35:21.500024+06:00",
+        "2026-12-22T00:50:21.500024+06:00"
       ],
       "next_post_times": [
         "2026-12-22T00:05:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 16,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T23:35:24.411300+06:00",
         "2026-12-21T23:50:24.411300+06:00",
         "2026-12-22T00:05:24.411300+06:00",
         "2026-12-22T00:20:24.411300+06:00",
-        "2026-12-22T00:35:24.411300+06:00"
+        "2026-12-22T00:35:24.411300+06:00",
+        "2026-12-22T00:50:24.411300+06:00"
       ],
       "next_post_times": [
         "2026-12-22T00:01:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T17:10:29.624473+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T17:41:17.324771+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "Trump plan pays stay-at-home parents",
-    "OpenAI halts experimental EIM1 model",
-    "Klobuchar picks Morrison for Senate",
-    "Philip Young sentencing",
-    "Pete Hegseth's Pentagon leadership",
+    "Rubio, Vance 2028 prospects",
     "Ruin a movie with \"fart\"",
-    "X to hide engagement metrics",
+    "OpenAI halts experimental EIM1 model",
+    "Trump's impeachment \"graveyard\" post",
+    "Philip Young sentencing",
+    "FDA approves bleach cancer trial",
     "Lance Henriksen dies at 86",
     "Frankie Valli dies",
     "Storm causes Seattle-area power outages"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T17:43:19.059873+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T17:43:19.057778+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-21T17:43:18.504638+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T17:41:17.326015+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T17:41:17.324780+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1110 started (--only blogger)",
+      "created_at": "2026-12-21T17:41:17.323115+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T17:20:24.592401+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump plan pays stay-at-home parents', 'OpenAI halts experimental EIM1 model', 'Klobuchar picks Morrison for Senate', 'Philip Young sentencing', \"Pete Hegseth's Pentagon leadership\"]",
+      "created_at": "2026-12-21T17:20:24.586263+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (vision NO): https://www.smithsfalls.ca/media/cjzhnsly/news-release-3-condensed.png",
       "created_at": "2026-12-21T17:20:02.308287+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.smithsfalls.ca/media/cjzhnsly/news-release-3-condensed.png REJECTED topic_mismatch",
-      "created_at": "2026-12-21T17:20:02.306860+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Iran war clashes leave fate of massive defense bil' (The photo shows a Smiths Falls Police vehicle in Canada, which has no connection)",
-      "created_at": "2026-12-21T17:20:02.304633+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://i.ytimg.com/vi/v-ptINHbNFE/maxresdefault.jpg",
-      "created_at": "2026-12-21T17:19:46.146925+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://i.ytimg.com/vi/v-ptINHbNFE/maxresdefault.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-21T17:19:46.145704+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Iran war clashes leave fate of massive defense bil' (. The photo shows an ambulance and a news banner about a Peru mudslide, which is completely unrelated to a US defense bill or Iran war clashes.)",
-      "created_at": "2026-12-21T17:19:46.144134+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war clashes leave fate of massive defense bil'): https://pixabay.com/get/g73f4a2d55f61b060a29977194c798eb37b3a1d16259440db573ae6e9c140b347cf37fed7c8c (page: https://pixabay.com/photos/building-princeton-university-8259184/ | princeton, university, campus, b - page does not name the entity (News))",
-      "created_at": "2026-12-21T17:19:37.531596+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'News'",
-      "created_at": "2026-12-21T17:19:37.528903+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'News'",
-      "created_at": "2026-12-21T17:19:37.348582+00:00",
       "card": ""
     }
   ]
