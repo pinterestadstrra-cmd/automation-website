@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 1081,
-  "last_run": "2026-12-21T02:34:10.612627+00:00",
+  "last_run": "2026-12-21T02:30:52.672026+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 373,
+      "fail": 374,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-21T01:21:39.189872+00:00"
+      "last_run": "2026-12-21T02:34:05.408235+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 32,
-      "fail": 359,
+      "fail": 360,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-21T01:21:43.178019+00:00"
+      "last_run": "2026-12-21T02:34:08.492407+00:00"
     },
     "bbk177944": {
       "success": 59,
-      "fail": 331,
+      "fail": 332,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-21T01:21:47.493159+00:00"
+      "last_run": "2026-12-21T02:39:46.006952+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-21T01:21:39.189876+00:00",
+    "Marko XD": "2026-12-21T02:34:05.408238+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-21T01:21:43.178023+00:00",
-    "bbk177944": "2026-12-21T01:21:47.493166+00:00"
+    "Ethan Mendoza": "2026-12-21T02:34:08.492410+00:00",
+    "bbk177944": "2026-12-21T02:39:46.006954+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-21T02:34:10.614563+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-21T02:30:52.673831+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 165,
+      "fails": 166,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -740,19 +740,33 @@
         "prepared_at": "2026-12-21T00:15:49.359140+00:00"
       }
     ],
-    "Marko XD": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera",
-        "photo_url": "https://www.intellinews.com/wp-content/uploads/mig/2025/04/bneGeneric_Russia_Kremlin_MOscow_City_in_sunset_1.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera",
+        "headline": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g0f05a5b49d108e6fb0bfcff0a3729342ad59ffaea3de16233f79e22188f4c7683a42ef814a0c0bf5da27525c169c1f1304341aca3c023723d1bc244a0a2668cb_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "street, pedestrian street, paved, shop, store, beirut, lebanon, brown shopping, brown street, brown shop, beirut, beirut, beirut, beirut, beirut, lebanon, lebanon, lebanon",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
-        "hook": "The Black Sea is turning into a war zone. 🚨 Why are ship attacks suddenly skyrocketing right now? This changes everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "An Iranian \"specialist\" just got assassinated and one is dead in Beirut. Things are escalating FAST. This is huge.",
         "strict_photo": true,
-        "prepared_at": "2026-12-20T22:26:50.452568+00:00"
+        "prepared_at": "2026-12-21T02:37:51.069628+00:00"
       },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
+        "photo_url": "https://www.unitedfaithmortgage.com/wp-content/uploads/2026/12/12.12_Free-Christmas-Traditions.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Christmas",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
+        "hook": "A Christmas truce declared, but for one besieged Ukrainian city, the race is on to escape. Families are being urged to run while they still can.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T02:39:42.359916+00:00"
+      }
+    ],
+    "Marko XD": [
       {
         "topic": "war news",
         "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
@@ -764,36 +778,62 @@
         "hook": "Romania just dropped a bombshell: zero doubt Russia is behind those Black Sea drone attacks. This is a massive escalation. 🚨",
         "strict_photo": true,
         "prepared_at": "2026-12-21T00:03:21.226374+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters - BBC",
-        "photo_url": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk?oc=5",
-        "hook": "Russia just attacked cargo ships inside a NATO country's waters?! This is a massive escalation we cannot ignore. 🇷🇴🚨",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T22:29:51.345165+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC",
-        "photo_url": "https://pixabay.com/get/g5c233291553449c47f4cd255490b08e6e8dd9ae47f431861655b3ff3c2bf3da348d31ddd7c4901ca9ddbdfec2c917166facb749d946b09f128465c7a51f2573b_1280.jpg",
+        "headline": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g612b02a65ce2e68e20e6f850ec1a9f6db51b0dc4cd56d0748091cc64f6aab2bdf451e8bc92bfddf77db83916cdc38885156a8a71682550a6b84da8d39e46960b_1280.jpg",
         "photo_source": "pixabay",
-        "photo_alt": "crimea, bridge, crimean bridge, kerch, viewpoint, spring, landscape, crossing, panoramic binoculars, stationary binoculars, sea",
+        "photo_alt": "nowruz, nouruz, haft-sin, sofreh, persian, new-year, iranian, table, still-life, goldfish, apple, garlic, hyacinth, candle, book, mirror, sabzeh, sumac, berry, celebration",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
-        "hook": "Boom. The Kerch Bridge just got hit again—and officials say rail traffic is completely halted. This changes everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
+        "hook": "\"We will not kneel.\" Iran's top diplomat just drew a hard line against crushing new US sanctions. The standoff is reaching a boiling point—get the latest live updates:",
         "strict_photo": true,
-        "prepared_at": "2026-12-20T22:32:04.206664+00:00"
+        "prepared_at": "2026-12-21T02:34:00.816231+00:00"
       }
     ]
   },
   "photo_sources": {
+    "bing": {
+      "success": 3803,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-21T02:38:00.841266+00:00",
+      "last_check": "2026-12-21T02:38:00.841284+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 3804,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-21T02:38:00.716741+00:00",
+      "last_check": "2026-12-21T02:38:00.716757+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 17,
+      "failures": 37,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-20T02:34:38.118575+00:00",
+      "last_check": "2026-12-20T14:31:10.127189+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "article_images": {
+      "success": 17,
+      "failures": 1070,
+      "consecutive": 56,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-20T02:34:38.299086+00:00",
+      "last_check": "2026-12-21T02:37:52.104212+00:00",
+      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
+      "status": "down"
+    },
     "wikimedia": {
       "success": 77,
       "failures": 77,
@@ -803,26 +843,6 @@
       "last_check": "2026-12-20T20:58:25.311994+00:00",
       "disabled_until": "2026-12-21T20:58:25.312020+00:00",
       "status": "disabled"
-    },
-    "google_images": {
-      "success": 3786,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-21T00:13:37.260563+00:00",
-      "last_check": "2026-12-21T00:13:37.260584+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 17,
-      "failures": 1066,
-      "consecutive": 52,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "last_check": "2026-12-21T00:13:34.147484+00:00",
-      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
-      "status": "down"
     },
     "openverse": {
       "success": 2719,
@@ -844,26 +864,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "og_image": {
-      "success": 17,
-      "failures": 37,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-20T02:34:38.118575+00:00",
-      "last_check": "2026-12-20T14:31:10.127189+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "bing": {
-      "success": 3785,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-21T00:13:37.499803+00:00",
-      "last_check": "2026-12-21T00:13:37.499821+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -875,12 +875,12 @@
       "status": "not_configured"
     },
     "pixabay": {
-      "success": 3735,
-      "failures": 244,
+      "success": 3758,
+      "failures": 245,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-21T00:13:37.132452+00:00",
-      "last_check": "2026-12-21T00:13:37.132467+00:00",
+      "last_success": "2026-12-21T02:38:00.612807+00:00",
+      "last_check": "2026-12-21T02:38:00.612821+00:00",
       "disabled_until": "",
       "status": "up"
     }
