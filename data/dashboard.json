@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:39:46.034500+00:00",
+  "generated_at": "2026-12-21T02:49:55.418014+00:00",
   "last_run": "2026-12-21T02:30:52.672026+00:00",
   "runs": 1081,
   "stats": {
@@ -100,14 +100,14 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-21T02:34:05.408238+00:00",
-      "runs_today": 2,
+      "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T08:49:05.408238+06:00",
         "2026-12-21T09:04:05.408238+06:00",
         "2026-12-21T09:19:05.408238+06:00",
         "2026-12-21T09:34:05.408238+06:00",
-        "2026-12-21T09:49:05.408238+06:00"
+        "2026-12-21T09:49:05.408238+06:00",
+        "2026-12-21T10:04:05.408238+06:00"
       ],
       "next_post_times": [
         "2026-12-21T10:04:00+06:00",
@@ -172,14 +172,14 @@
       "posts_per_day": 12,
       "schedule_times": [],
       "last_run": "2026-12-21T02:34:08.492410+00:00",
-      "runs_today": 2,
+      "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T08:49:08.492410+06:00",
         "2026-12-21T09:04:08.492410+06:00",
         "2026-12-21T09:19:08.492410+06:00",
         "2026-12-21T09:34:08.492410+06:00",
-        "2026-12-21T09:49:08.492410+06:00"
+        "2026-12-21T09:49:08.492410+06:00",
+        "2026-12-21T10:04:08.492410+06:00"
       ],
       "next_post_times": [
         "2026-12-21T10:07:00+06:00",
@@ -244,7 +244,7 @@
       "posts_per_day": 6,
       "schedule_times": [],
       "last_run": "2026-12-21T02:39:46.006954+00:00",
-      "runs_today": 2,
+      "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
         "2026-12-21T08:54:46.006954+06:00",
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -363,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 17,
+      "status": "up",
+      "success": 18,
       "failures": 37,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-20T02:34:38.118575+00:00",
+      "last_success": "2026-12-21T02:49:54.025489+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 3758,
-      "failures": 245,
+      "failures": 246,
       "last_error": "HTTP 400",
       "last_success": "2026-12-21T02:38:00.612807+00:00",
       "disabled_until": ""
@@ -395,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 77,
-      "failures": 77,
+      "failures": 78,
       "last_error": "HTTP 429",
       "last_success": "2026-12-17T15:23:45.540062+00:00",
       "disabled_until": "2026-12-21T20:58:25.312020+00:00"
@@ -403,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 2719,
+      "status": "up",
+      "success": 2720,
       "failures": 45,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-20T05:34:54.333008+00:00",
-      "disabled_until": "2026-12-21T07:20:39.487474+00:00"
+      "last_success": "2026-12-21T02:49:53.517597+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 3803,
+      "success": 3804,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-21T02:38:00.841266+00:00",
+      "last_success": "2026-12-21T02:49:53.757623+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 3804,
+      "success": 3805,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-21T02:38:00.716741+00:00",
+      "last_success": "2026-12-21T02:49:53.651282+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 17,
+      "status": "up",
+      "success": 18,
       "failures": 1070,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "disabled_until": "2026-12-21T03:23:49.218049+00:00"
+      "last_success": "2026-12-21T02:49:54.061818+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-20T02:34:36.186732+00:00",
+  "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2026-12-21T02:30:52.673831+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-21T02:49:55.419576+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +473,109 @@
     "open": false
   },
   "trending": [
-    "OpenAI halts experimental EIM1 model",
-    "X to hide engagement metrics",
     "Epstein files disclosure",
+    "MAGA NYC boycott over Mamdani",
+    "X to hide engagement metrics",
+    "OpenAI halts experimental EIM1 model",
     "Hbomberguy releases \"Adobe Must Die\"",
     "Russia's war in Ukraine",
     "Avengers: Doomsday opening weekend",
     "JD Vance heckled at Turning Point",
-    "2026 year in review",
     "Home Christmas tree decorating",
     "FDA approves bleach cancer trial"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-21T02:49:55.149671+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-21T02:49:55.148757+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-21T02:49:55.147883+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-21T02:49:55.146987+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-21T02:49:55.146074+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-21T02:49:55.145152+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-21T02:49:55.144013+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-21T02:49:55.143136+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-21T02:49:55.142164+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-21T02:49:55.140777+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-21T02:49:54.538350+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-21T02:49:54.061827+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2026-12-21T02:49:53.517617+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T02:39:46.036588+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['OpenAI halts experimental EIM1 model', 'X to hide engagement metrics', 'Epstein files disclosure', 'Hbomberguy releases \"Adobe Must Die\"', \"Russia's war in Ukraine\"]",
+      "created_at": "2026-12-21T02:39:46.031673+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -688,96 +784,6 @@
       "level": "info",
       "message": "photo_pick: source=bing-images url=https://www.unitedfaithmortgage.com/wp-content/uploads/2026/12/12.12_Free-Christmas-Traditions.jpg ACCEPTED vision_ok",
       "created_at": "2026-12-21T02:39:05.745077+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: budget used (6 checks) - keyword check decides this candidate",
-      "created_at": "2026-12-21T02:39:05.743453+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://petergrandich.com/wp-content/uploads/Winter-Christmas.jpg",
-      "created_at": "2026-12-21T02:39:05.652759+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://petergrandich.com/wp-content/uploads/Winter-Christmas.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-21T02:39:05.651538+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Ukraine war briefing: Families urged to flee besie' (. The photo shows a generic, festive winter landscape with a decorated Christmas tree in the snow, unrelated to the Ukraine war or a besieged city dur)",
-      "created_at": "2026-12-21T02:39:05.649798+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://www.indoindians.com/wp-content/uploads/2017/12/merry-christmas.jpeg",
-      "created_at": "2026-12-21T02:38:58.959114+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.indoindians.com/wp-content/uploads/2017/12/merry-christmas.jpeg REJECTED topic_mismatch",
-      "created_at": "2026-12-21T02:38:58.957859+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Ukraine war briefing: Families urged to flee besie' (. The photo shows Christmas tree decorations, whereas the headline refers to a military truce and civilian evacuation during the war in Ukraine.)",
-      "created_at": "2026-12-21T02:38:58.955097+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://businessplus.ie/wp-content/uploads/2024/12/christmas-tree.jpg?w=900",
-      "created_at": "2026-12-21T02:38:32.954954+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://businessplus.ie/wp-content/uploads/2024/12/christmas-tree.jpg?w=900 REJECTED topic_mismatch",
-      "created_at": "2026-12-21T02:38:32.953722+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Ukraine war briefing: Families urged to flee besie' (. The photo shows a cozy domestic Christmas scene with a decorated tree and fireplace, which is completely unrelated to the Ukraine war or families fl)",
-      "created_at": "2026-12-21T02:38:32.952053+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/g2b1824041eaaa06937d4b75529985175bd4a8ca7e6805bf0afdf5b310dc1cd847d4fb4ed6b0",
-      "created_at": "2026-12-21T02:38:03.751499+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g2b1824041eaaa06937d4b75529985175bd4a8ca7e6805bf0afdf5b310dc1cd847d4fb4ed6b05067383a11149407668386427745b00ff988c87fe3d62c5db9 REJECTED topic_mismatch",
-      "created_at": "2026-12-21T02:38:03.750336+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Ukraine war briefing: Families urged to flee besie' (. The photo shows a snowy winter road and forest, which is unrelated to the news about families fleeing a besieged city in Ukraine during a Christmas )",
-      "created_at": "2026-12-21T02:38:03.748724+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Christmas'",
-      "created_at": "2026-12-21T02:38:00.846267+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Christmas'",
-      "created_at": "2026-12-21T02:38:00.719330+00:00",
       "card": ""
     }
   ]
