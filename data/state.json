@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1110,
-  "last_run": "2026-12-21T17:41:17.323098+00:00",
+  "runs": 1111,
+  "last_run": "2026-12-21T17:58:51.437052+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 23,
+      "success": 24,
       "fail": 389,
-      "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-21T17:12:35.610379+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-21T18:01:13.383436+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -330,27 +330,27 @@
       "last_run": "2026-12-03T06:32:44.477476+00:00"
     },
     "Ethan Mendoza": {
-      "success": 32,
+      "success": 33,
       "fail": 375,
-      "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T17:20:21.500020+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-21T18:01:13.822122+00:00"
     },
     "bbk177944": {
       "success": 59,
-      "fail": 347,
+      "fail": 348,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T17:20:24.411294+00:00"
+      "last_run": "2026-12-21T18:01:14.522019+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-21T17:12:35.610382+00:00",
+    "Marko XD": "2026-12-21T18:01:13.383440+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-21T17:20:21.500024+00:00",
-    "bbk177944": "2026-12-21T17:20:24.411300+00:00"
+    "Ethan Mendoza": "2026-12-21T18:01:13.822127+00:00",
+    "bbk177944": "2026-12-21T18:01:14.522023+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-21",
-      "count": 16
+      "count": 17
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-21",
-      "count": 16
+      "count": 17
     },
     "bbk177944": {
       "date": "2026-12-21",
-      "count": 16
+      "count": 17
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-21T17:41:17.324771+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-21T17:58:51.438452+00:00"
     }
   ],
   "posted_urls": [],
@@ -645,16 +645,8 @@
       "fails": 1,
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
-    "Marko XD": {
-      "fails": 181,
-      "next_retry": ""
-    },
-    "Ethan Mendoza": {
-      "fails": 22,
-      "next_retry": ""
-    },
     "bbk177944": {
-      "fails": 20,
+      "fails": 21,
       "next_retry": ""
     }
   },
@@ -740,32 +732,6 @@
         "prepared_at": "2026-12-21T17:20:18.603369+00:00"
       }
     ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
-        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5",
-        "hook": "Wait, Rubio just dropped this?! 😳 The US is nowhere near stopping the Iran war as Hormuz attacks spiral out of control. This is massive.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-21T16:21:55.083179+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g435e7d4b75046c090ada35e15d3e7569a28809f73714381a32072eecbf8b32c3a3134b34a37612808147eec7ef811956f5bb39d30ede40063d54136f2ad6af5f_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "street, pedestrian street, paved, shop, store, beirut, lebanon, brown shopping, brown street, brown shop, beirut, beirut, beirut, beirut, beirut, lebanon, lebanon, lebanon",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
-        "hook": "An Iranian \"specialist\" just got assassinated and one is dead in Beirut. Things are escalating FAST right now. 🚨",
-        "strict_photo": true,
-        "prepared_at": "2026-12-21T17:12:29.707532+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
@@ -791,9 +757,45 @@
         "strict_photo": true,
         "prepared_at": "2026-12-21T16:23:52.725552+00:00"
       }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
+        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5",
+        "hook": "Wait, Rubio just dropped this?! 😳 The US is nowhere near stopping the Iran war as Hormuz attacks spiral out of control. This is massive.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T16:21:55.083179+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g435e7d4b75046c090ada35e15d3e7569a28809f73714381a32072eecbf8b32c3a3134b34a37612808147eec7ef811956f5bb39d30ede40063d54136f2ad6af5f_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "street, pedestrian street, paved, shop, store, beirut, lebanon, brown shopping, brown street, brown shop, beirut, beirut, beirut, beirut, beirut, lebanon, lebanon, lebanon",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "An Iranian \"specialist\" just got assassinated and one is dead in Beirut. Things are escalating FAST right now. 🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T17:12:29.707532+00:00"
+      }
     ]
   },
   "photo_sources": {
+    "google_images": {
+      "success": 3955,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-21T17:19:37.345941+00:00",
+      "last_check": "2026-12-21T17:19:37.345953+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "pixabay": {
       "success": 3958,
       "failures": 251,
@@ -804,25 +806,15 @@
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
-      "success": 3954,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-21T17:19:37.524417+00:00",
-      "last_check": "2026-12-21T17:19:37.524432+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2730,
-      "failures": 48,
-      "consecutive": 3,
+    "wikimedia": {
+      "success": 77,
+      "failures": 78,
+      "consecutive": 4,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-21T03:32:23.432729+00:00",
-      "last_check": "2026-12-21T03:32:30.039160+00:00",
-      "disabled_until": "2026-12-22T03:32:30.039178+00:00",
-      "status": "disabled"
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-21T02:49:52.876254+00:00",
+      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
+      "status": "down"
     },
     "og_image": {
       "success": 18,
@@ -834,35 +826,15 @@
       "disabled_until": "2026-12-22T13:46:23.908869+00:00",
       "status": "disabled"
     },
-    "google_images": {
-      "success": 3955,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-21T17:19:37.345941+00:00",
-      "last_check": "2026-12-21T17:19:37.345953+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 18,
-      "failures": 1113,
-      "consecutive": 43,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-21T02:49:54.061818+00:00",
-      "last_check": "2026-12-21T17:18:23.491068+00:00",
-      "disabled_until": "2026-12-22T03:32:23.150509+00:00",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+    "openverse": {
+      "success": 2730,
+      "failures": 48,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-21T03:32:23.432729+00:00",
+      "last_check": "2026-12-21T03:32:30.039160+00:00",
+      "disabled_until": "2026-12-22T03:32:30.039178+00:00",
+      "status": "disabled"
     },
     "pexels": {
       "success": 0,
@@ -874,15 +846,35 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "wikimedia": {
-      "success": 77,
-      "failures": 78,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-21T02:49:52.876254+00:00",
-      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 18,
+      "failures": 1113,
+      "consecutive": 43,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-21T02:49:54.061818+00:00",
+      "last_check": "2026-12-21T17:18:23.491068+00:00",
+      "disabled_until": "2026-12-22T03:32:23.150509+00:00",
       "status": "down"
+    },
+    "bing": {
+      "success": 3954,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-21T17:19:37.524417+00:00",
+      "last_check": "2026-12-21T17:19:37.524432+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
