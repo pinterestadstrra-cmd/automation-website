@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T05:44:08.101002+00:00",
-  "last_run": "2026-12-21T05:38:48.198788+00:00",
-  "runs": 1087,
+  "generated_at": "2026-12-21T06:31:54.073314+00:00",
+  "last_run": "2026-12-21T06:31:52.706786+00:00",
+  "runs": 1088,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T11:57:08.491850+06:00",
-        "2026-12-21T12:12:08.491850+06:00",
-        "2026-12-21T12:27:08.491850+06:00",
         "2026-12-21T12:42:08.491850+06:00",
-        "2026-12-21T12:57:08.491850+06:00"
+        "2026-12-21T12:57:08.491850+06:00",
+        "2026-12-21T13:12:08.491850+06:00",
+        "2026-12-21T13:27:08.491850+06:00",
+        "2026-12-21T13:42:08.491850+06:00"
       ],
       "next_post_times": [
-        "2026-12-21T11:59:00+06:00",
         "2026-12-21T13:54:00+06:00",
         "2026-12-21T16:06:00+06:00",
         "2026-12-21T18:01:00+06:00",
-        "2026-12-21T19:53:00+06:00"
+        "2026-12-21T19:53:00+06:00",
+        "2026-12-21T21:58:00+06:00"
       ],
       "success": 23,
       "fail": 377,
@@ -175,18 +175,18 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T11:57:09.540644+06:00",
-        "2026-12-21T12:12:09.540644+06:00",
-        "2026-12-21T12:27:09.540644+06:00",
         "2026-12-21T12:42:09.540644+06:00",
-        "2026-12-21T12:57:09.540644+06:00"
+        "2026-12-21T12:57:09.540644+06:00",
+        "2026-12-21T13:12:09.540644+06:00",
+        "2026-12-21T13:27:09.540644+06:00",
+        "2026-12-21T13:42:09.540644+06:00"
       ],
       "next_post_times": [
-        "2026-12-21T12:02:00+06:00",
         "2026-12-21T13:57:00+06:00",
         "2026-12-21T16:09:00+06:00",
         "2026-12-21T18:04:00+06:00",
-        "2026-12-21T20:04:00+06:00"
+        "2026-12-21T20:04:00+06:00",
+        "2026-12-21T22:09:00+06:00"
       ],
       "success": 32,
       "fail": 363,
@@ -247,11 +247,11 @@
       "runs_today": 4,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T11:59:07.933353+06:00",
-        "2026-12-21T12:14:07.933353+06:00",
-        "2026-12-21T12:29:07.933353+06:00",
         "2026-12-21T12:44:07.933353+06:00",
-        "2026-12-21T12:59:07.933353+06:00"
+        "2026-12-21T12:59:07.933353+06:00",
+        "2026-12-21T13:14:07.933353+06:00",
+        "2026-12-21T13:29:07.933353+06:00",
+        "2026-12-21T13:44:07.933353+06:00"
       ],
       "next_post_times": [
         "2026-12-21T16:19:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T05:38:48.200632+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T06:31:52.708158+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Frankie Valli dies",
     "X to hide engagement metrics",
     "Lance Henriksen dies at 86",
-    "MAGA boycott of New York City",
+    "Frankie Valli dies",
     "Storm causes Seattle-area power outages",
-    "Russia's war in Ukraine",
     "Avengers: Doomsday opening weekend",
-    "2026 year in review",
+    "MAGA boycott of New York City",
     "FDA approves bleach cancer trial",
-    "OpenAI halts experimental EIM1 model"
+    "OpenAI halts experimental EIM1 model",
+    "Trump's classified election interference report",
+    "Epstein files disclosure"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T06:31:53.799190+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T06:31:53.794867+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-21T06:31:53.524169+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T06:31:52.709288+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T06:31:52.708163+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1088 started (--only blogger)",
+      "created_at": "2026-12-21T06:31:52.706804+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T05:44:08.103399+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Frankie Valli dies', 'X to hide engagement metrics', 'Lance Henriksen dies at 86', 'MAGA boycott of New York City', 'Storm causes Seattle-area power outages']",
+      "created_at": "2026-12-21T05:44:08.097557+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'Brain'",
       "created_at": "2026-12-21T05:43:15.884276+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Brain'",
-      "created_at": "2026-12-21T05:43:15.744815+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Brain'",
-      "created_at": "2026-12-21T05:43:15.606285+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'The Legal Brain Behind Trump’s War on the Media - ' - trying entity search 'Brain'",
-      "created_at": "2026-12-21T05:43:15.481124+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The Legal Brain Behind Trump’s War on the Media - '): https://priserocdn.com/m2/us/bda07d23b0fd16ae5bc4ef897eae76e9cd4224e393dcc149ced30cf02f12d3a1/featur (page: https://www.youtube.com/watch?v=dTRDOAy-xYg | DOLLAR GENERAL ad - Weekly Ad | Angebote1.de-us - page does not name the entity (Legal))",
-      "created_at": "2026-12-21T05:43:15.480043+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The Legal Brain Behind Trump’s War on the Media - '): https://i.ytimg.com/vi/0yIsLcrNRlI/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAE (page: https://angebote1.de/us/fb/120247500961140423/dollar-general/weekly-ad/1 | Dollar General Weekly Ad  - page does not name the entity (Legal))",
-      "created_at": "2026-12-21T05:43:15.478905+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The Legal Brain Behind Trump’s War on the Media - '): https://i.ytimg.com/vi/1KHFaCn1EK4/maxresdefault.jpg (page: https://www.youtube.com/watch?v=0yIsLcrNRlI | Dollar General Weekly Ad (12/20/26 - 12/26/26) Top 10  - page does not name the entity (Legal))",
-      "created_at": "2026-12-21T05:43:15.477670+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'The Legal Brain Behind Trump’s War on the Media - '): https://www.womansworld.com/wp-content/uploads/2026/12/Dollar-General-Weekly-Ad-baking.png?w=1200&h= (page: https://www.facebook.com/fb-answers/dg-weekly-ad-next-week/ | Dollar General Weekly Ad: Christmas Ba - page does not name the entity (Legal))",
-      "created_at": "2026-12-21T05:43:15.476526+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/g90c794d8dee36d6158376b24e39fe9cea0698e0c6f4cfccf373a139318900ed40957f8abb49",
-      "created_at": "2026-12-21T05:43:15.475201+00:00",
       "card": ""
     }
   ]
