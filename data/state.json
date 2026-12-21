@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1084,
-  "last_run": "2026-12-21T04:31:30.454447+00:00",
+  "runs": 1085,
+  "last_run": "2026-12-21T04:33:52.259842+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 375,
+      "fail": 376,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-21T03:30:58.350033+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-21T04:33:56.606144+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 32,
-      "fail": 361,
+      "fail": 362,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-21T03:34:32.642466+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-21T04:33:57.954874+00:00"
     },
     "bbk177944": {
       "success": 59,
-      "fail": 333,
+      "fail": 334,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-21T03:34:34.605850+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-21T04:33:59.272508+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-21T03:30:58.350037+00:00",
+    "Marko XD": "2026-12-21T04:33:56.606148+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-21T03:34:32.642473+00:00",
-    "bbk177944": "2026-12-21T03:34:34.605854+00:00"
+    "Ethan Mendoza": "2026-12-21T04:33:57.954877+00:00",
+    "bbk177944": "2026-12-21T04:33:59.272511+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-21",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-21",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-21",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-21T04:31:30.455789+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-21T04:33:52.261461+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 167,
+      "fails": 168,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -740,32 +740,6 @@
         "prepared_at": "2026-12-21T03:30:54.707555+00:00"
       }
     ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g0f05a5b49d108e6fb0bfcff0a3729342ad59ffaea3de16233f79e22188f4c7683a42ef814a0c0bf5da27525c169c1f1304341aca3c023723d1bc244a0a2668cb_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "street, pedestrian street, paved, shop, store, beirut, lebanon, brown shopping, brown street, brown shop, beirut, beirut, beirut, beirut, beirut, lebanon, lebanon, lebanon",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
-        "hook": "An Iranian \"specialist\" just got assassinated and one is dead in Beirut. Things are escalating FAST. This is huge.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-21T02:37:51.069628+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
-        "photo_url": "https://www.unitedfaithmortgage.com/wp-content/uploads/2026/12/12.12_Free-Christmas-Traditions.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Christmas",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
-        "hook": "A Christmas truce declared, but for one besieged Ukrainian city, the race is on to escape. Families are being urged to run while they still can.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-21T02:39:42.359916+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "USA political news",
@@ -791,49 +765,35 @@
         "strict_photo": true,
         "prepared_at": "2026-12-21T03:34:28.574459+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g0f05a5b49d108e6fb0bfcff0a3729342ad59ffaea3de16233f79e22188f4c7683a42ef814a0c0bf5da27525c169c1f1304341aca3c023723d1bc244a0a2668cb_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "street, pedestrian street, paved, shop, store, beirut, lebanon, brown shopping, brown street, brown shop, beirut, beirut, beirut, beirut, beirut, lebanon, lebanon, lebanon",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "An Iranian \"specialist\" just got assassinated and one is dead in Beirut. Things are escalating FAST. This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T02:37:51.069628+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
+        "photo_url": "https://www.unitedfaithmortgage.com/wp-content/uploads/2026/12/12.12_Free-Christmas-Traditions.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Christmas",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
+        "hook": "A Christmas truce declared, but for one besieged Ukrainian city, the race is on to escape. Families are being urged to run while they still can.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T02:39:42.359916+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "google_images": {
-      "success": 3818,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-21T03:32:30.187245+00:00",
-      "last_check": "2026-12-21T03:32:30.187261+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 3817,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-21T03:32:30.320760+00:00",
-      "last_check": "2026-12-21T03:32:30.320780+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "wikimedia": {
-      "success": 77,
-      "failures": 78,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-21T02:49:52.876254+00:00",
-      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
-      "status": "down"
-    },
     "pixabay": {
       "success": 3770,
       "failures": 247,
@@ -843,16 +803,6 @@
       "last_check": "2026-12-21T03:32:29.853561+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "article_images": {
-      "success": 18,
-      "failures": 1073,
-      "consecutive": 3,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-21T02:49:54.061818+00:00",
-      "last_check": "2026-12-21T03:32:23.150490+00:00",
-      "disabled_until": "2026-12-22T03:32:23.150509+00:00",
-      "status": "disabled"
     },
     "openverse": {
       "success": 2730,
@@ -864,6 +814,26 @@
       "disabled_until": "2026-12-22T03:32:30.039178+00:00",
       "status": "disabled"
     },
+    "og_image": {
+      "success": 18,
+      "failures": 38,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-21T02:49:54.025489+00:00",
+      "last_check": "2026-12-21T03:29:46.609056+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -874,15 +844,45 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "og_image": {
-      "success": 18,
-      "failures": 38,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-21T02:49:54.025489+00:00",
-      "last_check": "2026-12-21T03:29:46.609056+00:00",
+    "bing": {
+      "success": 3817,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-21T03:32:30.320760+00:00",
+      "last_check": "2026-12-21T03:32:30.320780+00:00",
       "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 3818,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-21T03:32:30.187245+00:00",
+      "last_check": "2026-12-21T03:32:30.187261+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "wikimedia": {
+      "success": 77,
+      "failures": 78,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-21T02:49:52.876254+00:00",
+      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
       "status": "down"
+    },
+    "article_images": {
+      "success": 18,
+      "failures": 1073,
+      "consecutive": 3,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-21T02:49:54.061818+00:00",
+      "last_check": "2026-12-21T03:32:23.150490+00:00",
+      "disabled_until": "2026-12-22T03:32:23.150509+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
