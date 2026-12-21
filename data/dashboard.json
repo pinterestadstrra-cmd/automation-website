@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T19:33:04.324408+00:00",
-  "last_run": "2026-12-21T19:31:59.094904+00:00",
-  "runs": 1114,
+  "generated_at": "2026-12-21T19:43:50.041921+00:00",
+  "last_run": "2026-12-21T19:43:48.578912+00:00",
+  "runs": 1115,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T19:31:59.096073+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T19:43:48.579872+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Curtis Yarvin's handmade shoes idea",
-    "OpenAI halts experimental EIM1 model",
+    "Taika Waititi to direct Dungeon Crawler Carl",
+    "Eric Trump charity paid Mar-a-Lago",
     "Pangram AI detection in publishing",
+    "\"How churchy are you?\" quiz",
     "Trump plan pays stay-at-home parents",
     "Epstein files release fight",
-    "\"How churchy are you?\" quiz",
-    "Greenland leader prepared for US capture",
-    "Lance Henriksen dies at 86",
-    "Storm causes Seattle-area power outages",
-    "Ruin a movie with \"fart\""
+    "OpenAI halts experimental EIM1 model",
+    "Curtis Yarvin's handmade shoes idea",
+    "FDA approves bleach cancer trial",
+    "Lance Henriksen dies at 86"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T19:43:49.932564+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T19:43:49.931284+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-21T19:43:49.585503+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T19:43:48.580527+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T19:43:48.579882+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1115 started (--only blogger)",
+      "created_at": "2026-12-21T19:43:48.578933+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T19:33:04.325808+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Curtis Yarvin's handmade shoes idea\", 'OpenAI halts experimental EIM1 model', 'Pangram AI detection in publishing', 'Trump plan pays stay-at-home parents', 'Epstein files release fight']",
+      "created_at": "2026-12-21T19:33:04.322112+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://i.pinimg.com/originals/a6/eb/18/a6eb186f6a89139f514f9755baf6653f.jpg (page: https://freeprintableshq.org/christmas-light-scavenger-hunt-list-printable/ | Christmas Light Scaven - only 0 of 10 key entities in the source page)",
       "created_at": "2026-12-21T19:32:47.569278+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://www.thebestideasforkids.com/wp-content/uploads/2024/11/christmas-lights-scavenger-hunt-print (page: https://www.pinterest.com/pin/christmas-light-scavenger-hunt-free-printable-family-activity--4069425 - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T19:32:47.568282+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://www.thebestideasforkids.com/wp-content/uploads/2024/11/christmas-lights-scavenger-hunt-activ (page: https://www.thebestideasforkids.com/christmas-lights-scavenger-hunt/ | Christmas Lights Scavenger Hu - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T19:32:47.567133+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://www.printablescavengerhunt.com/wp-content/uploads/2024/12/how-to-play-christmas-lights-scave (page: https://www.thebestideasforkids.com/christmas-lights-scavenger-hunt/ | Christmas Light Scavenger Hun - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T19:32:47.566198+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://pixabay.com/get/gee561659123e4ebfb6f8b8896886e8b11fb2f4d74108db666077542e8f1e5b9fb7b2cc10d6c (page: https://pixabay.com/photos/umbrella-vietnamese-tradition-1822586/ | bridge, wooden, walkway, woman,  - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T19:32:47.565199+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Rubio confirms U'",
-      "created_at": "2026-12-21T19:32:47.563331+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Rubio confirms U'",
-      "created_at": "2026-12-21T19:32:47.346290+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Rubio confirms U'",
-      "created_at": "2026-12-21T19:32:47.223072+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Addition01.svg/960px-Addition01.svg.png (page: Addition - Wikipedia - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T19:32:47.037746+00:00",
       "card": ""
     }
   ]
