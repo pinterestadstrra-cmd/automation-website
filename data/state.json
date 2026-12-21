@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1124,
-  "last_run": "2026-12-21T23:35:39.572447+00:00",
+  "runs": 1125,
+  "last_run": "2026-12-21T23:47:24.055567+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 26,
-      "fail": 394,
+      "fail": 395,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T23:10:34.783824+00:00"
+      "last_run": "2026-12-21T23:50:17.941400+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 33,
-      "fail": 382,
+      "fail": 383,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T23:10:36.926063+00:00"
+      "last_run": "2026-12-21T23:51:49.219143+00:00"
     },
     "bbk177944": {
       "success": 60,
-      "fail": 354,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-21T23:11:08.310304+00:00"
+      "fail": 355,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-21T23:54:04.290568+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-21T23:10:34.783825+00:00",
+    "Marko XD": "2026-12-21T23:50:17.941403+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-21T23:10:36.926066+00:00",
-    "bbk177944": "2026-12-21T23:11:08.310307+00:00"
+    "Ethan Mendoza": "2026-12-21T23:51:49.219147+00:00",
+    "bbk177944": "2026-12-21T23:54:04.290572+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-21",
-      "count": 24
+      "count": 25
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-21",
-      "count": 24
+      "count": 25
     },
     "bbk177944": {
       "date": "2026-12-21",
-      "count": 24
+      "count": 25
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-21T23:35:39.574097+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-21T23:47:24.057760+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,12 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 7,
+      "fails": 8,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
+    },
+    "bbk177944": {
+      "fails": 1,
+      "next_retry": "2026-12-22T00:24:04.288781+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -710,77 +714,93 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine - The New York Times",
-        "photo_url": "https://d.ibtimes.com/en/full/4567214/iran.jpg",
+        "headline": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027 - NBC News",
+        "photo_url": "https://moderndiplomacy.eu/wp-content/uploads/2026/08/Iran-Tehran.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+        "photo_alt": "Iran war clashes leave fate",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3E4LTN5eWxTdzZHeVcyOHJwWHVPbkEzMjhOX24tVUpPMDR5M1M3RHdDRnREVElzYVFIZDdyQnhpa0ttX1ZvcTJ2TzBHN1RmdUtPQTR0RW0zcm15X094TjVIdlNlZmlmdk9TeUJ5S19FZEpERGx4NkRQZHlFSV80Y3RUMDlaaXE5czVBYVZn?oc=5",
-        "hook": "The Iranian military just seized the entire country’s oil wealth to fund its war machine. This changes everything. 😳🧵",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHkyUmEzUVBGMlVNak5DWlB3UmZCbmRuSF9pU1ZsTUVfRkMyRE5ZTmpWbXJvcW56VDZwQ05ZWV9sUHgzem91SGhwSHRLUTlqNldpYXd3NHEtU2h1R3FEMEoxQjNoY29DbU04a3A2Y3VNbG50NzBKS1hmVm1pNVdCMFRzTU5YSVlmLWlDRnI4X1QtRjVtRF9KOHFvMWd5VHdGMjE3UFNUaldVNTlwRTJDWWFJbUI3OHc?oc=5",
+        "hook": "Wait, the Iran clashes are actually threatening the massive 2027 defense bill now?! This is getting wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-21T20:18:45.753895+00:00"
+        "prepared_at": "2026-12-21T23:52:32.167358+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify - CNN",
-        "photo_url": "https://wp.cision.com/wp-content/uploads/2025/02/CNN2.jpeg",
+        "headline": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik - The Guardian",
+        "photo_url": "https://i.pinimg.com/736x/34/f1/bc/34f1bcb423a94f8bca113beafe47566d.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "CNN",
+        "photo_alt": "Malik",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz?oc=5",
-        "hook": "Russian drones are crossing into NATO territory and the hybrid attacks are escalating fast. Romania is sounding the alarm—this is getting intense.",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORE9YUWRxd0FlbnAxdHZub2RucGx0RDYyMFc5LTZFcTI0dVJXdVM3MnlXQjF4b2tMVFNHcHk2c1pTc09VRC1ISzczeFduSlp6dEdmeENQeENWcjlTakxZNk1xRUwzM3dQcXI1UFpNYUxUWXFTdFFVRDM0RWVuOHVxZzYxRUNDMG5OX2loRENxTUNvODRVaFNEYklucF9mdy1DaG9tWkZ5X2FaaFJaUXc?oc=5",
+        "hook": "We’re stumbling into 2027 trapped in forever wars. Is fatigue our only twisted path to peace? This is a brutal truth check we all need to read.",
         "strict_photo": true,
-        "prepared_at": "2026-12-21T20:21:53.355626+00:00"
+        "prepared_at": "2026-12-21T23:54:02.099648+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Iraq condemns mystery drone strike which killed four - Al Jazeera",
+        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1adbfe56df-1796922366.jpg?resize=770%2C513&quality=80",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live Iraq condemns",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
+        "hook": "Four dead in a mystery drone strike in Iraq?! This is escalating fast. Everything we know right now:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T23:48:34.903841+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
+        "photo_url": "https://d.ibtimes.com/en/full/4649959/iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5",
+        "hook": "Wait, Rubio just dropped this?! 😳 The US is nowhere near stopping the Iran conflict as Hormuz attacks spiral out of control. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T23:50:15.591488+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "The Legal Brain Behind Trump’s War on the Media - Politico",
-        "photo_url": "https://pixabay.com/get/g159f671b48e13a25fb93764961607e122f8cb8be5823fb2329d5aed60f8cd8dd67bde756289f46bfcbd4fa814d0132782c8865df2672f34f96561a4ba14aa5a3_1280.jpg",
+        "headline": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify - CNN",
+        "photo_url": "https://pixabay.com/get/g0298262e18a49d2a8f2e2e82a664b8bf38671efa6429297e5729b89d0ae2491c40435c9bdbff73a07c2e9c101226712e225d77d1050aeff1b09c4935b150e83e_1280.jpg",
         "photo_source": "pixabay",
-        "photo_alt": "contract, agreement, document, signature, signing, pen, hand, business, office, paperwork, meeting, legal, corporate, desk, negotiation, review, application, form, closeup, professional",
+        "photo_alt": "eye, iris, eyelash, eyebrow, face, closeup, macro, woman, female, brown-eye, rainbow, prism, spectrum, colorful, light, reflection, glow, vision, beauty, portrait",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVdXMXFKWEFnbkM3WkRwMG9TMi1xcmR4akNmcUZ3VlZXRXE2SlQyVUJ4WUhXbUloR0RIVDBzV1NHaF90VTZKNk9fUkoyVHZRYnFRRkZFUVpKNUlqbUlmcGFNU0Qxa2xiMFV6ZTFfLXhOWWFma3Qxa2VxbXItMFNub2FyVzRZWmJNTVVFVF9pTjVYR3JxTENXVHZkTjI0N0gzV1NUUVNMRnhocEFLOExnMWdMM0V6NXBN?oc=5",
-        "hook": "Meet the secret mastermind actually driving Trump’s war on the media. This is wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz?oc=5",
+        "hook": "Wait, this is actually terrifying. Romania is getting hit with the \"full spectrum\" of Russian hybrid warfare as drone attacks suddenly spiral out of control.",
         "strict_photo": true,
-        "prepared_at": "2026-12-21T20:22:51.302175+00:00"
+        "prepared_at": "2026-12-21T23:51:16.920371+00:00"
       },
       {
         "topic": "war news",
-        "headline": "US House Adopts Ban on Prediction Markets for War and Terrorism - U.S. News & World Report",
-        "photo_url": "https://pixabay.com/get/ga88f303b73cbe5db6bd290fa4abffa679dd67b0770792245f46572e759d21e1fb2f9b216bf09fcec230b565785f85319c31fb5a2016c69f20230bc156e6507d2_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "pet, dog, adopted, nature, adoption, animal, cute, shelter, puppy, afraid, alone",
+        "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic - BBC",
+        "photo_url": "https://wallpapers.com/images/hd/vladimir-putin-against-blurry-red-backdrop-3blsf8wubamq414h.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Putin",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd1lDTXMzSXRLZDZMa3A5d3RJckV4NEhLQkYtMHAyaWdrbFBDM2pTVTEyckVTMlY3eE1Xc1Z1ck95a0U2RkM0R29hZnhUaVBXbFg4Q3dxdGRScUM4MURMQTlUYlA0WUJUU2VYN3JINDRDOG50UE4xMTRacURjaER5LWZId0F3bFBOUUxEU1gtQ3hSQmM1dnJoTkhNeUxxcnA4cjhwM1dxdUlsQzBwODFDQS1PSVEwa3lUVUxjeQ?oc=5",
-        "hook": "The US House just voted to BAN betting on war and terrorism. \n\nYou read that right. The wild wild west of predicting global conflicts is officially over. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+        "hook": "Whoa. Ukraine just completely shut down rail traffic on Putin's prized Crimean bridge. This is massive.",
         "strict_photo": true,
-        "prepared_at": "2026-12-21T20:23:38.476348+00:00"
+        "prepared_at": "2026-12-21T23:51:46.791504+00:00"
       }
     ]
   },
   "photo_sources": {
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
     "google_images": {
-      "success": 4002,
+      "success": 4043,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-21T20:23:35.031949+00:00",
-      "last_check": "2026-12-21T20:23:35.031969+00:00",
+      "last_success": "2026-12-21T23:53:03.929802+00:00",
+      "last_check": "2026-12-21T23:53:03.929817+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -794,16 +814,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "wikimedia": {
-      "success": 77,
-      "failures": 78,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-21T02:49:52.876254+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "og_image": {
       "success": 18,
       "failures": 40,
@@ -814,25 +824,55 @@
       "disabled_until": "2026-12-22T13:46:23.908869+00:00",
       "status": "disabled"
     },
+    "wikimedia": {
+      "success": 77,
+      "failures": 81,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-21T23:48:31.511404+00:00",
+      "disabled_until": "2026-12-22T23:48:31.511417+00:00",
+      "status": "disabled"
+    },
     "article_images": {
       "success": 18,
-      "failures": 1124,
-      "consecutive": 54,
+      "failures": 1137,
+      "consecutive": 67,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-21T02:49:54.061818+00:00",
-      "last_check": "2026-12-21T20:23:32.402019+00:00",
+      "last_check": "2026-12-21T23:53:01.858546+00:00",
       "disabled_until": "2026-12-22T03:32:23.150509+00:00",
       "status": "down"
     },
     "pixabay": {
-      "success": 4015,
-      "failures": 253,
+      "success": 4075,
+      "failures": 255,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-21T20:23:34.894242+00:00",
-      "last_check": "2026-12-21T20:23:34.894261+00:00",
+      "last_success": "2026-12-21T23:53:03.832478+00:00",
+      "last_check": "2026-12-21T23:53:03.832492+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "bing": {
+      "success": 4042,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-21T23:53:04.110141+00:00",
+      "last_check": "2026-12-21T23:53:04.110161+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     },
     "openverse": {
       "success": 2730,
@@ -843,16 +883,6 @@
       "last_check": "2026-12-21T03:32:30.039160+00:00",
       "disabled_until": "2026-12-22T03:32:30.039178+00:00",
       "status": "disabled"
-    },
-    "bing": {
-      "success": 4001,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-21T20:23:35.167480+00:00",
-      "last_check": "2026-12-21T20:23:35.167501+00:00",
-      "disabled_until": "",
-      "status": "up"
     }
   },
   "posted_photo_urls": [
