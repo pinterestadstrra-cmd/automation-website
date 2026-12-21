@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T02:49:55.418014+00:00",
-  "last_run": "2026-12-21T02:30:52.672026+00:00",
-  "runs": 1081,
+  "generated_at": "2026-12-21T03:26:24.727088+00:00",
+  "last_run": "2026-12-21T03:25:52.618156+00:00",
+  "runs": 1082,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T09:04:05.408238+06:00",
-        "2026-12-21T09:19:05.408238+06:00",
         "2026-12-21T09:34:05.408238+06:00",
         "2026-12-21T09:49:05.408238+06:00",
-        "2026-12-21T10:04:05.408238+06:00"
+        "2026-12-21T10:04:05.408238+06:00",
+        "2026-12-21T10:19:05.408238+06:00",
+        "2026-12-21T10:34:05.408238+06:00"
       ],
       "next_post_times": [
         "2026-12-21T10:04:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T09:04:08.492410+06:00",
-        "2026-12-21T09:19:08.492410+06:00",
         "2026-12-21T09:34:08.492410+06:00",
         "2026-12-21T09:49:08.492410+06:00",
-        "2026-12-21T10:04:08.492410+06:00"
+        "2026-12-21T10:04:08.492410+06:00",
+        "2026-12-21T10:19:08.492410+06:00",
+        "2026-12-21T10:34:08.492410+06:00"
       ],
       "next_post_times": [
         "2026-12-21T10:07:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T08:54:46.006954+06:00",
-        "2026-12-21T09:09:46.006954+06:00",
-        "2026-12-21T09:24:46.006954+06:00",
         "2026-12-21T09:39:46.006954+06:00",
-        "2026-12-21T09:54:46.006954+06:00"
+        "2026-12-21T09:54:46.006954+06:00",
+        "2026-12-21T10:09:46.006954+06:00",
+        "2026-12-21T10:24:46.006954+06:00",
+        "2026-12-21T10:39:46.006954+06:00"
       ],
       "next_post_times": [
         "2026-12-21T11:38:00+06:00",
@@ -303,48 +303,25 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": false,
-      "detail": "no GEMINI_API_KEYS secret"
+      "ok": true,
+      "detail": "10 key(s) configured"
     },
     "groq": {
-      "ok": false,
-      "detail": "no GROQ_API_KEYS secret"
+      "ok": true,
+      "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,16 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T02:30:52.673831+00:00"
-    },
-    {
-      "level": "error",
-      "code": "health",
-      "message": "Gemini keys missing - articles cannot be written",
-      "time": "2026-12-21T02:49:55.419576+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T03:25:52.619296+00:00"
     }
   ],
   "dry_run": false,
@@ -473,19 +444,55 @@
     "open": false
   },
   "trending": [
-    "Epstein files disclosure",
-    "MAGA NYC boycott over Mamdani",
-    "X to hide engagement metrics",
+    "Lance Henriksen dies at 86",
+    "Storm causes Seattle-area power outages",
     "OpenAI halts experimental EIM1 model",
+    "Trump's classified election interference report",
+    "MAGA boycott of New York City",
+    "X to hide engagement metrics",
+    "Epstein files disclosure",
     "Hbomberguy releases \"Adobe Must Die\"",
-    "Russia's war in Ukraine",
-    "Avengers: Doomsday opening weekend",
     "JD Vance heckled at Turning Point",
-    "Home Christmas tree decorating",
-    "FDA approves bleach cancer trial"
+    "Avengers: Doomsday opening weekend"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T03:26:24.539675+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T03:26:24.538182+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-21T03:26:24.263114+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T03:25:52.619952+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T03:25:52.619305+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1082 started (--only blogger)",
+      "created_at": "2026-12-21T03:25:52.618179+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
@@ -748,42 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
       "created_at": "2026-12-21T02:39:43.173736+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "card 'bbk177944': settings type=bluesky_post posts/day=6 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=30m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-      "created_at": "2026-12-21T02:39:42.361631+00:00",
-      "card": "bbk177944"
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Ukraine war briefing: Families urged to flee besieged city d' for card 'bbk177944' (queue now 2)",
-      "created_at": "2026-12-21T02:39:42.359932+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukraine war briefing: Families urged to flee besieged city d' - ACCEPTED real photo (from bing-images)",
-      "created_at": "2026-12-21T02:39:05.748668+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-21T02:39:05.747443+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Ukraine war briefing: Families urged to flee besieged city d': https://www.unitedfaithmortgage.com/wp-content/uploads/2026/12/12.12_Free-Christmas-Traditions.jpg (from bing-images, query 'Christmas', page: https://dailywatch.video/watch/9EkGsBACsjE/top-50-christmas-songs-of-all-time-best-christmas-music-p - page names the entity (Christmas))",
-      "created_at": "2026-12-21T02:39:05.746259+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.unitedfaithmortgage.com/wp-content/uploads/2026/12/12.12_Free-Christmas-Traditions.jpg ACCEPTED vision_ok",
-      "created_at": "2026-12-21T02:39:05.745077+00:00",
       "card": ""
     }
   ]
