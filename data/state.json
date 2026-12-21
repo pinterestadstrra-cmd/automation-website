@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1108,
-  "last_run": "2026-12-21T16:47:00.004993+00:00",
+  "runs": 1109,
+  "last_run": "2026-12-21T17:10:29.622868+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 388,
+      "fail": 389,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T16:21:57.414714+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-21T17:12:35.610379+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 32,
-      "fail": 374,
+      "fail": 375,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T16:21:58.735866+00:00"
+      "last_run": "2026-12-21T17:20:21.500020+00:00"
     },
     "bbk177944": {
       "success": 59,
-      "fail": 346,
+      "fail": 347,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T16:23:55.338561+00:00"
+      "last_run": "2026-12-21T17:20:24.411294+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-21T16:21:57.414717+00:00",
+    "Marko XD": "2026-12-21T17:12:35.610382+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-21T16:21:58.735869+00:00",
-    "bbk177944": "2026-12-21T16:23:55.338566+00:00"
+    "Ethan Mendoza": "2026-12-21T17:20:21.500024+00:00",
+    "bbk177944": "2026-12-21T17:20:24.411300+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-21",
-      "count": 15
+      "count": 16
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-21",
-      "count": 15
+      "count": 16
     },
     "bbk177944": {
       "date": "2026-12-21",
-      "count": 15
+      "count": 16
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-21T16:47:00.006414+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-21T17:10:29.624473+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 180,
+      "fails": 181,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 19,
+      "fails": 20,
       "next_retry": ""
     }
   },
@@ -714,19 +714,33 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win - Fox News",
-        "photo_url": "https://m.media-amazon.com/images/I/713ElgYx+3L._AC_SL1170_.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Thomas",
+        "headline": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify - CNN",
+        "photo_url": "https://pixabay.com/get/g3be78fa6bd44d2b4cf4c56267eab89b6510717c732a11253396fa31329fd42af04f893cf65fca1a1f52a747240aa48d3fd51b0da529c000952ad5b4f964b1b86_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "cnn-center, building, headquarters, atlanta, georgia, downtown, cityscape, urban, architecture, office, tower, skyscraper, landmark, aerial, road, intersection, facade, exterior, broadcast, news",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTVDbFk3bHh4b0kzdHdvTW43cXItMERYajFrLTMxMWJEZUFXVlNOODZxekFGN2htNkZhdVk0Y0hpRHI3ME5oczI2b3FPTDI0dktRQkswTEVjSnhwQlBoVkFWdnVMMDJKOENrTkpDVGt2OVNMeVlfeEtqcFpMNi1rTjBRa0Q5dUFzTEZZNmctVlgwRTg4VUoyVjdWLUU5Rk91S08tWEluVQ?oc=5",
-        "hook": "Rep. Massie",
+        "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz?oc=5",
+        "hook": "Drones, cyberattacks, disinformation—Romania is getting hit with EVERYTHING right now. This is a massive escalation we cannot ignore. 🇷🇴🚨",
         "strict_photo": true,
-        "prepared_at": "2026-12-21T13:44:25.148258+00:00"
+        "prepared_at": "2026-12-21T17:18:18.950235+00:00"
       },
+      {
+        "topic": "war news",
+        "headline": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027 - NBC News",
+        "photo_url": "https://udia.com.au/wp-content/uploads/2020/03/News-1024x768.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHkyUmEzUVBGMlVNak5DWlB3UmZCbmRuSF9pU1ZsTUVfRkMyRE5ZTmpWbXJvcW56VDZwQ05ZWV9sUHgzem91SGhwSHRLUTlqNldpYXd3NHEtU2h1R3FEMEoxQjNoY29DbU04a3A2Y3VNbG50NzBKS1hmVm1pNVdCMFRzTU5YSVlmLWlDRnI4X1QtRjVtRF9KOHFvMWd5VHdGMjE3UFNUaldVNTlwRTJDWWFJbUI3OHc?oc=5",
+        "hook": "Wait, are Iran war clashes about to derail the massive 2027 defense bill?! Everything is up in the air right now. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-21T17:20:18.603369+00:00"
+      }
+    ],
+    "Marko XD": [
       {
         "topic": "war news",
         "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
@@ -738,32 +752,18 @@
         "hook": "Wait, Rubio just dropped this?! 😳 The US is nowhere near stopping the Iran war as Hormuz attacks spiral out of control. This is massive.",
         "strict_photo": true,
         "prepared_at": "2026-12-21T16:21:55.083179+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
-        "photo_url": "https://pixabay.com/get/gd3391eed4344ed20bef52ea0260f555fbd9bc7c05a81cf43ba053129cc544e2ce86366f3fb041e616bd426327f667c8a9aeea1bb67126891030e0fee0bd991c9_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
-        "hook": "A brief Christmas truce has just opened a desperate window for families to flee a besieged Ukrainian city. The race for survival is on.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-21T13:46:33.898458+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea - The Guardian",
-        "photo_url": "https://cdn.theculturetrip.com/wp-content/uploads/2016/05/manastirea_moldovita_vedere_laterala.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Romania",
+        "headline": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g435e7d4b75046c090ada35e15d3e7569a28809f73714381a32072eecbf8b32c3a3134b34a37612808147eec7ef811956f5bb39d30ede40063d54136f2ad6af5f_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "street, pedestrian street, paved, shop, store, beirut, lebanon, brown shopping, brown street, brown shop, beirut, beirut, beirut, beirut, beirut, lebanon, lebanon, lebanon",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
-        "hook": "Romania’s official verdict is in—and it’s terrifying. They have \"no doubt\" Russia is behind the Black Sea drone strikes. This is a massive escalation. 🚨",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+        "hook": "An Iranian \"specialist\" just got assassinated and one is dead in Beirut. Things are escalating FAST right now. 🚨",
         "strict_photo": true,
-        "prepared_at": "2026-12-21T13:48:47.269742+00:00"
+        "prepared_at": "2026-12-21T17:12:29.707532+00:00"
       }
     ],
     "bbk177944": [
@@ -794,6 +794,26 @@
     ]
   },
   "photo_sources": {
+    "pixabay": {
+      "success": 3958,
+      "failures": 251,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-21T17:19:37.185600+00:00",
+      "last_check": "2026-12-21T17:19:37.185617+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 3954,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-21T17:19:37.524417+00:00",
+      "last_check": "2026-12-21T17:19:37.524432+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "openverse": {
       "success": 2730,
       "failures": 48,
@@ -814,15 +834,25 @@
       "disabled_until": "2026-12-22T13:46:23.908869+00:00",
       "status": "disabled"
     },
-    "bing": {
-      "success": 3930,
-      "failures": 1,
+    "google_images": {
+      "success": 3955,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-21T16:23:44.790244+00:00",
-      "last_check": "2026-12-21T16:23:44.790260+00:00",
+      "last_error": "",
+      "last_success": "2026-12-21T17:19:37.345941+00:00",
+      "last_check": "2026-12-21T17:19:37.345953+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "article_images": {
+      "success": 18,
+      "failures": 1113,
+      "consecutive": 43,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-21T02:49:54.061818+00:00",
+      "last_check": "2026-12-21T17:18:23.491068+00:00",
+      "disabled_until": "2026-12-22T03:32:23.150509+00:00",
+      "status": "down"
     },
     "unsplash": {
       "success": 0,
@@ -834,36 +864,6 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "google_images": {
-      "success": 3931,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-21T16:23:44.587415+00:00",
-      "last_check": "2026-12-21T16:23:44.587427+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 77,
-      "failures": 78,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-21T02:49:52.876254+00:00",
-      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
-      "status": "down"
-    },
-    "article_images": {
-      "success": 18,
-      "failures": 1107,
-      "consecutive": 37,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-21T02:49:54.061818+00:00",
-      "last_check": "2026-12-21T16:23:37.533572+00:00",
-      "disabled_until": "2026-12-22T03:32:23.150509+00:00",
-      "status": "down"
-    },
     "pexels": {
       "success": 0,
       "failures": 0,
@@ -874,15 +874,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 3922,
-      "failures": 251,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-21T16:23:44.470106+00:00",
-      "last_check": "2026-12-21T16:23:44.470120+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "wikimedia": {
+      "success": 77,
+      "failures": 78,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-21T02:49:52.876254+00:00",
+      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
