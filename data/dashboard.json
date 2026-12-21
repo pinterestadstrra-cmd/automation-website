@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T03:34:34.833813+00:00",
-  "last_run": "2026-12-21T03:29:44.214205+00:00",
-  "runs": 1083,
+  "generated_at": "2026-12-21T04:32:32.156274+00:00",
+  "last_run": "2026-12-21T04:31:30.454447+00:00",
+  "runs": 1084,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T09:45:58.350037+06:00",
-        "2026-12-21T10:00:58.350037+06:00",
-        "2026-12-21T10:15:58.350037+06:00",
-        "2026-12-21T10:30:58.350037+06:00",
-        "2026-12-21T10:45:58.350037+06:00"
+        "2026-12-21T10:45:58.350037+06:00",
+        "2026-12-21T11:00:58.350037+06:00",
+        "2026-12-21T11:15:58.350037+06:00",
+        "2026-12-21T11:30:58.350037+06:00",
+        "2026-12-21T11:45:58.350037+06:00"
       ],
       "next_post_times": [
-        "2026-12-21T10:04:00+06:00",
         "2026-12-21T11:59:00+06:00",
         "2026-12-21T13:54:00+06:00",
         "2026-12-21T16:06:00+06:00",
-        "2026-12-21T18:01:00+06:00"
+        "2026-12-21T18:01:00+06:00",
+        "2026-12-21T19:53:00+06:00"
       ],
       "success": 23,
       "fail": 375,
@@ -175,18 +175,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T09:49:32.642473+06:00",
-        "2026-12-21T10:04:32.642473+06:00",
-        "2026-12-21T10:19:32.642473+06:00",
         "2026-12-21T10:34:32.642473+06:00",
-        "2026-12-21T10:49:32.642473+06:00"
+        "2026-12-21T10:49:32.642473+06:00",
+        "2026-12-21T11:04:32.642473+06:00",
+        "2026-12-21T11:19:32.642473+06:00",
+        "2026-12-21T11:34:32.642473+06:00"
       ],
       "next_post_times": [
-        "2026-12-21T10:07:00+06:00",
         "2026-12-21T12:02:00+06:00",
         "2026-12-21T13:57:00+06:00",
         "2026-12-21T16:09:00+06:00",
-        "2026-12-21T18:04:00+06:00"
+        "2026-12-21T18:04:00+06:00",
+        "2026-12-21T20:04:00+06:00"
       ],
       "success": 32,
       "fail": 361,
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T09:49:34.605854+06:00",
-        "2026-12-21T10:04:34.605854+06:00",
-        "2026-12-21T10:19:34.605854+06:00",
         "2026-12-21T10:34:34.605854+06:00",
-        "2026-12-21T10:49:34.605854+06:00"
+        "2026-12-21T10:49:34.605854+06:00",
+        "2026-12-21T11:04:34.605854+06:00",
+        "2026-12-21T11:19:34.605854+06:00",
+        "2026-12-21T11:34:34.605854+06:00"
       ],
       "next_post_times": [
         "2026-12-21T11:38:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T03:29:44.216607+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T04:31:30.455789+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Lance Henriksen dies at 86",
-    "MAGA boycott of New York City",
+    "MAGA boycott of NYC",
+    "Storm causes Seattle-area power outages",
     "X to hide engagement metrics",
     "OpenAI halts experimental EIM1 model",
-    "Storm causes Seattle-area power outages",
-    "Epstein files disclosure",
-    "Trump's classified election interference report",
-    "Hbomberguy releases \"Adobe Must Die\"",
+    "Lance Henriksen dies at 86",
+    "Russia's war in Ukraine",
     "JD Vance heckled at Turning Point",
-    "Avengers: Doomsday opening weekend"
+    "Avengers: Doomsday opening weekend",
+    "Home Christmas tree decorating",
+    "FDA approves bleach cancer trial"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T04:32:32.004827+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T04:32:32.003084+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-21T04:32:31.709662+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T04:31:30.456826+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T04:31:30.455797+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1084 started (--only blogger)",
+      "created_at": "2026-12-21T04:31:30.454471+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T03:34:34.836060+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Lance Henriksen dies at 86', 'MAGA boycott of New York City', 'X to hide engagement metrics', 'OpenAI halts experimental EIM1 model', 'Storm causes Seattle-area power outages']",
+      "created_at": "2026-12-21T03:34:34.829567+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g5706fe1ed18822ae479576d590faa732d6c18c5af83e2aafffc2569e384a58561ae3baa39b3e61c0ac6fe1369a4e5fa944a196c3d96131b1381899c38b02b REJECTED topic_mismatch",
       "created_at": "2026-12-21T03:32:35.719923+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Ukraine war: latest strikes on Kerch Bridge 'compl' (. The image is a conceptual graphic illustration combining the Ukrainian flag with a shouting soldier, not a news photograph showing the actual Kerch )",
-      "created_at": "2026-12-21T03:32:35.717505+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war latest'",
-      "created_at": "2026-12-21T03:32:30.324760+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war latest'",
-      "created_at": "2026-12-21T03:32:30.189542+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "openverse: search HTTP 429 for 'Ukraine war latest'",
-      "created_at": "2026-12-21T03:32:30.041245+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "PHOTO SOURCE DISABLED: openverse - 3 consecutive failures (HTTP 429) - auto-retry after 2026-12-22T03:32:30.039178+00:00",
-      "created_at": "2026-12-21T03:32:30.039187+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Ukraine war latest'",
-      "created_at": "2026-12-21T03:32:29.853617+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war: latest strikes on Kerch Bridge 'compl'): https://europeansting.com/wp-content/uploads/2023/04/ukraine-war.jpg (page: https://www.youtube.com/watch?v=_TO1WredLqA | Commission disburses nearly €3 billion under Ukraine F - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-21T03:32:29.734031+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host bsmedia.business-standard.com failed recently): https://bsmedia.business-standard.com/_media/bs/img/article/2024-05/14/full/1715659794-8782.jpg?im=F",
-      "created_at": "2026-12-21T03:32:29.732216+00:00",
       "card": ""
     }
   ]
