@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 1080,
-  "last_run": "2026-12-21T01:21:33.964731+00:00",
+  "last_run": "2026-12-21T01:21:30.439638+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 23,
-      "fail": 372,
+      "fail": 373,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T00:03:28.668299+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-21T01:21:39.189872+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 32,
-      "fail": 358,
+      "fail": 359,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T00:15:51.601368+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-21T01:21:43.178019+00:00"
     },
     "bbk177944": {
       "success": 59,
-      "fail": 330,
+      "fail": 331,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-21T00:15:53.185592+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-21T01:21:47.493159+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-21T00:03:28.668303+00:00",
+    "Marko XD": "2026-12-21T01:21:39.189876+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-21T00:15:51.601372+00:00",
-    "bbk177944": "2026-12-21T00:15:53.185595+00:00"
+    "Ethan Mendoza": "2026-12-21T01:21:43.178023+00:00",
+    "bbk177944": "2026-12-21T01:21:47.493166+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-21T01:21:33.966653+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-21T01:21:30.441937+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Marko XD": {
-      "fails": 164,
+      "fails": 165,
       "next_retry": ""
     },
     "Ethan Mendoza": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -714,32 +714,6 @@
     }
   },
   "ready_queue": {
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters - BBC",
-        "photo_url": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk?oc=5",
-        "hook": "Russia just attacked cargo ships inside a NATO country's waters?! This is a massive escalation we cannot ignore. 🇷🇴🚨",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T22:29:51.345165+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC",
-        "photo_url": "https://pixabay.com/get/g5c233291553449c47f4cd255490b08e6e8dd9ae47f431861655b3ff3c2bf3da348d31ddd7c4901ca9ddbdfec2c917166facb749d946b09f128465c7a51f2573b_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "crimea, bridge, crimean bridge, kerch, viewpoint, spring, landscape, crossing, panoramic binoculars, stationary binoculars, sea",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
-        "hook": "Boom. The Kerch Bridge just got hit again—and officials say rail traffic is completely halted. This changes everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-20T22:32:04.206664+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
@@ -791,28 +765,44 @@
         "strict_photo": true,
         "prepared_at": "2026-12-21T00:03:21.226374+00:00"
       }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters - BBC",
+        "photo_url": "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk?oc=5",
+        "hook": "Russia just attacked cargo ships inside a NATO country's waters?! This is a massive escalation we cannot ignore. 🇷🇴🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T22:29:51.345165+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC",
+        "photo_url": "https://pixabay.com/get/g5c233291553449c47f4cd255490b08e6e8dd9ae47f431861655b3ff3c2bf3da348d31ddd7c4901ca9ddbdfec2c917166facb749d946b09f128465c7a51f2573b_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "crimea, bridge, crimean bridge, kerch, viewpoint, spring, landscape, crossing, panoramic binoculars, stationary binoculars, sea",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+        "hook": "Boom. The Kerch Bridge just got hit again—and officials say rail traffic is completely halted. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-20T22:32:04.206664+00:00"
+      }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 17,
-      "failures": 1066,
-      "consecutive": 52,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-20T02:34:38.299086+00:00",
-      "last_check": "2026-12-21T00:13:34.147484+00:00",
-      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
-      "status": "down"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+    "wikimedia": {
+      "success": 77,
+      "failures": 77,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-20T20:58:25.311994+00:00",
+      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
+      "status": "disabled"
     },
     "google_images": {
       "success": 3786,
@@ -824,35 +814,15 @@
       "disabled_until": "",
       "status": "up"
     },
-    "pixabay": {
-      "success": 3735,
-      "failures": 244,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-21T00:13:37.132452+00:00",
-      "last_check": "2026-12-21T00:13:37.132467+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 77,
-      "failures": 77,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-20T20:58:25.311994+00:00",
-      "disabled_until": "2026-12-21T20:58:25.312020+00:00",
-      "status": "disabled"
-    },
-    "bing": {
-      "success": 3785,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-21T00:13:37.499803+00:00",
-      "last_check": "2026-12-21T00:13:37.499821+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "article_images": {
+      "success": 17,
+      "failures": 1066,
+      "consecutive": 52,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-20T02:34:38.299086+00:00",
+      "last_check": "2026-12-21T00:13:34.147484+00:00",
+      "disabled_until": "2026-12-21T03:23:49.218049+00:00",
+      "status": "down"
     },
     "openverse": {
       "success": 2719,
@@ -864,6 +834,16 @@
       "disabled_until": "2026-12-21T07:20:39.487474+00:00",
       "status": "disabled"
     },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "og_image": {
       "success": 17,
       "failures": 37,
@@ -874,15 +854,35 @@
       "disabled_until": "",
       "status": "down"
     },
-    "unsplash": {
+    "bing": {
+      "success": 3785,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-21T00:13:37.499803+00:00",
+      "last_check": "2026-12-21T00:13:37.499821+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "pixabay": {
+      "success": 3735,
+      "failures": 244,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-21T00:13:37.132452+00:00",
+      "last_check": "2026-12-21T00:13:37.132467+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
