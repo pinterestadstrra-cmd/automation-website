@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T10:19:09.675293+00:00",
-  "last_run": "2026-12-21T10:03:30.865498+00:00",
-  "runs": 1095,
+  "generated_at": "2026-12-21T10:52:11.134677+00:00",
+  "last_run": "2026-12-21T10:52:07.589055+00:00",
+  "runs": 1096,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T16:23:07.199961+06:00",
-        "2026-12-21T16:38:07.199961+06:00",
         "2026-12-21T16:53:07.199961+06:00",
         "2026-12-21T17:08:07.199961+06:00",
-        "2026-12-21T17:23:07.199961+06:00"
+        "2026-12-21T17:23:07.199961+06:00",
+        "2026-12-21T17:38:07.199961+06:00",
+        "2026-12-21T17:53:07.199961+06:00"
       ],
       "next_post_times": [
         "2026-12-21T18:01:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T16:34:06.551981+06:00",
-        "2026-12-21T16:49:06.551981+06:00",
         "2026-12-21T17:04:06.551981+06:00",
         "2026-12-21T17:19:06.551981+06:00",
-        "2026-12-21T17:34:06.551981+06:00"
+        "2026-12-21T17:34:06.551981+06:00",
+        "2026-12-21T17:49:06.551981+06:00",
+        "2026-12-21T18:04:06.551981+06:00"
       ],
       "next_post_times": [
         "2026-12-21T18:04:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 8,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T16:34:09.552239+06:00",
-        "2026-12-21T16:49:09.552239+06:00",
         "2026-12-21T17:04:09.552239+06:00",
         "2026-12-21T17:19:09.552239+06:00",
-        "2026-12-21T17:34:09.552239+06:00"
+        "2026-12-21T17:34:09.552239+06:00",
+        "2026-12-21T17:49:09.552239+06:00",
+        "2026-12-21T18:04:09.552239+06:00"
       ],
       "next_post_times": [
         "2026-12-21T20:15:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T10:03:30.867094+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T10:52:07.590178+00:00"
     }
   ],
   "dry_run": false,
@@ -480,6 +457,54 @@
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T10:52:10.993481+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T10:52:10.992199+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-21T10:52:10.713041+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T10:52:07.590856+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T10:52:07.590184+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1096 started (--only blogger)",
+      "created_at": "2026-12-21T10:52:07.589076+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T10:19:09.677455+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['OpenAI halts experimental EIM1 model', 'Lance Henriksen dies at 86', 'Frankie Valli dies', \"Russia's war in Ukraine\", '2026 year in review']",
+      "created_at": "2026-12-21T10:19:09.672177+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "bing-images: 4 candidate(s) for 'Putin'",
       "created_at": "2026-12-21T10:17:29.759802+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Putin'",
-      "created_at": "2026-12-21T10:17:29.618367+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Putin'",
-      "created_at": "2026-12-21T10:17:29.474218+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Fresh strikes on Putin's Crimean Bridge halt rail ' - trying entity search 'Putin'",
-      "created_at": "2026-12-21T10:17:29.285934+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Fresh strikes on Putin's Crimean Bridge halt rail '): https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9d985202-982a-4436-9d9e-89519434ce47/dgg3q (page: https://www.deviantart.com/peseki2078/art/Giant-lalafell-2-1181114636 | many LALAFELL!! by fishhhhh1 - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T10:17:29.284776+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Fresh strikes on Putin's Crimean Bridge halt rail '): https://preview.redd.it/tq19yf8tils91.jpg?width=3000&format=pjpg&auto=webp&s=87727ee4d3b168061b0c6d5 (page: https://www.deviantart.com/fishhhhh111/art/many-LALAFELL-994507597 | lalaheaven!!!! lalafel commissi - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T10:17:29.283314+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Fresh strikes on Putin's Crimean Bridge halt rail '): https://preview.redd.it/done-making-this-ffxiv-lalafel-made-from-polymerclay-v0-ffdp06jm31lb1.jpg?au (page: https://aieasypic.com/inspire/models/detail/ffxiv-lalafell-sdxl-vera-159191 | Done making this ffxiv - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T10:17:29.282133+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Fresh strikes on Putin's Crimean Bridge halt rail '): https://preview.redd.it/lalafell-dancer-commission-v0-0vnuyt9u8t0d1.jpeg?auto=webp&s=5caa1faff10cb19 (page: https://www.reddit.com/r/ffxiv/comments/164ezmc/done_making_this_ffxiv_lalafel_made_from/ | Lalafell - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T10:17:29.280936+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Fresh strikes on Putin's Crimean Bridge halt rail '): https://pixabay.com/get/g3ab96946a4681f520703dbc55572e44616038769e87bc3a8e8f1df1867ffb40d159f5b01189 (page: https://pixabay.com/photos/lightning-thunderstorm-super-cell-2568381/ | lightning, thunderstorm, sto - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T10:17:29.279583+00:00",
       "card": ""
     }
   ]
