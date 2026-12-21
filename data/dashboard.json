@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T22:26:36.735206+00:00",
-  "last_run": "2026-12-21T22:26:24.980395+00:00",
-  "runs": 1121,
+  "generated_at": "2026-12-21T22:39:26.466211+00:00",
+  "last_run": "2026-12-21T22:39:23.749062+00:00",
+  "runs": 1122,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T22:26:24.981856+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T22:39:23.750741+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "YouTube blocks Verge AI video promotion",
+    "Lauren Boebert resigns from Congress",
     "2027 MLS SuperDraft",
+    "YouTube blocks Verge AI video promotion",
     "Taika Waititi to direct Dungeon Crawler Carl movie",
     "Trump plans stay-at-home parent pay",
     "Ted Cruz praises Trump's impact",
     "\"How churchy are you\" quiz",
+    "Nike ends Kevin Durant partnership",
     "OpenAI misalignment report on AI agents",
-    "Lance Henriksen dies",
-    "Calls for Epstein trials",
-    "Nike ends Kevin Durant partnership"
+    "FDA approves bleach cancer trial"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T22:39:26.351152+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T22:39:26.349064+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-21T22:39:26.004477+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T22:39:23.751832+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T22:39:23.750751+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1122 started (--only blogger)",
+      "created_at": "2026-12-21T22:39:23.749085+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T22:26:36.737006+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['YouTube blocks Verge AI video promotion', '2027 MLS SuperDraft', 'Taika Waititi to direct Dungeon Crawler Carl movie', 'Trump plans stay-at-home parent pay', \"Ted Cruz praises Trump's impact\"]",
+      "created_at": "2026-12-21T22:26:36.725128+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -730,54 +755,6 @@
       "level": "warning",
       "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
       "created_at": "2026-12-21T22:26:33.328300+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-21T22:26:33.253625+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-21T22:26:33.119796+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 429 RateLimitExceeded: Rate Limit Exceeded",
-      "created_at": "2026-12-21T22:26:32.973808+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-21T22:26:32.898959+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-21T22:26:32.823908+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-21T22:26:32.700011+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-21T22:26:32.591399+00:00",
-      "card": ""
-    },
-    {
-      "level": "warning",
-      "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
-      "created_at": "2026-12-21T22:26:32.516093+00:00",
       "card": ""
     }
   ]
