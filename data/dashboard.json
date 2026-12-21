@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T12:39:43.666410+00:00",
-  "last_run": "2026-12-21T12:34:56.569494+00:00",
-  "runs": 1099,
+  "generated_at": "2026-12-21T12:56:04.112581+00:00",
+  "last_run": "2026-12-21T12:55:56.514478+00:00",
+  "runs": 1100,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T18:51:44.832316+06:00",
         "2026-12-21T19:06:44.832316+06:00",
         "2026-12-21T19:21:44.832316+06:00",
         "2026-12-21T19:36:44.832316+06:00",
-        "2026-12-21T19:51:44.832316+06:00"
+        "2026-12-21T19:51:44.832316+06:00",
+        "2026-12-21T20:06:44.832316+06:00"
       ],
       "next_post_times": [
         "2026-12-21T19:53:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T18:51:47.982317+06:00",
         "2026-12-21T19:06:47.982317+06:00",
         "2026-12-21T19:21:47.982317+06:00",
         "2026-12-21T19:36:47.982317+06:00",
-        "2026-12-21T19:51:47.982317+06:00"
+        "2026-12-21T19:51:47.982317+06:00",
+        "2026-12-21T20:06:47.982317+06:00"
       ],
       "next_post_times": [
         "2026-12-21T20:04:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 11,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-21T18:54:43.529491+06:00",
         "2026-12-21T19:09:43.529491+06:00",
         "2026-12-21T19:24:43.529491+06:00",
         "2026-12-21T19:39:43.529491+06:00",
-        "2026-12-21T19:54:43.529491+06:00"
+        "2026-12-21T19:54:43.529491+06:00",
+        "2026-12-21T20:09:43.529491+06:00"
       ],
       "next_post_times": [
         "2026-12-21T20:15:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-21T02:49:52.694523+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-21T12:34:56.571713+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-21T12:55:56.516049+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "OpenAI halts experimental EIM1 model",
+    "Ruin a movie with \"fart\"",
     "Lance Henriksen dies at 86",
+    "Epstein files disclosure",
     "Frankie Valli dies",
     "Russia's war in Ukraine",
-    "Ruin a movie with \"fart\"",
+    "Calls to impeach Trump",
     "JD Vance heckled at Turning Point",
     "2026 year in review",
-    "Burnham condemns briefings against King",
-    "Epstein files disclosure",
     "Hbomberguy releases \"Adobe Must Die\""
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-21T12:56:03.799164+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-21T12:56:03.797547+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-21T12:56:03.493918+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-21T12:55:56.517040+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-21T12:55:56.516059+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1100 started (--only blogger)",
+      "created_at": "2026-12-21T12:55:56.514502+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-21T12:39:43.668785+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['OpenAI halts experimental EIM1 model', 'Lance Henriksen dies at 86', 'Frankie Valli dies', \"Russia's war in Ukraine\", 'Ruin a movie with \"fart\"']",
+      "created_at": "2026-12-21T12:39:43.661808+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "vision: NO - photo rejected for 'Rubio confirms U.S. is not close to resolving Iran' (. The photo shows an interior of a building, likely a mosque, with a person standing in a ray of light, which does not depict the U.S. conflict with I)",
       "created_at": "2026-12-21T12:37:14.247280+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran'",
-      "created_at": "2026-12-21T12:36:52.020501+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran'",
-      "created_at": "2026-12-21T12:36:51.813459+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Iran'",
-      "created_at": "2026-12-21T12:36:51.611069+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Rubio confirms U.S. is not close to resolving Iran' - trying entity search 'Iran'",
-      "created_at": "2026-12-21T12:36:51.453991+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://i.pinimg.com/736x/b8/99/c2/b899c24a7437b4a16aab55c38b3088c8.jpg (page: Celeb Saggers: Justin Bieber | Mooie beroemdheden - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T12:36:51.452044+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Rubio confirms U.S. is not close to resolving Iran'): https://pixabay.com/get/g82d7cb42206bbac893f92315595dc5fd10938565f46f3ac8c323a0d3cb3ead76aa124243501 (page: https://pixabay.com/photos/umbrella-vietnamese-tradition-1822586/ | bridge, wooden, walkway, woman,  - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-21T12:36:51.449520+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Rubio confirms U'",
-      "created_at": "2026-12-21T12:36:51.446084+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Rubio confirms U'",
-      "created_at": "2026-12-21T12:36:51.221623+00:00",
       "card": ""
     }
   ]
