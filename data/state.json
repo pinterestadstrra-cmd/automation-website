@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1133,
-  "last_run": "2026-12-22T03:49:36.469278+00:00",
+  "runs": 1134,
+  "last_run": "2026-12-22T04:25:21.580132+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 26,
-      "fail": 399,
+      "fail": 400,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-22T03:29:31.152050+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-22T04:25:39.412843+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 33,
-      "fail": 387,
+      "fail": 388,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-22T03:30:11.137547+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-22T04:25:41.448486+00:00"
     },
     "bbk177944": {
       "success": 60,
-      "fail": 359,
+      "fail": 360,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-22T03:31:31.579582+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-22T04:25:43.137251+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-22T03:29:31.152053+00:00",
+    "Marko XD": "2026-12-22T04:25:39.412845+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-22T03:30:11.137551+00:00",
-    "bbk177944": "2026-12-22T03:31:31.579586+00:00"
+    "Ethan Mendoza": "2026-12-22T04:25:41.448488+00:00",
+    "bbk177944": "2026-12-22T04:25:43.137253+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-22",
-      "count": 4
+      "count": 5
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-22",
-      "count": 4
+      "count": 5
     },
     "bbk177944": {
       "date": "2026-12-22",
-      "count": 4
+      "count": 5
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-22T03:49:36.470637+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-22T04:25:21.581152+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 12,
+      "fails": 13,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 10,
+      "fails": 11,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -714,30 +714,30 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again? - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g08c507cd1524c153fe2036c5dace9b76b8fd881a5c6377b096997fd3294c04747fd126e1e111aa06cec00db718f98384d05f1de0c5aec71522068c1bf89b2f5c_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "swallow-nest, castle, palace, cliff, rock, sea, coast, shore, landmark, architecture, gothic, crimea, yalta, ukraine, black-sea, travel, tourism, scenic, historic, fortress",
+        "headline": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027 - NBC News",
+        "photo_url": "https://s.yimg.com/lo/mysterio/api/11a60fc24416e5430843da25a6c1c655d267148036813b2042989782e4552bdb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/international_business_times_990/da1e0ce16bbcbbf3d50f75079ceb1ee6.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war clashes leave fate",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
-        "hook": "Wait, how are they hitting it AGAIN?! 🤯 Ukraine just found a whole new way to target the Kerch Bridge. This changes everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHkyUmEzUVBGMlVNak5DWlB3UmZCbmRuSF9pU1ZsTUVfRkMyRE5ZTmpWbXJvcW56VDZwQ05ZWV9sUHgzem91SGhwSHRLUTlqNldpYXd3NHEtU2h1R3FEMEoxQjNoY29DbU04a3A2Y3VNbG50NzBKS1hmVm1pNVdCMFRzTU5YSVlmLWlDRnI4X1QtRjVtRF9KOHFvMWd5VHdGMjE3UFNUaldVNTlwRTJDWWFJbUI3OHc?oc=5",
+        "hook": "Iran war clashes just threw the massive 2027 defense bill into total chaos. Nobody knows what happens next.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T03:29:42.311194+00:00"
+        "prepared_at": "2026-12-22T03:30:41.067063+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic - BBC",
-        "photo_url": "http://static.kremlin.ru/media/events/press-photos/orig/41d3e9385e34ebc0e3ba.jpeg?kremlin-ru_photo-1.jpeg",
+        "headline": "In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
+        "photo_url": "https://s.yimg.com/lo/mysterio/api/11a60fc24416e5430843da25a6c1c655d267148036813b2042989782e4552bdb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/international_business_times_990/da1e0ce16bbcbbf3d50f75079ceb1ee6.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Putin",
+        "photo_alt": "Iran war U S sanctions",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
-        "hook": "Wait, did they actually just pull this off?! 🚨 Ukraine says their strikes on the Crimean Bridge just completely shut down all rail traffic. This changes EVERYTHING.",
+        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblRBcFVjblZyUDhQZ3VLSEV3Y1czUnlOeDRMYUlzdTdNNXJ6dF9fUF9RTEpQcUdHLVZKWUQxamRydGZwTTQzNWUxWTlFZDBmckFVRDVnZS01aDRZbVZjaWc4cGl2Qk1GMW1Makd2alVIYXVGYlMtcHdlSXlUWWNvdHA2TDBCQjZHcVRYVzF1SWFGNDlWTWNtMU5iSmVWYlFVcXBV?oc=5",
+        "hook": "Sanctions and war are now creating a terrifying medical crisis inside Iran. Essential drugs are vanishing from pharmacies fast. This is heartbreaking.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T03:30:07.363306+00:00"
+        "prepared_at": "2026-12-22T03:31:27.954605+00:00"
       }
     ],
     "Marko XD": [
@@ -766,44 +766,34 @@
         "prepared_at": "2026-12-22T03:29:26.053542+00:00"
       }
     ],
-    "bbk177944": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027 - NBC News",
-        "photo_url": "https://s.yimg.com/lo/mysterio/api/11a60fc24416e5430843da25a6c1c655d267148036813b2042989782e4552bdb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/international_business_times_990/da1e0ce16bbcbbf3d50f75079ceb1ee6.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war clashes leave fate",
+        "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again? - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g08c507cd1524c153fe2036c5dace9b76b8fd881a5c6377b096997fd3294c04747fd126e1e111aa06cec00db718f98384d05f1de0c5aec71522068c1bf89b2f5c_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "swallow-nest, castle, palace, cliff, rock, sea, coast, shore, landmark, architecture, gothic, crimea, yalta, ukraine, black-sea, travel, tourism, scenic, historic, fortress",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHkyUmEzUVBGMlVNak5DWlB3UmZCbmRuSF9pU1ZsTUVfRkMyRE5ZTmpWbXJvcW56VDZwQ05ZWV9sUHgzem91SGhwSHRLUTlqNldpYXd3NHEtU2h1R3FEMEoxQjNoY29DbU04a3A2Y3VNbG50NzBKS1hmVm1pNVdCMFRzTU5YSVlmLWlDRnI4X1QtRjVtRF9KOHFvMWd5VHdGMjE3UFNUaldVNTlwRTJDWWFJbUI3OHc?oc=5",
-        "hook": "Iran war clashes just threw the massive 2027 defense bill into total chaos. Nobody knows what happens next.",
+        "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
+        "hook": "Wait, how are they hitting it AGAIN?! 🤯 Ukraine just found a whole new way to target the Kerch Bridge. This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T03:30:41.067063+00:00"
+        "prepared_at": "2026-12-22T03:29:42.311194+00:00"
       },
       {
         "topic": "war news",
-        "headline": "In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
-        "photo_url": "https://s.yimg.com/lo/mysterio/api/11a60fc24416e5430843da25a6c1c655d267148036813b2042989782e4552bdb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/international_business_times_990/da1e0ce16bbcbbf3d50f75079ceb1ee6.jpg",
+        "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic - BBC",
+        "photo_url": "http://static.kremlin.ru/media/events/press-photos/orig/41d3e9385e34ebc0e3ba.jpeg?kremlin-ru_photo-1.jpeg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war U S sanctions",
+        "photo_alt": "Putin",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblRBcFVjblZyUDhQZ3VLSEV3Y1czUnlOeDRMYUlzdTdNNXJ6dF9fUF9RTEpQcUdHLVZKWUQxamRydGZwTTQzNWUxWTlFZDBmckFVRDVnZS01aDRZbVZjaWc4cGl2Qk1GMW1Makd2alVIYXVGYlMtcHdlSXlUWWNvdHA2TDBCQjZHcVRYVzF1SWFGNDlWTWNtMU5iSmVWYlFVcXBV?oc=5",
-        "hook": "Sanctions and war are now creating a terrifying medical crisis inside Iran. Essential drugs are vanishing from pharmacies fast. This is heartbreaking.",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+        "hook": "Wait, did they actually just pull this off?! 🚨 Ukraine says their strikes on the Crimean Bridge just completely shut down all rail traffic. This changes EVERYTHING.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T03:31:27.954605+00:00"
+        "prepared_at": "2026-12-22T03:30:07.363306+00:00"
       }
     ]
   },
   "photo_sources": {
-    "wikimedia": {
-      "success": 77,
-      "failures": 82,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-17T15:23:45.540062+00:00",
-      "last_check": "2026-12-22T02:47:17.441830+00:00",
-      "disabled_until": "2026-12-22T23:48:31.511417+00:00",
-      "status": "down"
-    },
     "og_image": {
       "success": 19,
       "failures": 40,
@@ -824,25 +814,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 19,
-      "failures": 1143,
-      "consecutive": 6,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-22T02:47:19.258739+00:00",
-      "last_check": "2026-12-22T03:30:42.195661+00:00",
-      "disabled_until": "2026-12-23T03:29:31.722756+00:00",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 4101,
-      "failures": 256,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-22T03:30:58.044796+00:00",
-      "last_check": "2026-12-22T03:30:58.044810+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "openverse": {
+      "success": 2741,
+      "failures": 51,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-22T03:29:14.742760+00:00",
+      "last_check": "2026-12-22T03:29:31.945258+00:00",
+      "disabled_until": "2026-12-23T03:29:31.945274+00:00",
+      "status": "disabled"
     },
     "bing": {
       "success": 4069,
@@ -854,6 +834,26 @@
       "disabled_until": "",
       "status": "up"
     },
+    "pixabay": {
+      "success": 4101,
+      "failures": 256,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-22T03:30:58.044796+00:00",
+      "last_check": "2026-12-22T03:30:58.044810+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 19,
+      "failures": 1143,
+      "consecutive": 6,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-22T02:47:19.258739+00:00",
+      "last_check": "2026-12-22T03:30:42.195661+00:00",
+      "disabled_until": "2026-12-23T03:29:31.722756+00:00",
+      "status": "down"
+    },
     "google_images": {
       "success": 4070,
       "failures": 0,
@@ -864,16 +864,6 @@
       "disabled_until": "",
       "status": "up"
     },
-    "openverse": {
-      "success": 2741,
-      "failures": 51,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-22T03:29:14.742760+00:00",
-      "last_check": "2026-12-22T03:29:31.945258+00:00",
-      "disabled_until": "2026-12-23T03:29:31.945274+00:00",
-      "status": "disabled"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -883,6 +873,16 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "wikimedia": {
+      "success": 77,
+      "failures": 82,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-17T15:23:45.540062+00:00",
+      "last_check": "2026-12-22T02:47:17.441830+00:00",
+      "disabled_until": "2026-12-22T23:48:31.511417+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
