@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1142,
-  "last_run": "2026-12-22T20:20:23.433558+00:00",
+  "runs": 1143,
+  "last_run": "2026-12-22T20:54:54.688571+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 26,
-      "fail": 404,
+      "fail": 405,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-22T15:20:09.722120+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-22T20:56:45.125073+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 33,
-      "fail": 392,
+      "fail": 393,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-22T15:20:38.630223+00:00"
+      "last_run": "2026-12-22T20:58:59.439199+00:00"
     },
     "bbk177944": {
       "success": 60,
-      "fail": 364,
+      "fail": 365,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-22T15:22:11.393688+00:00"
+      "last_run": "2026-12-22T21:00:43.358337+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-22T15:20:09.722124+00:00",
+    "Marko XD": "2026-12-22T20:56:45.125074+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-22T15:20:38.630228+00:00",
-    "bbk177944": "2026-12-22T15:22:11.393691+00:00"
+    "Ethan Mendoza": "2026-12-22T20:58:59.439201+00:00",
+    "bbk177944": "2026-12-22T21:00:43.358338+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-22",
-      "count": 9
+      "count": 10
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-22",
-      "count": 9
+      "count": 10
     },
     "bbk177944": {
       "date": "2026-12-22",
-      "count": 9
+      "count": 10
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-22T20:20:23.435957+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-22T20:54:54.689637+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 15,
+      "fails": 16,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 10,
+      "fails": 11,
       "next_retry": ""
     }
   },
@@ -714,86 +714,96 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC",
-        "photo_url": "https://d.ibtimes.com/en/full/4654990/another-shutdown-iran.jpg",
+        "headline": "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran - CBS News",
+        "photo_url": "https://i.pinimg.com/originals/7c/4c/8a/7c4c8a0916f166e3f48d1a0664098b24.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "photo_alt": "Iraq",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5",
-        "hook": "Rubio just dropped a reality check: the U.S. is nowhere near stopping the Iran war as Hormuz attacks rage on. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEtibG5hRGcyRVFvNFBUWkNINmlsSm9qN29fM1lkcndFNGdXaHBFbFBIY24yQjY5UlBBVHNiTGtxSnM3bEk1R043dmVPLUl6SmsyNDRXT2UwWUVqREhWRmw4WWpqZjdQUFN4RFZxMVMwT3dkSkprUUdpZFlpWEc1Y1VfVUJweTNaazFULVdPb1lVcEZhbHZoeEcySlZBakE?oc=5",
+        "hook": "\"Painful revenge is coming.\" Iran's top security chief just issued a chilling warning over assassinations in Tehran and Iraq. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T15:20:22.732883+00:00"
+        "prepared_at": "2026-12-22T20:59:47.725244+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Senate committee orders Hegseth to testify about Iran war in January - USA Today",
-        "photo_url": "https://www.thepinknews.com/wp-content/uploads/2026/12/recap-pete-hegseth.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Hegseth",
+        "headline": "Ukraine war live: Fresh blow to Putin as tanks stall in deep mud - The Independent",
+        "photo_url": "https://pixabay.com/get/ge506dbbb128de6b4a075ce30f8d72f1d961c49bce84c13b112ce87aecca8651caf5aa228c88f0c465d5bb8f257dbcd646d0d9f03cc76ec6228f6f823ba51936a_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaVEzVF9DdjNtODBIZnAtcDhfTEFJdk5lWHIzYVpNSzlWdkJHMW9ncHJtQTVVb3Q1TlJRT1R4OC1PNklZdVZsUkNDcUU5c1RuSENVRG9MMEJKRmVKOXh2UjRHNG9NMXlEMHdHMTRCM3ZWR2JsMGZRMXZiWE5mWXRfOHFXXzR3bVMweVJCc2VYWHJ0ZFE5N3RXN1ZpVTBVMk9SVmE3c3ZlY0dBdXc?oc=5",
-        "hook": "Whoa. The Senate just ordered Pete Hegseth to testify about the Iran war next month. This is getting intense.",
+        "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNXBYamViWEJ3SmdxY1NnZE5PdmQxUWhteWFOcDRoY1l6RXRhc29JS1JPbDZLcDN6dVJaSXhxMnhfbHEtS0x4dC1kcmE2a0RuR0tBbHRaOTdTZ3N2Tk5yQUUwRGRNLWg2Y1M1Z0hlM3EwOTkyVDNZLWpLMTlvLUhDQVdPWjZ2aDZvYkJ0bU5sZ2ZuTmpKaVlnTmZOalhUdGg0LWRmNXE5X09wNWV4TzI3Z3c1YUhzR0R6X3FzUmxJRE1IaEhi?oc=5",
+        "hook": "Putin’s advance just hit a literal wall—deep mud. Russian tanks are completely stuck, dealing a massive new blow to the front lines!",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T15:20:36.055222+00:00"
+        "prepared_at": "2026-12-22T21:00:38.961598+00:00"
       }
     ],
     "Marko XD": [
       {
         "topic": "war news",
         "headline": "Iran war live: Tehran pledges ‘painful revenge’ after deadly strike in Iraq - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/gc252f1dfe91852e939daa6b8e6a4b365860cfd6ca462adf89c6fe6cc163284d50f205a3b440f6c04c0c615149bdab27dee6b5d64dcca98fc74dafcf5e2e663b9_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
+        "photo_url": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261222055745_202612.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Tehran pledges ‘painful revenge’ after deadly strike in Iraq - Al Jazeera",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWdjR1NRZEFfWUYyNnMya2xQYnllNFZlN0FQaTFtTEdPVWZDRjNLcGpmX0IyWUl4V0FJenBLTXduTHlNRkFRQS14SGVWVnQyVjVpSXdMVlFoVE1JeUhXaFl3bWFoeDN5WjZ0eXlDQ2NKSlFXZGRUR0hmYjVmMUZxZXdSTk1NMHFBWU1ROTZsa3gydFp2QzRVX0kyVmlZRm5HQmFRTDVyZDA5LXRTZ2JJTmNZaGJHcEo3ZEpwLTRBOEfSAcYBQVVfeXFMTmVVQ1NScl85OEczaUQwQk1HQV9LRFVzeXJpdVAycWl1bC0tYkhISUtwVXVYbU5tRlZRNUdVeG9RTUpaTVc3Rm5DSzdrSTEtaVVFd1Q3MzJZOU9YbEo2bTdSSVRxbG1JM3NfWmZldG1EMFhOeXhSTmpTZ2twOXZ4S1N1alFRMnpwaVU1RVQ2SVdlTzVndVp2UHFNdWswUjVrM1dmdEowNFNXZElOTXFJRlFHSmNzbUVESWI4YXJMX1drYmpsckp3?oc=5",
-        "hook": "Tehran just promised \"painful revenge.\" \n\nThis changes everything. 🚨",
+        "hook": "Tehran is officially vowing \"painful revenge\" right now. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T15:18:09.127075+00:00"
+        "prepared_at": "2026-12-22T20:55:34.018810+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Iran war updates: Iraq condemns drone strike that killed four - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g258ad077413d75fb82f926c66e0fa509fb476b954bb05121b53946eaabbcc31f4f02c7c93c42c4e7303889f6c6376192_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "man, portrait, senior, elderly, keffiyeh, headscarf, headdress, traditional, middle-east, culture, attire, wrinkle, face, beard, red, white, outdoor, closeup, candid, iraq",
+        "headline": "Einsekot expected to pitch new Iran war approach to Trump during landmark meeting - Fox News",
+        "photo_url": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261222055745_202612.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
-        "hook": "Iraq just dropped a massive condemnation after a drone strike killed four. This is escalating FAST.",
+        "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4MG9pWUFiZkh5OFpmZUNjM2Z5YUpCR2sycFcxb3RUOEtMSGp0SDhzRjkyWE9wVndkcVRhb0JXbWh5ZkdkS3o0LUQ4aEMzUC1BZnBReEtB?oc=5",
+        "hook": "Wait, is this actually happening?! 🚨 Einsekot is about to pitch a whole new Iran war strategy directly to Trump in a massive face-to-face meeting. This could change everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T15:20:05.455096+00:00"
+        "prepared_at": "2026-12-22T20:56:42.254238+00:00"
       }
     ],
-    "bbk177944": [
+    "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas - The Guardian",
-        "photo_url": "https://pixabay.com/get/g858bb7bfb416e091d4d6edd8b46bbc393fe7296c19e4149002a579986bf5e0287e63add07468ea3d7f8a295bcc5443d1e2a73cf33b286fb0a1b86f29b5d029f2_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "kyiv, ukraine, dnipro, river, cityscape, skyline, bridge, road, traffic, waterfront, hill, park, tree, urban, panorama, landmark, europe, summer, blue, cloud",
+        "headline": "War Stories - The New York Times",
+        "photo_url": "https://www.earthsattractions.com/wp-content/uploads/2019/06/york-minster.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "York",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSUQ0QVNLN244emVtcFJZOWlYTjFBbzhwNkMtajZSLXhmejF0ZzRaalJDZEQyUnZaQVBhLW50cnhpZm54Um9DczRMd3NBNzJfUGV2NzZ3X3lSeVhnMl9kQTg0bUJIckZUMTBueWVRVWQ1dzFzOXRKUjR2N2dFVmtUc1gyeGxSb3NEaGdKWERoX09ERjQ2WXZjNUZpRkZka2s0dGhNTnA2UDRlSldOeWZFQTJWWjJGZU1FcWJ2eEd1Y19VR2xiRTFicUlIdEtPSmJva01YN2d5c0k?oc=5",
-        "hook": "Over 100 square kilometers of frontline territory just reclaimed in the eastern Donbas! The counteroffensive is moving fast. You need to see this map update.",
+        "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TOXRLQ1NWcDVBVjNocTN6WUdVc0NJMG81Yk9La2RrVWVaTThMRE1YUkFwTW5JWHo4UjRnNFBRSG9Wc3dqdmI0NlFmczlWS01GXzRBNlFqUzBJdG9nMUVlaEsxSTNVaGNjakRnUkhsRWN4cjJGdldyUi1hQQ?oc=5",
+        "hook": "This is wild. The New York Times just dropped 'War Stories' and I can't look away. Total game-changer.",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T15:20:58.421855+00:00"
+        "prepared_at": "2026-12-22T20:57:49.651142+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
-        "photo_url": "https://revistaconsideraciones.com/revistaconsideraciones/wp-content/uploads/2019/06/www-state-gov-countries.jpg",
+        "headline": "Alleged Serbian war criminal to be extradited - BBC",
+        "photo_url": "https://inews.co.uk/wp-content/uploads/2026/12/SEI_323125193.jpg?crop=0px,99px,1920px,1085px&resize=1200,675",
         "photo_source": "bing-images",
-        "photo_alt": "Cuba",
+        "photo_alt": "BBC",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5",
-        "hook": "Top Dem just dropped a massive warning: a US invasion of Cuba would be an absolute \"disaster.\" 🚨 This is getting intense.",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZnFWb3F4c1dLNktVRkdkNVJFNW1ieWFMVno1TVBDVHhDVm1jYVVvekQzajVjVzJGbXpJMS1KbEZEQ3M2UnJ6TkVXejk1X0Jldm85djRSeEt2M1E?oc=5",
+        "hook": "The net is finally closing. An alleged Serbian war criminal is about to face justice after years in the shadows. \n\nThis changes everything. 🚨👇",
         "strict_photo": true,
-        "prepared_at": "2026-12-22T15:22:07.368384+00:00"
+        "prepared_at": "2026-12-22T20:58:55.574038+00:00"
       }
     ]
   },
   "photo_sources": {
+    "pixabay": {
+      "success": 4272,
+      "failures": 276,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-22T21:00:16.705496+00:00",
+      "last_check": "2026-12-22T21:00:16.705512+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -804,65 +814,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "article_images": {
-      "success": 19,
-      "failures": 1159,
-      "consecutive": 22,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-22T02:47:19.258739+00:00",
-      "last_check": "2026-12-22T15:21:44.500916+00:00",
-      "disabled_until": "2026-12-23T03:29:31.722756+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 4128,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-22T15:21:47.266826+00:00",
-      "last_check": "2026-12-22T15:21:47.266842+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "bing": {
-      "success": 4127,
+      "success": 4172,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-22T15:21:47.566411+00:00",
-      "last_check": "2026-12-22T15:21:47.566429+00:00",
+      "last_success": "2026-12-22T21:00:16.963718+00:00",
+      "last_check": "2026-12-22T21:00:16.963737+00:00",
       "disabled_until": "",
       "status": "up"
-    },
-    "pixabay": {
-      "success": 4155,
-      "failures": 260,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-22T15:21:47.144659+00:00",
-      "last_check": "2026-12-22T15:21:47.144677+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2741,
-      "failures": 51,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-22T03:29:14.742760+00:00",
-      "last_check": "2026-12-22T03:29:31.945258+00:00",
-      "disabled_until": "2026-12-23T03:29:31.945274+00:00",
-      "status": "disabled"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
     },
     "wikimedia": {
       "success": 77,
@@ -874,15 +834,55 @@
       "disabled_until": "2026-12-22T23:48:31.511417+00:00",
       "status": "down"
     },
+    "openverse": {
+      "success": 2741,
+      "failures": 51,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-22T03:29:14.742760+00:00",
+      "last_check": "2026-12-22T03:29:31.945258+00:00",
+      "disabled_until": "2026-12-23T03:29:31.945274+00:00",
+      "status": "disabled"
+    },
+    "article_images": {
+      "success": 19,
+      "failures": 1185,
+      "consecutive": 48,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-22T02:47:19.258739+00:00",
+      "last_check": "2026-12-22T21:00:15.536798+00:00",
+      "disabled_until": "2026-12-23T03:29:31.722756+00:00",
+      "status": "down"
+    },
     "og_image": {
       "success": 19,
-      "failures": 40,
-      "consecutive": 0,
+      "failures": 43,
+      "consecutive": 3,
       "last_error": "HTTP 429",
       "last_success": "2026-12-22T02:47:19.184067+00:00",
-      "last_check": "2026-12-22T02:47:19.184080+00:00",
+      "last_check": "2026-12-22T21:00:14.501184+00:00",
+      "disabled_until": "2026-12-23T21:00:14.501200+00:00",
+      "status": "disabled"
+    },
+    "google_images": {
+      "success": 4173,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-22T21:00:16.843532+00:00",
+      "last_check": "2026-12-22T21:00:16.843548+00:00",
       "disabled_until": "",
       "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
     }
   },
   "posted_photo_urls": [
