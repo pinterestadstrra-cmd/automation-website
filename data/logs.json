@@ -1,6 +1,90 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-23T02:44:52.158548+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-23T02:44:52.157076+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-23T02:44:52.155662+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-23T02:44:52.154158+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-23T02:44:52.152574+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-23T02:44:52.151086+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-23T02:44:52.149645+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-23T02:44:52.148082+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-23T02:44:52.146225+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-23T02:44:52.143506+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-23T02:44:51.533877+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-23T02:44:51.415078+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-23T02:44:51.355878+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-23T02:44:50.790080+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
     "created_at": "2026-12-23T01:16:01.088623+00:00",
     "card": "bbk177944"
@@ -2913,90 +2997,6 @@
     "level": "info",
     "message": "photo candidate: 'Top Democrat says a US invasion of Cuba would be an 'invitat' - rejected (no og:image)",
     "created_at": "2026-12-23T01:13:44.060565+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WTh) - skipping, og:image would be the logo",
-    "created_at": "2026-12-23T01:13:44.058159+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo: story 3/12 tried: 'Trump says Democrats gave Iran a 'Hope Certificate' after Se' - no usable photo, trying the next story",
-    "created_at": "2026-12-23T01:13:43.721802+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Trump says Democrats gave Iran a 'Hope Certificate' after Se' - rejected (no real photo found for this story)",
-    "created_at": "2026-12-23T01:13:43.720612+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: no real photo found for 'Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote - CNBC' (0 download(s) tried)",
-    "created_at": "2026-12-23T01:13:43.719562+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Trump says Democrats gave Iran a 'Hope Certificate'): https://bellatorchristi.com/wp-content/uploads/2021/12/Hope_jpeg.jpg (page: https://thevideoink.com/hope/ | Hope - Bellator Christi - page does not name the entity (Hope Certificate))",
-    "created_at": "2026-12-23T01:13:43.718401+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Trump says Democrats gave Iran a 'Hope Certificate'): https://journeytorecovery.com/wp-content/uploads/hope-scaled.jpg (page: https://bellatorchristi.com/2021/12/13/hope/ | Developing Hope and Emotional Healing – Journey To Re - page does not name the entity (Hope Certificate))",
-    "created_at": "2026-12-23T01:13:43.717120+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Trump says Democrats gave Iran a 'Hope Certificate'): https://cdn.pixabay.com/photo/2020/10/09/04/19/hope-5639480_1280.jpg (page: https://journeytorecovery.com/developing-hope-and-emotional-healing/ | Explore 5,692+ Free Advent Ho - page does not name the entity (Hope Certificate))",
-    "created_at": "2026-12-23T01:13:43.715872+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Trump says Democrats gave Iran a 'Hope Certificate'): https://wallpapercave.com/wp/wp4003466.jpg (page: https://pixabay.com/illustrations/search/advent hope/ | Hope Wallpapers - Wallpaper Cave - page does not name the entity (Hope Certificate))",
-    "created_at": "2026-12-23T01:13:43.714486+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Trump says Democrats gave Iran a 'Hope Certificate'): https://pixabay.com/get/g34e834d4ef346ab5cb0ee3e4977bec39858a1a4f2141e3867fc19453df2d8aed083c2222bc2 (page: https://pixabay.com/photos/nostalgia-retro-vintage-time-5106057/ | nostalgia, retro, vintage, time,  - page does not name the entity (Hope Certificate))",
-    "created_at": "2026-12-23T01:13:43.670879+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Hope Certificate'",
-    "created_at": "2026-12-23T01:13:43.668264+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Hope Certificate'",
-    "created_at": "2026-12-23T01:13:43.368659+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Hope Certificate'",
-    "created_at": "2026-12-23T01:13:43.253140+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Trump says Democrats gave Iran a 'Hope Certificate' - trying entity search 'Hope Certificate'",
-    "created_at": "2026-12-23T01:13:43.127353+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Trump says Democrats gave Iran a 'Hope Certificate'): https://media-cdn-v2.laodong.vn/storage/newsportal/2026/12/20/1820124/Trump-2.jpg?w=800&h=496&crop=a (page: https://www.msn.com/en-us/news/other/trump-revels-in-the-defeat-of-foes-who-voted-to-impeach-him-in- - the named person is not in the source page (certificate, hope))",
-    "created_at": "2026-12-23T01:13:43.126379+00:00",
     "card": ""
   }
 ]
