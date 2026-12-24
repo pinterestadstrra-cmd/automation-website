@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T20:22:52.368828+00:00",
-  "last_run": "2026-12-24T20:20:07.252733+00:00",
-  "runs": 1157,
+  "generated_at": "2026-12-24T20:35:20.560026+00:00",
+  "last_run": "2026-12-24T20:35:15.201690+00:00",
+  "runs": 1158,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-24T08:29:57.609229+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-24T20:20:07.254224+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-24T20:35:15.203303+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "ICE arrests of US citizens",
+    "Ukraine-Russia Christmas ceasefire begins",
     "Holiday baking",
-    "Realistic AI videos blur reality",
     "Mullin's \"murder down 110\" claim",
     "HBO Harry Potter boycott calls",
     "Meta glasses Dutch court case",
+    "Realistic AI videos blur reality",
     "Avengers: Doomsday",
-    "Calls to impeach Trump",
-    "Ukraine-Russia Christmas ceasefire begins",
-    "Clint Eastwood dies at 96"
+    "Hegseth leads troops in Christian prayer",
+    "Clint Eastwood dies at 96",
+    "Christmas holiday office closures"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-24T20:35:20.476749+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-24T20:35:20.474929+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-24T20:35:20.134749+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-24T20:35:15.204517+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-24T20:35:15.203312+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1158 started (--only blogger)",
+      "created_at": "2026-12-24T20:35:15.201708+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-24T20:22:52.370762+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['ICE arrests of US citizens', 'Holiday baking', 'Realistic AI videos blur reality', 'Mullin\\'s \"murder down 110\" claim', 'HBO Harry Potter boycott calls']",
+      "created_at": "2026-12-24T20:22:52.365793+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: not a posting time)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "google-images: 0 candidate(s) for 'Vance'",
       "created_at": "2026-12-24T20:22:33.261471+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Vance'",
-      "created_at": "2026-12-24T20:22:33.129259+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for '‘MAGA has seen enough war’: Conservatives warn Van' - trying entity search 'Vance'",
-      "created_at": "2026-12-24T20:22:33.014537+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://i.etsystatic.com/57767222/r/il/08e6da/9095278465/il_1588xN.9095278465_9exn.jpg (page: https://www.etsy.com/listing/4628373696/scottish-highland-cow-art-highland-cow | Highland Cow in a R - page does not name the entity (Conservatives))",
-      "created_at": "2026-12-24T20:22:33.013520+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://i.etsystatic.com/66861987/r/il/5e414a/8949794408/il_1080xN.8949794408_crug.jpg (page: https://www.etsy.com/listing/4641221706/highland-cow-in-a-red-scarf-wall-art | Highland Cow Barn Pai - page does not name the entity (Conservatives))",
-      "created_at": "2026-12-24T20:22:33.012317+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://i.etsystatic.com/66861987/r/il/42dcf6/8997587741/il_1588xN.8997587741_kfx7.jpg (page: https://www.etsy.com/uk/listing/4628374196/highland-cow-barn-painting-highland-cow | Highland Cow La - page does not name the entity (Conservatives))",
-      "created_at": "2026-12-24T20:22:33.011101+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/majestic-highland-cow-portrait- (page: https://www.etsy.com/listing/4628374200/highland-cow-lavender-art-highland-cow | Majestic Highland C - page does not name the entity (Conservatives))",
-      "created_at": "2026-12-24T20:22:33.009962+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/gf752bbb1c6de14e5851fae3d4e29321891021734e25c32d61c9bdd71f385697f2a300fbb14e",
-      "created_at": "2026-12-24T20:22:33.008790+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/gf752bbb1c6de14e5851fae3d4e29321891021734e25c32d61c9bdd71f385697f2a300fbb14eac04b437cfa9b414860cd89d9db694f49b41590f450fd27f22 REJECTED topic_mismatch",
-      "created_at": "2026-12-24T20:22:33.007731+00:00",
       "card": ""
     }
   ]
