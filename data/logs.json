@@ -1,6 +1,84 @@
 [
   {
     "level": "info",
+    "message": "health check done: 6/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-24T08:29:59.513265+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-24T08:29:59.512144+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-24T08:29:59.511074+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-24T08:29:59.509989+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-24T08:29:59.508558+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-24T08:29:59.507414+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia up (ok)",
+    "created_at": "2026-12-24T08:29:59.506219+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-24T08:29:59.505097+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-24T08:29:59.503994+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-24T08:29:59.502557+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-24T08:29:59.096578+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-24T08:29:58.915395+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: wikimedia - answering again",
+    "created_at": "2026-12-24T08:29:58.181308+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-24T07:18:14.632527+00:00",
     "card": ""
@@ -2919,84 +2997,6 @@
     "level": "info",
     "message": "wikimedia: search HTTP 429 for 'Iran war live Saudi Arabia'",
     "created_at": "2026-12-24T06:51:42.677328+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "wikimedia: search HTTP 429 for 'Iran war live Saudi Arabia' - retrying once after 5s",
-    "created_at": "2026-12-24T06:51:37.656888+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Iran war live Saudi Arabia'",
-    "created_at": "2026-12-24T06:51:37.637333+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
-    "created_at": "2026-12-24T06:51:37.437460+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-vector-map-of-iran-with-administrative-regions-mai REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-24T06:51:37.436174+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.alamy.com)): https://www.lib.utexas.edu/maps/middle_east_and_asia/iran_rel96.jpg",
-    "created_at": "2026-12-24T06:51:37.434724+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.lib.utexas.edu/maps/middle_east_and_asia/iran_rel96.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-24T06:51:37.433597+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war live: Saudi Arabia downs Houthi missile, '): https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg (page: https://www.parstimes.com/IL5.html | Provinces Of Iran : Regions of Iran – FBYJMA - only 1 of 12 key entities in the source page)",
-    "created_at": "2026-12-24T06:51:37.432193+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war live: Saudi Arabia downs Houthi missile, '): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | 50 Facts About Iran - OhM - only 1 of 12 key entities in the source page)",
-    "created_at": "2026-12-24T06:51:37.430294+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Iran war live: Saudi Arabia downs Houthi missile, drones as '",
-    "created_at": "2026-12-24T06:51:37.427933+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Iran war live: Saudi Arabia downs Houthi missile, drones as '",
-    "created_at": "2026-12-24T06:51:37.319062+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "wikimedia: search HTTP 429 for 'Iran war live: Saudi Arabia downs Houthi missile, drones as '",
-    "created_at": "2026-12-24T06:51:37.169767+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "wikimedia: search HTTP 429 for 'Iran war live: Saudi Arabia downs Houthi missile, drones as ' - retrying once after 5s",
-    "created_at": "2026-12-24T06:51:32.145911+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 0 result(s) for 'Iran war live: Saudi Arabia downs Houthi missile, drones as '",
-    "created_at": "2026-12-24T06:51:32.120997+00:00",
     "card": ""
   }
 ]
