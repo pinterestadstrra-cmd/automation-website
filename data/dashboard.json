@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T14:46:40.168916+00:00",
-  "last_run": "2026-12-24T14:43:15.283811+00:00",
-  "runs": 1155,
+  "generated_at": "2026-12-24T15:03:52.653381+00:00",
+  "last_run": "2026-12-24T15:03:14.568170+00:00",
+  "runs": 1156,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-24T20:59:29.940331+06:00",
         "2026-12-24T21:14:29.940331+06:00",
         "2026-12-24T21:29:29.940331+06:00",
         "2026-12-24T21:44:29.940331+06:00",
-        "2026-12-24T21:59:29.940331+06:00"
+        "2026-12-24T21:59:29.940331+06:00",
+        "2026-12-24T22:14:29.940331+06:00"
       ],
       "next_post_times": [
         "2026-12-24T21:58:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-24T21:00:19.628386+06:00",
         "2026-12-24T21:15:19.628386+06:00",
         "2026-12-24T21:30:19.628386+06:00",
         "2026-12-24T21:45:19.628386+06:00",
-        "2026-12-24T22:00:19.628386+06:00"
+        "2026-12-24T22:00:19.628386+06:00",
+        "2026-12-24T22:15:19.628386+06:00"
       ],
       "next_post_times": [
         "2026-12-24T22:09:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-24T21:01:39.966830+06:00",
         "2026-12-24T21:16:39.966830+06:00",
         "2026-12-24T21:31:39.966830+06:00",
         "2026-12-24T21:46:39.966830+06:00",
-        "2026-12-24T22:01:39.966830+06:00"
+        "2026-12-24T22:01:39.966830+06:00",
+        "2026-12-24T22:16:39.966830+06:00"
       ],
       "next_post_times": [
         "2026-12-24T23:55:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-24T08:29:57.609229+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-24T14:43:15.285904+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-24T15:03:14.569512+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,67 @@
     "open": false
   },
   "trending": [
-    "Meta glasses Dutch court case",
     "Realistic AI videos blur reality",
     "Heavy snow hits Minnesota and Wisconsin",
-    "Year-end 2026 roundups",
+    "Ukraine-Russia Christmas ceasefire begins",
+    "Meta glasses Dutch court case",
     "SpaceX restricted Starlink in Ukraine",
     "ProPublica traces money to Trump",
-    "Ukraine-Russia Christmas ceasefire begins",
     "Clint Eastwood dies at 96",
     "Trump doubts Red Cross sale",
+    "Year-end 2026 roundups",
     "Musk donates to Trump accounts"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-24T15:03:52.415184+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-24T15:03:52.413464+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-24T15:03:52.141024+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-24T15:03:14.570577+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-24T15:03:14.569522+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1156 started (--only blogger)",
+      "created_at": "2026-12-24T15:03:14.568192+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-24T14:46:40.171237+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Meta glasses Dutch court case', 'Realistic AI videos blur reality', 'Heavy snow hits Minnesota and Wisconsin', 'Year-end 2026 roundups', 'SpaceX restricted Starlink in Ukraine']",
+      "created_at": "2026-12-24T14:46:40.164532+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo candidate: 'AI threatens security online, but these secret Cold War broa' - rejected (no og:image)",
       "created_at": "2026-12-24T14:46:11.395960+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHhBTVg0cktLOFFZWjc4UU80SXJkd3NoU3JhNTRSTTFtcFpwVVVHUnBiMld6SGdvNXN) - skipping, og:image would be the logo",
-      "created_at": "2026-12-24T14:46:11.392420+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: story 2/12 tried: 'Trump reportedly warns AI chip export curbs risk ‘large-scal' - no usable photo, trying the next story",
-      "created_at": "2026-12-24T14:46:10.777615+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Trump reportedly warns AI chip export curbs risk ‘large-scal' - rejected (no real photo found for this story)",
-      "created_at": "2026-12-24T14:46:10.775913+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: no real photo found for 'Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC' (4 download(s) tried)",
-      "created_at": "2026-12-24T14:46:10.774363+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host upload.wikimedia.org failed recently): https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CNBC_logo.svg/960px-CNBC_logo.svg.png",
-      "created_at": "2026-12-24T14:46:10.772650+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CNBC_logo.svg/1200px-CNBC_logo.svg.png",
-      "created_at": "2026-12-24T14:46:10.770658+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/CNBC_logo.svg/1200px-CNBC_logo.svg.png REJECTED download_failed",
-      "created_at": "2026-12-24T14:46:10.768233+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://www.juniperresearch.com/media/alhfy0nl/2560px-cnbc_logosvg.png",
-      "created_at": "2026-12-24T14:46:10.678173+00:00",
       "card": ""
     }
   ]
