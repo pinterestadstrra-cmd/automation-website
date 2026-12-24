@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T07:01:45.992127+00:00",
-  "last_run": "2026-12-24T06:51:19.119361+00:00",
-  "runs": 1153,
+  "generated_at": "2026-12-24T07:18:14.630420+00:00",
+  "last_run": "2026-12-24T07:18:13.068500+00:00",
+  "runs": 1154,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-24T13:08:42.083613+06:00",
         "2026-12-24T13:23:42.083613+06:00",
         "2026-12-24T13:38:42.083613+06:00",
         "2026-12-24T13:53:42.083613+06:00",
-        "2026-12-24T14:08:42.083613+06:00"
+        "2026-12-24T14:08:42.083613+06:00",
+        "2026-12-24T14:23:42.083613+06:00"
       ],
       "next_post_times": [
         "2026-12-24T14:07:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-24T13:12:28.355578+06:00",
         "2026-12-24T13:27:28.355578+06:00",
         "2026-12-24T13:42:28.355578+06:00",
         "2026-12-24T13:57:28.355578+06:00",
-        "2026-12-24T14:12:28.355578+06:00"
+        "2026-12-24T14:12:28.355578+06:00",
+        "2026-12-24T14:27:28.355578+06:00"
       ],
       "next_post_times": [
         "2026-12-24T14:00:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-24T13:16:45.869504+06:00",
         "2026-12-24T13:31:45.869504+06:00",
         "2026-12-24T13:46:45.869504+06:00",
         "2026-12-24T14:01:45.869504+06:00",
-        "2026-12-24T14:16:45.869504+06:00"
+        "2026-12-24T14:16:45.869504+06:00",
+        "2026-12-24T14:31:45.869504+06:00"
       ],
       "next_post_times": [
         "2026-12-24T16:25:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -403,12 +380,12 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
+      "status": "up",
       "success": 2752,
       "failures": 54,
       "last_error": "HTTP 429",
       "last_success": "2026-12-23T07:17:49.649572+00:00",
-      "disabled_until": "2026-12-24T07:18:05.389206+00:00"
+      "disabled_until": ""
     },
     {
       "name": "bing",
@@ -443,22 +420,22 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
+      "status": "up",
       "success": 20,
       "failures": 1248,
       "last_error": "HTTP 429",
       "last_success": "2026-12-23T02:44:51.415058+00:00",
-      "disabled_until": "2026-12-24T07:17:31.649207+00:00"
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
   "photo_sources_checked_at": "2026-12-23T02:44:49.698493+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-24T06:51:19.120908+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-24T07:18:13.070078+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Ancient demon head at Heathrow",
     "Realistic AI videos blur reality",
-    "SpaceX restricted Starlink in Ukraine",
-    "Clint Eastwood dies at 96",
     "Hegseth leads troops in Christian prayer",
     "Zelensky says he warned Trump",
+    "SpaceX restricted Starlink in Ukraine",
+    "Clint Eastwood dies at 96",
     "Investigation into Trump's crypto funds",
-    "Grumpiest comics opinions",
     "Russo brothers' remarks about fans",
+    "Grumpiest comics opinions",
     "Mustafa Ali debuts in AEW"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-24T07:18:14.472268+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - 24h cooldown over, retrying",
+      "created_at": "2026-12-24T07:18:14.471109+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - 24h cooldown over, retrying",
+      "created_at": "2026-12-24T07:18:14.469938+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-24T07:18:14.468164+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-24T07:18:14.261543+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-24T07:18:13.071313+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-24T07:18:13.070087+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1154 started (--only blogger)",
+      "created_at": "2026-12-24T07:18:13.068519+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Are the US and Israel shifting strategy in the war'): https://www.publicdomainpictures.net/pictures/120000/velka/us-flag-breeze.jpg (page: https://www.publicdomainpictures.net/en/view-image.php?image=49011&picture=us-flag-and-eagle | US Fl - only 0 of 6 key entities in the source page)",
       "created_at": "2026-12-24T07:01:19.530509+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are the US and Israel shifting strategy in the war'): https://www.publicdomainpictures.net/pictures/90000/velka/us-capitol-building-1402643503NJ1.jpg (page: https://www.publicdomainpictures.net/en/view-image.php?image=114737&picture=us-flag-breeze | US Capi - only 0 of 6 key entities in the source page)",
-      "created_at": "2026-12-24T07:01:19.528935+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are the US and Israel shifting strategy in the war'): https://cdn.mos.cms.futurecdn.net/mKMagYySXim5j7Jhs824ZX-1920-80.jpg (page: https://www.publicdomainpictures.net/en/view-image.php?image=87982&picture=us-capitol-building | US  - only 0 of 6 key entities in the source page)",
-      "created_at": "2026-12-24T07:01:19.527698+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are the US and Israel shifting strategy in the war'): https://www.publicdomainpictures.net/pictures/310000/velka/american-flag-background.png (page: https://www.techradar.com/pro/security/us-government-reveals-new-cybercrime-unit-targeting-ai-fraud- - only 0 of 6 key entities in the source page)",
-      "created_at": "2026-12-24T07:01:19.526245+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are the US and Israel shifting strategy in the war'): https://pixabay.com/get/g280f7036ab6146f1f458fc56b9446648fd840065c7d07347200984ef8aff12c156b6a6e1593 (page: https://pixabay.com/photos/dead-sea-sea-israel-sand-nature-4927978/ | dead sea, sea, israel, sand, n - only 1 of 6 key entities in the source page)",
-      "created_at": "2026-12-24T07:01:19.524774+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'US Israel shifting strategy war'",
-      "created_at": "2026-12-24T07:01:19.522712+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'US Israel shifting strategy war'",
-      "created_at": "2026-12-24T07:01:19.399088+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'US Israel shifting strategy war'",
-      "created_at": "2026-12-24T07:01:19.255102+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Are the US and Israel shifting strategy in the war'): https://www.publicdomainpictures.net/pictures/120000/velka/us-flag-breeze.jpg (page: https://www.publicdomainpictures.net/en/view-image.php?image=49011&picture=us-flag-and-eagle | US Fl - only 0 of 6 key entities in the source page)",
-      "created_at": "2026-12-24T07:01:18.993228+00:00",
       "card": ""
     }
   ]
