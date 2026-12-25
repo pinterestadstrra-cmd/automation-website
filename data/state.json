@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1158,
-  "last_run": "2026-12-24T20:35:15.201690+00:00",
+  "runs": 1159,
+  "last_run": "2026-12-25T00:28:12.100614+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 26,
-      "fail": 413,
+      "fail": 414,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-24T20:22:12.896146+00:00"
+      "last_run": "2026-12-25T00:30:00.345840+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 33,
-      "fail": 401,
+      "fail": 402,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-24T20:22:50.769941+00:00"
+      "last_run": "2026-12-25T00:32:47.283261+00:00"
     },
     "bbk177944": {
       "success": 61,
-      "fail": 372,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-24T20:22:52.204649+00:00"
+      "fail": 373,
+      "last_ok": false,
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-25T00:34:07.669668+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-24T20:22:12.896151+00:00",
+    "Marko XD": "2026-12-25T00:30:00.345843+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-24T20:22:50.769944+00:00",
-    "bbk177944": "2026-12-24T20:22:52.204651+00:00"
+    "Ethan Mendoza": "2026-12-25T00:32:47.283264+00:00",
+    "bbk177944": "2026-12-25T00:34:07.669671+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-24",
-      "count": 3
+      "date": "2026-12-25",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-24",
-      "count": 3
+      "date": "2026-12-25",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-24",
-      "count": 3
+      "date": "2026-12-25",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-24T20:35:15.203303+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-25T00:28:12.102302+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,12 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 26,
+      "fails": 27,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 24,
+      "fails": 25,
       "next_retry": ""
+    },
+    "bbk177944": {
+      "fails": 1,
+      "next_retry": "2026-12-25T01:04:07.668395+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -710,67 +714,133 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts - Bloomberg.com",
-        "photo_url": "https://pixabay.com/get/gffc3abc34050cd860328a6a5e3296aef1f69f7db0a158dc27732063cf018bd9a03361564b25010c6b35ce8d98c314877f2c597f79fbacc4f07e88c4a87bdfb8a_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "dragon palace hotel, building, city, cityscape, skyline, city view, north korea, nature, pyongyang, sunset",
+        "headline": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect - The Guardian",
+        "photo_url": "https://e3.365dm.com/26/12/2048x1152/skynews-kyiv-ukraine_7441103.jpg?20261224213448",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect - The Guardian",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
-        "hook": "Wait, is North Korea's ammo pipeline to Russia actually drying up?! 🤯 This changes EVERYTHING on the front lines in Ukraine.",
+        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTE9NdmgxZTN1ODNmMWJYX29hNHRDaGE2b0Zmb1JwQk5FcGhLNFMweHdNeWVNRWNvaUY5RHB4SnM5TlpZdDBzb3NVRVc3anhOQnhmeEJadE5oeWc3LXFqTFRrNTliUmhLU1JRVFpsRy11aTNPdFVzVlFwM3JEV1JBcmFPX1A4RF9UTmF2TENEN2poN2RuSmxkbUFMekR1SGlobzBodzA4SG5LWE9xRXFWR28wc0ZnMjZqRHNZVzhiOGtkZw?oc=5",
+        "hook": "Just as the Christmas truce starts, brutal Russian strikes hit. Pure devastation. This is heartbreaking.",
         "strict_photo": true,
-        "prepared_at": "2026-12-24T20:22:25.536933+00:00"
+        "prepared_at": "2026-12-25T00:33:35.549419+00:00"
       },
       {
         "topic": "war news",
-        "headline": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba - Politico",
-        "photo_url": "https://www.hellenicdailynewsny.com/images/12_2026/vance-1220-1.jpg",
+        "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+        "photo_url": "https://e3.365dm.com/26/12/2048x1152/skynews-kyiv-ukraine_7441103.jpg?20261224213448",
         "photo_source": "bing-images",
-        "photo_alt": "Vance",
+        "photo_alt": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs?oc=5",
-        "hook": "Is the MAGA movement turning on JD Vance over CUBA?! 🚨 Conservatives are sounding the alarm and warning of massive political blowback. This could get wild.",
+        "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+        "hook": "The Christmas truce has officially started, but the fighting didn't even pause. Ukraine and Russia are already pointing fingers. Total chaos on the front lines right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-24T20:22:46.589421+00:00"
+        "prepared_at": "2026-12-25T00:34:04.589889+00:00"
       }
     ],
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Vessel hits mine in Hormuz as Iran claims downed US drones - Al Jazeera",
-        "photo_url": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261222055745_202612.jpg",
+        "headline": "Iran war updates: 3 ships explode in Hormuz as Iran claims downed US drones - Al Jazeera",
+        "photo_url": "https://cdn.britannica.com/23/1723-050-55ED5D3F/Iran.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Vessel hits mine in Hormuz as Iran claims downed US drones - Al Jazeera",
+        "photo_alt": "Iran",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzRxeTVoU0Y1aFF2aWFQSmZwZjdUaWRhaEhremR4a0x5aDREbDd1UTg3VnV4M2l5RVRyMVNSc19DTkFnN281LVY1NFB5MlNvbUFQRDB4ck1HU05pYmtFc18xYnNuZkhtYVNpZTJHSHNua1lfRkxUSERGSjVBb1o4Znh1bkhyNEZMNnIxQ0ZiQ2plNUgtTjdvQ2EyVjJQenlhSmJPS2hydTE4Q3NEUERYT3F1bm9TczA4ZERiMVNSSdIBxAFBVV95cUxPRFhVcE5wWkhHWFlNQmxRSERHVXVBdlhJeEIwZGVNUTI1TkVQcFpqLTZMa1poaUowYkF5SFNzYUN6djdMVWd6ek5tS3hZUnFmY2xFa3NrY05EZkpSQ29FejE4MTg5MjlQcXhNZGZpYUhjRmFmOVpMQV9zWlVmbkZabTNpYlF5dmY4TjNxVEhxNE9MX1l0RzhyVTZDbzJJYTI5amxYNG5la19qVVNfaURFeGp3OFBWU2xkM0JQSHVNR0t3a2NR?oc=5",
-        "hook": "A ship just hit a mine in the Strait of Hormuz and Iran claims they've downed US drones. This is escalating",
+        "hook": "Three ships just exploded in the Strait of Hormuz, and Iran is now claiming they’ve downed US drones. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-24T20:20:46.786352+00:00"
+        "prepared_at": "2026-12-25T00:29:12.375640+00:00"
       },
       {
         "topic": "war news",
-        "headline": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News",
-        "photo_url": "https://wordzz.com/wp-content/uploads/2023/04/Merry-Christmas.jpeg",
+        "headline": "Christmas ceasefire brings brief pause to Ukraine War - NBC News",
+        "photo_url": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/25/11/thumb/AFynkO2PM.jpg?crop=2121:1414;0,0&resize=1250:830",
         "photo_source": "bing-images",
-        "photo_alt": "Christmas",
+        "photo_alt": "Christmas ceasefire brings brief pause",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-        "hook": "Right before a promised Christmas ceasefire, a massive hourslong Russian barrage slams Ukraine, leaving 17 dead. Absolutely heartbreaking.",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1OdnRhU1pVeE0ybkpMQTJqMkZ4dXZrVGFTZGpnNGlVZWpzNGlaWDc2aE1tSXd5eFBlc1FDYi1IYXdjM2tDMHNMWVY2V3JvWjhvQXVMYXBqOUQ1akVfcFl6MDM3alh4YU9fUHBZaThZaFhpOWYwQ21qRTQ2Z2hUenduNDRhalNMOW15NGpKWHh1ckM5eWFLSEx1MExMUW5FU1lYRl9qMDd0cTRoTnc?oc=5",
+        "hook": "A Christmas ceasefire just changed the rhythm of the Ukraine war. What does this mean for the front lines right now?",
         "strict_photo": true,
-        "prepared_at": "2026-12-24T20:22:08.423987+00:00"
+        "prepared_at": "2026-12-25T00:29:56.882858+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99 - The New York Times",
+        "photo_url": "https://samuraiswords.store/wp-content/uploads/2023/06/Japanese-Nodachi-1060-Carbon-Steel-768x576.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Odachi",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XdDRrY1NNb0YyZmw3b3VkWFUwVlhRRGY4SHFlZkk2SGRVN1Y2OFhDcldaVzRYcDNqR1VrMkxuMFdnYll6T3ZzWm9RdU5jSTE3WWR1V0hMMmVqMV9hS3JpeGNZQ3lsQldFNDVrUlFjTUNXaHB3M0dZ?oc=5",
+        "hook": "He was ordered to die for his country in a kamikaze plane. Instead, he survived WWII and lived to 99. The unbelievable story of Kazuo Odachi. 🤯",
+        "strict_photo": true,
+        "prepared_at": "2026-12-25T00:32:20.942948+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts - Bloomberg.com",
+        "photo_url": "https://pixabay.com/get/g5c820adb44af6a474a9f2e35024ebae929a58f05e42c38d75e49e9cec0a5c432631315f60052d145d2f72f02c4748461e6f6b725461aab81cbf44e191d273129_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "dragon palace hotel, building, city, cityscape, skyline, city view, north korea, nature, pyongyang, sunset",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
+        "hook": "Wait, is North Korea's ammo pipeline to Russia actually drying up?! 🤯 The latest intelligence shows a massive shift in the Ukraine war. This changes EVERYTHING.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-25T00:32:44.288082+00:00"
       }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 21,
-      "failures": 46,
+    "pexels": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-24T08:29:58.915379+00:00",
-      "last_check": "2026-12-24T08:29:58.915390+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "bing": {
+      "success": 4439,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-25T00:33:43.648524+00:00",
+      "last_check": "2026-12-25T00:33:43.648540+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 21,
+      "failures": 1272,
+      "consecutive": 24,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-24T08:29:58.984705+00:00",
+      "last_check": "2026-12-25T00:33:43.321682+00:00",
+      "disabled_until": "2026-12-25T14:44:30.439149+00:00",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 4440,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-25T00:33:43.528922+00:00",
+      "last_check": "2026-12-25T00:33:43.528937+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -784,16 +854,6 @@
       "disabled_until": "2026-12-25T14:43:40.609735+00:00",
       "status": "disabled"
     },
-    "pixabay": {
-      "success": 4614,
-      "failures": 293,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-24T20:22:33.129225+00:00",
-      "last_check": "2026-12-24T20:22:33.129238+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "openverse": {
       "success": 2764,
       "failures": 57,
@@ -804,55 +864,25 @@
       "disabled_until": "2026-12-25T14:45:21.079426+00:00",
       "status": "disabled"
     },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
+    "pixabay": {
+      "success": 4663,
+      "failures": 299,
       "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-25T00:33:43.441072+00:00",
+      "last_check": "2026-12-25T00:33:43.441083+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     },
-    "article_images": {
+    "og_image": {
       "success": 21,
-      "failures": 1260,
-      "consecutive": 12,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-24T08:29:58.984705+00:00",
-      "last_check": "2026-12-24T20:22:26.139509+00:00",
-      "disabled_until": "2026-12-25T14:44:30.439149+00:00",
+      "failures": 48,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-24T08:29:58.915379+00:00",
+      "last_check": "2026-12-25T00:32:28.029152+00:00",
+      "disabled_until": "",
       "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 4412,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-24T20:22:33.259242+00:00",
-      "last_check": "2026-12-24T20:22:33.259256+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 4411,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-24T20:22:33.392045+00:00",
-      "last_check": "2026-12-24T20:22:33.392061+00:00",
-      "disabled_until": "",
-      "status": "up"
     }
   },
   "posted_photo_urls": [
