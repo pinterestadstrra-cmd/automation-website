@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T00:34:07.695553+00:00",
-  "last_run": "2026-12-25T00:28:12.100614+00:00",
-  "runs": 1159,
+  "generated_at": "2026-12-25T00:41:58.155807+00:00",
+  "last_run": "2026-12-25T00:41:56.623435+00:00",
+  "runs": 1160,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-24T08:29:57.609229+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-25T00:28:12.102302+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-25T00:41:56.625435+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
+    "Holiday baking",
     "UK's favorite Christmas adverts",
     "Jake Paul's Christmas Eve fight",
     "Christmas profile and banner sharing",
     "HBO Harry Potter boycott calls",
-    "The Muppet Christmas Carol",
+    "DHS issues Santa immigration statement",
+    "Meta glasses Dutch court case",
+    "Scrooge \"three spirits\" meme",
     "Realistic AI videos blur reality",
-    "SpaceX restricted Starlink in Ukraine",
-    "Ukraine-Russia Christmas ceasefire begins",
-    "Avengers: Doomsday",
-    "ICE arrests of US citizens"
+    "SpaceX restricted Starlink in Ukraine"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-25T00:41:58.098024+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-25T00:41:58.095877+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-25T00:41:57.934732+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-25T00:41:56.626867+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-25T00:41:56.625445+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1160 started (--only blogger)",
+      "created_at": "2026-12-25T00:41:56.623457+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky login failed - check account / app password)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: no real photo found for '‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba - Politico' (1 download(s) tried)",
       "created_at": "2026-12-25T00:33:42.843612+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://img.fusedlearning.com/img/agriculture-farming/757/advantages-and-disadvantages-of-featherles (page: 羽のない（裸の）鶏の長所と短所 - アカデミア 2026 - page does not name the entity (Vance))",
-      "created_at": "2026-12-25T00:33:42.842410+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: bing-images 'Vance' (1 result(s))",
-      "created_at": "2026-12-25T00:33:42.841033+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'Vance' (0 result(s))",
-      "created_at": "2026-12-25T00:33:42.836700+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Vance'",
-      "created_at": "2026-12-25T00:33:42.834783+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for '‘MAGA has seen enough war’: Conservatives warn Van' - trying entity search 'Vance'",
-      "created_at": "2026-12-25T00:33:42.805774+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://images.pexels.com/photos/378442/pexels-photo-378442.jpeg?cs=srgb&dl=dawn-nature-sky-378442.j (page: https://www.pexels.com/search/photography/ | 1000+ Engaging Nature Photography Photos · Pexels · Fre - page does not name the entity (Conservatives))",
-      "created_at": "2026-12-25T00:33:42.804690+00:00",
       "card": ""
     }
   ]
