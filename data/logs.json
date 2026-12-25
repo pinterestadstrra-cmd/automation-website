@@ -1,6 +1,90 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-25T08:45:24.729833+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-25T08:45:24.728569+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-25T08:45:24.727329+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-25T08:45:24.726151+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-25T08:45:24.725029+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-25T08:45:24.723535+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-25T08:45:24.722405+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-25T08:45:24.720952+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-25T08:45:24.718836+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-25T08:45:24.717113+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-25T08:45:24.023631+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-25T08:45:23.747882+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-25T08:45:23.709890+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-25T08:45:23.087644+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-25T07:35:16.585043+00:00",
     "card": ""
@@ -2913,90 +2997,6 @@
     "level": "info",
     "message": "bing-images: 1 candidate(s) for 'Vance'",
     "created_at": "2026-12-25T06:58:14.511852+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Vance'",
-    "created_at": "2026-12-25T06:58:14.313828+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 0 result(s) for 'Vance'",
-    "created_at": "2026-12-25T06:58:14.141870+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for '‘MAGA has seen enough war’: Conservatives warn Van' - trying entity search 'Vance'",
-    "created_at": "2026-12-25T06:58:13.931213+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://static.vecteezy.com/system/resources/previews/024/558/807/non_2x/openai-chatgpt-logo-icon-fr (page: https://www.gizchina.com/news/chatgpt-now-available-as-a-default-assistant-on-android | Openai, Chat - page does not name the entity (Conservatives))",
-    "created_at": "2026-12-25T06:58:13.926548+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://cdn.openai.com/chatgpt/share-og.png (page: https://www.vecteezy.com/png/24558807-openai-chatgpt-logo-icon | Översikt | ChatGPT - page does not name the entity (Conservatives))",
-    "created_at": "2026-12-25T06:58:13.925158+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://cdn.mos.cms.futurecdn.net/42RR6uPaPaDdqSphZK8xiJ.jpg (page: https://chatgpt.com/sv-SE/overview/ | ChatGPT explained – everything you need to know about the AI c - page does not name the entity (Conservatives))",
-    "created_at": "2026-12-25T06:58:13.923749+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to '‘MAGA has seen enough war’: Conservatives warn Van'): https://digitalfloats.com/wp-content/uploads/2023/10/ChatGPT.jpg (page: https://www.techradar.com/news/chatgpt-explained | 8 công cụ AI giúp marketer tiết kiệm 80% thời gia - page does not name the entity (Conservatives))",
-    "created_at": "2026-12-25T06:58:13.922341+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g47c37462b022c319b953a0596368d179535f5639f7f1fa24869e16673732cbdb887630571aa",
-    "created_at": "2026-12-25T06:58:13.920821+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g47c37462b022c319b953a0596368d179535f5639f7f1fa24869e16673732cbdb887630571aa843ad279f32465ee7a7a01eafff3f4768d5347072f27c7b973 REJECTED topic_mismatch",
-    "created_at": "2026-12-25T06:58:13.919489+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for '‘MAGA has seen enough war’: Conservatives warn Van' (. The photo shows Ted Cruz speaking in front of an American flag, whereas the headline is about JD Vance and Cuba.)",
-    "created_at": "2026-12-25T06:58:13.917778+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Conservatives'",
-    "created_at": "2026-12-25T06:56:39.282910+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Conservatives'",
-    "created_at": "2026-12-25T06:56:39.099584+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Conservatives'",
-    "created_at": "2026-12-25T06:56:38.919481+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for '‘MAGA has seen enough war’: Conservatives warn Van' - trying entity search 'Conservatives'",
-    "created_at": "2026-12-25T06:56:38.782713+00:00",
     "card": ""
   }
 ]

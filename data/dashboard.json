@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:35:16.582825+00:00",
+  "generated_at": "2026-12-25T08:45:24.909811+00:00",
   "last_run": "2026-12-25T07:35:08.168157+00:00",
   "runs": 1162,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-25T13:44:28.244120+06:00",
-        "2026-12-25T13:59:28.244120+06:00",
-        "2026-12-25T14:14:28.244120+06:00",
-        "2026-12-25T14:29:28.244120+06:00",
-        "2026-12-25T14:44:28.244120+06:00"
+        "2026-12-25T14:59:28.244120+06:00",
+        "2026-12-25T15:14:28.244120+06:00",
+        "2026-12-25T15:29:28.244120+06:00",
+        "2026-12-25T15:44:28.244120+06:00",
+        "2026-12-25T15:59:28.244120+06:00"
       ],
       "next_post_times": [
-        "2026-12-25T14:09:00+06:00",
         "2026-12-25T16:02:00+06:00",
         "2026-12-25T17:57:00+06:00",
         "2026-12-25T20:07:00+06:00",
-        "2026-12-25T21:51:00+06:00"
+        "2026-12-25T21:51:00+06:00",
+        "2026-12-25T23:59:00+06:00"
       ],
       "success": 26,
       "fail": 415,
@@ -175,18 +175,18 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-25T13:46:57.077752+06:00",
-        "2026-12-25T14:01:57.077752+06:00",
-        "2026-12-25T14:16:57.077752+06:00",
-        "2026-12-25T14:31:57.077752+06:00",
-        "2026-12-25T14:46:57.077752+06:00"
+        "2026-12-25T14:46:57.077752+06:00",
+        "2026-12-25T15:01:57.077752+06:00",
+        "2026-12-25T15:16:57.077752+06:00",
+        "2026-12-25T15:31:57.077752+06:00",
+        "2026-12-25T15:46:57.077752+06:00"
       ],
       "next_post_times": [
-        "2026-12-25T14:06:00+06:00",
         "2026-12-25T15:59:00+06:00",
         "2026-12-25T17:54:00+06:00",
         "2026-12-25T19:57:00+06:00",
-        "2026-12-25T22:02:00+06:00"
+        "2026-12-25T22:02:00+06:00",
+        "2026-12-25T23:56:00+06:00"
       ],
       "success": 33,
       "fail": 403,
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-25T13:48:29.258965+06:00",
-        "2026-12-25T14:03:29.258965+06:00",
-        "2026-12-25T14:18:29.258965+06:00",
-        "2026-12-25T14:33:29.258965+06:00",
-        "2026-12-25T14:48:29.258965+06:00"
+        "2026-12-25T14:48:29.258965+06:00",
+        "2026-12-25T15:03:29.258965+06:00",
+        "2026-12-25T15:18:29.258965+06:00",
+        "2026-12-25T15:33:29.258965+06:00",
+        "2026-12-25T15:48:29.258965+06:00"
       ],
       "next_post_times": [
         "2026-12-25T16:11:00+06:00",
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "disabled",
-      "success": 21,
+      "status": "up",
+      "success": 22,
       "failures": 49,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-24T08:29:58.915379+00:00",
-      "disabled_until": "2026-12-26T07:01:58.489527+00:00"
+      "last_success": "2026-12-25T08:45:23.709871+00:00",
+      "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 4711,
-      "failures": 305,
+      "failures": 306,
       "last_error": "HTTP 400",
       "last_success": "2026-12-25T07:03:07.529182+00:00",
       "disabled_until": ""
@@ -372,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 79,
-      "failures": 92,
+      "failures": 93,
       "last_error": "HTTP 429",
       "last_success": "2026-12-24T08:29:58.181291+00:00",
       "disabled_until": "2026-12-25T14:43:40.609735+00:00"
@@ -380,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 2764,
+      "status": "up",
+      "success": 2765,
       "failures": 57,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-24T14:44:45.320697+00:00",
-      "disabled_until": "2026-12-25T14:45:21.079426+00:00"
+      "last_success": "2026-12-25T08:45:23.087626+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 4469,
+      "success": 4470,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-25T07:03:07.881357+00:00",
+      "last_success": "2026-12-25T08:45:23.331150+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 4470,
+      "success": 4471,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-25T07:03:07.688160+00:00",
+      "last_success": "2026-12-25T08:45:23.188645+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 21,
+      "status": "up",
+      "success": 22,
       "failures": 1283,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-24T08:29:58.984705+00:00",
-      "disabled_until": "2026-12-25T14:44:30.439149+00:00"
+      "last_success": "2026-12-25T08:45:23.747865+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-24T08:29:57.609229+00:00",
+  "photo_sources_checked_at": "2026-12-25T08:45:22.886891+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2026-12-25T07:35:08.169520+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-25T08:45:24.911135+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-25T08:45:24.915052+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,115 @@
     "open": false
   },
   "trending": [
+    "UK's favorite Christmas adverts",
     "Tiny Tim 'did not die'",
     "Age yourself with a childhood crush",
+    "Ukraine-Russia Christmas ceasefire begins",
+    "HBO Harry Potter boycott calls",
     "ICE agents at Dublin/Pleasanton BART",
     "Jake Paul's Christmas Eve fight",
     "Worst alcoholic drinks ever tried",
-    "Ukraine-Russia Christmas ceasefire begins",
-    "UK's favorite Christmas adverts",
     "Christmas storm disrupts holiday travel",
-    "Musk donates to Trump accounts",
-    "Trump imposes tariff on coal imports"
+    "Musk donates to Trump accounts"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-25T08:45:24.729833+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-25T08:45:24.728569+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-25T08:45:24.727329+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-25T08:45:24.726151+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-25T08:45:24.725029+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-25T08:45:24.723535+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-25T08:45:24.722405+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-25T08:45:24.720952+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-25T08:45:24.718836+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-25T08:45:24.717113+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-25T08:45:24.023631+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-25T08:45:23.747882+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+      "created_at": "2026-12-25T08:45:23.709890+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2026-12-25T08:45:23.087644+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-25T07:35:16.585043+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Tiny Tim 'did not die'\", 'Age yourself with a childhood crush', 'ICE agents at Dublin/Pleasanton BART', \"Jake Paul's Christmas Eve fight\", 'Worst alcoholic drinks ever tried']",
+      "created_at": "2026-12-25T07:35:16.579193+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -659,102 +790,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://cdn.shopify.com/s/files/1/1430/7150/products/red-tiger-lotus-124203_1200x.jpg?v=1625014209 (page: https://www.aquaticplantman.com/products/red-tiger-lotus | Nymphaea Zenkeri / Red Tiger Lotus APF Aq - only 0 of 9 key entities in the source page)",
       "created_at": "2026-12-25T07:03:07.250698+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://www.fishkeepingworld.com/wp-content/uploads/2021/02/Red-tiger-lotus-Nymphaea-zenkeri.jpg (page: https://www.aquariumplantsfactory.com/products/nymphaea-zenkeri-red | Tiger Lotus Growing Guide & Aq - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:07.248916+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://pixabay.com/get/g10663500d855eccd4bf50654fb4efb295c5921fd8d830616957aca518ec1f353ed5ce0ef205 (page: https://pixabay.com/photos/musk-ram-beetle-longhorn-beetle-4343564/ | musk ram, beetle, longhorn bee - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:07.247188+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Musk s SpaceX'",
-      "created_at": "2026-12-25T07:03:07.243941+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Musk s SpaceX'",
-      "created_at": "2026-12-25T07:03:07.111131+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Musk s SpaceX'",
-      "created_at": "2026-12-25T07:03:06.884509+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://preview.redd.it/satta-king-fast-rajasthan-gold-satta-gujarat-market-satta-v0-w2cblwbo3lgc1.j (page: https://plaza.rakuten.co.jp/sattaking/diary/202108100000/ | Satta King Fast, Rajasthan Gold Satta, G - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.687608+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://image.isu.pub/240425123214-21788b8f1ffefc36b94331e69c08382e/jpg/page_1.jpg (page: https://www.reddit.com/r/Sattamatkab143/comments/1aipxh1/satta_king_fast_rajasthan_gold_satta_gujara - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.685951+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://satbet-proof.s3.amazonaws.com/punjab-satta-king.jpg (page: https://issuu.com/realsattaking/docs/satta_king_chart_online | Satbet | Promotions - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.684236+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://image.winudf.com/v2/image1/Y29tLnNhdHRha2luZ3NhdHRhLmFwcF9zY3JlZW5fMV8xNzc4NTk2Mjc1XzAzMg/sc (page: https://environmentclearance.nic.in/lottery-are-lottoland-winnings-tax-free-5-9-1wfWHL.html | Satta  - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.682410+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://pixabay.com/get/gb4c77d90c437a5172ce9baf39ebb4b635f1f7cc18aa694843621d721189ad166dbbef22d756 (page: https://pixabay.com/photos/musk-ram-beetle-longhorn-beetle-4343564/ | musk ram, beetle, longhorn bee - only 1 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.680655+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Musk s SpaceX says restricted'",
-      "created_at": "2026-12-25T07:03:06.677412+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Musk s SpaceX says restricted'",
-      "created_at": "2026-12-25T07:03:06.530870+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Musk s SpaceX says restricted'",
-      "created_at": "2026-12-25T07:03:06.366251+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://www.urban-astrologer.com/image-files/600x410-gemini-traits-infographic.png (page: https://www.pagangrimoire.com/gemini-traits/ | Characteristics Of Gemini _ Positive And Negative Gem - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.209843+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://64.media.tumblr.com/97ba5494ab6151d3bbb4f3e15b3accb4/tumblr_o4unvarh6M1v0jz1qo1_1280.png (page: https://ie.kirche-annweiler.de/characteristics-of-gemini-positive-and-negative-gemini-personality/ | - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.208298+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Musk's SpaceX says it restricted satellite speeds '): https://www.skillastro.in/web/image/9633-d2daad5b/Gemini_Generated_Image_qz3catqz3catqz3c.png?access (page: https://zodiacfire-blog.tumblr.com/post/142647009357/personality-traits-of-the-air-zodiac-signs | Ge - only 0 of 9 key entities in the source page)",
-      "created_at": "2026-12-25T07:03:06.206693+00:00",
       "card": ""
     }
   ]
