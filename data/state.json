@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1165,
-  "last_run": "2026-12-25T20:48:53.694162+00:00",
+  "runs": 1166,
+  "last_run": "2026-12-25T23:59:05.068067+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 26,
-      "fail": 417,
+      "fail": 418,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-25T20:25:36.232654+00:00"
+      "last_run": "2026-12-26T00:16:17.037647+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 33,
-      "fail": 405,
+      "fail": 406,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-25T20:35:17.838990+00:00"
+      "last_run": "2026-12-26T00:29:03.611686+00:00"
     },
     "bbk177944": {
       "success": 62,
-      "fail": 375,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-25T20:35:18.647937+00:00"
+      "fail": 376,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-26T00:39:13.049372+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-25T20:25:36.232656+00:00",
+    "Marko XD": "2026-12-26T00:16:17.037649+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-25T20:35:17.838992+00:00",
-    "bbk177944": "2026-12-25T20:35:18.647939+00:00"
+    "Ethan Mendoza": "2026-12-26T00:29:03.611688+00:00",
+    "bbk177944": "2026-12-26T00:39:13.049375+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-25",
-      "count": 3
+      "date": "2026-12-26",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-25",
-      "count": 3
+      "date": "2026-12-26",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-25",
-      "count": 3
+      "date": "2026-12-26",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-25T20:48:53.695595+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-25T23:59:05.069100+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,12 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 30,
+      "fails": 31,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 28,
+      "fails": 29,
       "next_retry": ""
+    },
+    "bbk177944": {
+      "fails": 1,
+      "next_retry": "2026-12-26T01:09:13.048613+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -719,108 +723,94 @@
         "photo_alt": "Fox",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
-        "hook": "Iran just threatened to utterly wipe out US AI infrastructure if war breaks out again. This escalation is wild.",
+        "hook": "Iran just threatened to completely wipe out US AI infrastructure if war breaks out again. This is a massive escalation nobody saw coming.",
         "strict_photo": true,
-        "prepared_at": "2026-12-25T20:17:26.848146+00:00"
+        "prepared_at": "2026-12-26T00:08:54.480314+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline - The Guardian",
-        "photo_url": "https://exchange4media.gumlet.io/news-photo/161675-Christmas.jpg",
+        "headline": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\" - CBS News",
+        "photo_url": "http://static.kremlin.ru/media/events/photos/big/bLrYoA7a5zj0I8IVv3j2uGS0YR8t209D.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Christmas",
+        "photo_alt": "Russia",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2RzTEVCY2x5NkZhcGJUQS1BUzlFV09fdFk1T0xhaTY3Qm5ZeUhuejVWVWlMYnUzTGdfdEdDMTItd0FTMmtkaFpxb09JR0FBM1lmLV9WMEpQdl8wVTk3MUFybHhnZ3NDRjBKMkprcU1PZXJpZGRiRU5EV1l0bDliWXgwOWdhbHloTjlXVmZ0Y1VQNmR6ZEllSnpMMTZnSWxzMnpIT1B2bklmTWxYamFUSW1aYW1VY2FIUlFMLXQ2OXFOanRzNWV5Z0NqanQ3VWJyeThtUF9LX09kLTlOVWhJcVRHQ3pYUkhkblNyXw?oc=5",
-        "hook": "Frontline troops are finally getting a moment to breathe. A Christmas ceasefire in Ukraine is bringing a shocking hush to the trenches—hear what the soldiers on the ground are saying about it right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFFyV1V5Z1JwWm56QWc1Y2o1c0dHNl9jVDdEQWsyVjRlLWdWcnpoVWtKX1JnT1VfQ0NlVWh6UEVYb2lkUmlESWlBRHdEcmt6V3paREo5ZG55ZVhkamZMRDJadE53RHZmNTNfa0NmZjRTTlZuUTFRZGMtSWpVZW9jQ0dCUQ?oc=5",
+        "hook": "\"They can't break us.\" 💔 Amidst the horrors of war, one Ukrainian mother is refusing to let Russia steal Christmas from her family. You have to read this story.",
         "strict_photo": true,
-        "prepared_at": "2026-12-25T20:25:33.403227+00:00"
+        "prepared_at": "2026-12-26T00:16:15.133463+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends - Al Jazeera",
-        "photo_url": "https://exchange4media.gumlet.io/news-photo/161675-Christmas.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Christmas",
+        "headline": "Russia launches blitz on Ukraine before ceasefire, insists it is winning - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/gd8a84bf423a92a7bc495a1546327d4e5b11123d8011bcf58bc8ecb987224a732981167b415d8077fe0d43078704ac4f9d44cf76a7d66568319333a3fe4d57f7d_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "europe, map, atlas, cartography, geography, country, border, political, european, mediterranean, balkan, germany, france, italy, spain, greece, turkey, ukraine, travel, vintage",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzBIUlBTemx5X19KaFktVDRNZENOdGpONUJEeUc2ZTY1bGN4cWNCb19JSTJXZHVXejJid2JGRGdmdU1JTlRaeVNEcUJJQ1k1SUVZNERwQklSUDE1Ym9wajB5MkU5ZzRZTG15QjlrOWpkMF81a2pWa1dUOFdhRGlhT1dUamc5SEJHOGV6SlZMbGtscEtvWEdwaERYV1VGYjBLU19OU09mMk1VUjdYSnREUdIBtgFBVV95cUxOYjMwaElwWUlOeFpHMVFURFQ0aXRObVZneFlNSHAtaUhuOU5wdUtxQnU5SFRGTTJ6MlFTLVk0SFB4cHRHQ1pHSFZZcUNiWmJmLU5Oa1RzX210X1p0Y2E2a3d5eWpIN0xaejZMMkJvNTdTYUs1MEc1MWd2VmVZRTNFNGZMV1hOc1RzdUdIazNRRDF5b1VUNGprdDl5UDdQU0laa2gzVDc3bktUbzVvaFZMSG9EZlVGUQ?oc=5",
-        "hook": "The Christmas ceasefire is over. Now, Ukrainians are bracing for what comes next.",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
+        "hook": "Massive blitz hits Ukraine right before a supposed ceasefire, and Moscow is claiming they're winning. This is getting intense.",
         "strict_photo": true,
-        "prepared_at": "2026-12-25T20:34:08.095437+00:00"
+        "prepared_at": "2026-12-26T00:23:18.273360+00:00"
       },
       {
         "topic": "war news",
-        "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027? - Al Jazeera",
-        "photo_url": "https://static.the-independent.com/2026/12/23/23/Trump_53657.jpg",
+        "headline": "Russia-Ukraine Christmas truce ends despite requests for an extension - NBC News",
+        "photo_url": "http://static.kremlin.ru/media/events/photos/big/hlOpoQY1osJcE3gaZ7Zj1kBUgPV3Tg7j.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "As Trump again threatens Iran, what are the war’s prospects in 2027? - Al Jazeera",
+        "photo_alt": "Russia-Ukraine Christmas truce ends despite requests for an extension - NBC News",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5",
-        "hook": "Trump is threatening Iran again. But looking ahead to 2027, what does an actual war actually look like? This breakdown is chilling.",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5",
+        "hook": "The Christmas truce is",
         "strict_photo": true,
-        "prepared_at": "2026-12-25T20:35:15.706706+00:00"
+        "prepared_at": "2026-12-26T00:29:00.981140+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "German prisoner of war forged lasting friendship on Worcestershire farm - BBC",
+        "photo_url": "https://pixabay.com/get/g22a7654401beff48f55884551048c677eba09e477119881373764650f7ed4352e713d948dc1d2d6edd4ebbb6f373ac43a9301d5ec6c81b5fa51a8d4474f33024_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "malvern-hills, landscape, countryside, worcestershire, england, uk, rural, hill, valley, farmland, field, pasture, woodland, panorama, cloudscape, sky, green, nature, scenic, outdoors",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BUV9PYUlzRHJWdmEyN2wxcTgyTVZHNkNLOS1Tc2d2MURxWU11YmVhV1E5SEVfZG1lVnVKOWl5RlF1WjVFcGFELTJqTFVBOWdyQUFVbUg5UFcycFE?oc=5",
+        "hook": "An ordinary Worcestershire farm became the unlikely birthplace of a lifelong bond when a German POW forged an extraordinary friendship that defied a war. You won’t believe how this story ends!",
+        "strict_photo": true,
+        "prepared_at": "2026-12-26T00:32:24.630848+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian",
+        "photo_url": "https://pixabay.com/get/gb447ddacd2747b6da2e5031e6e11cee5107059ab4091856b67c4b1ec3948f5348575ef8bf1ce374211d13163478e1318611fa606e5512aef3e8617c111ffb36d_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "lioness, lion, feline, big-cat, wildlife, animal, mammal, predator, carnivore, portrait, close-up, fur, whisker, eye, face, nature, safari, africa, female, panthera-leo",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+        "hook": "Wars, AI apocalypse, and a Christmas warning? Pope Leo just dropped one of the heaviest holiday messages we've ever heard. You need to read this.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-26T00:39:11.332252+00:00"
       }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 22,
-      "failures": 50,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-25T08:45:23.709871+00:00",
-      "last_check": "2026-12-25T14:49:02.543052+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "google_images": {
-      "success": 4609,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-25T20:34:38.667452+00:00",
-      "last_check": "2026-12-25T20:34:38.667464+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 22,
-      "failures": 1321,
-      "consecutive": 38,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-25T08:45:23.747865+00:00",
-      "last_check": "2026-12-25T20:34:38.330212+00:00",
-      "disabled_until": "2026-12-26T14:38:08.306977+00:00",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 4906,
-      "failures": 318,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-25T20:34:38.517420+00:00",
-      "last_check": "2026-12-25T20:34:38.517434+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "bing": {
-      "success": 4608,
+      "success": 4677,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-25T20:34:38.789164+00:00",
-      "last_check": "2026-12-25T20:34:38.789177+00:00",
+      "last_success": "2026-12-26T00:38:09.191222+00:00",
+      "last_check": "2026-12-26T00:38:09.191242+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 5011,
+      "failures": 324,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-26T00:38:08.821743+00:00",
+      "last_check": "2026-12-26T00:38:08.821758+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -834,15 +824,25 @@
       "disabled_until": "2026-12-26T14:45:56.215951+00:00",
       "status": "disabled"
     },
-    "openverse": {
-      "success": 2776,
-      "failures": 60,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-25T14:37:28.070114+00:00",
-      "last_check": "2026-12-25T14:38:09.815089+00:00",
-      "disabled_until": "2026-12-26T14:38:09.815105+00:00",
-      "status": "disabled"
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 22,
+      "failures": 1341,
+      "consecutive": 58,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-25T08:45:23.747865+00:00",
+      "last_check": "2026-12-26T00:38:06.531447+00:00",
+      "disabled_until": "2026-12-26T14:38:08.306977+00:00",
+      "status": "down"
     },
     "pexels": {
       "success": 0,
@@ -853,6 +853,36 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
+    },
+    "openverse": {
+      "success": 2776,
+      "failures": 60,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-25T14:37:28.070114+00:00",
+      "last_check": "2026-12-25T14:38:09.815089+00:00",
+      "disabled_until": "2026-12-26T14:38:09.815105+00:00",
+      "status": "disabled"
+    },
+    "og_image": {
+      "success": 22,
+      "failures": 51,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-25T08:45:23.709871+00:00",
+      "last_check": "2026-12-26T00:31:20.324263+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "google_images": {
+      "success": 4678,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-26T00:38:08.969183+00:00",
+      "last_check": "2026-12-26T00:38:08.969198+00:00",
+      "disabled_until": "",
+      "status": "up"
     }
   },
   "posted_photo_urls": [
