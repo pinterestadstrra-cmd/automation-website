@@ -1,6 +1,90 @@
 [
   {
     "level": "info",
+    "message": "health check done: 6/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-26T08:22:13.384090+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-26T08:22:13.383015+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-26T08:22:13.381891+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-26T08:22:13.380740+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-26T08:22:13.379643+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-26T08:22:13.378380+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia up (ok)",
+    "created_at": "2026-12-26T08:22:13.377188+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-26T08:22:13.376087+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-26T08:22:13.374707+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-26T08:22:13.372872+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-26T08:22:12.651430+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-26T08:22:12.438989+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-26T08:22:11.670102+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: wikimedia - answering again",
+    "created_at": "2026-12-26T08:22:09.652708+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-26T07:14:16.129378+00:00",
     "card": ""
@@ -2913,90 +2997,6 @@
     "level": "info",
     "message": "promo: story 2/12 tried: 'Iran war live: Air strike hits vessel at Yemen’s Houthi-run ' - no usable photo, trying the next story",
     "created_at": "2026-12-26T00:36:31.574817+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Iran war live: Air strike hits vessel at Yemen’s Houthi-run ' - rejected (no real photo found for this story)",
-    "created_at": "2026-12-26T00:36:31.574125+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: no real photo found for 'Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port - Al Jazeera' (4 download(s) tried)",
-    "created_at": "2026-12-26T00:36:31.573415+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war live: Air strike hits vessel at Yemen’s H'): https://reviewradaronline.com/wp-content/uploads/2024/12/image-111.jpeg (page: https://www.southernliving.com/michael-kors-holiday-deals-under-150-december-2026-12289565 | Michael - page does not name the entity (Yemen))",
-    "created_at": "2026-12-26T00:36:31.572672+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war live: Air strike hits vessel at Yemen’s H'): https://digital.michaelkors.com/refreshes/2025/resort/refresh2/EU/desktop/homepage/HP_PROMO_2-2.jpg (page: https://reviewradaronline.com/2024/10/25/michael-kors-handbags/ | Designer Handbags, Shoes, Clothes  - page does not name the entity (Yemen))",
-    "created_at": "2026-12-26T00:36:31.571812+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war live: Air strike hits vessel at Yemen’s H'): https://i.pinimg.com/736x/db/73/aa/db73aa87c9f96e43522bdc5bffff3a4a.jpg (page: https://www.michaelkors.global/my/en/ | Michael Kors Hamilton Large Tote – Many Styles – Affiliate p - page does not name the entity (Yemen))",
-    "created_at": "2026-12-26T00:36:31.570977+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war live: Air strike hits vessel at Yemen’s H'): https://media.karousell.com/media/photos/products/2019/08/13/michael_kors_mk_bag_great_prices_156568 (page: https://www.pinterest.com/pin/michael-kors-hamilton-large-tote-many-styles-affiliate-products-for-sa - page does not name the entity (Yemen))",
-    "created_at": "2026-12-26T00:36:31.570147+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g6c0b8a7693802b13ffd1f5e2f678882307941fd006c70f4f972df88f644ae0db40dfd8209c2",
-    "created_at": "2026-12-26T00:36:31.569227+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g6c0b8a7693802b13ffd1f5e2f678882307941fd006c70f4f972df88f644ae0db40dfd8209c224b3143036a4e7c7421101d3b8426228c736bfbf4b1380d55c REJECTED topic_mismatch",
-    "created_at": "2026-12-26T00:36:31.568442+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'Iran war live: Air strike hits vessel at Yemen’s H' (. The photo shows a chameleon on a branch, which is completely unrelated to the news headline about an air strike in Yemen.)",
-    "created_at": "2026-12-26T00:36:31.566928+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Yemen'",
-    "created_at": "2026-12-26T00:36:26.844078+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Yemen'",
-    "created_at": "2026-12-26T00:36:26.653809+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Yemen'",
-    "created_at": "2026-12-26T00:36:26.513923+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Iran war live: Air strike hits vessel at Yemen’s H' - trying entity search 'Yemen'",
-    "created_at": "2026-12-26T00:36:26.334172+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://media.cnn.com/api/v1/images/stellar/prod/230815100214-01-air-india-new-plane.jpg?c=16x9&q=h_",
-    "created_at": "2026-12-26T00:36:26.333293+00:00",
     "card": ""
   }
 ]
