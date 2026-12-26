@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T00:39:13.151734+00:00",
-  "last_run": "2026-12-25T23:59:05.068067+00:00",
-  "runs": 1166,
+  "generated_at": "2026-12-26T01:05:54.827804+00:00",
+  "last_run": "2026-12-26T01:02:57.493362+00:00",
+  "runs": 1167,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-26T06:46:17.037649+06:00",
-        "2026-12-26T07:01:17.037649+06:00",
         "2026-12-26T07:16:17.037649+06:00",
         "2026-12-26T07:31:17.037649+06:00",
-        "2026-12-26T07:46:17.037649+06:00"
+        "2026-12-26T07:46:17.037649+06:00",
+        "2026-12-26T08:01:17.037649+06:00",
+        "2026-12-26T08:16:17.037649+06:00"
       ],
       "next_post_times": [
         "2026-12-26T07:58:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-26T06:44:03.611688+06:00",
-        "2026-12-26T06:59:03.611688+06:00",
         "2026-12-26T07:14:03.611688+06:00",
         "2026-12-26T07:29:03.611688+06:00",
-        "2026-12-26T07:44:03.611688+06:00"
+        "2026-12-26T07:44:03.611688+06:00",
+        "2026-12-26T07:59:03.611688+06:00",
+        "2026-12-26T08:14:03.611688+06:00"
       ],
       "next_post_times": [
         "2026-12-26T07:55:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-26T06:54:13.049375+06:00",
         "2026-12-26T07:09:13.049375+06:00",
         "2026-12-26T07:24:13.049375+06:00",
         "2026-12-26T07:39:13.049375+06:00",
-        "2026-12-26T07:54:13.049375+06:00"
+        "2026-12-26T07:54:13.049375+06:00",
+        "2026-12-26T08:09:13.049375+06:00"
       ],
       "next_post_times": [
         "2026-12-26T07:37:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-25T08:45:22.886891+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-25T23:59:05.069100+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-26T01:02:57.495050+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +444,55 @@
     "open": false
   },
   "trending": [
+    "TV shows with only one season",
+    "Bills vs. Broncos",
+    "Justice Department withholds Epstein files",
     "Christmas dinner",
-    "Trump's Christmas Truth Social post",
-    "HBO Harry Potter boycott calls",
-    "Finland downs likely Russian missile",
     "Robert Eggers' Werwulf",
     "Tiny Tim 'did not die'",
-    "Justice Department withholds Epstein files",
     "Ukraine reports Russian ceasefire violations",
-    "TV shows with only one season",
-    "Year-end 2026 roundups"
+    "Age yourself with a childhood crush",
+    "Avengers: Doomsday",
+    "Rubio reportedly resists Cuba strike"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-26T01:05:54.696909+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-26T01:05:54.695138+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-26T01:05:54.492655+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-26T01:02:57.496166+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-26T01:02:57.495060+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1167 started (--only blogger)",
+      "created_at": "2026-12-26T01:02:57.493386+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Pope Leo laments ‘darkness of wars’ and warns of A'): https://images.hellomagazine.com/horizon/square/514890bc3b94-riley-keough-michael-jackson.jpg (page: https://www.glamour.com/story/riley-keough-looks-like-a-young-priscilla-presley-after-her-dark-hair- - only 0 of 10 key entities in the source page)",
       "created_at": "2026-12-26T00:38:07.045271+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Pope Leo laments ‘darkness of wars’ and warns of AI risks in'",
-      "created_at": "2026-12-26T00:38:07.042870+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Pope Leo laments ‘darkness of wars’ and warns of AI risks in'",
-      "created_at": "2026-12-26T00:38:06.925543+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Pope Leo laments ‘darkness of wars’ and warns of AI risks in'",
-      "created_at": "2026-12-26T00:38:06.784450+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1B (Google News page did not resolve)",
-      "created_at": "2026-12-26T00:38:06.531468+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Pope Leo laments ‘darkness of wars’ and warns of AI risks in' - rejected (no og:image)",
-      "created_at": "2026-12-26T00:38:06.400791+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDg) - skipping, og:image would be the logo",
-      "created_at": "2026-12-26T00:38:06.398995+00:00",
       "card": ""
     }
   ]
