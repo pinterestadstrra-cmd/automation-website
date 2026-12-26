@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1173,
-  "last_run": "2026-12-26T19:03:06.497904+00:00",
+  "runs": 1174,
+  "last_run": "2026-12-26T21:05:06.044758+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 27,
-      "fail": 420,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-26T17:38:43.440115+00:00"
+      "fail": 421,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-26T21:13:47.138886+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 408,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2026-12-26T17:39:20.080407+00:00"
+      "fail": 409,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-26T21:28:34.236379+00:00"
     },
     "bbk177944": {
-      "success": 63,
+      "success": 64,
       "fail": 378,
       "last_ok": true,
       "last_error": "",
-      "last_run": "2026-12-26T17:39:54.840228+00:00"
+      "last_run": "2026-12-26T21:28:35.724236+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-26T17:38:43.440118+00:00",
+    "Marko XD": "2026-12-26T21:13:47.138888+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-26T17:39:20.080410+00:00",
-    "bbk177944": "2026-12-26T17:39:54.840231+00:00"
+    "Ethan Mendoza": "2026-12-26T21:28:34.236382+00:00",
+    "bbk177944": "2026-12-26T21:28:35.724239+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-26",
-      "count": 4
+      "count": 5
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-26",
-      "count": 4
+      "count": 5
     },
     "bbk177944": {
       "date": "2026-12-26",
-      "count": 4
+      "count": 5
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-26T19:03:06.499465+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-26T21:05:06.046057+00:00"
     }
   ],
   "posted_urls": [],
@@ -644,6 +644,14 @@
     "Marko XD (copy)": {
       "fails": 1,
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
+    },
+    "Marko XD": {
+      "fails": 1,
+      "next_retry": "2026-12-26T21:43:47.137931+00:00"
+    },
+    "Ethan Mendoza": {
+      "fails": 1,
+      "next_retry": "2026-12-26T21:58:34.235451+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -701,37 +709,70 @@
       "n": 52
     }
   },
-  "ready_queue": {},
+  "ready_queue": {
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Kataib Hezbollah issues warning over US embassy in Baghdad - Al Jazeera",
+        "photo_url": "https://static01.nyt.com/images/2024/09/24/multimedia/24mideast-crisis-Hezbollah-primer-vmzt/24mideast-crisis-Hezbollah-primer-vmzt-videoSixteenByNine3000.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Hezbollah",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlY5R2oxWTdBWDA3YzZMMnQ4RlQzc0kwMk5FUUF6THI3TjJGUW84SThZSE1HWVJCYXZoUDZ0Q2gwdVB2NzR2R1JDT3NCRm9OcmkzTmF3Szl3YVB3ZktZaG1kQ3FQNDZEODYyX2ZzNmZpVm5LS19TZm12cHBydHRZV0FLNGVETVZ4N3BXdFpVVEtoMzZLWXdGUFBrQWtMRzBMYXBVR1luTTVxVEpTWElnVXl1Mm56eFRYMkpQMVp30gHDAUFVX3lxTFBYelJtQzhHVXVyME5pRVZXMzlGeDRCREc1QkxKUHIzRGtDb25sUExyaklKN21aSDM1bU9KVTB1M2JkOU5YUXhfd0RLeTFZRWowVUQzVW5qOGdqTDd0a2pMWjZESjU5SDNoVlpQZlZkeTg5OW1XVk83ZlZkNXJKaTloNjZMNGVQYUw2dTVwUEJ1V2d1ZmhXcXE2dTZPMkY5aE9hTWlrbkxQcFgwS01CeFByUGxuVE9wNjgyaVRxLTJBVlh6VQ?oc=5",
+        "hook": "Things are escalating FAST in Baghdad. Kataib Hezbollah just dropped a major warning targeting the US embassy. 🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-26T21:09:46.800571+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba - Politico",
+        "photo_url": "https://www.whitehouse.gov/wp-content/uploads/2025/01/Vice-President-Elect-J.D.-Vance.jpg?cb=1737129344",
+        "photo_source": "bing-images",
+        "photo_alt": "Vance",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs?oc=5",
+        "hook": "Wait, is the MAGA coalition about to fracture over... CUBA?! 🤯 Conservatives are officially putting JD Vance on notice. This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-26T21:13:43.411395+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace - The Guardian",
+        "photo_url": "https://civilisable.com/wp-content/uploads/2024/05/Famous-Buildings-in-Finland-20.5.2024.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Finland",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWhEVUZiY3EtUk1yMDM1T0tVRnEyb21RajFXR1liVEY3ZC0wR0kwZHprYlc1WXNVRjFCNW12TTBObDVlRW1yUTNUZDl3SHhIbVZWNFNaLVNTZ1NETmFmYzFmMG9Qd2dSc3F6eUdjbXc2WXdNY2tRLW92ZnAyUlEycmxDc1FaVWpkd096Q19PR3h1VGYxZTI3OFBZRHFsRU1nd3VSQTlPUTcxVUU3Y29CeC1ENEkwMm1ELURnQ3p0V1M?oc=5",
+        "hook": "Wait,",
+        "strict_photo": true,
+        "prepared_at": "2026-12-26T21:20:11.059315+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends - Al Jazeera",
+        "photo_url": "https://drmichaelbbrown.com/wp-content/uploads/2026/12/Christmas.png",
+        "photo_source": "bing-images",
+        "photo_alt": "Christmas",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzBIUlBTemx5X19KaFktVDRNZENOdGpONUJEeUc2ZTY1bGN4cWNCb19JSTJXZHVXejJid2JGRGdmdU1JTlRaeVNEcUJJQ1k1SUVZNERwQklSUDE1Ym9wajB5MkU5ZzRZTG15QjlrOWpkMF81a2pWa1dUOFdhRGlhT1dUamc5SEJHOGV6SlZMbGtscEtvWEdwaERYV1VGYjBLU19OU09mMk1VUjdYSnREUdIBtgFBVV95cUxOYjMwaElwWUlOeFpHMVFURFQ0aXRObVZneFlNSHAtaUhuOU5wdUtxQnU5SFRGTTJ6MlFTLVk0SFB4cHRHQ1pHSFZZcUNiWmJmLU5Oa1RzX210X1p0Y2E2a3d5eWpIN0xaejZMMkJvNTdTYUs1MEc1MWd2VmVZRTNFNGZMV1hOc1RzdUdIazNRRDF5b1VUNGprdDl5UDdQU0laa2gzVDc3bktUbzVvaFZMSG9EZlVGUQ?oc=5",
+        "hook": "The Christmas ceasefire is over. Now, Ukrainians are bracing for the worst.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-26T21:28:30.428208+00:00"
+      }
+    ]
+  },
   "photo_sources": {
     "article_images": {
       "success": 23,
-      "failures": 1369,
-      "consecutive": 20,
+      "failures": 1373,
+      "consecutive": 24,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-26T08:22:12.438975+00:00",
-      "last_check": "2026-12-26T12:23:27.463102+00:00",
+      "last_check": "2026-12-26T21:20:12.378818+00:00",
       "disabled_until": "2026-12-27T12:01:18.340322+00:00",
       "status": "down"
-    },
-    "openverse": {
-      "success": 2787,
-      "failures": 64,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-26T12:01:10.875513+00:00",
-      "last_check": "2026-12-26T12:01:19.676632+00:00",
-      "disabled_until": "2026-12-27T12:01:19.676648+00:00",
-      "status": "disabled"
-    },
-    "google_images": {
-      "success": 4760,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-26T12:25:01.909990+00:00",
-      "last_check": "2026-12-26T12:25:01.910006+00:00",
-      "disabled_until": "",
-      "status": "up"
     },
     "pexels": {
       "success": 0,
@@ -743,35 +784,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 5140,
-      "failures": 339,
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-26T12:25:01.786340+00:00",
-      "last_check": "2026-12-26T12:25:01.786356+00:00",
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
-      "status": "up"
-    },
-    "wikimedia": {
-      "success": 80,
-      "failures": 99,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-26T08:22:09.652692+00:00",
-      "last_check": "2026-12-26T12:01:00.286954+00:00",
-      "disabled_until": "2026-12-27T12:01:00.286971+00:00",
-      "status": "disabled"
-    },
-    "bing": {
-      "success": 4759,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-26T12:25:02.066786+00:00",
-      "last_check": "2026-12-26T12:25:02.066804+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "status": "not_configured"
     },
     "og_image": {
       "success": 23,
@@ -783,15 +804,55 @@
       "disabled_until": "",
       "status": "down"
     },
-    "unsplash": {
-      "success": 0,
+    "pixabay": {
+      "success": 5161,
+      "failures": 340,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-26T21:23:17.546384+00:00",
+      "last_check": "2026-12-26T21:23:17.546390+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 4781,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-26T21:23:17.930291+00:00",
+      "last_check": "2026-12-26T21:23:17.930300+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2787,
+      "failures": 64,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-26T12:01:10.875513+00:00",
+      "last_check": "2026-12-26T12:01:19.676632+00:00",
+      "disabled_until": "2026-12-27T12:01:19.676648+00:00",
+      "status": "disabled"
+    },
+    "wikimedia": {
+      "success": 80,
+      "failures": 99,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-26T08:22:09.652692+00:00",
+      "last_check": "2026-12-26T12:01:00.286954+00:00",
+      "disabled_until": "2026-12-27T12:01:00.286971+00:00",
+      "status": "disabled"
+    },
+    "google_images": {
+      "success": 4782,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_success": "2026-12-26T21:23:17.727553+00:00",
+      "last_check": "2026-12-26T21:23:17.727559+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
     }
   },
   "posted_photo_urls": [
