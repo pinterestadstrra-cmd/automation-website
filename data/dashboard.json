@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T06:10:08.319457+00:00",
-  "last_run": "2026-12-26T05:39:48.699044+00:00",
-  "runs": 1168,
+  "generated_at": "2026-12-26T07:14:16.127065+00:00",
+  "last_run": "2026-12-26T07:11:14.782379+00:00",
+  "runs": 1169,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-26T12:18:00.472766+06:00",
-        "2026-12-26T12:33:00.472766+06:00",
-        "2026-12-26T12:48:00.472766+06:00",
-        "2026-12-26T13:03:00.472766+06:00",
-        "2026-12-26T13:18:00.472766+06:00"
+        "2026-12-26T13:18:00.472766+06:00",
+        "2026-12-26T13:33:00.472766+06:00",
+        "2026-12-26T13:48:00.472766+06:00",
+        "2026-12-26T14:03:00.472766+06:00",
+        "2026-12-26T14:18:00.472766+06:00"
       ],
       "next_post_times": [
         "2026-12-26T13:52:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-26T12:10:54.384218+06:00",
-        "2026-12-26T12:25:54.384218+06:00",
-        "2026-12-26T12:40:54.384218+06:00",
-        "2026-12-26T12:55:54.384218+06:00",
-        "2026-12-26T13:10:54.384218+06:00"
+        "2026-12-26T13:25:54.384218+06:00",
+        "2026-12-26T13:40:54.384218+06:00",
+        "2026-12-26T13:55:54.384218+06:00",
+        "2026-12-26T14:10:54.384218+06:00",
+        "2026-12-26T14:25:54.384218+06:00"
       ],
       "next_post_times": [
         "2026-12-26T14:10:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-26T12:25:08.187598+06:00",
-        "2026-12-26T12:40:08.187598+06:00",
-        "2026-12-26T12:55:08.187598+06:00",
-        "2026-12-26T13:10:08.187598+06:00",
-        "2026-12-26T13:25:08.187598+06:00"
+        "2026-12-26T13:25:08.187598+06:00",
+        "2026-12-26T13:40:08.187598+06:00",
+        "2026-12-26T13:55:08.187598+06:00",
+        "2026-12-26T14:10:08.187598+06:00",
+        "2026-12-26T14:25:08.187598+06:00"
       ],
       "next_post_times": [
         "2026-12-26T16:01:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-25T08:45:22.886891+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-26T05:39:48.700668+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-26T07:11:14.786620+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,66 @@
   },
   "trending": [
     "TV shows with only one season",
-    "HBO Harry Potter boycott calls",
     "Movies to remake with the Muppets",
     "Ukraine reports Russian ceasefire violations",
     "Rubio reportedly resists Cuba strike",
     "US military flights fuel Cuba speculation",
     "Trump's Christmas Truth Social post",
     "Tiny Tim 'did not die'",
-    "Robert Eggers' Werwulf",
-    "McVay takes blame for fourth-down call"
+    "HBO Harry Potter boycott calls",
+    "McVay takes blame for fourth-down call",
+    "Avengers: Doomsday"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-26T07:14:15.937331+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-26T07:14:15.935348+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-26T07:14:15.592283+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-26T07:11:14.788271+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-26T07:11:14.786630+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1169 started (--only blogger)",
+      "created_at": "2026-12-26T07:11:14.782409+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-26T06:10:08.321808+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['TV shows with only one season', 'HBO Harry Potter boycott calls', 'Movies to remake with the Muppets', 'Ukraine reports Russian ceasefire violations', 'Rubio reportedly resists Cuba strike']",
+      "created_at": "2026-12-26T06:10:08.315931+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'Russian missile attack hits Kyiv'",
       "created_at": "2026-12-26T06:10:00.514476+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russian missile attack hits Kyiv after Christmas t'): https://islamcompass.com/wp-content/uploads/2022/01/Camel.jpg (page: The Camel this is the creation of Allah - Islam Compass - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-26T06:10:00.355315+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russian missile attack hits Kyiv after Christmas t'): https://pixabay.com/get/g0e9b97f7aba9913e3e8daad4774fd9f26823aa46ea640aa7c65e7d256eecfcee629ffc6521d (page: https://pixabay.com/photos/helicopter-apache-military-army-4372671/ | helicopter, apache, military,  - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-26T06:10:00.353960+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Russian missile attack hits Kyiv after Christmas truce ends,'",
-      "created_at": "2026-12-26T06:10:00.351295+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Russian missile attack hits Kyiv after Christmas truce ends,'",
-      "created_at": "2026-12-26T06:10:00.195565+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Russian missile attack hits Kyiv after Christmas truce ends,'",
-      "created_at": "2026-12-26T06:10:00.102234+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russian missile attack hits Kyiv after Christmas t'): https://i.etsystatic.com/53493689/r/il/d8ff64/8919082771/il_1080xN.8919082771_dr0o.jpg (page: https://www.pinterest.com/pin/558305685073026812/ | Siberian Cat Wall Art – Oil Painting Style Canva - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-26T06:09:59.931025+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russian missile attack hits Kyiv after Christmas t'): https://i.etsystatic.com/68207453/r/il/ce3e02/9081012094/il_794xN.9081012094_l1h6.jpg (page: https://www.etsy.com/listing/4618827985/siberian-cat-wall-art-oil-painting-style | Sunbeam Cat Wall  - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-26T06:09:59.929707+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Russian missile attack hits Kyiv after Christmas t'): https://i.etsystatic.com/42661414/r/il/27ffaa/7041064001/il_800x800.7041064001_c86x.jpg (page: https://www.etsy.com/listing/4645897849/sunbeam-cat-wall-art-hand-painted | Tabby Cat Abstract Art - - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-26T06:09:59.928386+00:00",
       "card": ""
     }
   ]
