@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T08:28:48.259354+00:00",
-  "last_run": "2026-12-27T06:40:33.516809+00:00",
-  "runs": 1178,
+  "generated_at": "2026-12-27T09:22:13.925581+00:00",
+  "last_run": "2026-12-27T09:20:34.138006+00:00",
+  "runs": 1179,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-27T14:35:45.654219+06:00",
-        "2026-12-27T14:50:45.654219+06:00",
-        "2026-12-27T15:05:45.654219+06:00",
-        "2026-12-27T15:20:45.654219+06:00",
-        "2026-12-27T15:35:45.654219+06:00"
+        "2026-12-27T15:35:45.654219+06:00",
+        "2026-12-27T15:50:45.654219+06:00",
+        "2026-12-27T16:05:45.654219+06:00",
+        "2026-12-27T16:20:45.654219+06:00",
+        "2026-12-27T16:35:45.654219+06:00"
       ],
       "next_post_times": [
         "2026-12-27T15:55:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-27T14:34:05.247077+06:00",
-        "2026-12-27T14:49:05.247077+06:00",
-        "2026-12-27T15:04:05.247077+06:00",
-        "2026-12-27T15:19:05.247077+06:00",
-        "2026-12-27T15:34:05.247077+06:00"
+        "2026-12-27T15:34:05.247077+06:00",
+        "2026-12-27T15:49:05.247077+06:00",
+        "2026-12-27T16:04:05.247077+06:00",
+        "2026-12-27T16:19:05.247077+06:00",
+        "2026-12-27T16:34:05.247077+06:00"
       ],
       "next_post_times": [
         "2026-12-27T15:58:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-27T14:41:32.057647+06:00",
-        "2026-12-27T14:56:32.057647+06:00",
-        "2026-12-27T15:11:32.057647+06:00",
         "2026-12-27T15:26:32.057647+06:00",
-        "2026-12-27T15:41:32.057647+06:00"
+        "2026-12-27T15:41:32.057647+06:00",
+        "2026-12-27T15:56:32.057647+06:00",
+        "2026-12-27T16:11:32.057647+06:00",
+        "2026-12-27T16:26:32.057647+06:00"
       ],
       "next_post_times": [
         "2026-12-27T16:10:00+06:00",
@@ -303,48 +303,25 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": false,
-      "detail": "no GEMINI_API_KEYS secret"
+      "ok": true,
+      "detail": "10 key(s) configured"
     },
     "groq": {
-      "ok": false,
-      "detail": "no GROQ_API_KEYS secret"
+      "ok": true,
+      "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,16 +432,10 @@
   "photo_sources_checked_at": "2026-12-27T08:28:44.608922+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-27T06:40:33.518676+00:00"
-    },
-    {
-      "level": "error",
-      "code": "health",
-      "message": "Gemini keys missing - articles cannot be written",
-      "time": "2026-12-27T08:28:48.260329+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-27T09:20:34.139014+00:00"
     }
   ],
   "dry_run": false,
@@ -474,18 +445,54 @@
   },
   "trending": [
     "China warns US over Cuba threats",
+    "Russia strikes Kyiv after truce",
+    "Boxing Day activities",
+    "Boreen daily trivia game",
+    "Year-end 2026 roundups",
     "Netanyahu calls antigovernment rally",
     "HBO Harry Potter boycott calls",
-    "Robert Eggers' Werwulf",
+    "Boxing Day football matches",
     "Justice Department withholds Epstein files",
-    "Boxing Day activities",
-    "Year-end 2026 roundups",
-    "Russia strikes Kyiv after truce",
-    "Films and shows with a bunny",
-    "Avengers: Doomsday"
+    "Robert Eggers' Werwulf"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-27T09:22:13.789951+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-27T09:22:13.788700+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-4-hydrogen)",
+      "created_at": "2026-12-27T09:22:13.675221+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-27T09:20:34.139697+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-27T09:20:34.139023+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1179 started (--only blogger)",
+      "created_at": "2026-12-27T09:20:34.138027+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
@@ -748,42 +755,6 @@
       "level": "info",
       "message": "photo candidate: 'Russia launches blitz on Ukraine before ceasefire, insists i' - rejected (no og:image)",
       "created_at": "2026-12-27T07:08:54.123096+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlN) - skipping, og:image would be the logo",
-      "created_at": "2026-12-27T07:08:54.120821+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Ukrainians fear renewed attacks as Christmas ceasefire ends ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-27T07:08:53.847767+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Deadlock, denial and disowning war: how international law wa' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-27T07:08:53.846396+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: '‘MAGA has seen enough war’: Conservatives warn Vance could f' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-27T07:08:53.844744+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war updates: Kataib Hezbollah threatens US embassy in B' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-27T07:08:53.842921+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Ukrainians fear renewed attacks as Christmas ceasefire ends ' for card 'bbk177944' (queue now 1)",
-      "created_at": "2026-12-27T07:08:53.380663+00:00",
       "card": ""
     }
   ]
