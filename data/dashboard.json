@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T01:15:10.216443+00:00",
-  "last_run": "2026-12-27T00:40:27.034241+00:00",
-  "runs": 1176,
+  "generated_at": "2026-12-27T02:29:18.440601+00:00",
+  "last_run": "2026-12-27T02:26:16.965856+00:00",
+  "runs": 1177,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-27T07:28:10.404116+06:00",
-        "2026-12-27T07:43:10.404116+06:00",
-        "2026-12-27T07:58:10.404116+06:00",
-        "2026-12-27T08:13:10.404116+06:00",
-        "2026-12-27T08:28:10.404116+06:00"
+        "2026-12-27T08:43:10.404116+06:00",
+        "2026-12-27T08:58:10.404116+06:00",
+        "2026-12-27T09:13:10.404116+06:00",
+        "2026-12-27T09:28:10.404116+06:00",
+        "2026-12-27T09:43:10.404116+06:00"
       ],
       "next_post_times": [
-        "2026-12-27T07:56:00+06:00",
         "2026-12-27T09:51:00+06:00",
         "2026-12-27T12:06:00+06:00",
         "2026-12-27T14:01:00+06:00",
-        "2026-12-27T15:55:00+06:00"
+        "2026-12-27T15:55:00+06:00",
+        "2026-12-27T17:50:00+06:00"
       ],
       "success": 27,
       "fail": 422,
@@ -175,18 +175,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-27T07:21:05.535380+06:00",
-        "2026-12-27T07:36:05.535380+06:00",
-        "2026-12-27T07:51:05.535380+06:00",
-        "2026-12-27T08:06:05.535380+06:00",
-        "2026-12-27T08:21:05.535380+06:00"
+        "2026-12-27T08:36:05.535380+06:00",
+        "2026-12-27T08:51:05.535380+06:00",
+        "2026-12-27T09:06:05.535380+06:00",
+        "2026-12-27T09:21:05.535380+06:00",
+        "2026-12-27T09:36:05.535380+06:00"
       ],
       "next_post_times": [
-        "2026-12-27T07:59:00+06:00",
         "2026-12-27T09:54:00+06:00",
         "2026-12-27T12:09:00+06:00",
         "2026-12-27T14:04:00+06:00",
-        "2026-12-27T15:58:00+06:00"
+        "2026-12-27T15:58:00+06:00",
+        "2026-12-27T17:53:00+06:00"
       ],
       "success": 34,
       "fail": 410,
@@ -247,18 +247,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-27T07:30:10.184763+06:00",
-        "2026-12-27T07:45:10.184763+06:00",
-        "2026-12-27T08:00:10.184763+06:00",
-        "2026-12-27T08:15:10.184763+06:00",
-        "2026-12-27T08:30:10.184763+06:00"
+        "2026-12-27T08:30:10.184763+06:00",
+        "2026-12-27T08:45:10.184763+06:00",
+        "2026-12-27T09:00:10.184763+06:00",
+        "2026-12-27T09:15:10.184763+06:00",
+        "2026-12-27T09:30:10.184763+06:00"
       ],
       "next_post_times": [
-        "2026-12-27T07:46:00+06:00",
         "2026-12-27T11:42:00+06:00",
         "2026-12-27T16:10:00+06:00",
         "2026-12-27T20:06:00+06:00",
-        "2026-12-28T00:13:00+06:00"
+        "2026-12-28T00:13:00+06:00",
+        "2026-12-28T04:17:00+06:00"
       ],
       "success": 64,
       "fail": 379,
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2026-12-26T08:22:09.232568+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2026-12-27T00:40:27.035994+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2026-12-27T02:26:16.967644+00:00"
     }
   ],
   "dry_run": false,
@@ -468,18 +445,54 @@
   },
   "trending": [
     "Netanyahu calls antigovernment rally",
-    "Robert Eggers' Werwulf",
     "Harry Potter writing quality",
-    "HBO Harry Potter boycott calls",
-    "Justice Department withholds Epstein files",
     "Avengers: Doomsday",
     "China warns US over Cuba threats",
-    "Russia strikes Kyiv after truce",
+    "Calls to impeach Trump",
+    "ICE arrests of US citizens",
     "Boxing Day activities",
-    "Year-end 2026 roundups"
+    "Year-end 2026 roundups",
+    "Robert Eggers' Werwulf",
+    "HBO Harry Potter boycott calls"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2026-12-27T02:29:18.140423+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2026-12-27T02:29:18.138498+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2026-12-27T02:29:17.986819+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2026-12-27T02:26:16.968836+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2026-12-27T02:26:16.967655+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1177 started (--only blogger)",
+      "created_at": "2026-12-27T02:26:16.965898+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -742,42 +755,6 @@
       "level": "info",
       "message": "pixabay: 5 result(s) for 'Ukraine war briefing Finland reports'",
       "created_at": "2026-12-27T01:08:41.451433+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Finland reports new suspecte'): https://static.vecteezy.com/system/resources/previews/051/808/499/non_2x/red-paint-splatter-free-vec (page: https://www.freepik.com/premium-ai-image/red-paint-splatter-white-surface_51338209.htm | Red paint s - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-27T01:08:41.209876+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Finland reports new suspecte'): https://static.vecteezy.com/system/resources/previews/051/714/483/non_2x/red-paint-splatter-free-vec (page: https://www.vecteezy.com/vector-art/51808499-red-paint-splatter | Red paint splatter 51714483 Vector - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-27T01:08:41.207284+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Finland reports new suspecte'): https://static.vecteezy.com/system/resources/previews/041/639/636/non_2x/ai-generated-red-paint-spla (page: https://www.vecteezy.com/vector-art/51714483-red-paint-splatter | Red Paint Splatter: Artistic Techn - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-27T01:08:41.205806+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Ukraine war briefing: Finland reports new suspecte'): https://img.freepik.com/premium-psd/red-paint-splatter_915071-16562.jpg?w=2000 (page: https://storage.googleapis.com/seauemmeequueyivgzowtvkblog/red-paint-splatter.html | Premium PSD | R - only 0 of 10 key entities in the source page)",
-      "created_at": "2026-12-27T01:08:41.203370+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: Finland reports new suspected Russian '",
-      "created_at": "2026-12-27T01:08:41.200647+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: Finland reports new suspected Russian '",
-      "created_at": "2026-12-27T01:08:40.989648+00:00",
       "card": ""
     }
   ]
