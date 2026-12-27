@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1181,
-  "last_run": "2026-12-27T16:32:08.407787+00:00",
+  "runs": 1182,
+  "last_run": "2026-12-27T18:51:16.595841+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 27,
+      "success": 28,
       "fail": 424,
-      "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-27T14:08:28.870775+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-27T18:52:20.610552+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 412,
+      "fail": 413,
       "last_ok": false,
       "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-27T14:13:30.206213+00:00"
+      "last_run": "2026-12-27T18:59:14.784164+00:00"
     },
     "bbk177944": {
       "success": 64,
-      "fail": 381,
+      "fail": 382,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-27T14:22:31.640549+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-27T19:10:03.688544+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-27T14:08:28.870777+00:00",
+    "Marko XD": "2026-12-27T18:52:20.610560+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-27T14:13:30.206215+00:00",
-    "bbk177944": "2026-12-27T14:22:31.640553+00:00"
+    "Ethan Mendoza": "2026-12-27T18:59:14.784167+00:00",
+    "bbk177944": "2026-12-27T19:10:03.688547+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-27",
-      "count": 3
+      "count": 4
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-27",
-      "count": 3
+      "count": 4
     },
     "bbk177944": {
       "date": "2026-12-27",
-      "count": 3
+      "count": 4
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-27T16:32:08.408830+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-27T18:51:16.597400+00:00"
     }
   ],
   "posted_urls": [],
@@ -645,16 +645,12 @@
       "fails": 1,
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
-    "Marko XD": {
-      "fails": 4,
-      "next_retry": ""
-    },
     "Ethan Mendoza": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -714,123 +710,97 @@
     }
   },
   "ready_queue": {
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Iran says Israel ‘gripped by madness’ after Lebanon attacks - Al Jazeera",
+        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnpHRzNEZ0xJY0hObzlxM1dvb3pOQnBLeFJPN0VBdG1HSWFqTWotNW9yV0NLejJybE45amhYN0hpN3FyWFZVbmsycUJIbndaMGV5RW53dS1LYU05c0pXaGxyeFJNZDc0dm40MDBWUGhZWUN2TDBlcm56bHR3TG1vT1JGOEdWS0tyNjlvZmM2cHNuTFlicHJvcHgwdmN3OGs3ZENINnY2OEFPVnRlemo1Nk5LcHhSRGE0eVU0Mjl1dzVYZ9IBxwFBVV95cUxNUS04aW5SM0NpajFqTVJBX2gyZk43MDFma2JNUWk1Zkc2Z2xCWHNMYzlncGZxWkEyaVlQLW9KZHJRZGlFemxqMzBLRUZIWk41aVk0UVh4YjRaNDRVZm1TWnVxYVN3UzNPLWs5WHJ5eGFCRXJQUzN1WnpKenBOcEY2Yi1wVTdIOWo2QVRWUnFYTHI0ZDY5TU5fV1Vsa1RvclBBNHgyY1gyUDlPUnZvOVF3MTJva0hFZjVfUUFtczNxa21TTm9LbW9n?oc=5",
+        "hook": "Iran just accused Israel of being \"gripped by madness\" after those massive Lebanon strikes. This is getting terrifyingly intense. 🚨",
+        "strict_photo": true,
+        "prepared_at": "2026-12-27T18:56:26.815587+00:00"
+      },
+      {
+        "topic": "USA political news",
+        "headline": "Why are tensions high between the US and Cuba right now? - BBC",
+        "photo_url": "https://pixabay.com/get/g8b2b65589427f65ea034e787b1662b78108d61377168719eaebc13c965eb155927ce291c008a7078243639e38346f143e989d6fcfb56e58cadbb5953f0384329_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "classic-car, vintage-car, convertible, red, automobile, retro, oldtimer, road, dirt-road, parked, countryside, tropical, palm, tree, cloudy, landscape, transportation, chrome, travel, cuba",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+        "hook": "Wait, why are US-Cuba tensions suddenly boiling over AGAIN?! 🤯 This is wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-27T18:59:08.348515+00:00"
+      }
+    ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\" - CBS News",
-        "photo_url": "https://pixabay.com/get/g50cf9d322fb40b787bdb296995c5620cf464659c8f58192c7cb4f6c55b0b306452db0d70db2c34b906438bacc29b362ef553eb8730fbfa9006b5bb6b164ec673_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "mountains, rocks, sky, nature, snow, peak, clouds, travel, view, stone, cliff, park, hill, top, summer, waterfall, forest, alps, winter, landscape, Ruskeala, Republic of Karelia, Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFFyV1V5Z1JwWm56QWc1Y2o1c0dHNl9jVDdEQWsyVjRlLWdWcnpoVWtKX1JnT1VfQ0NlVWh6UEVYb2lkUmlESWlBRHdEcmt6V3paREo5ZG55ZVhkamZMRDJadE53RHZmNTNfa0NmZjRTTlZuUTFRZGMtSWpVZW9jQ0dCUQ?oc=5",
-        "hook": "Air raids and blackouts won't stop Christmas. 🇺🇦🎄 This Ukrainian mom's defiant message to Putin gave me absolute chills: \"They can't break us.\" You need to read this.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T14:20:23.146526+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
-        "photo_url": "https://pixabay.com/get/gf67002a1f3451a6997e21b1a10c06bda21e27e014671847e5bbf387492b3e0e729a9e7dd0e15d5ac8be2945dd9822d7a7305200041cc8ca8d62bcb447936a76e_1280.jpg",
+        "photo_url": "https://pixabay.com/get/g1d99dc23465a0aa161c746dac0f6192d5097de6ecb9132a3dea12c713c649ed78208befc9b08019cf13950f5c45723d23b1175fc3a5196d3562ef7540091a54d_1280.jpg",
         "photo_source": "pixabay",
         "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
-        "hook": "Zelenskyy just dropped a massive warning: Russia is gearing up for huge attacks before any ceasefire. 🚨 This changes everything on the front lines.",
+        "hook": "Zelenskyy just dropped a massive warning: Russia is gearing up for huge attacks before any ceasefire. This changes everything on the ground.",
         "strict_photo": true,
-        "prepared_at": "2026-12-27T14:22:26.729996+00:00"
-      }
-    ],
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "How Ukraine Is Fighting Russia Around the World - The New York Times",
-        "photo_url": "https://live.staticflickr.com/65535/51940467059_28e3937376_b.jpg",
-        "photo_source": "openverse",
-        "photo_alt": "Every shot of Russia at Ukraine is a step towards its self-destruction - address by President Volodymyr Zelenskyy.",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
-        "hook": "It’s not just the front lines anymore. Ukraine is taking the fight against Russia global—and the tactics are wilder than you think. 🤯 NYT has the inside story.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T14:10:18.620263+00:00"
+        "prepared_at": "2026-12-27T19:01:31.096319+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Deadlock, denial and disowning war: how international law was undermined in 2026 - The Guardian",
-        "photo_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25569799/project8_6WyDg682kY.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "headline": "Poland and Finland report new Russian military airspace violations - Al Jazeera",
+        "photo_url": "https://wallpapercave.com/wp/wp1903287.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Deadlock denial disowning",
+        "photo_alt": "Russian",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0czYkQ1dlN3X25hM3l1WE4xZm1kRUljbVllZHhZYkh2TV9uSDlHVnF3RFVQOW4tTTlWSnpKVGVYdV9KRTRYUUJjQWxqOENjNFIzaTF5bWY1X0plYmpZbkJ4S3FwaEFZRl9XaDhhdUVrMGM3dXFMSkxUNnJIenRJaHptUEkta2IyOUxaN0k5WXotRVA2OExpV0wxRTl4QQ?oc=5",
-        "hook": "International law is literally collapsing right now. Between total deadlock and leaders washing their hands of war, 2026 became the year the global rules broke. You need to read this.",
+        "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUVuNzI5SmhXbnItay1ERUs2UlV2R3Q1di13MjRKb1VPYWNXNDFza3lkYmNWWVJ1X2x4Y3ZuU0tyLVNfM3JvMHV2Z0ktWkRHUVN6dVRUYU9pX3Z6SnZfeUR4MGczdTloVDFYLWQxMTNkcXNHTkk4QUgwZDNldm5CYi05dV9EZWtfQ2F0QTFKdVBZcFNIdFkwSzA0ZzdSek1BSWRNYkNXemxvTVU20gGyAUFVX3lxTE5MTmhoMmlnb3NFaERyMHloTy0xZ04xclg4VVpyeVlrZEtlWV9wZHZxVmppS2Y4U2laNGtkeUlURDB5bWx3MU9PWExXYWtWVlFNQnlJSno1SkJvSzhUQ0F1Q1d1b3ZyWmhlVVRQNElMckFXS0pTSnBZVmJKTkZIa0k1Vm4zTlptbGtaZk9WRzBjVmhyYkJDTDZhVWxmcUVXbXNCVHpaYk1uTzVfTzVjSjRkV1E?oc=5",
+        "hook": "NATO airspace just got breached AGAIN. Poland and Finland are sounding the alarms over brand new Russian military violations right now. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-27T14:13:25.199107+00:00"
-      }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Tehran says Israel ‘gripped by madness’ as strikes intensify - Al Jazeera",
-        "photo_url": "https://globalpost.com/wp-content/uploads/2025/06/Iran-1-1024x683.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Tehran says Israel ‘gripped by madness’ as strikes intensify - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnpHRzNEZ0xJY0hObzlxM1dvb3pOQnBLeFJPN0VBdG1HSWFqTWotNW9yV0NLejJybE45amhYN0hpN3FyWFZVbmsycUJIbndaMGV5RW53dS1LYU05c0pXaGxyeFJNZDc0dm40MDBWUGhZWUN2TDBlcm56bHR3TG1vT1JGOEdWS0tyNjlvZmM2cHNuTFlicHJvcHgwdmN3OGs3ZENINnY2OEFPVnRlemo1Nk5LcHhSRGE0eVU0Mjl1dzVYZ9IBxwFBVV95cUxNUS04aW5SM0NpajFqTVJBX2gyZk43MDFma2JNUWk1Zkc2Z2xCWHNMYzlncGZxWkEyaVlQLW9KZHJRZGlFemxqMzBLRUZIWk41aVk0UVh4YjRaNDRVZm1TWnVxYVN3UzNPLWs5WHJ5eGFCRXJQUzN1WnpKenBOcEY2Yi1wVTdIOWo2QVRWUnFYTHI0ZDY5TU5fV1Vsa1RvclBBNHgyY1gyUDlPUnZvOVF3MTJva0hFZjVfUUFtczNxa21TTm9LbW9n?oc=5",
-        "hook": "Tehran just accused Israel of being \"gripped by madness\" as strikes rapidly escalate. This is moving",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T14:06:10.849342+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts - Fox News",
-        "photo_url": "https://pixabay.com/get/g797d5acf3c9ee894e3da7381b5033794184a5dcc9b38d7a37f9d4590306965790534791e93f291aa452dc6e27acd0c16f185449d7fbcdc6bf593da5b3c59ec63_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "classic-car, vintage-car, convertible, red, automobile, retro, oldtimer, road, dirt-road, parked, countryside, tropical, palm, tree, cloudy, landscape, transportation, chrome, travel, cuba",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnNHTENUdXVBM2FaS1VadkMwMm1ER05Oekk3S05iU2pBVWplUVhfX2ozc2JnS2ZRd2VNTkNoNXd1MjIybGhQOEFYTERLNGtWcjNFWng4eTBrUm1tampFdjQwMnVPa2xGdTlLaF9oUkM1YUV3S1hBUmNYWkU0UU5US1BGQ1hMZzhlMjBleEdNcGhvQU5oRnpqajg3U3lfUGZCelHSAacBQVVfeXFMTmNLaml5WTV1MVFQN0ZGMnRzaDlyUEo4TkJzWDFtRmNwR056dk1xZkZwRXdoQ2NlWUlITll3ODVwTWdNdkkzQi1CTGVKOGhUNHlwSmpaT2x1YzNQZFltMU9BWjlUV0lnTVFVMmxTUk9mVkd1RlNfbVRhNTlwdHR6Z2lMeUkwNG54cnpybmJ1T0FBNEdLOFF6dXVZeFh2SFV1Q2hMVHh1OXc?oc=5",
-        "hook": "Wait, are we actually looking at a potential war with Cuba?! 🚨 A top Democrat just dropped a massive warning that it would be totally illegal. This is escalating fast.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T14:08:25.472131+00:00"
+        "prepared_at": "2026-12-27T19:09:58.472908+00:00"
       }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 24,
-      "failures": 1405,
-      "consecutive": 8,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-27T08:28:47.138913+00:00",
-      "last_check": "2026-12-27T14:21:19.736971+00:00",
-      "disabled_until": "2026-12-28T14:08:30.068374+00:00",
-      "status": "down"
-    },
-    "og_image": {
-      "success": 24,
-      "failures": 55,
-      "consecutive": 0,
+    "wikimedia": {
+      "success": 81,
+      "failures": 103,
+      "consecutive": 3,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-27T08:28:47.027616+00:00",
-      "last_check": "2026-12-27T08:28:47.027628+00:00",
-      "disabled_until": "",
-      "status": "up"
+      "last_success": "2026-12-27T14:03:36.367118+00:00",
+      "last_check": "2026-12-27T14:06:30.475439+00:00",
+      "disabled_until": "2026-12-28T14:06:30.475454+00:00",
+      "status": "disabled"
     },
-    "pexels": {
-      "success": 0,
+    "google_images": {
+      "success": 4913,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_success": "2026-12-27T19:06:20.905552+00:00",
+      "last_check": "2026-12-27T19:06:20.905566+00:00",
       "disabled_until": "",
-      "status": "not_configured"
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 5337,
+      "failures": 355,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-27T19:06:20.668468+00:00",
+      "last_check": "2026-12-27T19:06:20.668480+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "bing": {
-      "success": 4887,
+      "success": 4912,
       "failures": 1,
       "consecutive": 0,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-27T14:21:21.276189+00:00",
-      "last_check": "2026-12-27T14:21:21.276207+00:00",
+      "last_success": "2026-12-27T19:06:21.193086+00:00",
+      "last_check": "2026-12-27T19:06:21.193104+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -844,26 +814,6 @@
       "disabled_until": "2026-12-28T14:12:24.432733+00:00",
       "status": "disabled"
     },
-    "wikimedia": {
-      "success": 81,
-      "failures": 103,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-27T14:03:36.367118+00:00",
-      "last_check": "2026-12-27T14:06:30.475439+00:00",
-      "disabled_until": "2026-12-28T14:06:30.475454+00:00",
-      "status": "disabled"
-    },
-    "google_images": {
-      "success": 4888,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-27T14:21:21.120989+00:00",
-      "last_check": "2026-12-27T14:21:21.121004+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -874,15 +824,35 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 5307,
-      "failures": 354,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-27T14:21:20.966180+00:00",
-      "last_check": "2026-12-27T14:21:20.966195+00:00",
+    "og_image": {
+      "success": 24,
+      "failures": 56,
+      "consecutive": 1,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-27T08:28:47.027616+00:00",
+      "last_check": "2026-12-27T19:01:33.830017+00:00",
       "disabled_until": "",
-      "status": "up"
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "article_images": {
+      "success": 24,
+      "failures": 1411,
+      "consecutive": 14,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-27T08:28:47.138913+00:00",
+      "last_check": "2026-12-27T19:01:34.045197+00:00",
+      "disabled_until": "2026-12-28T14:08:30.068374+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
