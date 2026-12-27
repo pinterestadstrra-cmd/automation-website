@@ -1,6 +1,90 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-27T08:28:47.934194+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-27T08:28:47.933155+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-27T08:28:47.932248+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-27T08:28:47.931354+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-27T08:28:47.930456+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-27T08:28:47.929510+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-27T08:28:47.928600+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-27T08:28:47.927582+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-27T08:28:47.912013+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-27T08:28:47.910613+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-27T08:28:47.474477+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-27T08:28:47.138927+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2026-12-27T08:28:47.027633+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-27T08:28:46.097170+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-27T07:11:32.168437+00:00",
     "card": ""
@@ -2913,90 +2997,6 @@
     "level": "info",
     "message": "photo candidate: 'Iran war updates: Kataib Hezbollah threatens US embassy in B' - rejected (no og:image)",
     "created_at": "2026-12-27T01:07:42.640357+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlY5R2oxWTdBWDA3YzZMMnQ4RlQzc0kwMk5FUUF6THI3TjJGUW84SThZSE1HWVJCYXZ) - skipping, og:image would be the logo",
-    "created_at": "2026-12-27T01:07:42.637689+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepared ready post: 'Russia Hammers Kyiv After Christmas Cease-Fire Ends - The Ne' for card 'bbk177944' (queue now 1)",
-    "created_at": "2026-12-27T01:07:41.973617+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Russia Hammers Kyiv After Christmas Cease-Fire Ends - The Ne' - ACCEPTED real photo (from pixabay)",
-    "created_at": "2026-12-27T01:06:46.840956+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo category: war news",
-    "created_at": "2026-12-27T01:06:46.839809+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: ACCEPTED relevant photo for 'Russia Hammers Kyiv After Christmas Cease-Fire Ends - The Ne': https://pixabay.com/get/gfe7fce358bde4f2e27a5cdc15ec25d9c997670087674d076c760ce3dbb3c713137e1d26af27 (from pixabay, query 'Kyiv', page: https://pixabay.com/photos/river-buildings-street-kiev-6824576/ | kyiv, ukraine, dnipro, river, city - page names the entity (Kyiv))",
-    "created_at": "2026-12-27T01:06:46.838577+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/gfe7fce358bde4f2e27a5cdc15ec25d9c997670087674d076c760ce3dbb3c713137e1d26af2783cb0242972c3afe09c3c6c66d0adaecb651bcd33a8ef51cba ACCEPTED vision_ok",
-    "created_at": "2026-12-27T01:06:46.837166+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: YES - photo matches 'Russia Hammers Kyiv After Christmas Cease-Fire End' (. The photo shows Kyiv, the city mentioned in the headline, viewed from above near the Dnipro River.)",
-    "created_at": "2026-12-27T01:06:46.835571+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Kyiv'",
-    "created_at": "2026-12-27T01:06:39.280214+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Kyiv'",
-    "created_at": "2026-12-27T01:06:38.996086+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Kyiv'",
-    "created_at": "2026-12-27T01:06:38.860548+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Russia Hammers Kyiv After Christmas Cease-Fire End' - trying entity search 'Kyiv'",
-    "created_at": "2026-12-27T01:06:38.642466+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Russia Hammers Kyiv After Christmas Cease-Fire End'): https://img.magnific.com/premium-vector/abstract-dark-black-grunge-scratched-texture-background-dram (page: Abstract dark black grunge scratched texture background dramatic vector illustration | Premium ... - page does not name the entity (Hammers))",
-    "created_at": "2026-12-27T01:06:38.641112+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g78268d972f20f717ab3b918f83c04e049cdf0021e4e20c7eef0df82b4a2233b04f83e5cc32e",
-    "created_at": "2026-12-27T01:06:38.637630+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g78268d972f20f717ab3b918f83c04e049cdf0021e4e20c7eef0df82b4a2233b04f83e5cc32e3c7897575a564670ad4c3045ea429295d0b6d333ceda082490 REJECTED topic_mismatch",
-    "created_at": "2026-12-27T01:06:38.636203+00:00",
     "card": ""
   }
 ]
