@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:00:02.247499+00:00",
+  "generated_at": "2026-12-28T09:31:04.632998+00:00",
   "last_run": "2026-12-28T07:56:59.522509+00:00",
   "runs": 1187,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-28T14:01:28.739649+06:00",
-        "2026-12-28T14:16:28.739649+06:00",
-        "2026-12-28T14:31:28.739649+06:00",
-        "2026-12-28T14:46:28.739649+06:00",
-        "2026-12-28T15:01:28.739649+06:00"
+        "2026-12-28T15:31:28.739649+06:00",
+        "2026-12-28T15:46:28.739649+06:00",
+        "2026-12-28T16:01:28.739649+06:00",
+        "2026-12-28T16:16:28.739649+06:00",
+        "2026-12-28T16:31:28.739649+06:00"
       ],
       "next_post_times": [
         "2026-12-28T15:56:00+06:00",
@@ -175,18 +175,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-28T14:05:30.188345+06:00",
-        "2026-12-28T14:20:30.188345+06:00",
-        "2026-12-28T14:35:30.188345+06:00",
-        "2026-12-28T14:50:30.188345+06:00",
-        "2026-12-28T15:05:30.188345+06:00"
+        "2026-12-28T15:35:30.188345+06:00",
+        "2026-12-28T15:50:30.188345+06:00",
+        "2026-12-28T16:05:30.188345+06:00",
+        "2026-12-28T16:20:30.188345+06:00",
+        "2026-12-28T16:35:30.188345+06:00"
       ],
       "next_post_times": [
-        "2026-12-28T14:03:00+06:00",
         "2026-12-28T16:09:00+06:00",
         "2026-12-28T17:53:00+06:00",
         "2026-12-28T20:05:00+06:00",
-        "2026-12-28T22:00:00+06:00"
+        "2026-12-28T22:00:00+06:00",
+        "2026-12-29T00:02:00+06:00"
       ],
       "success": 34,
       "fail": 415,
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-28T14:01:28.735306+06:00",
-        "2026-12-28T14:16:28.735306+06:00",
-        "2026-12-28T14:31:28.735306+06:00",
-        "2026-12-28T14:46:28.735306+06:00",
-        "2026-12-28T15:01:28.735306+06:00"
+        "2026-12-28T15:31:28.735306+06:00",
+        "2026-12-28T15:46:28.735306+06:00",
+        "2026-12-28T16:01:28.735306+06:00",
+        "2026-12-28T16:16:28.735306+06:00",
+        "2026-12-28T16:31:28.735306+06:00"
       ],
       "next_post_times": [
         "2026-12-28T15:57:00+06:00",
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "disabled",
-      "success": 24,
+      "status": "up",
+      "success": 25,
       "failures": 58,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-27T08:28:47.027616+00:00",
-      "disabled_until": "2026-12-29T02:46:29.985120+00:00"
+      "last_success": "2026-12-28T09:31:03.640670+00:00",
+      "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 5396,
-      "failures": 361,
+      "failures": 362,
       "last_error": "HTTP 400",
       "last_success": "2026-12-28T03:00:25.141652+00:00",
       "disabled_until": ""
@@ -372,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 81,
-      "failures": 103,
+      "failures": 104,
       "last_error": "HTTP 429",
       "last_success": "2026-12-27T14:03:36.367118+00:00",
       "disabled_until": "2026-12-28T14:06:30.475454+00:00"
@@ -380,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 2798,
+      "status": "up",
+      "success": 2799,
       "failures": 67,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-27T14:10:20.013352+00:00",
-      "disabled_until": "2026-12-28T14:12:24.432733+00:00"
+      "last_success": "2026-12-28T09:31:02.737695+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 4973,
+      "success": 4974,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-28T03:00:25.390552+00:00",
+      "last_success": "2026-12-28T09:31:03.063516+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 4974,
+      "success": 4975,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-28T03:00:25.242424+00:00",
+      "last_success": "2026-12-28T09:31:02.923819+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 24,
+      "status": "up",
+      "success": 25,
       "failures": 1426,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-27T08:28:47.138913+00:00",
-      "disabled_until": "2026-12-28T14:08:30.068374+00:00"
+      "last_success": "2026-12-28T09:31:03.715639+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-27T08:28:44.608922+00:00",
+  "photo_sources_checked_at": "2026-12-28T09:31:01.445841+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2026-12-28T07:56:59.523911+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-28T09:31:04.633967+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-28T09:31:04.634855+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,115 @@
     "open": false
   },
   "trending": [
-    "Trump announces strike on Cuba",
-    "Trump says chance to \"free Cuba\"",
     "Calls to impeach Trump",
-    "HBO Harry Potter boycott calls",
-    "China's threat to Taiwan",
-    "First video game you remember",
     "Films you'll never watch again",
-    "Least glamorous celebrity sightings",
+    "US military threat against Cuba",
+    "Justice Department withholds Epstein files",
+    "First video game you remember",
+    "Boxing Day activities",
+    "Shooting reported at California Sikh temple",
+    "HBO Harry Potter boycott calls",
     "Word search omens for the year",
-    "Maple Leafs fire Jim Hiller"
+    "Boreen daily trivia game"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-28T09:31:04.442196+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-28T09:31:04.441210+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-28T09:31:04.440317+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-28T09:31:04.439358+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-28T09:31:04.438396+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-28T09:31:04.437364+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-28T09:31:04.432143+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-28T09:31:04.431169+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-28T09:31:04.429581+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-28T09:31:04.425781+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-28T09:31:03.930403+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-28T09:31:03.715656+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+      "created_at": "2026-12-28T09:31:03.640691+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2026-12-28T09:31:02.737716+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-28T08:00:02.248856+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Trump announces strike on Cuba', 'Trump says chance to \"free Cuba\"', 'Calls to impeach Trump', 'HBO Harry Potter boycott calls', \"China's threat to Taiwan\"]",
+      "created_at": "2026-12-28T08:00:02.245255+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -659,102 +790,6 @@
       "level": "info",
       "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
       "created_at": "2026-12-28T03:00:24.995889+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-vector-map-of-iran-with-administrative-regions-mai REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-28T03:00:24.994273+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock page host (www.alamy.com)): https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg",
-      "created_at": "2026-12-28T03:00:24.992214+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-28T03:00:24.991061+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Explosions hit Beirut’s Hay Madi am'): https://cdn.britannica.com/67/183667-004-9898273E/World-Data-Locator-Map-Iran.jpg (page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | Iran - Mountains, Plateau - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-28T03:00:24.989732+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Explosions hit Beirut’s Hay Madi am'): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://www.britannica.com/place/Iran/Relief | 50 Facts About Iran - OhMyFacts - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-28T03:00:24.988289+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Explosions hit Beirut’s Hay Madi am'): https://pixabay.com/get/geaf33ce77584cba7d911952e02a56b697b17e056638dc93aa33adc9574c3519b910e30c845d (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-28T03:00:24.986713+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Iran war live'",
-      "created_at": "2026-12-28T03:00:24.983855+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Iran war live'",
-      "created_at": "2026-12-28T03:00:24.858568+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Iran war live'",
-      "created_at": "2026-12-28T03:00:24.736539+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
-      "created_at": "2026-12-28T03:00:24.480724+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-vector-map-of-iran-with-administrative-regions-mai REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-28T03:00:24.479426+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock page host (www.alamy.com)): https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg",
-      "created_at": "2026-12-28T03:00:24.478120+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-28T03:00:24.476503+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Explosions hit Beirut’s Hay Madi am'): https://cdn.britannica.com/67/183667-004-9898273E/World-Data-Locator-Map-Iran.jpg (page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | Iran - Mountains, Plateau - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-28T03:00:24.474201+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war live: Explosions hit Beirut’s Hay Madi am'): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://www.britannica.com/place/Iran/Relief | 50 Facts About Iran - OhMyFacts - only 1 of 12 key entities in the source page)",
-      "created_at": "2026-12-28T03:00:24.472483+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://pixabay.com/get/g8e933f146ce5c6435ba7fb4e14cf0a393b1450cb50de0455b1f74912a581c3447731d55c05a",
-      "created_at": "2026-12-28T03:00:24.470986+00:00",
       "card": ""
     }
   ]
