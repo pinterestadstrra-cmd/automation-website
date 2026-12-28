@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1185,
-  "last_run": "2026-12-28T00:53:43.048322+00:00",
+  "runs": 1186,
+  "last_run": "2026-12-28T02:27:48.544759+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 28,
-      "fail": 425,
+      "fail": 426,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-27T22:54:02.048641+00:00"
+      "last_run": "2026-12-28T02:46:28.739642+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 414,
+      "fail": 415,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-27T23:00:15.334307+00:00"
+      "last_run": "2026-12-28T02:50:30.188342+00:00"
     },
     "bbk177944": {
       "success": 64,
-      "fail": 383,
+      "fail": 384,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-27T23:07:20.686002+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-28T03:01:28.735303+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-27T22:54:02.048646+00:00",
+    "Marko XD": "2026-12-28T02:46:28.739649+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-27T23:00:15.334310+00:00",
-    "bbk177944": "2026-12-27T23:07:20.686005+00:00"
+    "Ethan Mendoza": "2026-12-28T02:50:30.188345+00:00",
+    "bbk177944": "2026-12-28T03:01:28.735306+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-27",
-      "count": 5
+      "date": "2026-12-28",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-27",
-      "count": 5
+      "date": "2026-12-28",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-27",
-      "count": 5
+      "date": "2026-12-28",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-28T00:53:43.049923+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-28T02:27:48.546572+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 1,
-      "next_retry": "2026-12-27T23:24:02.047496+00:00"
+      "fails": 2,
+      "next_retry": "2026-12-28T03:16:28.738386+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -714,86 +714,126 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
-        "photo_url": "https://pixabay.com/get/g0d3a72ebc59ab83c3b7eb390b9138b75082a6ad1349d072f918a8ee66bbf937d8fd08427ca154fea59913c38b5def8cd_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "fighter-jet, military-aircraft, combat-aircraft, jet, warplane, aircraft, aviation, cockpit, missile, air-to-air, wing, airborne, flight, aerial, air-force, gray, front-view, single-engine, supersonic, f-sixteen",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?oc=5",
-        "hook": "Wait, a secret Air Force study just dropped?! 🤯 Turns out a war with Iran would leave the US dangerously exposed to China. This changes EVERYTHING.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T22:51:33.177096+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats - CNBC",
-        "photo_url": "https://stthomassource.com/wp-content/uploads/sites/2/2026/09/Havana-Cuba.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Cuba",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eNIBtgFBVV95cUxOaFdjMjZlWWtmYVRSQjY2RWM3WElraXRhU2U0V1h6UmVSbmt0US1PbUpQUU1FcTBidFh5V1U0dFJxYllxbzd5MkNfVkw3Szg4Zk1zR0dCV2RBenRyTGFINmpXV1lDQzU4cF9DVVMydzBfcG9ISTdhdmRvdnVBZk9kZ2V2MmZDeEJ3azBnLWlvLXBKTGtrVE9EcmN3Q1l0LWNRUmVoYVY2b0p5WjMxYVljQmQ2Z2JPUQ?oc=5",
-        "hook": "Wait, are we actually looking at a potential war with Cuba?! Lawmakers are totally freaking out as Trump ramps up the threats. This is wild.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T22:54:00.067769+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts - Fox News",
-        "photo_url": "https://stthomassource.com/wp-content/uploads/sites/2/2026/09/Havana-Cuba.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Cuba",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnNHTENUdXVBM2FaS1VadkMwMm1ER05Oekk3S05iU2pBVWplUVhfX2ozc2JnS2ZRd2VNTkNoNXd1MjIybGhQOEFYTERLNGtWcjNFWng4eTBrUm1tampFdjQwMnVPa2xGdTlLaF9oUkM1YUV3S1hBUmNYWkU0UU5US1BGQ1hMZzhlMjBleEdNcGhvQU5oRnpqajg3U3lfUGZCelHSAacBQVVfeXFMTmNLaml5WTV1MVFQN0ZGMnRzaDlyUEo4TkJzWDFtRmNwR056dk1xZkZwRXdoQ2NlWUlITll3ODVwTWdNdkkzQi1CTGVKOGhUNHlwSmpaT2x1YzNQZFltMU9BWjlUV0lnTVFVMmxTUk9mVkd1RlNfbVRhNTlwdHR6Z2lMeUkwNG54cnpybmJ1T0FBNEdLOFF6dXVZeFh2SFV1Q2hMVHh1OXc?oc=5",
-        "hook": "Whoa. A top Democrat just dropped a massive warning that a US war with Cuba would be totally illegal and unconstitutional as tensions spike. This is getting crazy.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T22:58:10.017186+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
-        "photo_url": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/14/Immagini/Ritagli/2026-12-13T080019Z_1353723397_RC2IRLAZJU0W_RTRMADP_5_UKRAINE-CRISIS-BATTLEFIELD-U42363200500RCV-1440x752@IlSole24Ore-Web.JPG?r=1170x507",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
-        "hook": "Zelenskyy just dropped a massive warning: Russia is gearing up for huge attacks before any ceasefire happens. This could change everything.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T23:00:12.693652+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "USA political news",
-        "headline": "Trump has not lost his power to shape US politics - Al Jazeera",
-        "photo_url": "https://s.yimg.com/lo/mysterio/api/b95f77d265880e5d03c45782fe72fa94aa24364957a056018f926453af889373/lightyear_networkapi/resizefill_w976%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/al_jazeera_289/f49fa792fa6c57dde5f1bac8f485a761.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump has not lost his power to shape US politics - Al Jazeera",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWVlYOEdCbWthdzJBZVZ5cFFIWkotZ3R5WERtMzRsNy1kTk15ZVJDcTBobzFrbEwwNS04d1NUOEp5X3BYV3dEVm5sd1R2a0hYblBOZ1pHemVkOHltSHUyZkpKOGZkM29ncjV1czVPdWc5UThmRndVVWRZVDg4YklZd1JXT28yQ1RST3lJLV94Qk56RHBvR2lLd1hQY9IBoAFBVV95cUxOU3BjWDZfSmpraUhpMHpLX2NDTDdDTnZPWVlWMGU4ZnRPeXdYVzVaaWZ3MEozSzgyV19GOVMzMlg2NmVXdUU3dVJhbEJGMUtnbFBLOXdLYmVvNjN1b3c1R2lLaTcwanJMQ0JNbGxKQ1F4Ykl3emVCQm5uaDdCbFhzV0RDREcyQnB4aldOVnI4cFNSZkZyVFU0QXVsUHo0YTUz?oc=5",
-        "hook": "Call it a comeback or just plain reality—Trump is STILL pulling the strings of American politics. You won't believe how he's doing it right now. 🤯🇺🇸",
-        "strict_photo": true,
-        "prepared_at": "2026-12-27T23:01:40.393574+00:00"
-      },
-      {
-        "topic": "war news",
         "headline": "Russian attacks kill at least 13 across Ukraine - Al Jazeera",
-        "photo_url": "https://www.worldatlas.com/upload/c3/a7/a3/ua-01.jpg",
+        "photo_url": "https://cdn.britannica.com/15/4815-050-F533DB64/Ukraine.jpg",
         "photo_source": "bing-images",
         "photo_alt": "Ukraine",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
-        "hook": "This is horrifying. At least 13 people are dead following a massive wave of Russian strikes across Ukraine. The details coming out right now are devastating.",
+        "hook": "At least 13 dead tonight after massive Russian strikes tear across Ukraine. Absolutely devastating news.",
         "strict_photo": true,
-        "prepared_at": "2026-12-27T23:07:17.803875+00:00"
+        "prepared_at": "2026-12-28T02:50:06.235141+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
+        "photo_url": "https://pixabay.com/get/g20772771a17627fb815ce29982418ab15dc3b786361ac4f6932622efe953d5b94041080355e2310c054a2c72f83c5032_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "fighter-jet, military-aircraft, combat-aircraft, jet, warplane, aircraft, aviation, cockpit, missile, air-to-air, wing, airborne, flight, aerial, air-force, gray, front-view, single-engine, supersonic, f-sixteen",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?oc=5",
+        "hook": "Wait, WHAT?! A classified Air Force study just dropped a bombshell: fighting Iran exposed major US military blind spots we definitely don't want China seeing. 😳 This is huge.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-28T02:50:27.151496+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war updates: Trump approved killing of Hezbollah fighter, US media say - Al Jazeera",
+        "photo_url": "https://static.the-independent.com/2026/12/23/23/Trump_53657.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnpHRzNEZ0xJY0hObzlxM1dvb3pOQnBLeFJPN0VBdG1HSWFqTWotNW9yV0NLejJybE45amhYN0hpN3FyWFZVbmsycUJIbndaMGV5RW53dS1LYU05c0pXaGxyeFJNZDc0dm40MDBWUGhZWUN2TDBlcm56bHR3TG1vT1JGOEdWS0tyNjlvZmM2cHNuTFlicHJvcHgwdmN3OGs3ZENINnY2OEFPVnRlemo1Nk5LcHhSRGE0eVU0Mjl1dzVYZ9IBxwFBVV95cUxNUS04aW5SM0NpajFqTVJBX2gyZk43MDFma2JNUWk1Zkc2Z2xCWHNMYzlncGZxWkEyaVlQLW9KZHJRZGlFemxqMzBLRUZIWk41aVk0UVh4YjRaNDRVZm1TWnVxYVN3UzNPLWs5WHJ5eGFCRXJQUzN1WnpKenBOcEY2Yi1wVTdIOWo2QVRWUnFYTHI0ZDY5TU5fV1Vsa1RvclBBNHgyY1gyUDlPUnZvOVF3MTJva0hFZjVfUUFtczNxa21TTm9LbW9n?oc=5",
+        "hook": "Wait, Trump actually approved it?! US media is dropping massive new claims about a targeted strike on a top Hezbollah fighter. This changes everything.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-28T02:36:07.558175+00:00"
+      },
+      {
+        "topic": "USA political news",
+        "headline": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g0e65ea30d3fee7efbc81e6501dc88dd50123b32713d927c27aa1092c9073410760c5775b9536843dd454b21101f499c615870743060ae3fddfe1dd7c8cb816e6_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "paris, france, luxembourg-palace, palais-du-luxembourg, senate, building, landmark, historic, architecture, facade, winter, snow, snowy, tree, bare-tree, city, urban, outdoor, europe, government",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk04RTdlaHBkZ19ZV2VXZjM0Q09scWI5WHk4Wm9QVzJwOW1WVTBMZ2twcXI4YklpTmV4bUdQRm9PQnlxV0F1Vmd3eWhEZTNpMWlOMEtFbk43eUpTdmE2U2FSMXQ3QVllSWJTX1FIdGQ3anQ1UVdEdWdyeW1uN18wNktXbFJ2cVN2UXRLNi1COE1jeWhrV2syWlZhTTVKNnBZUVc2bGpHZ9IBrAFBVV95cUxOOWNUWUVaTEpxOGJ5ZDdDeGZIZ2J6UlRxSW9mbE5KckZITVNMaDByLWQ4cTVxeWZ4aVQ3NDFVS2plTXM5Q0IwbHpQRjR5bTNqNzU4SmxTbEtjTGpxbTlSemNDMG9vU1Q3TlZmemxJN1VDNzJSbldsY241M2lZV21oUTdlV21haGVNTHF5VDg0NzhmemFGYTZlcTg5aXF1T013T2ZITS1zMFZ6SENl?oc=5",
+        "hook": "AOC is officially making the jump to the Senate! 🚨 This changes EVERYTHING in DC politics.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-28T02:46:25.435090+00:00"
+      }
+    ],
+    "bbk177944": [
+      {
+        "topic": "war news",
+        "headline": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
+        "photo_url": "https://pixabay.com/get/g58632583092cebb2494af389f304fff334e370b56ed3b6105068d6a46873668cbf8f2deb5bda05da638bd8354754fcdca9e4d49216d73a2ac2e30da03ffd3c36_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "flag, ukraine, war, peace, soldier, country, map, ukraine, ukraine, ukraine, ukraine, ukraine, war",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
+        "hook": "Zelenskyy just dropped a massive warning: Russia is gearing up for huge attacks before any ceasefire. This changes everything on the front lines right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-28T02:53:08.647070+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/ge8e76390bd2b97789d878ea919c9c2ab19dde3b28c9c52a76d3214cf0c0c1d11b94bb019f3e155a0c08a25cf0c367162cbc9ba6829efc6b2474d912e66ef92a9_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "explosion, fire, smoke, flame, blast, inferno, apocalypse, catastrophe, destruction, devastation, disaster, burning, heat, cloud, dark, orange, dramatic, war, bomb, armageddon",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2ktT2Y3WnFjOTkxQ05aSzNsSzhyVDhGQlJFQ1AyMnNhTDdXVXBxeVZQdnRwOE4tYUJVZm1uOUctQXhYREpZVy1MSlpCeUtCZmVod0JsTm1hVlkxU3ZqZVRXTWlqdDNOczNsM0Vha2J5Z3FXX29fUnBacUdsTlpHTU40bDBmYTdiV2s3dmkxZ1kycE1zTjR3N25wNGZhcTdXM0tRUjF1Tk5CelBPcUFZMVM2SHBMV1FaVVctdzFR0gHDAUFVX3lxTE42bF81M3o2VkNHSk8zbGJuZnBfbC1nY0dUZFA1cGdHc3NxUF9ZRnpjdGEwd1NwQi1nb2xSX19oMW1CdTR5T0NwSENEcWJZU05OT2J3aXNjMGNvWDRlTG9ucS1feG5zYlFYb0tWNkJWb1dFWGQ4TDcxdjVMSDFTYmtXanF4aHZwTFU2VzBkVFhQSFZGXy1UR1AzTTdDUmpub05BNVQ1V1RBdHhlVFpBR2RZTjR2NHB3YkxpU0thM1FNLVpoOA?oc=5",
+        "hook": "Massive explosions just ripped through Beirut’s Hay Madi during Hezbollah protests. Things are escalating fast. Developing live story:",
+        "strict_photo": true,
+        "prepared_at": "2026-12-28T03:01:26.065603+00:00"
       }
     ]
   },
   "photo_sources": {
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "og_image": {
+      "success": 24,
+      "failures": 58,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-27T08:28:47.027616+00:00",
+      "last_check": "2026-12-28T02:46:29.985105+00:00",
+      "disabled_until": "2026-12-29T02:46:29.985120+00:00",
+      "status": "disabled"
+    },
+    "pixabay": {
+      "success": 5396,
+      "failures": 361,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-28T03:00:25.141652+00:00",
+      "last_check": "2026-12-28T03:00:25.141663+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "bing": {
+      "success": 4973,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-28T03:00:25.390552+00:00",
+      "last_check": "2026-12-28T03:00:25.390565+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -804,13 +844,33 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 5355,
-      "failures": 357,
+    "article_images": {
+      "success": 24,
+      "failures": 1426,
+      "consecutive": 29,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-27T08:28:47.138913+00:00",
+      "last_check": "2026-12-28T02:59:03.049575+00:00",
+      "disabled_until": "2026-12-28T14:08:30.068374+00:00",
+      "status": "down"
+    },
+    "wikimedia": {
+      "success": 81,
+      "failures": 103,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-27T14:03:36.367118+00:00",
+      "last_check": "2026-12-27T14:06:30.475439+00:00",
+      "disabled_until": "2026-12-28T14:06:30.475454+00:00",
+      "status": "disabled"
+    },
+    "google_images": {
+      "success": 4974,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-27T23:01:44.017865+00:00",
-      "last_check": "2026-12-27T23:01:44.017873+00:00",
+      "last_error": "",
+      "last_success": "2026-12-28T03:00:25.242424+00:00",
+      "last_check": "2026-12-28T03:00:25.242432+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -823,66 +883,6 @@
       "last_check": "2026-12-27T14:12:24.432716+00:00",
       "disabled_until": "2026-12-28T14:12:24.432733+00:00",
       "status": "disabled"
-    },
-    "og_image": {
-      "success": 24,
-      "failures": 57,
-      "consecutive": 2,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-27T08:28:47.027616+00:00",
-      "last_check": "2026-12-27T23:01:41.499676+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "article_images": {
-      "success": 24,
-      "failures": 1417,
-      "consecutive": 20,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-27T08:28:47.138913+00:00",
-      "last_check": "2026-12-27T23:01:41.965794+00:00",
-      "disabled_until": "2026-12-28T14:08:30.068374+00:00",
-      "status": "down"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "wikimedia": {
-      "success": 81,
-      "failures": 103,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-27T14:03:36.367118+00:00",
-      "last_check": "2026-12-27T14:06:30.475439+00:00",
-      "disabled_until": "2026-12-28T14:06:30.475454+00:00",
-      "status": "disabled"
-    },
-    "bing": {
-      "success": 4931,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-27T23:01:44.227632+00:00",
-      "last_check": "2026-12-27T23:01:44.227642+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 4932,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-27T23:01:44.124482+00:00",
-      "last_check": "2026-12-27T23:01:44.124490+00:00",
-      "disabled_until": "",
-      "status": "up"
     }
   },
   "posted_photo_urls": [
