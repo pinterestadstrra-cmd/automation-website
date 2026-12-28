@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1189,
-  "last_run": "2026-12-28T18:53:03.233721+00:00",
+  "runs": 1190,
+  "last_run": "2026-12-28T20:55:13.632292+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 28,
-      "fail": 427,
+      "fail": 428,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-28T10:22:49.766298+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-28T21:02:24.138507+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 416,
+      "fail": 417,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-28T10:25:52.928366+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-28T21:06:06.250664+00:00"
     },
     "bbk177944": {
-      "success": 64,
+      "success": 65,
       "fail": 385,
-      "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-28T10:30:07.491736+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-28T21:06:08.687219+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-28T10:22:49.766304+00:00",
+    "Marko XD": "2026-12-28T21:02:24.138509+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-28T10:25:52.928369+00:00",
-    "bbk177944": "2026-12-28T10:30:07.491739+00:00"
+    "Ethan Mendoza": "2026-12-28T21:06:06.250667+00:00",
+    "bbk177944": "2026-12-28T21:06:08.687221+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-28",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-28",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-28",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-28T18:53:03.235093+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-28T20:55:13.633344+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 8,
-      "next_retry": ""
-    },
-    "bbk177944": {
-      "fails": 7,
+      "fails": 9,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 3,
+      "fails": 4,
       "next_retry": ""
     }
   },
@@ -717,112 +713,86 @@
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report - The Hill",
-        "photo_url": "https://pixabay.com/get/g2062f99937c8c542c7be38b041f488196afbe6d72b679ad12484449ae20951fec416997693513d24d8e56ac509911e03_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "fighter-jet, military-aircraft, combat-aircraft, jet, warplane, aircraft, aviation, cockpit, missile, air-to-air, wing, airborne, flight, aerial, air-force, gray, front-view, single-engine, supersonic, f-sixteen",
+        "headline": "Iran war live: Trump boasts US in ‘total control’ of Hormuz - Al Jazeera",
+        "photo_url": "https://nationalsecurityjournal.org/wp-content/uploads/2025/04/Donald-Trump-17.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Trump",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?oc=5",
-        "hook": "A secret Air Force study just dropped a bombshell: prepping for Iran completely exposed our blind spots against China. You need to read this.",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2ktT2Y3WnFjOTkxQ05aSzNsSzhyVDhGQlJFQ1AyMnNhTDdXVXBxeVZQdnRwOE4tYUJVZm1uOUctQXhYREpZVy1MSlpCeUtCZmVod0JsTm1hVlkxU3ZqZVRXTWlqdDNOczNsM0Vha2J5Z3FXX29fUnBacUdsTlpHTU40bDBmYTdiV2s3dmkxZ1kycE1zTjR3N25wNGZhcTdXM0tRUjF1Tk5CelBPcUFZMVM2SHBMV1FaVVctdzFR0gHDAUFVX3lxTE42bF81M3o2VkNHSk8zbGJuZnBfbC1nY0dUZFA1cGdHc3NxUF9ZRnpjdGEwd1NwQi1nb2xSX19oMW1CdTR5T0NwSENEcWJZU05OT2J3aXNjMGNvWDRlTG9ucS1feG5zYlFYb0tWNkJWb1dFWGQ4TDcxdjVMSDFTYmtXanF4aHZwTFU2VzBkVFhQSFZGXy1UR1AzTTdDUmpub05BNVQ1V1RBdHhlVFpBR2RZTjR2NHB3YkxpU0thM1FNLVpoOA?oc=5",
+        "hook": "Trump just claimed the US has \"total control\" of the Strait of Hormuz. This could change everything right now. 😳",
         "strict_photo": true,
-        "prepared_at": "2026-12-28T10:21:23.357588+00:00"
+        "prepared_at": "2026-12-28T21:00:30.017291+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
-        "photo_url": "https://hermes.media.static.aol.com/media/2026/12/28/da50eb67-7a21-347b-98fe-b6511cc2e980/14f79081-c445-43d3-948e-f150f106b81c.jpg",
+        "headline": "Deadlock, denial and disowning war: how international law was undermined in 2026 - The Guardian",
+        "photo_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25569799/project8_6WyDg682kY.jpg?quality=90&strip=all&crop=0,0,100,100",
         "photo_source": "bing-images",
-        "photo_alt": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
+        "photo_alt": "Deadlock denial disowning",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
-        "hook": "Zelenskyy just dropped a massive bombshell: Ukraine successfully struck deep inside Russia using *exclusively* Ukrainian-made missiles. Game. Changer. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0czYkQ1dlN3X25hM3l1WE4xZm1kRUljbVllZHhZYkh2TV9uSDlHVnF3RFVQOW4tTTlWSnpKVGVYdV9KRTRYUUJjQWxqOENjNFIzaTF5bWY1X0plYmpZbkJ4S3FwaEFZRl9XaDhhdUVrMGM3dXFMSkxUNnJIenRJaHptUEkta2IyOUxaN0k5WXotRVA2OExpV0wxRTl4QQ?oc=5",
+        "hook": "How did the global rules just completely collapse in 2026? \n\nDeadlock, denial, and a total dismantling of international law. You need",
         "strict_photo": true,
-        "prepared_at": "2026-12-28T10:22:47.427145+00:00"
-      }
-    ],
-    "bbk177944": [
-      {
-        "topic": "war news",
-        "headline": "In Yemen, an Ancient Port City Girds for War - The New York Times",
-        "photo_url": "https://pixabay.com/get/g8b16fb9ea8648e2353b50f4bd6f4dcc8e320bd6960547ef1bbb116a2cdf0a00074b17d0361dc1db860b1e438acdddba4b72318a7f8cd5d4a3dbcfff14605386d_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "historical, ruins, ancient, wall, city, history, old, archaeological, nature, caliper, novel, culture, heritage, greek, marble, hellenistic, beauty, travel, stone, rock, building, structure, past, antalya, turkey, summer",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5",
-        "hook": "History is literally about to become a battleground. An ancient port city in Yemen is bracing for war right now, and the stakes",
-        "strict_photo": true,
-        "prepared_at": "2026-12-28T10:26:47.813971+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026 - Bloomberg.com",
-        "photo_url": "https://savechangeworld.com/wp-content/uploads/2026/01/Wild-Rally-Comes-to-Abrupt-Halt.png",
-        "photo_source": "bing-images",
-        "photo_alt": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026 - Bloomberg.com",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?oc=5",
-        "hook": "A legendary wunderkind crash, a mind-blowing 1,000% coup, and the absolute wildest trades of 2026 just dropped. You won't believe number 4. 🤯📈",
-        "strict_photo": true,
-        "prepared_at": "2026-12-28T10:30:05.603641+00:00"
+        "prepared_at": "2026-12-28T21:02:19.158918+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats - CNBC",
-        "photo_url": "https://www.defensepriorities.org/wp-content/uploads/2026/12/Havana-Cuba-2048x1440.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Cuba",
+        "headline": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian",
+        "photo_url": "https://pixabay.com/get/g1959f6b9ea885934f571422b142c411a23c00401c524687046d8fec7e53803532f2ac7cf321cef7d201d4e4f8856228b132e33ef29fefb211456c5af516eeb65_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "classic-car, vintage-car, convertible, red, automobile, retro, oldtimer, road, dirt-road, parked, countryside, tropical, palm, tree, cloudy, landscape, transportation, chrome, travel, cuba",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eNIBtgFBVV95cUxOaFdjMjZlWWtmYVRSQjY2RWM3WElraXRhU2U0V1h6UmVSbmt0US1PbUpQUU1FcTBidFh5V1U0dFJxYllxbzd5MkNfVkw3Szg4Zk1zR0dCV2RBenRyTGFINmpXV1lDQzU4cF9DVVMydzBfcG9ISTdhdmRvdnVBZk9kZ2V2MmZDeEJ3azBnLWlvLXBKTGtrVE9EcmN3Q1l0LWNRUmVoYVY2b0p5WjMxYVljQmQ2Z2JPUQ?oc=5",
-        "hook": "Wait, are we actually marching toward a war with Cuba?! Lawmakers are totally freaking out as Trump ramps up the threats. This is insane.",
+        "article_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xM2xxbkhxQk5vcEFBSW5MMDkzZnJmUVZjdS1pcXNkRTFVVXZISUE4dVhfa1pNUFQyRUtXVTZqREFBbS1HWWU0T1NTNTBTUVd6WGZQa20tSGdGMUhLSTFreFdVUU1UTjlUeFlLdlZuV1VaeXRxOE1J?oc=5",
+        "hook": "Trump’s Cuba policy is a total disaster in the making. Impulsive, reckless, and completely ill-conceived. \n\nYou need to read this breakdown right now:",
         "strict_photo": true,
-        "prepared_at": "2026-12-28T10:24:30.733433+00:00"
+        "prepared_at": "2026-12-28T21:03:57.151178+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Sudan accuses Ethiopia of civil war involvment, threatening regional stability - NPR",
-        "photo_url": "https://cdn.britannica.com/97/4497-050-E4A9064F/Sudan-boundaries-map-cities-locator.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Sudan accuses Ethiopia of civil war involvment, threatening regional stability - NPR",
+        "headline": "Palestinians react as Gaza’s Health Ministry says death toll from Israel-Hamas war reaches 75,000 - AP News",
+        "photo_url": "https://pixabay.com/get/gff3b7f706356312b88f6a8850fc3c2d40580d7a0172c5c6c269267d8aae040cb82ffedf120c6886ebb9628353852398f5f1013e845d00c9a3e21519b1642d3a2_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "woman, headscarf, keffiyeh, flag, palestinian, palestine, gaza, protest, demonstration, solidarity, war, conflict, smoke, dark, resistance, activism, crisis, portrait, symbol, political",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb21ESGlpSG4wcGNUUFdSZGhhajB3alhWT0Qwa3JPNlU3ZElrUk15WXBVZVZxbkRTWHBWc2NGOVR4WXlxUTZqRGF0UkpUMFV0OGV2QVlNSHVsRm9ZTzJXMEtsUldoNVhmNEQxYmI0V1JZakpEWFpYZTk0R0Jjbmw1dEFZcnBmSDNCV0t3R3ZILUdXM1lYeTc1TXhaQURiNjVUYUs0UFFlUWlPSFFDWUFOTlR2cTZKaUtBRmxVNGYtOA?oc=5",
-        "hook": "Sudan just accused Ethiopia of directly meddling in its civil war. This could blow the entire region wide open. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOXzc0ZW5PclgtRXdsNlpza0x1Nml2U19LM3JONTRRUmh3dl9zTi1IT2swdkUyMmhoWlFFTHVxZkZWMk1ZdDdSMFZiY0JqdWtPOUZEUUszRVlFWGM0eTlhcXRZQm03R1c1dGRMdkZkRjYwRjZCNU5GYjNjbnhFSVJFYzZhM1RXWkxHc1I0aDBEdURZRC1GSDR4cWF5UEoybFBFek5MdnFFaUJ2b0hzVnNBYVNMTDJ0bkhRSDB2VW9TY1FibURvQXRZU3VfWnFkSHFUUTZYRXlDbW5JcnFnVTk1MjJzbDFoMjVm?oc=5",
+        "hook": "75,000 lives lost. The devastating death toll in Gaza has just hit a grim new milestone according to the Health Ministry. Here is how people on the ground are reacting right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-28T10:25:50.203833+00:00"
+        "prepared_at": "2026-12-28T21:06:02.143491+00:00"
       }
     ]
   },
   "photo_sources": {
-    "og_image": {
-      "success": 25,
-      "failures": 58,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-28T09:31:03.640670+00:00",
-      "last_check": "2026-12-28T09:31:03.640685+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "pixabay": {
-      "success": 5409,
-      "failures": 364,
+      "success": 5424,
+      "failures": 365,
       "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-28T10:26:48.576481+00:00",
-      "last_check": "2026-12-28T10:26:48.576488+00:00",
+      "last_success": "2026-12-28T21:03:58.875383+00:00",
+      "last_check": "2026-12-28T21:03:58.875399+00:00",
       "disabled_until": "",
       "status": "up"
     },
     "article_images": {
       "success": 25,
-      "failures": 1432,
-      "consecutive": 6,
+      "failures": 1436,
+      "consecutive": 10,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-28T09:31:03.715639+00:00",
-      "last_check": "2026-12-28T10:26:48.349242+00:00",
+      "last_check": "2026-12-28T21:03:58.187970+00:00",
       "disabled_until": "2026-12-29T10:22:50.264958+00:00",
       "status": "down"
+    },
+    "bing": {
+      "success": 5005,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-28T21:03:59.159387+00:00",
+      "last_check": "2026-12-28T21:03:59.159405+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "pexels": {
       "success": 0,
@@ -834,6 +804,16 @@
       "disabled_until": "",
       "status": "not_configured"
     },
+    "og_image": {
+      "success": 25,
+      "failures": 58,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-28T09:31:03.640670+00:00",
+      "last_check": "2026-12-28T09:31:03.640685+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -844,15 +824,15 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "bing": {
-      "success": 4989,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-28T10:26:48.811152+00:00",
-      "last_check": "2026-12-28T10:26:48.811158+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "wikimedia": {
+      "success": 81,
+      "failures": 107,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-27T14:03:36.367118+00:00",
+      "last_check": "2026-12-28T20:56:25.356472+00:00",
+      "disabled_until": "2026-12-29T20:56:25.356488+00:00",
+      "status": "disabled"
     },
     "openverse": {
       "success": 2809,
@@ -864,23 +844,13 @@
       "disabled_until": "2026-12-29T10:25:54.571601+00:00",
       "status": "disabled"
     },
-    "wikimedia": {
-      "success": 81,
-      "failures": 104,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-27T14:03:36.367118+00:00",
-      "last_check": "2026-12-28T09:31:01.709783+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "google_images": {
-      "success": 4990,
+      "success": 5006,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-28T10:26:48.681918+00:00",
-      "last_check": "2026-12-28T10:26:48.681925+00:00",
+      "last_success": "2026-12-28T21:03:59.000118+00:00",
+      "last_check": "2026-12-28T21:03:59.000133+00:00",
       "disabled_until": "",
       "status": "up"
     }
