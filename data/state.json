@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1195,
-  "last_run": "2026-12-29T17:52:17.134250+00:00",
+  "runs": 1196,
+  "last_run": "2026-12-29T19:10:36.141745+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -316,11 +316,11 @@
       "last_run": "2026-12-03T03:09:19.986652+00:00"
     },
     "Marko XD": {
-      "success": 28,
+      "success": 29,
       "fail": 430,
-      "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-29T11:50:02.477283+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-29T19:10:47.178369+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 419,
+      "fail": 420,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-29T11:57:55.864286+00:00"
+      "last_run": "2026-12-29T19:12:59.278341+00:00"
     },
     "bbk177944": {
       "success": 65,
-      "fail": 387,
+      "fail": 388,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-29T12:03:41.347898+00:00"
+      "last_run": "2026-12-29T19:17:31.189996+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-29T11:50:02.477286+00:00",
+    "Marko XD": "2026-12-29T19:10:47.178372+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-29T11:57:55.864288+00:00",
-    "bbk177944": "2026-12-29T12:03:41.347903+00:00"
+    "Ethan Mendoza": "2026-12-29T19:12:59.278345+00:00",
+    "bbk177944": "2026-12-29T19:17:31.189999+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-29",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-29",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-29",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-29T17:52:17.135430+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-29T19:10:36.143018+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,12 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 11,
-      "next_retry": ""
-    },
-    "Marko XD": {
-      "fails": 6,
+      "fails": 12,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 2,
-      "next_retry": "2026-12-29T12:33:41.346910+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -714,135 +710,79 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
-      {
-        "topic": "war news",
-        "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC",
-        "photo_url": "https://pixabay.com/get/g6246d540bfdc8387f6e1a4ca4ccf41ed3cddfc96dc22911c000d3db6c00074eec43351ff984571e2a0be6f2019bb3eb5f6425ddbe06a056c1c26302f7f925607_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "Hormuz-Island, Iran, Hormozgan, Persian-Gulf, coastline, shoreline, beach, sea, turquoise-water, colorful, dome, architecture, village, resort, sustainable-architecture, desert, arid-landscape, travel, tourism, coastal-settlement",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
-        "hook": "WHOA. Trump just claimed the US has \"total control\" of the Strait of Hormuz—right as Iran publicly blasts Washington's talk-game. This is escalating FAST.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-29T11:52:37.258016+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
-        "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-        "hook": "Four dead and total blackouts. Right as a ceasefire was supposedly on the table, Russia just launched a devastating new wave of strikes on Ukraine. Unbelievable.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-29T11:57:53.666097+00:00"
-      }
-    ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’ - The Guardian",
-        "photo_url": "https://bloximages.newyork1.vip.townnews.com/dailycorinthian.com/content/tncms/assets/v3/editorial/6/ee/6eed4dd1-585d-5968-9efc-0ccbf7050e73/6b32846a0492d.image.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Putin",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1V6NnVQWVlUeWhDOFNDMlh0bFFmcHJObWVGU2dHVE81TUlwdVg0a2NTcWxTOU1zYmN0bThiZGRyc2VTTHZVQkplUUdvVjE0R1ZFbkdQLW5FWXloTnFpeC1PWnpwZXpjM1R3akpqWFg3Q3djd0Flc2tadEE1RlFBQm9zdHhsZVZtNjBRR0JYS29DM3RJdFlUcGttczdCbzNxek9WR2t3?oc=5",
-        "hook": "Wait, WHAT?! Putin just admitted a Russian missile actually crossed into Finland—calling it an \"unintentional incident.\" 😳",
-        "strict_photo": true,
-        "prepared_at": "2026-12-29T12:00:10.089417+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
-        "photo_url": "https://cdn.enjoytravel.com/img/travel-news/saint-basils-cathedral.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
-        "hook": "Zelenskyy just confirmed it: Ukraine hit a target inside Russia using 100% Ukrainian-made missiles. A massive turning point in the war. 🤯",
-        "strict_photo": true,
-        "prepared_at": "2026-12-29T12:03:37.768523+00:00"
-      }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
         "headline": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want - The Guardian",
-        "photo_url": "https://s.yimg.com/lo/mysterio/api/d45e4ae3683befa3dac7a0e11ec8429b3d6a7066ed086f6a79a85fbb0b7a7f9f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https://media.zenfs.com/en/dallas_express_media_articles_743/a55e242636949ecadaf1b8f4aa49990e.jpg",
+        "photo_url": "https://img.newslocker.com/v2/4164aec5acb906abbd3325d4e3d74509/372246610_725.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+        "photo_alt": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want - The Guardian",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5",
-        "hook": "Trump wanted out of endless wars, so why is Cuba suddenly screaming 2003 all over again? This is wild.",
+        "hook": "Even when voters say NO, the outgoing Trump admin is charging ahead. Cuba proves it's their ultimate hallmark. Wild stuff:",
         "strict_photo": true,
-        "prepared_at": "2026-12-29T11:45:46.766497+00:00"
+        "prepared_at": "2026-12-29T19:15:20.457261+00:00"
       },
+      {
+        "topic": "war news",
+        "headline": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News",
+        "photo_url": "https://assets1.cbsnewsstatic.com/hub/i/2025/05/20/2a30d83a-0766-4eeb-9ecd-547399c2bb40/cbsn-fusion-more-details-on-russia-ukraine-ceasefire-talks-impact-of-trumps-phone-calls-thumbnail.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+        "hook": "More POW swaps are happening right now, but Kyiv is sounding the alarm—a massive missile strike could hit before any ceasefire. Things are escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-29T19:17:25.787347+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
       {
         "topic": "war news",
         "headline": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit - Al Jazeera",
-        "photo_url": "https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg",
+        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2026/04/INTERACTIVE-SHIPS-STUCK-IN-THE-HORMUZ-APRIL-14-2026-1776163401.png?resize=1200%2C630",
         "photo_source": "bing-images",
         "photo_alt": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit - Al Jazeera",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVPaDFGNjM4c2lQVnVNQlFtZ1Y3WVJMTnNTTWxMZEhPaUg1NHAyeERZREFiUmJtQzYxSWgtWjZDMXpTeVRGZmZNWUpSRWVDcGoxYk1Zb0dqRnV1RlM4MmhQZGROWmpuVW1mMkVXQjl1R2xhY1YwVEVKR0NBeEo3UGs3NGJYWWtIV2pWQ3VfUDZibkR0aVJFS2w3UDVnay1jbTlFRGVlS09GMEZpQ0hrRGRXbjZZTWtCckt4YdIBwgFBVV95cUxOX1QtR3NKY2JmMjRna0lMTUhYLUVlN2h6WVdKSEJZR3Q3Z1JoN3NCamxqZVNqSlpxS3VJeG1pcTVTZHBZWklWb2pmNDE1UzNnU0oxeXBmYVlpdE5yMVgwUnJCRGkzcTZVOXBkbHBVR1B5cUdtYXhOMmFFQndvODZrTE1uV0RDMFlTZWVsa0pQc0VLNTd0M1NBMTRkYjd5ZXVWX2h1VjkyUkpUQmZEak1pZ0hZd2c2aXVKYjBMVnF0b2tKUQ?oc=5",
-        "hook": "🚨 THIS IS HUGE. Iran just called the US a direct threat to global peace as ships take hits in the Strait of Hormuz. Everything is escalating RIGHT NOW.",
+        "hook": "Iran just labeled the US a global threat as ships take hits in the Strait of Hormuz. This is escalating fast.",
         "strict_photo": true,
-        "prepared_at": "2026-12-29T11:50:00.404146+00:00"
+        "prepared_at": "2026-12-29T19:11:44.144798+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "The Iran war tested crypto. Here's how Dubai and bitcoin fared - CNBC",
+        "photo_url": "https://s3-ap-southeast-2.amazonaws.com/www.cryptoknowmics.com/crypto/wp-content/uploads/2026/04/ChatGPT-Image-Apr-14-2026-12_22_53-PM-1.png",
+        "photo_source": "bing-images",
+        "photo_alt": "The Iran war tested crypto. Here's how Dubai and bitcoin fared - CNBC",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TNE9FTWRUMUJIcDB5dkxaTWFkTVg2WEhXTmVUOC1FSUdoRlJOUGNmYUlwSXEzRGk1dWtzbGJzVGN4MGx4bHpGbHlCUHhnV1hWUzlmUEtyVXZmVUxyLTZKcmIwbjMtYU9MSlBkNHQ1YThmcEl40gF6QVVfeXFMUEtWRXRTNjBGRGZHNEdKSS1qN3FZUzdiNjVxMFBEMkhfU3dSZ3htY1U5T2ZOVnJ6VHdKOVZaX01oSlRhRUpDY0dacmVnQ0FtWnBnd1c2aXFjbDZzQ1FZNmxHekc1WjU1OVROd2dyU095VFN5UHZYMkZQN3c?oc=5",
+        "hook": "When the Iran conflict rattled markets, crypto was put to the ultimate stress test. \n\nHere is how Dubai and Bitcoin actually survived it. Wild.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-29T19:12:53.899824+00:00"
       }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 5059,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-29T12:01:47.051426+00:00",
-      "last_check": "2026-12-29T12:01:47.051440+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "google_images": {
-      "success": 5060,
+      "success": 5064,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
-      "last_success": "2026-12-29T12:01:46.828231+00:00",
-      "last_check": "2026-12-29T12:01:46.828238+00:00",
+      "last_success": "2026-12-29T19:15:21.821705+00:00",
+      "last_check": "2026-12-29T19:15:21.821718+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "pixabay": {
-      "success": 5480,
-      "failures": 372,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-29T12:01:46.687328+00:00",
-      "last_check": "2026-12-29T12:01:46.687343+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+    "openverse": {
+      "success": 2820,
+      "failures": 73,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-29T11:52:40.227566+00:00",
+      "last_check": "2026-12-29T11:52:42.635314+00:00",
+      "disabled_until": "2026-12-30T11:52:42.635321+00:00",
+      "status": "disabled"
     },
     "og_image": {
       "success": 26,
@@ -854,16 +794,6 @@
       "disabled_until": "",
       "status": "up"
     },
-    "article_images": {
-      "success": 26,
-      "failures": 1451,
-      "consecutive": 8,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-29T09:15:58.771362+00:00",
-      "last_check": "2026-12-29T12:00:11.271404+00:00",
-      "disabled_until": "2026-12-30T11:50:03.645980+00:00",
-      "status": "down"
-    },
     "wikimedia": {
       "success": 81,
       "failures": 108,
@@ -874,15 +804,55 @@
       "disabled_until": "2026-12-29T20:56:25.356488+00:00",
       "status": "down"
     },
-    "openverse": {
-      "success": 2820,
-      "failures": 73,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-29T11:52:40.227566+00:00",
-      "last_check": "2026-12-29T11:52:42.635314+00:00",
-      "disabled_until": "2026-12-30T11:52:42.635321+00:00",
-      "status": "disabled"
+    "pixabay": {
+      "success": 5483,
+      "failures": 373,
+      "consecutive": 1,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-29T19:13:00.540905+00:00",
+      "last_check": "2026-12-29T19:15:21.632010+00:00",
+      "disabled_until": "",
+      "status": "down"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "bing": {
+      "success": 5063,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-29T19:15:22.279444+00:00",
+      "last_check": "2026-12-29T19:15:22.279462+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "article_images": {
+      "success": 26,
+      "failures": 1455,
+      "consecutive": 12,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-29T09:15:58.771362+00:00",
+      "last_check": "2026-12-29T19:15:21.464835+00:00",
+      "disabled_until": "2026-12-30T11:50:03.645980+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
