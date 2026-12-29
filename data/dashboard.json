@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:55:36.754064+00:00",
+  "generated_at": "2026-12-29T09:16:00.119559+00:00",
   "last_run": "2026-12-29T03:32:07.036776+00:00",
   "runs": 1192,
   "stats": {
@@ -103,18 +103,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-29T10:08:07.609810+06:00",
-        "2026-12-29T10:23:07.609810+06:00",
-        "2026-12-29T10:38:07.609810+06:00",
-        "2026-12-29T10:53:07.609810+06:00",
-        "2026-12-29T11:08:07.609810+06:00"
+        "2026-12-29T15:23:07.609810+06:00",
+        "2026-12-29T15:38:07.609810+06:00",
+        "2026-12-29T15:53:07.609810+06:00",
+        "2026-12-29T16:08:07.609810+06:00",
+        "2026-12-29T16:23:07.609810+06:00"
       ],
       "next_post_times": [
-        "2026-12-29T09:56:00+06:00",
-        "2026-12-29T11:51:00+06:00",
-        "2026-12-29T14:07:00+06:00",
         "2026-12-29T16:02:00+06:00",
-        "2026-12-29T17:57:00+06:00"
+        "2026-12-29T17:57:00+06:00",
+        "2026-12-29T19:52:00+06:00",
+        "2026-12-29T21:57:00+06:00",
+        "2026-12-29T23:51:00+06:00"
       ],
       "success": 28,
       "fail": 429,
@@ -175,18 +175,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-29T09:59:53.581811+06:00",
-        "2026-12-29T10:14:53.581811+06:00",
-        "2026-12-29T10:29:53.581811+06:00",
-        "2026-12-29T10:44:53.581811+06:00",
-        "2026-12-29T10:59:53.581811+06:00"
+        "2026-12-29T15:29:53.581811+06:00",
+        "2026-12-29T15:44:53.581811+06:00",
+        "2026-12-29T15:59:53.581811+06:00",
+        "2026-12-29T16:14:53.581811+06:00",
+        "2026-12-29T16:29:53.581811+06:00"
       ],
       "next_post_times": [
-        "2026-12-29T09:58:00+06:00",
-        "2026-12-29T11:53:00+06:00",
-        "2026-12-29T14:09:00+06:00",
         "2026-12-29T16:04:00+06:00",
-        "2026-12-29T17:59:00+06:00"
+        "2026-12-29T17:59:00+06:00",
+        "2026-12-29T20:05:00+06:00",
+        "2026-12-29T22:10:00+06:00",
+        "2026-12-30T00:08:00+06:00"
       ],
       "success": 34,
       "fail": 418,
@@ -247,18 +247,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-29T10:10:36.565423+06:00",
-        "2026-12-29T10:25:36.565423+06:00",
-        "2026-12-29T10:40:36.565423+06:00",
-        "2026-12-29T10:55:36.565423+06:00",
-        "2026-12-29T11:10:36.565423+06:00"
+        "2026-12-29T15:25:36.565423+06:00",
+        "2026-12-29T15:40:36.565423+06:00",
+        "2026-12-29T15:55:36.565423+06:00",
+        "2026-12-29T16:10:36.565423+06:00",
+        "2026-12-29T16:25:36.565423+06:00"
       ],
       "next_post_times": [
-        "2026-12-29T11:44:00+06:00",
         "2026-12-29T16:29:00+06:00",
         "2026-12-29T20:25:00+06:00",
         "2026-12-30T00:14:00+06:00",
-        "2026-12-30T04:10:00+06:00"
+        "2026-12-30T04:10:00+06:00",
+        "2026-12-30T08:06:00+06:00"
       ],
       "success": 65,
       "fail": 386,
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -364,18 +364,18 @@
       "name": "og_image",
       "label": "Article og:image",
       "status": "up",
-      "success": 25,
+      "success": 26,
       "failures": 58,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-28T09:31:03.640670+00:00",
+      "last_success": "2026-12-29T09:15:58.664782+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 5449,
-      "failures": 368,
+      "failures": 369,
       "last_error": "HTTP 400",
       "last_success": "2026-12-29T03:53:27.132640+00:00",
       "disabled_until": ""
@@ -395,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 81,
-      "failures": 107,
+      "failures": 108,
       "last_error": "HTTP 429",
       "last_success": "2026-12-27T14:03:36.367118+00:00",
       "disabled_until": "2026-12-29T20:56:25.356488+00:00"
@@ -403,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 2809,
+      "status": "up",
+      "success": 2810,
       "failures": 70,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-28T10:22:53.120081+00:00",
-      "disabled_until": "2026-12-29T10:25:54.571601+00:00"
+      "last_success": "2026-12-29T09:15:53.045272+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 5030,
+      "success": 5031,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-29T03:52:24.755822+00:00",
+      "last_success": "2026-12-29T09:15:58.349490+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 5031,
+      "success": 5032,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-29T03:52:24.627079+00:00",
+      "last_success": "2026-12-29T09:15:58.217593+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 25,
+      "status": "up",
+      "success": 26,
       "failures": 1443,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-28T09:31:03.715639+00:00",
-      "disabled_until": "2026-12-29T10:22:50.264958+00:00"
+      "last_success": "2026-12-29T09:15:58.771362+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-28T09:31:01.445841+00:00",
+  "photo_sources_checked_at": "2026-12-29T09:15:52.736101+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2026-12-29T03:32:07.038187+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-29T09:16:00.120842+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +473,109 @@
     "open": false
   },
   "trending": [
-    "The Onion Holiday Bowl",
-    "Age yourself with a movie",
     "Jake Tapper's Cuba drone report",
-    "Rubio family's Cuba exile story",
-    "Trump family ties to Cuban cobalt",
-    "Dream video game remakes",
-    "Justice Department withholds Epstein files",
+    "Reported US strike on Cuba worries cruisers",
     "First video game you remember",
     "New Year's Eve welcomes 2027",
-    "Onion Holiday Bowl seat upgrade bit"
+    "J.K. Rowling and the Harry Potter show",
+    "Age yourself with a movie",
+    "Justice Department withholds Epstein files",
+    "Week between the holidays",
+    "Kit Harington on J.K. Rowling",
+    "Rubio family's Cuba exile story"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-29T09:15:59.850810+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-29T09:15:59.849810+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-29T09:15:59.848870+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-29T09:15:59.847854+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-29T09:15:59.846759+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-29T09:15:59.845660+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-29T09:15:59.844578+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-29T09:15:59.843487+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-29T09:15:59.841895+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-29T09:15:59.840267+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-29T09:15:59.403190+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-29T09:15:58.771382+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2026-12-29T09:15:53.045285+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-29T03:55:36.756012+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['The Onion Holiday Bowl', 'Age yourself with a movie', \"Jake Tapper's Cuba drone report\", \"Rubio family's Cuba exile story\", 'Trump family ties to Cuban cobalt']",
+      "created_at": "2026-12-29T03:55:36.750765+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -688,96 +784,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'Secret Air Force study found Iran war exposed US m'): https://m.media-amazon.com/images/I/81OShJcho8L._SL1500_.jpg (page: https://www.amazon.com/Secret-Solid-Anti-Perspirant-Deodorant-Powder/dp/B01KLYEQT0 | Secret Fresh An - only 1 of 14 key entities in the source page)",
       "created_at": "2026-12-29T03:53:26.910622+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Secret Air Force study found Iran war exposed US m'): https://wisconsinexaminer.com/wp-content/uploads/2019/10/MaxPixel.net-Stamp-Informant-Label-Inform-C (page: https://www.bidfta.com/500672/item-detail/41368615 | ‘Shhh! It’s a Secret’ • Wisconsin Examiner - only 1 of 14 key entities in the source page)",
-      "created_at": "2026-12-29T03:53:26.909546+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (watermarked_stock_preview - stock agency in image URL/filename): https://assets.editorial.aetnd.com/uploads/2023/02/top-secret-gettyimages-172698108.jpg?width=3840&h",
-      "created_at": "2026-12-29T03:53:26.908345+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://assets.editorial.aetnd.com/uploads/2023/02/top-secret-gettyimages-172698108.jpg?width=3840&height=1920&crop=3840:1920%2Csmart&quality=75&auto= REJECTED watermarked_stock_preview",
-      "created_at": "2026-12-29T03:53:26.907012+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: bing-images 'Secret Air Force study found Iran war ex' (4 result(s))",
-      "created_at": "2026-12-29T03:53:26.905873+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo search cache hit: google-images 'Secret Air Force study found Iran war ex' (0 result(s))",
-      "created_at": "2026-12-29T03:53:26.904784+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: search HTTP 400 for 'Secret Air Force study found Iran war exposed US military vu'",
-      "created_at": "2026-12-29T03:53:26.902422+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzN (Google News page did not resolve)",
-      "created_at": "2026-12-29T03:53:26.769209+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Secret Air Force study found Iran war exposed US military vu' - rejected (no og:image)",
-      "created_at": "2026-12-29T03:53:26.638778+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZ) - skipping, og:image would be the logo",
-      "created_at": "2026-12-29T03:53:26.632710+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war updates: Trump boasts US in ‘total control’ of Horm' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-29T03:53:26.298169+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "prepared ready post: 'Trump’s war on Cuba is impulsive, ill-conceived and disastro' for card 'bbk177944' (queue now 1)",
-      "created_at": "2026-12-29T03:53:25.481986+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Trump’s war on Cuba is impulsive, ill-conceived and disastro' - ACCEPTED real photo (from pixabay)",
-      "created_at": "2026-12-29T03:52:24.912234+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo category: war news",
-      "created_at": "2026-12-29T03:52:24.911152+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: ACCEPTED relevant photo for 'Trump’s war on Cuba is impulsive, ill-conceived and disastro': https://pixabay.com/get/ge3b3a995279af1dde5354e82ae5b299e84b01f0dca18a26a150fa674609051d1681311fa6a0 (from pixabay, query 'Cuba', page: https://pixabay.com/photos/oldtimer-car-old-car-convertible-1197800/ | classic-car, vintage-car, con - page names the entity (Cuba))",
-      "created_at": "2026-12-29T03:52:24.909988+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=pixabay url=https://pixabay.com/get/ge3b3a995279af1dde5354e82ae5b299e84b01f0dca18a26a150fa674609051d1681311fa6a09ffbb12f582471aa3449eead007d3f0497a3df073c0ea1ccc6 ACCEPTED vision_ok",
-      "created_at": "2026-12-29T03:52:24.908888+00:00",
       "card": ""
     }
   ]

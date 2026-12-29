@@ -1,6 +1,84 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-29T09:15:59.850810+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-29T09:15:59.849810+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-29T09:15:59.848870+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-29T09:15:59.847854+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-29T09:15:59.846759+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-29T09:15:59.845660+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-29T09:15:59.844578+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-29T09:15:59.843487+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-29T09:15:59.841895+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-29T09:15:59.840267+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-29T09:15:59.403190+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-29T09:15:58.771382+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-29T09:15:53.045285+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-29T03:55:36.756012+00:00",
     "card": ""
@@ -2919,84 +2997,6 @@
     "level": "info",
     "message": "vision: budget used (6 checks) - keyword check decides this candidate",
     "created_at": "2026-12-28T21:02:10.105948+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Deadlock, denial and disowning war: how internatio'): https://geekculture.co/wp-content/uploads/2026/02/deadlock-2-1200x675.jpg (page: https://www.gameleap.com/deadlock | Valve Hero-Shooter 'Deadlock' As Popular As 'Overwatch' Despite  - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-28T21:02:10.040084+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Deadlock, denial and disowning war: how internatio'): https://assets-prd.ignimgs.com/2024/08/29/deadlock-1724969546105.jpg (page: https://geekculture.co/valve-shooter-deadlock-as-popular-as-overwatch-despite-being-unreleased/ | De - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-28T21:02:10.039386+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Deadlock, denial and disowning war: how internatio'): https://pixabay.com/get/gac2d0ba2a6a6bcb04d37a9d3c6005576d7688a61d9032b28061d3eb095876a11dfa3bf0a1bf (page: https://pixabay.com/photos/dead-end-sign-cul-de-sac-hopeless-1529593/ | dead-end, sign, road-sign, w - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-28T21:02:10.038521+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Deadlock denial disowning'",
-    "created_at": "2026-12-28T21:02:10.035991+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Deadlock denial disowning'",
-    "created_at": "2026-12-28T21:02:09.860514+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Deadlock denial disowning'",
-    "created_at": "2026-12-28T21:02:09.713216+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://static.beebom.com/wp-content/uploads/2024/09/Best-heroes-for-new-players-cover-Deadlock.jpg?",
-    "created_at": "2026-12-28T21:02:09.492329+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://static.beebom.com/wp-content/uploads/2024/09/Best-heroes-for-new-players-cover-Deadlock.jpg?resize=1024%2C614&quality=75&strip=all REJECTED topic_mismatch",
-    "created_at": "2026-12-28T21:02:09.491582+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'Deadlock, denial and disowning war: how internatio' (The photo shows characters from a video game named \"Deadlock,\" whereas the headline refers to international law, war, and geopolitics, making them ent)",
-    "created_at": "2026-12-28T21:02:09.490413+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25569799/p",
-    "created_at": "2026-12-28T21:01:59.848120+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25569799/project8_6WyDg682kY.jpg?quality=90&strip=all&crop=0 REJECTED topic_mismatch",
-    "created_at": "2026-12-28T21:01:59.847260+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'Deadlock, denial and disowning war: how internatio' (. The image is a screenshot of the video game \"Deadlock,\" which is unrelated wordplay on the political stalemate described in the headline.)",
-    "created_at": "2026-12-28T21:01:59.846169+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Deadlock, denial and disowning war: how internatio'): https://geekculture.co/wp-content/uploads/2026/02/deadlock-2-1200x675.jpg (page: https://www.gameleap.com/deadlock | Valve Hero-Shooter 'Deadlock' As Popular As 'Overwatch' Despite  - only 1 of 10 key entities in the source page)",
-    "created_at": "2026-12-28T21:01:52.883809+00:00",
     "card": ""
   }
 ]
