@@ -1,6 +1,84 @@
 [
   {
     "level": "info",
+    "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2026-12-30T09:06:33.983804+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2026-12-30T09:06:33.982646+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2026-12-30T09:06:33.981485+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2026-12-30T09:06:33.980369+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2026-12-30T09:06:33.979233+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse up (ok)",
+    "created_at": "2026-12-30T09:06:33.978059+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2026-12-30T09:06:33.976861+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2026-12-30T09:06:33.975524+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2026-12-30T09:06:33.974040+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2026-12-30T09:06:33.972006+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-30T09:06:33.414690+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2026-12-30T09:06:32.986739+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+    "created_at": "2026-12-30T09:06:32.403755+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2026-12-30T07:57:41.006039+00:00",
     "card": ""
@@ -2919,84 +2997,6 @@
     "level": "info",
     "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g9f521bd6b39166c831b43193aff135dd84afadb6b6fd0a3ff08c47b1330dbec565850324375bbf74ef57f254d04fa6d5ba78d1c6bf34331fe11d6bed9d127 ACCEPTED vision_ok",
     "created_at": "2026-12-30T00:57:42.954493+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: YES - photo matches 'Morocco’s Israel ties face public opposition over ' (\n\nReason: The photo depicts a child and a protester amidst the smoke and fires of the conflict in Gaza, which is the subject of public opposition ment)",
-    "created_at": "2026-12-30T00:57:42.952814+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Gaza'",
-    "created_at": "2026-12-30T00:57:36.970096+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Gaza'",
-    "created_at": "2026-12-30T00:57:36.835497+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Gaza'",
-    "created_at": "2026-12-30T00:57:36.708013+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Morocco’s Israel ties face public opposition over ' - trying entity search 'Gaza'",
-    "created_at": "2026-12-30T00:57:36.629391+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Morocco’s Israel ties face public opposition over '): https://www.tvinsider.com/wp-content/uploads/2026/12/camryn-manheim-2-406x570.jpeg (page: Camryn Manheim Reveals How 110-Pound Weight Loss Changed Her Life ... - page does not name the entity (Israel))",
-    "created_at": "2026-12-30T00:57:36.627790+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Morocco’s Israel ties face public opposition over '): https://pixabay.com/get/g5caf00767ad5e5eb2bcac49f58ac91dedfd3a7cc13ea7cd6fbeed08a3bd254e857447342dff (page: https://pixabay.com/photos/sunset-beach-sea-church-aerial-4490853/ | sunset, beach, sea, church, aer - page does not name the entity (Israel))",
-    "created_at": "2026-12-30T00:57:36.626262+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 1 candidate(s) for 'Israel'",
-    "created_at": "2026-12-30T00:57:36.622602+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Israel'",
-    "created_at": "2026-12-30T00:57:36.501540+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Israel'",
-    "created_at": "2026-12-30T00:57:36.382053+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Morocco’s Israel ties face public opposition over ' - trying entity search 'Israel'",
-    "created_at": "2026-12-30T00:57:36.265390+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Morocco’s Israel ties face public opposition over '): http://www.vidiani.com/maps/maps_of_africa/maps_of_morocco/large_detailed_political_and_administrati (page: https://vismor.blogspot.com/2016/11/moroccan-architecture-in-depth-review.html | Large detailed poli - only 1 of 9 key entities in the source page)",
-    "created_at": "2026-12-30T00:57:36.263756+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Morocco’s Israel ties face public opposition over '): http://www.travelgrove.com/blog/wp-content/uploads/2012/10/country_morocco_6.jpg (page: http://www.vidiani.com/large-detailed-political-and-administrative-map-of-morocco-with-all-cities-ro - only 1 of 9 key entities in the source page)",
-    "created_at": "2026-12-30T00:57:36.261215+00:00",
     "card": ""
   }
 ]

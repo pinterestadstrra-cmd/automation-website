@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:57:41.003670+00:00",
+  "generated_at": "2026-12-30T09:06:34.227858+00:00",
   "last_run": "2026-12-30T07:29:24.905605+00:00",
   "runs": 1200,
   "stats": {
@@ -103,11 +103,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-30T14:07:58.672560+06:00",
-        "2026-12-30T14:22:58.672560+06:00",
-        "2026-12-30T14:37:58.672560+06:00",
-        "2026-12-30T14:52:58.672560+06:00",
-        "2026-12-30T15:07:58.672560+06:00"
+        "2026-12-30T15:07:58.672560+06:00",
+        "2026-12-30T15:22:58.672560+06:00",
+        "2026-12-30T15:37:58.672560+06:00",
+        "2026-12-30T15:52:58.672560+06:00",
+        "2026-12-30T16:07:58.672560+06:00"
       ],
       "next_post_times": [
         "2026-12-30T16:10:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-30T14:01:43.800871+06:00",
-        "2026-12-30T14:16:43.800871+06:00",
-        "2026-12-30T14:31:43.800871+06:00",
-        "2026-12-30T14:46:43.800871+06:00",
-        "2026-12-30T15:01:43.800871+06:00"
+        "2026-12-30T15:16:43.800871+06:00",
+        "2026-12-30T15:31:43.800871+06:00",
+        "2026-12-30T15:46:43.800871+06:00",
+        "2026-12-30T16:01:43.800871+06:00",
+        "2026-12-30T16:16:43.800871+06:00"
       ],
       "next_post_times": [
         "2026-12-30T16:06:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 2,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-30T14:12:40.869976+06:00",
-        "2026-12-30T14:27:40.869976+06:00",
-        "2026-12-30T14:42:40.869976+06:00",
-        "2026-12-30T14:57:40.869976+06:00",
-        "2026-12-30T15:12:40.869976+06:00"
+        "2026-12-30T15:12:40.869976+06:00",
+        "2026-12-30T15:27:40.869976+06:00",
+        "2026-12-30T15:42:40.869976+06:00",
+        "2026-12-30T15:57:40.869976+06:00",
+        "2026-12-30T16:12:40.869976+06:00"
       ],
       "next_post_times": [
         "2026-12-30T15:58:00+06:00",
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -363,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 26,
+      "status": "up",
+      "success": 27,
       "failures": 59,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-29T09:15:58.664782+00:00",
+      "last_success": "2026-12-30T09:06:32.931366+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 5584,
-      "failures": 377,
+      "failures": 378,
       "last_error": "HTTP 400",
       "last_success": "2026-12-30T07:53:54.691075+00:00",
       "disabled_until": ""
@@ -395,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 81,
-      "failures": 111,
+      "failures": 112,
       "last_error": "HTTP 429",
       "last_success": "2026-12-27T14:03:36.367118+00:00",
       "disabled_until": "2026-12-31T00:51:33.207701+00:00"
@@ -403,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 2820,
+      "status": "up",
+      "success": 2821,
       "failures": 73,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-29T11:52:40.227566+00:00",
-      "disabled_until": "2026-12-30T11:52:42.635321+00:00"
+      "last_success": "2026-12-30T09:06:32.403735+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 5137,
+      "success": 5138,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-30T07:53:55.010887+00:00",
+      "last_success": "2026-12-30T09:06:32.651391+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 5138,
+      "success": 5139,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-30T07:53:54.847419+00:00",
+      "last_success": "2026-12-30T09:06:32.526014+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 26,
+      "status": "up",
+      "success": 27,
       "failures": 1476,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-29T09:15:58.771362+00:00",
-      "disabled_until": "2026-12-30T11:50:03.645980+00:00"
+      "last_success": "2026-12-30T09:06:32.986719+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-29T09:15:52.736101+00:00",
+  "photo_sources_checked_at": "2026-12-30T09:06:31.560011+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2026-12-30T07:29:24.907353+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-30T09:06:34.229183+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +473,109 @@
     "open": false
   },
   "trending": [
-    "Fetterman named to Foreign Relations Committee",
-    "Rubio's hostile nations weapons remark",
-    "Rubio outlines Cuba endgame",
-    "Ukrainian missiles hit Bryansk plant",
     "Meta defends Alexandr Wang's leaked remarks",
+    "Fetterman named to Foreign Relations Committee",
     "One TV show for four days",
+    "Rubio outlines Cuba endgame",
+    "Boreen daily trivia game",
+    "Ukrainian missiles hit Bryansk plant",
+    "Rubio's hostile nations weapons remark",
     "Pacific storm hits the West",
-    "Neurotype test results",
     "Gemini model code breach",
-    "Age yourself with a movie"
+    "Neurotype test results"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=down, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-30T09:06:33.983804+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-30T09:06:33.982646+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-30T09:06:33.981485+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-30T09:06:33.980369+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-30T09:06:33.979233+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-30T09:06:33.978059+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-30T09:06:33.976861+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-30T09:06:33.975524+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-30T09:06:33.974040+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-30T09:06:33.972006+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-30T09:06:33.414690+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-30T09:06:32.986739+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2026-12-30T09:06:32.403755+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-30T07:57:41.006039+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Fetterman named to Foreign Relations Committee', \"Rubio's hostile nations weapons remark\", 'Rubio outlines Cuba endgame', 'Ukrainian missiles hit Bryansk plant', \"Meta defends Alexandr Wang's leaked remarks\"]",
+      "created_at": "2026-12-30T07:57:40.999975+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -688,96 +784,6 @@
       "level": "info",
       "message": "photo candidate: 'In Russia, U.S. strikes on Cuba quickly become talking point' - skipped (already prepared in the ready queue)",
       "created_at": "2026-12-30T07:53:53.147549+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Cuba shows war is lame duck Trump’s hallmark – despite what ' - skipped (already prepared in the ready queue)",
-      "created_at": "2026-12-30T07:53:53.145694+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "promo: story 1/12 tried: 'Iran war updates: Araghchi says US a ‘significant’ threat to' - no usable photo, trying the next story",
-      "created_at": "2026-12-30T07:53:53.144000+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo candidate: 'Iran war updates: Araghchi says US a ‘significant’ threat to' - rejected (no real photo found for this story)",
-      "created_at": "2026-12-30T07:53:53.142576+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: no real photo found for 'Iran war updates: Araghchi says US a ‘significant’ threat to global peace - Al Jazeera' (0 download(s) tried)",
-      "created_at": "2026-12-30T07:53:53.141064+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war updates: Araghchi says US a ‘significant’'): https://media.minutouno.com/p/e709cbe3998250d1bdf8294be964c792/adjuntos/150/imagenes/041/610/0041610 (page: https://en.cscec.com/CompanyNews/CorporateNews/202212/3604556.html | FÚTBOL LIBRE por celular: cómo  - page does not name the entity (Jazeera))",
-      "created_at": "2026-12-30T07:53:53.138944+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war updates: Araghchi says US a ‘significant’'): https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/PEACE-STADIUM-Connected-by-SoftBank_6-Oct- (page: https://www.minutouno.com/deportes/futbol-libre-celular-como-ver-vivo-fluminense-vs-borussia-dortmun - page does not name the entity (Jazeera))",
-      "created_at": "2026-12-30T07:53:53.136841+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war updates: Araghchi says US a ‘significant’'): https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Nu_Stadium_2026.jpg/960px-Nu_Stadium_2026. (page: https://es.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank | Nu Stadium - Wikipedia, la encic - page does not name the entity (Jazeera))",
-      "created_at": "2026-12-30T07:53:53.135148+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war updates: Araghchi says US a ‘significant’'): https://smrtproxy.com/wp-content/uploads/2024/01/football-stadium-3952062_1280.jpg (page: https://es.wikipedia.org/wiki/Nu_Stadium | Futbol Libre - Smrtproxy - page does not name the entity (Jazeera))",
-      "created_at": "2026-12-30T07:53:53.133574+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Jazeera'",
-      "created_at": "2026-12-30T07:53:53.130812+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Jazeera'",
-      "created_at": "2026-12-30T07:53:52.839880+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 0 result(s) for 'Jazeera'",
-      "created_at": "2026-12-30T07:53:52.644906+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: topical search found nothing for 'Iran war updates: Araghchi says US a ‘significant’' - trying entity search 'Jazeera'",
-      "created_at": "2026-12-30T07:53:52.261662+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Iran war updates: Araghchi says US a ‘significant’'): https://gdeb.com/news/images/20210605/Hartford_Arrivalsm.jpg (page: General Dynamics Electric Boat - page does not name the entity (Araghchi))",
-      "created_at": "2026-12-30T07:53:52.260418+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'Araghchi'",
-      "created_at": "2026-12-30T07:53:52.257960+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Araghchi'",
-      "created_at": "2026-12-30T07:53:52.078083+00:00",
       "card": ""
     }
   ]
