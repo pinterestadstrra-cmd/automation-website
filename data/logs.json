@@ -1,6 +1,1620 @@
 [
   {
     "level": "info",
+    "message": "worker run finished",
+    "created_at": "2026-12-31T09:41:37.360544+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "trending (bluesky): ['Travel plans for 2027', 'What book are you currently reading?', 'Russia strikes Ukraine before truce', 'Rising US-Cuba tensions', 'Personal 2026 year in review']",
+    "created_at": "2026-12-31T09:41:37.346959+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
+    "created_at": "2026-12-31T09:41:37.195987+00:00",
+    "card": "bbk177944"
+  },
+  {
+    "level": "info",
+    "message": "card 'bbk177944': retries exhausted (2) - waiting for the normal interval",
+    "created_at": "2026-12-31T09:41:37.195024+00:00",
+    "card": "bbk177944"
+  },
+  {
+    "level": "warning",
+    "message": "card 'bbk177944': Bluesky account bbk177944.bsky.social looks blocked/suspended - login refused",
+    "created_at": "2026-12-31T09:41:37.194030+00:00",
+    "card": "bbk177944"
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:41:37.192628+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepare_bsky_image: published 1778x1000 (ratio 1.78) - unchanged",
+    "created_at": "2026-12-31T09:41:37.074933+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepare_bsky_image: original 1778x1000 (ratio 1.78) - kept, no crop",
+    "created_at": "2026-12-31T09:41:37.073726+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'bbk177944': posted from ready queue - 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:41:37.057392+00:00",
+    "card": "bbk177944"
+  },
+  {
+    "level": "info",
+    "message": "card 'bbk177944': settings type=bluesky_post posts/day=6 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=30m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+    "created_at": "2026-12-31T09:41:36.963296+00:00",
+    "card": "bbk177944"
+  },
+  {
+    "level": "info",
+    "message": "card 'bbk177944': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
+    "created_at": "2026-12-31T09:41:36.947877+00:00",
+    "card": "bbk177944"
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:41:36.946450+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:41:36.628385+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for bbk177944.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:41:36.528588+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'bbk177944': settings type=bluesky_post posts/day=6 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=30m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+    "created_at": "2026-12-31T09:41:34.249472+00:00",
+    "card": "bbk177944"
+  },
+  {
+    "level": "info",
+    "message": "prepared ready post: 'Ukraine war briefing: New Year truce begins after prisoner e' for card 'bbk177944' (queue now 2)",
+    "created_at": "2026-12-31T09:41:34.247996+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Ukraine war briefing: New Year truce begins after prisoner e' - ACCEPTED real photo (from pixabay)",
+    "created_at": "2026-12-31T09:40:28.528630+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "promo category: war news",
+    "created_at": "2026-12-31T09:40:28.527659+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: ACCEPTED relevant photo for 'Ukraine war briefing: New Year truce begins after prisoner e': https://pixabay.com/get/gafaa584eaa4e21879d7a1912d48bf3f5a0e93edbe0c9e02b7f1be42de9f524261940b79c423 (from pixabay, query 'Ukraine war briefing Year truce', page: https://pixabay.com/photos/flag-ukraine-war-peace-soldier-7036018/ | ukraine, flag, soldier, war, mi - matches 2 key entities (ukraine, war))",
+    "created_at": "2026-12-31T09:40:28.526679+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/gafaa584eaa4e21879d7a1912d48bf3f5a0e93edbe0c9e02b7f1be42de9f524261940b79c423ef7a756f64e5439d549f7d6317a36b812f4a5126a91427fd98 ACCEPTED vision_ok",
+    "created_at": "2026-12-31T09:40:28.525313+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: YES - photo matches 'Ukraine war briefing: New Year truce begins after ' (\n\nReason: The image portrays a Ukrainian soldier in combat gear superimposed on the Ukrainian flag, which visually aligns with the context of the Ukra)",
+    "created_at": "2026-12-31T09:40:28.447317+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing Year truce'",
+    "created_at": "2026-12-31T09:38:54.545584+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Ukraine war briefing Year truce'",
+    "created_at": "2026-12-31T09:38:54.386553+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Ukraine war briefing Year truce'",
+    "created_at": "2026-12-31T09:38:54.250530+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.istockphoto.com)): https://www.worldatlas.com/r/w1200-h701-c1200x701/upload/0e/90/a0/shutterstock-796737793.jpg",
+    "created_at": "2026-12-31T09:38:54.036245+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://www.worldatlas.com/r/w1200-h701-c1200x701/upload/0e/90/a0/shutterstock-796737793.jpg REJECTED watermarked_stock_preview",
+    "created_at": "2026-12-31T09:38:54.035188+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Ukraine war briefing: New Year truce begins after '): https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg (page: https://www.worldatlas.com/articles/the-most-breathtaking-landscapes-of-ukraine.html | Ukraine - Reg - only 1 of 11 key entities in the source page)",
+    "created_at": "2026-12-31T09:38:54.034174+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (duplicate_photo - already posted): https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg",
+    "created_at": "2026-12-31T09:38:54.033026+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg REJECTED duplicate_photo",
+    "created_at": "2026-12-31T09:38:54.031973+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Ukraine war briefing: New Year truce begins after '): https://cdn.britannica.com/15/4815-050-F533DB64/Ukraine.jpg (page: https://uesukraine.com/about-ukraine/ | Ukraine - Parliamentary Democracy | Britannica - only 1 of 11 key entities in the source page)",
+    "created_at": "2026-12-31T09:38:54.030842+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: New Year truce begins after prisoner e'",
+    "created_at": "2026-12-31T09:38:54.028419+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: New Year truce begins after prisoner e'",
+    "created_at": "2026-12-31T09:38:53.900310+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'Ukraine war briefing: New Year truce begins after prisoner e'",
+    "created_at": "2026-12-31T09:38:53.779345+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.istockphoto.com)): https://www.worldatlas.com/r/w1200-h701-c1200x701/upload/0e/90/a0/shutterstock-796737793.jpg",
+    "created_at": "2026-12-31T09:38:53.670385+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://www.worldatlas.com/r/w1200-h701-c1200x701/upload/0e/90/a0/shutterstock-796737793.jpg REJECTED watermarked_stock_preview",
+    "created_at": "2026-12-31T09:38:53.669371+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Ukraine war briefing: New Year truce begins after '): https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg (page: https://www.worldatlas.com/articles/the-most-breathtaking-landscapes-of-ukraine.html | Ukraine - Reg - only 1 of 11 key entities in the source page)",
+    "created_at": "2026-12-31T09:38:53.668259+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (duplicate_photo - already posted): https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg",
+    "created_at": "2026-12-31T09:38:53.667106+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg REJECTED duplicate_photo",
+    "created_at": "2026-12-31T09:38:53.666140+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Ukraine war briefing: New Year truce begins after '): https://cdn.britannica.com/15/4815-050-F533DB64/Ukraine.jpg (page: https://uesukraine.com/about-ukraine/ | Ukraine - Parliamentary Democracy | Britannica - only 1 of 11 key entities in the source page)",
+    "created_at": "2026-12-31T09:38:53.664927+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Ukraine war briefing: New Year truce begins after prisoner e'",
+    "created_at": "2026-12-31T09:38:53.662534+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Ukraine war briefing: New Year truce begins after prisoner e'",
+    "created_at": "2026-12-31T09:38:53.519519+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: search HTTP 429 for 'Ukraine war briefing: New Year truce begins after prisoner e'",
+    "created_at": "2026-12-31T09:38:53.396592+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE DISABLED: openverse - 3 consecutive failures (HTTP 429) - auto-retry after 2027-01-01T09:38:53.395255+00:00",
+    "created_at": "2026-12-31T09:38:53.395265+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'Ukraine war briefing: New Year truce begins after prisoner e'",
+    "created_at": "2026-12-31T09:38:53.284350+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMimwFBVV95cUxON2xUeVZQYU5IRXBBUHNFR1FZTm8xM0dHOTVUWWRfZ1RYalp (Google News page did not resolve)",
+    "created_at": "2026-12-31T09:38:53.144548+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Ukraine war briefing: New Year truce begins after prisoner e' - rejected (no og:image)",
+    "created_at": "2026-12-31T09:38:53.002045+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMimwFBVV95cUxON2xUeVZQYU5IRXBBUHNFR1FZTm8xM0dHOTVUWWRfZ1RYalpfOVJVeVVYZnBoeG5VMGt) - skipping, og:image would be the logo",
+    "created_at": "2026-12-31T09:38:52.999520+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Russia-Ukraine ceasefire begins after deadly attacks, prison' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:38:52.685176+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:38:52.683835+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped ' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:38:52.682508+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Araghchi says Iran ‘more ready than ever’ for war as Trump w' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:38:52.680849+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepared ready post: 'Russia-Ukraine ceasefire begins after deadly attacks, prison' for card 'bbk177944' (queue now 1)",
+    "created_at": "2026-12-31T09:38:52.115541+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Russia-Ukraine ceasefire begins after deadly attacks, prison' - ACCEPTED real photo (from bing-images)",
+    "created_at": "2026-12-31T09:37:48.025196+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "promo category: war news",
+    "created_at": "2026-12-31T09:37:48.024256+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: ACCEPTED relevant photo for 'Russia-Ukraine ceasefire begins after deadly attacks, prison': https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg (from bing-images, query 'Ukraine', page: https://www.worldatlas.com/articles/the-most-breathtaking-landscapes-of-ukraine.html | Ukraine - Reg - page names the entity (Ukraine))",
+    "created_at": "2026-12-31T09:37:48.023234+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg ACCEPTED vision_ok",
+    "created_at": "2026-12-31T09:37:48.022023+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: YES - photo matches 'Russia-Ukraine ceasefire begins after deadly attac' (. The photo shows the Kyiv Pechersk Lavra in Ukraine, representing the place mentioned in the headline regarding the Russia-Ukraine conflict.)",
+    "created_at": "2026-12-31T09:37:47.740143+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (duplicate_photo - already posted): https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg",
+    "created_at": "2026-12-31T09:36:16.102925+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://uesukraine.com/wp-content/uploads/2016/09/ukraine-city.jpg REJECTED duplicate_photo",
+    "created_at": "2026-12-31T09:36:16.101978+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://cdn.britannica.com/15/4815-050-F533DB64/Ukraine.jpg",
+    "created_at": "2026-12-31T09:36:16.100779+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://cdn.britannica.com/15/4815-050-F533DB64/Ukraine.jpg REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:36:16.099673+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'Russia-Ukraine ceasefire begins after deadly attac' (The image is a geographic)",
+    "created_at": "2026-12-31T09:36:16.098046+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://pixabay.com/get/g4c002c8ea3085f3033fa864093cf7dcdce9e24df443eed00809dde5dd626e092f68ef3f24f0",
+    "created_at": "2026-12-31T09:34:43.819930+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g4c002c8ea3085f3033fa864093cf7dcdce9e24df443eed00809dde5dd626e092f68ef3f24f08179dc60417301bd521f142001ab379fd3bfd5e1ffd972765d REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:34:43.818894+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'Russia-Ukraine ceasefire begins after deadly attac' (, the photo shows a historical physical map of Europe, not the current event, people, or places involved in a specific modern Russia-Ukraine ceasefire)",
+    "created_at": "2026-12-31T09:34:43.817435+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Ukraine'",
+    "created_at": "2026-12-31T09:33:28.503627+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Ukraine'",
+    "created_at": "2026-12-31T09:33:28.303806+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: search HTTP 429 for 'Ukraine'",
+    "created_at": "2026-12-31T09:33:28.187492+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Ukraine'",
+    "created_at": "2026-12-31T09:33:28.096458+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: topical search found nothing for 'Russia-Ukraine ceasefire begins after deadly attac' - trying entity search 'Ukraine'",
+    "created_at": "2026-12-31T09:33:27.960232+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg (page: https://wallpapercave.com/russian-flag-wallpapers | From Russia with love - remarkable tales of east - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.959092+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://flagpedia.net/data/flags/w1600/ru.png (page: https://www.thecourier.co.uk/fp/news/uk-world/273283/russia-love-remarkable-tales-east-coast-scots-t - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.957905+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://cdn.britannica.com/55/3855-050-EE6EE66C/Russia-map-features-locator.jpg (page: https://flagpedia.net/russia | Russia | History, Flag, Population, Map, President, & Facts | Britann - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.956724+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1 (page: https://www.britannica.com/place/Russia | 10 Best Places to Visit in Russia (with Map & Photos) - To - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.955522+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://pixabay.com/get/g6ab5e1b39304a1312faefdacc9fc71de73e3011be0c946b60ac273e1dcfdbea4a9da450acb5 (page: https://pixabay.com/photos/mountains-rocks-sky-nature-snow-9490544/ | mountains, rocks, sky, nature, - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.954384+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Russia Ukraine ceasefire'",
+    "created_at": "2026-12-31T09:33:27.951683+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Russia Ukraine ceasefire'",
+    "created_at": "2026-12-31T09:33:27.820143+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: search HTTP 429 for 'Russia Ukraine ceasefire'",
+    "created_at": "2026-12-31T09:33:27.690501+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Russia Ukraine ceasefire'",
+    "created_at": "2026-12-31T09:33:27.620901+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg (page: https://wallpapercave.com/russian-flag-wallpapers | From Russia with love - remarkable tales of east - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.508951+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://flagpedia.net/data/flags/w1600/ru.png (page: https://www.thecourier.co.uk/fp/news/uk-world/273283/russia-love-remarkable-tales-east-coast-scots-t - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.507839+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://cdn.britannica.com/55/3855-050-EE6EE66C/Russia-map-features-locator.jpg (page: https://flagpedia.net/russia | Russia | History, Flag, Population, Map, President, & Facts | Britann - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.506644+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1 (page: https://www.britannica.com/place/Russia | 10 Best Places to Visit in Russia (with Map & Photos) - To - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.505537+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://pixabay.com/get/gc329dfe076b3b3a18198e0cf0d99cf94bbe48ae23519c30fa0eaa5c775886a694c80f9d0f7a (page: https://pixabay.com/photos/mountains-rocks-sky-nature-snow-9490544/ | mountains, rocks, sky, nature, - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:27.504401+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Russia Ukraine ceasefire begins deadly'",
+    "created_at": "2026-12-31T09:33:27.501961+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Russia Ukraine ceasefire begins deadly'",
+    "created_at": "2026-12-31T09:33:27.367884+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Russia Ukraine ceasefire begins deadly'",
+    "created_at": "2026-12-31T09:33:27.248744+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Russia Ukraine ceasefire begins deadly'",
+    "created_at": "2026-12-31T09:33:27.029131+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg (page: https://wallpapercave.com/russian-flag-wallpapers | From Russia with love - remarkable tales of east - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.868398+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://flagpedia.net/data/flags/w1600/ru.png (page: https://www.thecourier.co.uk/fp/news/uk-world/273283/russia-love-remarkable-tales-east-coast-scots-t - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.866977+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://cdn.britannica.com/55/3855-050-EE6EE66C/Russia-map-features-locator.jpg (page: https://flagpedia.net/russia | Russia | History, Flag, Population, Map, President, & Facts | Britann - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.865767+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1 (page: https://www.britannica.com/place/Russia | 10 Best Places to Visit in Russia (with Map & Photos) - To - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.862735+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://pixabay.com/get/gf1dc2da6bff4d78336892456afcd6fb275f80b93570899da78670c02d74f215fb9b6b871c23 (page: https://pixabay.com/photos/rainbow-cloud-evening-sun-rain-4047523/ | rainbow, cloud, stormcloud, rai - only 0 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.846633+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:26.844334+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:26.709600+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:26.589579+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:26.490307+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.thecourier.co.uk/wp-content/uploads/sites/12/2016/08/Russia-flag.jpg (page: https://wallpapercave.com/russian-flag-wallpapers | From Russia with love - remarkable tales of east - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.313462+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://flagpedia.net/data/flags/w1600/ru.png (page: https://www.thecourier.co.uk/fp/news/uk-world/273283/russia-love-remarkable-tales-east-coast-scots-t - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.312338+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://cdn.britannica.com/55/3855-050-EE6EE66C/Russia-map-features-locator.jpg (page: https://flagpedia.net/russia | Russia | History, Flag, Population, Map, President, & Facts | Britann - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.311223+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Russia-Ukraine ceasefire begins after deadly attac'): https://www.touropia.com/gfx/d/best-places-to-visit-in-russia/moscow.jpg?v=1 (page: https://www.britannica.com/place/Russia | 10 Best Places to Visit in Russia (with Map & Photos) - To - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:33:26.309967+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:26.307617+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:26.092588+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:25.965033+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'Russia-Ukraine ceasefire begins after deadly attacks, prison'",
+    "created_at": "2026-12-31T09:33:25.590188+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3h (Google News page did not resolve)",
+    "created_at": "2026-12-31T09:33:25.293407+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Russia-Ukraine ceasefire begins after deadly attacks, prison' - rejected (no og:image)",
+    "created_at": "2026-12-31T09:33:25.137418+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0l) - skipping, og:image would be the logo",
+    "created_at": "2026-12-31T09:33:25.135213+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:33:24.835580+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped ' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:33:24.834185+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:33:24.832465+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'Ethan Mendoza' ran (skipped: Bluesky account blocked/suspended - login refused)",
+    "created_at": "2026-12-31T09:33:24.325759+00:00",
+    "card": "Ethan Mendoza"
+  },
+  {
+    "level": "info",
+    "message": "card 'Ethan Mendoza': retries exhausted (2) - waiting for the normal interval",
+    "created_at": "2026-12-31T09:33:24.322710+00:00",
+    "card": "Ethan Mendoza"
+  },
+  {
+    "level": "warning",
+    "message": "card 'Ethan Mendoza': Bluesky account ethanmendoza.bsky.social looks blocked/suspended - login refused",
+    "created_at": "2026-12-31T09:33:24.308501+00:00",
+    "card": "Ethan Mendoza"
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:33:24.307089+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepare_bsky_image: published 1440x1398 (ratio 1.03) - unchanged",
+    "created_at": "2026-12-31T09:33:24.212710+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepare_bsky_image: original 1440x1398 (ratio 1.03) - kept, no crop",
+    "created_at": "2026-12-31T09:33:24.211735+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'Ethan Mendoza': posted from ready queue - 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped '",
+    "created_at": "2026-12-31T09:33:24.210139+00:00",
+    "card": "Ethan Mendoza"
+  },
+  {
+    "level": "info",
+    "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+    "created_at": "2026-12-31T09:33:24.116947+00:00",
+    "card": "Ethan Mendoza"
+  },
+  {
+    "level": "info",
+    "message": "card 'Ethan Mendoza': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
+    "created_at": "2026-12-31T09:33:24.115749+00:00",
+    "card": "Ethan Mendoza"
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:33:24.114297+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for ethanmendoza.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:33:23.746245+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'Ethan Mendoza': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 5/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+    "created_at": "2026-12-31T09:33:20.545989+00:00",
+    "card": "Ethan Mendoza"
+  },
+  {
+    "level": "info",
+    "message": "prepared ready post: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' for card 'Ethan Mendoza' (queue now 2)",
+    "created_at": "2026-12-31T09:33:20.544519+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - ACCEPTED real photo (from bing-images)",
+    "created_at": "2026-12-31T09:32:19.919853+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "promo category: war news",
+    "created_at": "2026-12-31T09:32:19.918830+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: ACCEPTED relevant photo for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post': https://media.nbclosangeles.com/2026/03/46668496021-1080pnbcstations.jpg?quality=85&strip=all&resize (from bing-images, query 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN', page: https://www.msn.com/en-ca/news/world/what-is-trump-s-real-endgame-in-the-iran-war/vi-AA1Yte2x | Trum - matches 3 key entities (iran, trump, war))",
+    "created_at": "2026-12-31T09:32:19.917753+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://media.nbclosangeles.com/2026/03/46668496021-1080pnbcstations.jpg?quality=85&strip=all&resize=1200%2C675 ACCEPTED vision_ok",
+    "created_at": "2026-12-31T09:32:19.916646+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: YES - photo matches 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The)",
+    "created_at": "2026-12-31T09:32:19.915240+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: candidate rejected (download/verify failed): https://www.hindustantimes.com/ht-img/img/2026/03/26/1600x900/logo/hqdefault_1774525626591_177452569",
+    "created_at": "2026-12-31T09:32:15.190928+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://www.hindustantimes.com/ht-img/img/2026/03/26/1600x900/logo/hqdefault_1774525626591_1774525691887.jpg REJECTED download_failed",
+    "created_at": "2026-12-31T09:32:15.189285+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://static.toiimg.com/photo/imgsize-23456,msid-129769929/trump-on-iran-war.jpg",
+    "created_at": "2026-12-31T09:32:15.026325+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://static.toiimg.com/photo/imgsize-23456,msid-129769929/trump-on-iran-war.jpg REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:32:15.025106+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The image is an infographic chart/poster about Trump's statements on Iran, not a photograph depicting the events referred to in the headline.)",
+    "created_at": "2026-12-31T09:32:15.023688+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://slguardian.org/wp-content/uploads/2026/03/trump-lk-graphic.jpg",
+    "created_at": "2026-12-31T09:30:41.528620+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://slguardian.org/wp-content/uploads/2026/03/trump-lk-graphic.jpg REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:30:41.527139+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The image is a composite collage containing political figures, flags, and abstract digital graphics rather than depicting the actual people, places,)",
+    "created_at": "2026-12-31T09:30:41.525591+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/gbf9d5d5b2e2677f68b0b3de87810910d0c8fb0a52f7569d95273cdbf72955ef9a4024c2d0ba (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 7 key entities in the source page)",
+    "created_at": "2026-12-31T09:29:08.783228+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
+    "created_at": "2026-12-31T09:29:08.780729+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
+    "created_at": "2026-12-31T09:29:08.255900+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
+    "created_at": "2026-12-31T09:29:08.143246+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
+    "created_at": "2026-12-31T09:29:08.099097+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://hermes.media.static.aol.com/media/2026/08/18/e0181733-5116-3f26-8c5b-f8506672ffc1/ec043bef-3 (page: https://mybeerbuzz.com/fireball-launches-new-pineapple-cinnamon-flavor-for-2026-first-look-at-the-tr - only 0 of 7 key entities in the source page)",
+    "created_at": "2026-12-31T09:29:07.960464+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.tastingtable.com/img/gallery/review-fireballs-new-caviar-kit-brings-a-burst-of-cinnamon- (page: https://www.aol.com/articles/fireballs-fall-flavor-might-just-124632000.html | Review: Fireball's Ne - only 0 of 7 key entities in the source page)",
+    "created_at": "2026-12-31T09:29:07.959490+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.happy-harrys.com/wp-content/uploads/2025/08/Fireball-Blazin-Apple-2.jpg (page: https://www.tastingtable.com/1468966/fireball-whisky-caviar-holiday-review/ | The Penny Sale - Happy - only 0 of 7 key entities in the source page)",
+    "created_at": "2026-12-31T09:29:07.958477+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://hips.hearstapps.com/hmg-prod/images/blazin-apple-hero-product-shot-68d80c3d33225.jpg?crop=0. (page: https://mybeerbuzz.com/fireball-launches-new-pineapple-cinnamon-flavor-for-2026-first-look-at-the-tr - only 0 of 7 key entities in the source page)",
+    "created_at": "2026-12-31T09:29:07.957426+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
+    "created_at": "2026-12-31T09:29:07.955187+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
+    "created_at": "2026-12-31T09:29:07.652892+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
+    "created_at": "2026-12-31T09:29:07.465863+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
+    "created_at": "2026-12-31T09:29:07.414893+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU1 (Google News page did not resolve)",
+    "created_at": "2026-12-31T09:29:07.233655+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - rejected (no og:image)",
+    "created_at": "2026-12-31T09:29:07.064103+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFB) - skipping, og:image would be the logo",
+    "created_at": "2026-12-31T09:29:07.015724+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Trump reportedly mulling new attacks on Iran - The Guardian' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:29:06.690377+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:29:06.688892+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepared ready post: 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped ' for card 'Ethan Mendoza' (queue now 1)",
+    "created_at": "2026-12-31T09:29:06.153859+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped ' - ACCEPTED real photo (from bing-images)",
+    "created_at": "2026-12-31T09:28:27.378954+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "promo category: war news",
+    "created_at": "2026-12-31T09:28:27.377818+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: ACCEPTED relevant photo for 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped ': https://i.pinimg.com/originals/29/01/f0/2901f0cdabe06290ea4612a66ed5c28a.jpg (from bing-images, query 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times', page: https://www.odysseytraveller.com/articles/tehran-through-time/ | Tehran, Iran Wallpaper | Tehran hd, - matches 3 key entities (iran, tehran, time))",
+    "created_at": "2026-12-31T09:28:27.376787+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://i.pinimg.com/originals/29/01/f0/2901f0cdabe06290ea4612a66ed5c28a.jpg ACCEPTED vision_ok",
+    "created_at": "2026-12-31T09:28:27.375590+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: YES - photo matches 'How Tehran’s Secret Plans, and a Critical Mistake,' (\n\nReason: The photo shows Tehran, the capital city of Iran, with the Alborz mountains in the background, matching the location mentioned in the headli)",
+    "created_at": "2026-12-31T09:28:27.286697+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped '",
+    "created_at": "2026-12-31T09:26:53.052852+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped '",
+    "created_at": "2026-12-31T09:26:52.920288+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped '",
+    "created_at": "2026-12-31T09:26:52.795540+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped '",
+    "created_at": "2026-12-31T09:26:52.646249+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z (Google News page did not resolve)",
+    "created_at": "2026-12-31T09:26:52.461080+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE DISABLED: article_images - 3 consecutive failures (Google News page did not resolve) - auto-retry after 2027-01-01T09:26:52.459764+00:00",
+    "created_at": "2026-12-31T09:26:52.459775+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped ' - rejected (no og:image)",
+    "created_at": "2026-12-31T09:26:52.312382+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5) - skipping, og:image would be the logo",
+    "created_at": "2026-12-31T09:26:52.310188+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:26:51.993550+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'Marko XD' ran (skipped: Bluesky account blocked/suspended - login refused)",
+    "created_at": "2026-12-31T09:26:51.492130+00:00",
+    "card": "Marko XD"
+  },
+  {
+    "level": "info",
+    "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
+    "created_at": "2026-12-31T09:26:51.491103+00:00",
+    "card": "Marko XD"
+  },
+  {
+    "level": "warning",
+    "message": "card 'Marko XD': Bluesky account markoxd.bsky.social looks blocked/suspended - login refused",
+    "created_at": "2026-12-31T09:26:51.462640+00:00",
+    "card": "Marko XD"
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:26:51.461267+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepare_bsky_image: published 2000x2000 (ratio 1.00) - unchanged",
+    "created_at": "2026-12-31T09:26:51.362050+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepare_bsky_image: original 2000x2000 (ratio 1.00) - kept, no crop",
+    "created_at": "2026-12-31T09:26:51.361145+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'Marko XD': posted from ready queue - 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:26:51.359625+00:00",
+    "card": "Marko XD"
+  },
+  {
+    "level": "info",
+    "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+    "created_at": "2026-12-31T09:26:51.243395+00:00",
+    "card": "Marko XD"
+  },
+  {
+    "level": "info",
+    "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
+    "created_at": "2026-12-31T09:26:51.242196+00:00",
+    "card": "Marko XD"
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:26:51.240748+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2026-12-31T09:26:51.072912+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
+    "created_at": "2026-12-31T09:26:48.752266+00:00",
+    "card": "Marko XD"
+  },
+  {
+    "level": "info",
+    "message": "prepared ready post: 'Trump reportedly mulling new attacks on Iran - The Guardian' for card 'Marko XD' (queue now 2)",
+    "created_at": "2026-12-31T09:26:48.750824+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Trump reportedly mulling new attacks on Iran - The Guardian' - ACCEPTED real photo (from bing-images)",
+    "created_at": "2026-12-31T09:26:43.078367+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "promo category: war news",
+    "created_at": "2026-12-31T09:26:43.077462+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: ACCEPTED relevant photo for 'Trump reportedly mulling new attacks on Iran - The Guardian': https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (from bing-images, query 'Iran', page: https://www.pizzint.watch/intel | 50 Facts About Iran - OhMyFacts - page names the entity (Iran))",
+    "created_at": "2026-12-31T09:26:43.076510+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg ACCEPTED vision_ok",
+    "created_at": "2026-12-31T09:26:43.075352+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: YES - photo matches 'Trump reportedly mulling new attacks on Iran - The' (. The photo shows an aerial view of Tehran, Iran, which is the country mentioned in the news headline about potential attacks.)",
+    "created_at": "2026-12-31T09:26:43.058562+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: skipped (host live.staticflickr.com failed recently): https://live.staticflickr.com/3164/3063189829_17b63b86da_b.jpg",
+    "created_at": "2026-12-31T09:26:32.877579+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: candidate rejected (download/verify failed): https://live.staticflickr.com/1701/26028309594_b402f61d29_b.jpg",
+    "created_at": "2026-12-31T09:26:32.876466+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=openverse url=https://live.staticflickr.com/1701/26028309594_b402f61d29_b.jpg REJECTED download_failed",
+    "created_at": "2026-12-31T09:26:32.874930+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://live.staticflickr.com/5534/9247175523_8e08d9fba7_b.jpg",
+    "created_at": "2026-12-31T09:26:32.700671+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=openverse url=https://live.staticflickr.com/5534/9247175523_8e08d9fba7_b.jpg REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:26:32.699330+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'Trump reportedly mulling new attacks on Iran - The' (. The photo shows a desert landscape with hills, which is unrelated to the news headline about Donald Trump and potential attacks on Iran.)",
+    "created_at": "2026-12-31T09:26:32.697859+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://live.staticflickr.com/2119/2181893427_4c145c1bf4_b.jpg",
+    "created_at": "2026-12-31T09:25:01.003573+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=openverse url=https://live.staticflickr.com/2119/2181893427_4c145c1bf4_b.jpg REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:25:01.002513+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'Trump reportedly mulling new attacks on Iran - The' (. The photo shows an interview with an official or expert about Iran's nuclear case on an Iranian news channel, not Donald Trump or any reporting by T)",
+    "created_at": "2026-12-31T09:25:01.001195+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://live.staticflickr.com/2530/3902305653_1bef23a8f2.jpg",
+    "created_at": "2026-12-31T09:23:26.649688+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=openverse url=https://live.staticflickr.com/2530/3902305653_1bef23a8f2.jpg REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:23:26.648688+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'Trump reportedly mulling new attacks on Iran - The' (. The photo shows an individual wrapped)",
+    "created_at": "2026-12-31T09:23:26.647418+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://pixabay.com/get/g013a10fa5bc3cc2ba41abeb0ebf797cfdc20814559bb6598732578ee04279527255de6c14c1",
+    "created_at": "2026-12-31T09:21:52.499016+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g013a10fa5bc3cc2ba41abeb0ebf797cfdc20814559bb6598732578ee04279527255de6c14c138115f99a6407b1b041dd221ba09f22bc5c91a8becd89ac719 REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:21:52.498091+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'Trump reportedly mulling new attacks on Iran - The' (. The image shows a person standing in a dimly lit, ornately decorated room or mosque with a shaft of light coming from a window, which is unrelated t)",
+    "created_at": "2026-12-31T09:21:52.496730+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Iran'",
+    "created_at": "2026-12-31T09:20:19.229818+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Iran'",
+    "created_at": "2026-12-31T09:20:19.091642+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 5 result(s) for 'Iran'",
+    "created_at": "2026-12-31T09:20:18.983112+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Iran'",
+    "created_at": "2026-12-31T09:20:18.173303+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: topical search found nothing for 'Trump reportedly mulling new attacks on Iran - The' - trying entity search 'Iran'",
+    "created_at": "2026-12-31T09:20:18.097700+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://cdn.digitaltoday.co.kr/news/photo/202612/725503_672579_29.jpg (page: https://www.pressdemocrat.com/2026/12/17/trump-epstein-files-bill-veto/ | 特朗普称将签署对华先进AI芯片出口管制强化法案 中国 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:18.096640+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://d.ibtimes.com/en/full/4654725/us-president-donald-trump.jpg (page: https://www.digitaltoday.co.kr/cn/view/144076/trump-to-sign-bill-tightening-ai-chip-export-curbs-to- - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:18.095515+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://nzmao.com/wp-content/uploads/2026/12/Trump1-300x175.png (page: https://www.ibtimes.com/trump-china-ai-chip-restrictions-law-3811336 | 特朗普总统说：美国对古巴发动了“精准打击” – 新西兰毛传 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:18.094450+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://static.the-independent.com/2026/12/23/23/Trump_53657.jpg (page: https://nzmao.com/2026/12/28/%e7%89%b9%e6%9c%97%e6%99%ae%e6%80%bb%e7%bb%9f%e8%af%b4%ef%bc%9a%e7%be%8 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:18.093165+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://pixabay.com/get/g0c2f975691527a3417229bf2608b74b149268135f0bf5f3c1c3b9bcee9b5f3d20e03e76411a (page: https://pixabay.com/photos/trump-president-usa-america-flag-2546104/ | donald-trump, trump, presiden - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:18.092041+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Trump reportedly mulling'",
+    "created_at": "2026-12-31T09:20:18.089582+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Trump reportedly mulling'",
+    "created_at": "2026-12-31T09:20:17.905226+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Trump reportedly mulling'",
+    "created_at": "2026-12-31T09:20:17.788575+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Trump reportedly mulling'",
+    "created_at": "2026-12-31T09:20:17.681498+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://cdn.digitaltoday.co.kr/news/photo/202612/725503_672579_29.jpg (page: https://www.pressdemocrat.com/2026/12/17/trump-epstein-files-bill-veto/ | 特朗普称将签署对华先进AI芯片出口管制强化法案 中国 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:17.557744+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://d.ibtimes.com/en/full/4654725/us-president-donald-trump.jpg (page: https://www.digitaltoday.co.kr/cn/view/144076/trump-to-sign-bill-tightening-ai-chip-export-curbs-to- - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:17.556692+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://nzmao.com/wp-content/uploads/2026/12/Trump1-300x175.png (page: https://www.ibtimes.com/trump-china-ai-chip-restrictions-law-3811336 | 特朗普总统说：美国对古巴发动了“精准打击” – 新西兰毛传 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:17.555649+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://static.the-independent.com/2026/12/23/23/Trump_53657.jpg (page: https://nzmao.com/2026/12/28/%e7%89%b9%e6%9c%97%e6%99%ae%e6%80%bb%e7%bb%9f%e8%af%b4%ef%bc%9a%e7%be%8 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:17.554562+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://pixabay.com/get/g9320ad4048a789b10fbaa942ee71ac285dfa3f06ff4b00c7969333617d64a60665674aeb432 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:17.553352+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Trump reportedly mulling new attacks on Iran'",
+    "created_at": "2026-12-31T09:20:17.550967+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Trump reportedly mulling new attacks on Iran'",
+    "created_at": "2026-12-31T09:20:17.356067+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Trump reportedly mulling new attacks on Iran'",
+    "created_at": "2026-12-31T09:20:17.231590+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 5 result(s) for 'Trump reportedly mulling new attacks on Iran'",
+    "created_at": "2026-12-31T09:20:17.011454+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://cdn.digitaltoday.co.kr/news/photo/202612/725503_672579_29.jpg (page: https://www.pressdemocrat.com/2026/12/17/trump-epstein-files-bill-veto/ | 特朗普称将签署对华先进AI芯片出口管制强化法案 中国 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:16.886398+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://d.ibtimes.com/en/full/4654725/us-president-donald-trump.jpg (page: https://www.digitaltoday.co.kr/cn/view/144076/trump-to-sign-bill-tightening-ai-chip-export-curbs-to- - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:16.884942+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://nzmao.com/wp-content/uploads/2026/12/Trump1-300x175.png (page: https://www.ibtimes.com/trump-china-ai-chip-restrictions-law-3811336 | 特朗普总统说：美国对古巴发动了“精准打击” – 新西兰毛传 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:16.883882+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Trump reportedly mulling new attacks on Iran - The'): https://static.the-independent.com/2026/12/23/23/Trump_53657.jpg (page: https://nzmao.com/2026/12/28/%e7%89%b9%e6%9c%97%e6%99%ae%e6%80%bb%e7%bb%9f%e8%af%b4%ef%bc%9a%e7%be%8 - only 1 of 6 key entities in the source page)",
+    "created_at": "2026-12-31T09:20:16.882716+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Trump reportedly mulling new attacks on Iran - The Guardian'",
+    "created_at": "2026-12-31T09:20:16.880398+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Trump reportedly mulling new attacks on Iran - The Guardian'",
+    "created_at": "2026-12-31T09:20:16.744963+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Trump reportedly mulling new attacks on Iran - The Guardian'",
+    "created_at": "2026-12-31T09:20:16.618978+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'Trump reportedly mulling new attacks on Iran - The Guardian'",
+    "created_at": "2026-12-31T09:20:16.463131+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUx (Google News page did not resolve)",
+    "created_at": "2026-12-31T09:20:16.343524+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Trump reportedly mulling new attacks on Iran - The Guardian' - rejected (no og:image)",
+    "created_at": "2026-12-31T09:20:16.195754+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXF) - skipping, og:image would be the logo",
+    "created_at": "2026-12-31T09:20:16.193511+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w' - skipped (already prepared in the ready queue)",
+    "created_at": "2026-12-31T09:20:15.886625+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "prepared ready post: 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w' for card 'Marko XD' (queue now 1)",
+    "created_at": "2026-12-31T09:20:15.356620+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w' - ACCEPTED real photo (from bing-images)",
+    "created_at": "2026-12-31T09:19:37.749375+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "promo category: war news",
+    "created_at": "2026-12-31T09:19:37.748262+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: ACCEPTED relevant photo for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w': https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg (from bing-images, query 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes', page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | OSINT News — Live Geopoli - matches 2 key entities (iran, live))",
+    "created_at": "2026-12-31T09:19:37.747114+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg ACCEPTED vision_ok",
+    "created_at": "2026-12-31T09:19:37.745923+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: YES - photo matches 'Iran war live: Araghchi says Iran ‘ready’ for war ' (\n\n**Reason:** The image is a geographical map highlighting the country of Iran, which directly matches the location and subject (\"Iran\") mentioned in )",
+    "created_at": "2026-12-31T09:19:37.744199+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Iran war live: Araghchi says Iran ‘ready’ for war '): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://www.pizzint.watch/intel | 50 Facts About Iran - OhMyFacts - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:18:03.945236+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:18:03.942753+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:18:03.688036+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:18:03.570518+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:18:03.187548+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
+    "created_at": "2026-12-31T09:18:03.072693+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-vector-map-of-iran-with-administrative-regions-mai REJECTED watermarked_stock_preview",
+    "created_at": "2026-12-31T09:18:03.071694+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.alamy.com)): https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg",
+    "created_at": "2026-12-31T09:18:03.070331+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg REJECTED watermarked_stock_preview",
+    "created_at": "2026-12-31T09:18:03.069243+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (vision NO): https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg",
+    "created_at": "2026-12-31T09:18:03.067816+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo_pick: source=bing-images url=https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg REJECTED topic_mismatch",
+    "created_at": "2026-12-31T09:18:02.938494+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "vision: NO - photo rejected for 'Iran war live: Araghchi says Iran ‘ready’ for war ' (. The image is a geographic map of Iran and the surrounding region, not a photograph depicting the events, people, or live war coverage mentioned in t)",
+    "created_at": "2026-12-31T09:18:02.937069+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo: rejected (irrelevant to 'Iran war live: Araghchi says Iran ‘ready’ for war '): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://www.pizzint.watch/intel | 50 Facts About Iran - OhMyFacts - only 1 of 9 key entities in the source page)",
+    "created_at": "2026-12-31T09:16:54.866526+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "bing-images: 4 candidate(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:16:54.854661+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "google-images: 0 candidate(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:16:54.704076+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "openverse: 0 result(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:16:54.570449+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "pixabay: 0 result(s) for 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w'",
+    "created_at": "2026-12-31T09:16:54.326638+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW8 (Google News page did not resolve)",
+    "created_at": "2026-12-31T09:16:54.161543+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "photo candidate: 'Iran war live: Araghchi says Iran ‘ready’ for war as Trump w' - rejected (no og:image)",
+    "created_at": "2026-12-31T09:16:53.931839+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXN) - skipping, og:image would be the logo",
+    "created_at": "2026-12-31T09:16:53.912715+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: groq ok (openai/gpt-oss-120b)",
+    "created_at": "2026-12-31T09:16:53.079131+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: gemini ok (gemini-4-hydrogen)",
+    "created_at": "2026-12-31T09:16:52.583657+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+    "created_at": "2026-12-31T09:15:25.580898+00:00",
+    "card": ""
+  },
+  {
+    "level": "error",
+    "message": "[health] Blogger refresh token missing - cannot publish",
+    "created_at": "2026-12-31T09:15:25.579754+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "worker run #1208 started (--only bluesky)",
+    "created_at": "2026-12-31T09:15:25.578244+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
     "created_at": "2026-12-31T09:04:46.865074+00:00",
     "card": ""
@@ -1383,1620 +2997,6 @@
     "level": "info",
     "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.developgoodhabits.com/wp-content/uploads/2018/01/self-care-quote-7.jpg (page: https://quotesmabar.blogspot.com/2021/09/23-quotes-on-self-care.html | 77 Self-Care Quotes to Love Y - only 0 of 7 key entities in the source page)",
     "created_at": "2026-12-31T02:14:17.252495+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.thehealthy.com/wp-content/uploads/2020/08/self-care-quote_9.jpg (page: https://www.developgoodhabits.com/self-care-quotes/ | 16 Self-Care Quotes to Help You Care for Mind  - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:17.251185+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://brightdrops.com/wp-content/uploads/2023/01/self-care-quotes-88-scaled.jpg (page: https://www.thehealthy.com/mental-health/self-care/self-care-quotes/ | 203 Self Care Quotes & Remind - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:17.250005+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g9fc4d9124c037dacc9e8027af8375aa837d8b33bd74a0c34b15b5f62eb8edbf78c29a2b585d (page: https://pixabay.com/photos/little-boy-window-waiting-bored-731165/ | boy, child, kid, window, raindr - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:17.248729+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP S DECEPTIVE WAR'",
-    "created_at": "2026-12-31T02:14:17.246102+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP S DECEPTIVE WAR'",
-    "created_at": "2026-12-31T02:14:17.107391+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP S DECEPTIVE WAR'",
-    "created_at": "2026-12-31T02:14:16.866120+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://i.ebayimg.com/images/g/qn0AAOSwNTpfJrG6/s-l400.jpg (page: https://www.pinterest.com/pin/340725528050412128/ | 1926 Quick Quaker Oats Ad - The Quaker on the la - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.682993+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://i.pinimg.com/736x/e5/3c/c3/e53cc386b0fcdc5cc90bc59b6d56f424.jpg (page: https://www.ebay.com/itm/224103062982 | Quaker Oats 1899 Scribner Magazine Ad & Replica 1896 Label Q - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.682024+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.madeinchicagomuseum.com/wp-content/uploads/2018/03/quaker-oats-chicago-history-2048x1375 (page: https://www.pinterest.com/pin/quaker-oats-1899-scribner-magazine-ad-replica-1896-label-quaker-oats-c - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.680923+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://litushistory.weebly.com/uploads/8/8/4/4/88445994/quaker-oats_1_orig.png (page: https://www.madeinchicagomuseum.com/single-post/quaker-oats-company/ | 1.1.4 - Lit US History - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.679876+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g8b5cf46200233a8c58c66c79167723c387acc48f620df05f7b0ce87f35e5fa8ff655a2f243c (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.678561+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
-    "created_at": "2026-12-31T02:14:16.674802+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
-    "created_at": "2026-12-31T02:14:16.553230+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
-    "created_at": "2026-12-31T02:14:16.371500+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://hips.hearstapps.com/vidthumb/manual_upload/5a5daf1ee694aa7d559faaf8/thumb_1516089125.png?cro (page: https://www.digitalspy.com/soaps/a30292467/reader-awards-soaps-winners-2019/ | Emmerdale spoilers –  - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.203765+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://hips.hearstapps.com/hmg-prod/images/soaps-readers-awards-2021-1639473070.jpg?crop=1.00xw:0.7 (page: https://www.digitalspy.com/soaps/emmerdale/a847985/emmerdale-danny-miller-robert-aaron-future/ | Soa - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.202420+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pbs.twimg.com/profile_images/1962458810729029632/i5krpOQh.jpg (page: https://www.digitalspy.com/soaps/a38538064/reader-awards-soaps-winners-2021/ | 21 huge Coronation St - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.201041+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://hips.hearstapps.com/hmg-prod/images/digital-spy-magazine-issue-12-03-08-21-50-groundbreaking (page: https://x.com/soapscoop/status/2045034595767193896 | Groundbreaking characters in EastEnders, Emmerd - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:14:16.198531+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
-    "created_at": "2026-12-31T02:14:16.193254+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
-    "created_at": "2026-12-31T02:14:15.930169+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 0 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
-    "created_at": "2026-12-31T02:14:15.742227+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU1 (Google News page did not resolve)",
-    "created_at": "2026-12-31T02:14:15.573324+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - rejected (no og:image)",
-    "created_at": "2026-12-31T02:14:15.322171+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFB) - skipping, og:image would be the logo",
-    "created_at": "2026-12-31T02:14:15.319776+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepared ready post: 'Fears of a wider war grow as fighting escalates along the Su' for card 'Ethan Mendoza' (queue now 1)",
-    "created_at": "2026-12-31T02:14:14.261111+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Fears of a wider war grow as fighting escalates along the Su' - ACCEPTED real photo (from bing-images)",
-    "created_at": "2026-12-31T02:13:11.333506+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo category: war news",
-    "created_at": "2026-12-31T02:13:11.332566+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: ACCEPTED relevant photo for 'Fears of a wider war grow as fighting escalates along the Su': http://www.vidiani.com/maps/maps_of_africa/maps_of_sudan/sudan_detailed_political_map_with_cities_ro (from bing-images, query 'Sudan', page: https://operationworld.org/locations/sudan/ | Sudan detailed political map with cities, roads and ri - page names the entity (Sudan))",
-    "created_at": "2026-12-31T02:13:11.331584+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=http://www.vidiani.com/maps/maps_of_africa/maps_of_sudan/sudan_detailed_political_map_with_cities_roads_and_rivers_for_free.jpg ACCEPTED vision_ok",
-    "created_at": "2026-12-31T02:13:11.330559+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: budget used (6 checks) - keyword check decides this candidate",
-    "created_at": "2026-12-31T02:13:11.329098+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g5b058dc26cb40855e3d7b8c4227f0a0e06c5a1251722393b0ee8afe3f51a0e20468f2b87aeb",
-    "created_at": "2026-12-31T02:13:09.080024+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g5b058dc26cb40855e3d7b8c4227f0a0e06c5a1251722393b0ee8afe3f51a0e20468f2b87aebcf9359c035cd16692e036213e947ac5b3bdc73f9dd4270bc83 REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:13:09.078947+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'Fears of a wider war grow as fighting escalates al' (. The photo shows a desert landscape with rocks and sand dunes, not the fighting, people, or border conflict between Sudan and Ethiopia mentioned in t)",
-    "created_at": "2026-12-31T02:13:09.077251+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Sudan'",
-    "created_at": "2026-12-31T02:13:02.649446+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Sudan'",
-    "created_at": "2026-12-31T02:13:02.370402+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Sudan'",
-    "created_at": "2026-12-31T02:13:01.517199+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'Fears of a wider war grow as fighting escalates al' - trying entity search 'Sudan'",
-    "created_at": "2026-12-31T02:13:01.309014+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://englishstudyhere.com/wp-content/uploads/2018/08/Fears-Phobias-List.png (page: https://eslforums.com/list-of-phobias/ | phobia example: phobia definition – SSDH - only 0 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:13:01.308038+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.choosingtherapy.com/wp-content/uploads/2023/11/Common-Types-of-Fears.png (page: https://lemaraischocolat.com/phobia-example-phobia-definition/ | 10 Tips for Overcoming Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:13:01.306993+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.simplypsychology.org/wp-content/uploads/signs-of-fear-1.jpg (page: https://www.choosingtherapy.com/how-to-overcome-fear/ | The Psychology of Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:13:01.305955+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://clipart-library.com/2023/human-phobia-set-collection-irrational-human-fears-psychology-psych (page: https://blog.mindvalley.com/what-is-fear/ | Common Phobias Illustrated: Visual Guide to 12 Major Fea - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:13:01.304976+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g1696141a8daffed8822adb37fab13a84a1cb6021013d09cd253d0ff6ff6bccf25806d7d2fd7",
-    "created_at": "2026-12-31T02:13:01.303883+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g1696141a8daffed8822adb37fab13a84a1cb6021013d09cd253d0ff6ff6bccf25806d7d2fd7e1d7bb2e098ae3fc4a960368689c2bde938c845871a40221f5 REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:13:01.302914+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'Fears of a wider war grow as fighting escalates al' (. This image is a digitally manipulated composite illustration of a distressed person against a)",
-    "created_at": "2026-12-31T02:13:01.301540+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Fears wider war'",
-    "created_at": "2026-12-31T02:11:27.271542+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Fears wider war'",
-    "created_at": "2026-12-31T02:11:27.104820+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Fears wider war'",
-    "created_at": "2026-12-31T02:11:26.946897+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://englishstudyhere.com/wp-content/uploads/2018/08/Fears-Phobias-List.png (page: https://eslforums.com/list-of-phobias/ | phobia example: phobia definition – SSDH - only 0 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.778098+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.choosingtherapy.com/wp-content/uploads/2023/11/Common-Types-of-Fears.png (page: https://lemaraischocolat.com/phobia-example-phobia-definition/ | 10 Tips for Overcoming Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.764013+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.simplypsychology.org/wp-content/uploads/signs-of-fear-1.jpg (page: https://www.choosingtherapy.com/how-to-overcome-fear/ | The Psychology of Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.762199+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://clipart-library.com/2023/human-phobia-set-collection-irrational-human-fears-psychology-psych (page: https://blog.mindvalley.com/what-is-fear/ | Common Phobias Illustrated: Visual Guide to 12 Major Fea - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.746306+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://pixabay.com/get/g6f469fc0cff0e4fcfcbbc1155f4e61ba1cbf954e539ca0fb76f3f9e69b06b98e392da926de7 (page: https://pixabay.com/photos/siamese-fighting-fish-fighting-fish-6542427/ | betta, betta-splendens, si - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.731376+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Fears wider war grow fighting'",
-    "created_at": "2026-12-31T02:11:26.723448+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Fears wider war grow fighting'",
-    "created_at": "2026-12-31T02:11:26.579699+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Fears wider war grow fighting'",
-    "created_at": "2026-12-31T02:11:26.387028+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://englishstudyhere.com/wp-content/uploads/2018/08/Fears-Phobias-List.png (page: https://eslforums.com/list-of-phobias/ | phobia example: phobia definition – SSDH - only 0 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.213712+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.choosingtherapy.com/wp-content/uploads/2023/11/Common-Types-of-Fears.png (page: https://lemaraischocolat.com/phobia-example-phobia-definition/ | 10 Tips for Overcoming Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.212498+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.simplypsychology.org/wp-content/uploads/signs-of-fear-1.jpg (page: https://www.choosingtherapy.com/how-to-overcome-fear/ | The Psychology of Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.211316+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://clipart-library.com/2023/human-phobia-set-collection-irrational-human-fears-psychology-psych (page: https://blog.mindvalley.com/what-is-fear/ | Common Phobias Illustrated: Visual Guide to 12 Major Fea - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:11:26.210121+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/gc5e611f868daa132d2e6a065e2b022eda5dcafb8150fb2c5f5d49fb9dd2c9ee9a086934d621",
-    "created_at": "2026-12-31T02:11:26.208849+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/gc5e611f868daa132d2e6a065e2b022eda5dcafb8150fb2c5f5d49fb9dd2c9ee9a086934d621bb8ad292bbfb1de0af5b6df9c3cc15d99c7cb963267a3ab061 REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:11:26.207663+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'Fears of a wider war grow as fighting escalates al' (. The photo shows a desk globe and a map of Africa, not the actual people, places, or current events described in the headline about fighting along th)",
-    "created_at": "2026-12-31T02:11:26.206190+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Fears of a wider war grow as fighting escalates along the Su'",
-    "created_at": "2026-12-31T02:09:52.330625+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Fears of a wider war grow as fighting escalates along the Su'",
-    "created_at": "2026-12-31T02:09:52.156242+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Fears of a wider war grow as fighting escalates along the Su'",
-    "created_at": "2026-12-31T02:09:51.976534+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://englishstudyhere.com/wp-content/uploads/2018/08/Fears-Phobias-List.png (page: https://eslforums.com/list-of-phobias/ | phobia example: phobia definition – SSDH - only 0 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:09:51.770291+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.choosingtherapy.com/wp-content/uploads/2023/11/Common-Types-of-Fears.png (page: https://lemaraischocolat.com/phobia-example-phobia-definition/ | 10 Tips for Overcoming Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:09:51.769191+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://www.simplypsychology.org/wp-content/uploads/signs-of-fear-1.jpg (page: https://www.choosingtherapy.com/how-to-overcome-fear/ | The Psychology of Fear - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:09:51.768132+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Fears of a wider war grow as fighting escalates al'): https://clipart-library.com/2023/human-phobia-set-collection-irrational-human-fears-psychology-psych (page: https://blog.mindvalley.com/what-is-fear/ | Common Phobias Illustrated: Visual Guide to 12 Major Fea - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:09:51.767115+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Fears of a wider war grow as fighting escalates along the Su'",
-    "created_at": "2026-12-31T02:09:51.764820+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Fears of a wider war grow as fighting escalates along the Su'",
-    "created_at": "2026-12-31T02:09:51.593655+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 0 result(s) for 'Fears of a wider war grow as fighting escalates along the Su'",
-    "created_at": "2026-12-31T02:09:51.444184+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E (Google News page did not resolve)",
-    "created_at": "2026-12-31T02:09:51.240322+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Fears of a wider war grow as fighting escalates along the Su' - rejected (no og:image)",
-    "created_at": "2026-12-31T02:09:51.024699+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E0NUp4ZTFYZ01DdzBGRlk) - skipping, og:image would be the logo",
-    "created_at": "2026-12-31T02:09:51.022445+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin' - skipped (already prepared in the ready queue)",
-    "created_at": "2026-12-31T02:09:50.547113+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Iran war updates: Houthis bomb Jazan, dozens wounded in Yeme' - skipped (already prepared in the ready queue)",
-    "created_at": "2026-12-31T02:09:50.545993+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo: story 1/12 tried: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - no usable photo, trying the next story",
-    "created_at": "2026-12-31T02:09:50.544806+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - rejected (no real photo found for this story)",
-    "created_at": "2026-12-31T02:09:50.543860+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: no real photo found for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' (3 download(s) tried)",
-    "created_at": "2026-12-31T02:09:50.542840+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1056094862/photo/christie-brinkley-and-son-jack-paris-brinkley-cook",
-    "created_at": "2026-12-31T02:09:50.541844+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1056094862/photo/christie-brinkley-and-son-jack-paris-brinkley-cook-seen-out-walking-in-tribeca-on-october-31.jpg?s=6 REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:09:50.540745+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/2A5N6RD/2019-daytime-beauty-awards-featuring-christie-brinkley-jack-paris-",
-    "created_at": "2026-12-31T02:09:50.539636+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/2A5N6RD/2019-daytime-beauty-awards-featuring-christie-brinkley-jack-paris-brinkley-cook-where-los-angeles-california-united- REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:09:50.538424+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/2A0MGXE/los-angeles-ca-20th-sep-2019-christie-brinkley-jack-paris-brinkley",
-    "created_at": "2026-12-31T02:09:50.537396+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/2A0MGXE/los-angeles-ca-20th-sep-2019-christie-brinkley-jack-paris-brinkley-cook-at-the-2019-daytime-beauty-awards-inside-at- REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:09:50.536428+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/2A5NRMM/2019-daytime-beauty-awards-featuring-michele-elyzabeth-jack-paris-",
-    "created_at": "2026-12-31T02:09:50.535394+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/2A5NRMM/2019-daytime-beauty-awards-featuring-michele-elyzabeth-jack-paris-brinkley-cook-christie-brinkley-where-los-angeles- REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:09:50.534428+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g5388d8445e448b74621a7f5011d4eabc8959bdf24915d2a2cbcea82c9ebbb38414e72b0ca6b (page: https://pixabay.com/photos/wolf-in-sheeps-clothing-wolf-sheep-2577813/ | wolf, sheep, disguise, camo - page does not name the entity (DECEPTIVE))",
-    "created_at": "2026-12-31T02:09:50.533402+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'DECEPTIVE' (4 result(s))",
-    "created_at": "2026-12-31T02:09:50.532220+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'DECEPTIVE' (0 result(s))",
-    "created_at": "2026-12-31T02:09:50.531264+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'DECEPTIVE'",
-    "created_at": "2026-12-31T02:09:50.528988+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' - trying entity search 'DECEPTIVE'",
-    "created_at": "2026-12-31T02:09:50.463987+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide-1024x576.jpg",
-    "created_at": "2026-12-31T02:09:50.462967+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide-1024x576.jpg REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:09:50.461938+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The photo shows Donald Trump and Xi Jinping standing together, which has no relation to a news article about Trump's war on Iran.)",
-    "created_at": "2026-12-31T02:09:50.460186+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png",
-    "created_at": "2026-12-31T02:09:14.928095+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:09:14.927071+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (.)",
-    "created_at": "2026-12-31T02:09:14.925589+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: skipped (host d.ibtimes.co.uk failed recently): https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png",
-    "created_at": "2026-12-31T02:09:02.532936+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: skipped (host www.usatoday.com failed recently): https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/30/NPPP/93427547007-123026-trump-go",
-    "created_at": "2026-12-31T02:09:02.517543+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g627b90b72e86bc67d1f03333b4ea47ff423e84cf9f6da2e778a9363c51470b3be9678f53f53",
-    "created_at": "2026-12-31T02:09:02.502938+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g627b90b72e86bc67d1f03333b4ea47ff423e84cf9f6da2e778a9363c51470b3be9678f53f53524a4b4ee0facd7ee0e688606f5f8af9db56d409c3f6994176 REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:09:02.501950+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The photo shows Donald Trump speaking, but it does not depict any event, place, or action directly related to a \"deceptive war on Iran\" as discussed)",
-    "created_at": "2026-12-31T02:09:02.490882+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'TRUMP' (4 result(s))",
-    "created_at": "2026-12-31T02:08:46.878436+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'TRUMP' (0 result(s))",
-    "created_at": "2026-12-31T02:08:46.877380+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'TRUMP'",
-    "created_at": "2026-12-31T02:08:46.875009+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' - trying entity search 'TRUMP'",
-    "created_at": "2026-12-31T02:08:46.738517+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.gettyimages.com.au)): https://www.broadwaymontreal.ca/wp-content/uploads/2023/11/Capture-decran-2023-11-19-223025.jpg",
-    "created_at": "2026-12-31T02:08:46.737528+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.broadwaymontreal.ca/wp-content/uploads/2023/11/Capture-decran-2023-11-19-223025.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:08:46.736599+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1503490364/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&",
-    "created_at": "2026-12-31T02:08:46.735550+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1503490364/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&c=jtfCIvEJatgeOMvV0BHcuLJDlLzHIMiGwhpTA_2GEvg= REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:08:46.734555+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1496775125/photo/p-nk-summer-carnival-2023-opening-night-bolton.jpg",
-    "created_at": "2026-12-31T02:08:46.733550+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1496775125/photo/p-nk-summer-carnival-2023-opening-night-bolton.jpg?s=594x594&w=gi&k=20&c=dWQrZXpEPI4m8TevfAusaS6d1UZ REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:08:46.732605+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1503490222/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&",
-    "created_at": "2026-12-31T02:08:46.731566+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1503490222/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&c=RXU4fGbyUl_ZgY-PvrGE0D_lNAKHQowkFfTMaFkCIOM= REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:08:46.730566+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g5199cf9b4c8c05eeeaea8aeccc63d6a7bef68a91c68c9b446efd52726bbe3532bf52311333a (page: https://pixabay.com/photos/little-boy-window-waiting-bored-731165/ | boy, child, kid, window, raindr - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.729615+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'INSIDE TRUMP S' (4 result(s))",
-    "created_at": "2026-12-31T02:08:46.728408+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'INSIDE TRUMP S' (0 result(s))",
-    "created_at": "2026-12-31T02:08:46.727443+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP S'",
-    "created_at": "2026-12-31T02:08:46.725283+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.wikihow.com/images/f/fb/Tell-Military-Time-Step-7.jpg (page: How to Tell Military Time: 7 Steps (with Pictures) - wikiHow - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.583921+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g3f19f47960e8da4c208e4dd29e18d4834d8cf59c8da110c5a6971d92a65127985e74b6e242d (page: https://pixabay.com/photos/little-boy-window-waiting-bored-731165/ | boy, child, kid, window, raindr - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.582673+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'INSIDE TRUMP S DECEPTIVE WAR' (1 result(s))",
-    "created_at": "2026-12-31T02:08:46.581432+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'INSIDE TRUMP S DECEPTIVE WAR' (0 result(s))",
-    "created_at": "2026-12-31T02:08:46.580404+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP S DECEPTIVE WAR'",
-    "created_at": "2026-12-31T02:08:46.578073+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://i2.wp.com/s2.studylib.net/store/data/015285902_1-dd1c84dbfb44b57c16a835ad9ab65e42.png (page: https://www.scribd.com/doc/233892445/Navy-Enlisted-Evaluation-Brag-Sheet | Navy Eval Brag Sheet Temp - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.396247+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://image2.slideserve.com/4610024/brag-sheet-instructions-l.jpg (page: https://phpmyadmin.muycomputerpro.com/art/practice-exercises/navy-eval-brag-sheet-template.html | PP - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.395156+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://screenshots.scribd.com/Scribd/252_100_85/326/44365712/1.jpeg (page: https://www.slideserve.com/justis/fitness-reports-and-brag-sheets-powerpoint-ppt-presentation | Navy - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.393913+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.templateradar.com/media/apptemplates_origin/Navy_Brag_Sheet_-_ET2_Jane_Doe-1.jpg (page: https://www.scribd.com/document/44365712/Blank-Brag-Sheet-New | Free Navy Brag Sheet Google Docs Tem - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.392770+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/gc4fa803faabd22fc02a61236c547e477ba124a3279a6d36ba65a05dcd2adf7031ff94050074 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.391632+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN' (4 result(s))",
-    "created_at": "2026-12-31T02:08:46.390342+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN' (0 result(s))",
-    "created_at": "2026-12-31T02:08:46.389284+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
-    "created_at": "2026-12-31T02:08:46.387130+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): http://www.quickmeme.com/img/fe/fea041a83fc82d12ac3a1000fef789c6354dc2f51e89b2c2351d557fced1951f.jpg (page: https://www.pinterest.com/pin/dec-26-to-dec-30-that-week-in-between-christmas-new-years--23559462425 - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.216897+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://img.buzzfeed.com/buzzfeed-static/static/2017-12/27/11/asset/buzzfeed-prod-fastlane-02/sub-bu (page: http://www.quickmeme.com/meme/3sbwoo | 16 Tweets That Sum Up That Weird Week Between Christmas And N - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.215743+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://thefunnybeavercomd030b.zapwp.com/wp-content/uploads/2026/12/week-between-christmas-new-years (page: https://www.boredpanda.com/week-between-christmas-new-year-funny-tweets/ | 18 Week Between Christmas - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.214476+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://images.cartoonstock.com/lowres/hobbies-leisure-christmas_holiday-xmas_holiday-xmas-break-new (page: https://cheezburger.com/47789317/25-monday-work-memes-for-employees-working-that-weird-week-between- - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:08:46.213496+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - T' (4 result(s))",
-    "created_at": "2026-12-31T02:08:46.212377+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - T' (0 result(s))",
-    "created_at": "2026-12-31T02:08:46.211425+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 0 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
-    "created_at": "2026-12-31T02:08:46.209175+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU1 (Google News page did not resolve)",
-    "created_at": "2026-12-31T02:08:46.035567+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - rejected (no og:image)",
-    "created_at": "2026-12-31T02:08:45.780161+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFB) - skipping, og:image would be the logo",
-    "created_at": "2026-12-31T02:08:45.777858+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD' ran (skipped: Bluesky account blocked/suspended - login refused)",
-    "created_at": "2026-12-31T02:08:44.619341+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': retries exhausted (2) - waiting for the normal interval",
-    "created_at": "2026-12-31T02:08:44.618220+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "card 'Marko XD': Bluesky account markoxd.bsky.social looks blocked/suspended - login refused",
-    "created_at": "2026-12-31T02:08:44.617146+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:44.615707+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: published 1280x720 (ratio 1.78) - unchanged",
-    "created_at": "2026-12-31T02:08:44.549610+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepare_bsky_image: original 1280x720 (ratio 1.78) - kept, no crop",
-    "created_at": "2026-12-31T02:08:44.548595+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': posted from ready queue - 'Iran war updates: Houthis bomb Jazan, dozens wounded in Yeme'",
-    "created_at": "2026-12-31T02:08:44.546899+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-    "created_at": "2026-12-31T02:08:44.428437+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': reply run done: 0 own + 0 others replies sent (lookback 7 day(s))",
-    "created_at": "2026-12-31T02:08:44.427194+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:44.425685+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:44.319251+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:43.467684+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:43.356498+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:42.893068+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:42.685389+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:42.452357+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:42.135352+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
-    "created_at": "2026-12-31T02:08:41.569816+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
-    "created_at": "2026-12-31T02:08:40.325141+00:00",
-    "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "prepared ready post: 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin' for card 'Marko XD' (queue now 2)",
-    "created_at": "2026-12-31T02:08:40.323607+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin' - ACCEPTED real photo (from pixabay)",
-    "created_at": "2026-12-31T02:07:36.613692+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo category: war news",
-    "created_at": "2026-12-31T02:07:36.609532+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: ACCEPTED relevant photo for 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin': https://pixabay.com/get/ga42865de6427236b2bb8efba7949db081679e72a962f6ea32921529f82f588f60c4db08636d (from pixabay, query 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?', page: https://pixabay.com/photos/cars-old-car-vehicle-cuba-oltimer-1638594/ | havana, cuba, classic-car, v - matches 2 key entities (cuba, havana))",
-    "created_at": "2026-12-31T02:07:36.608528+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/ga42865de6427236b2bb8efba7949db081679e72a962f6ea32921529f82f588f60c4db08636d61023dc54856d67dd75c88a6991aa36dbc6d7eab7ebd605034 ACCEPTED vision_ok",
-    "created_at": "2026-12-31T02:07:36.607452+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: YES - photo matches 'Could Havana invoke Cuba’s ‘War of the Whole Peopl' (vision: YES)",
-    "created_at": "2026-12-31T02:07:36.605923+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin'",
-    "created_at": "2026-12-31T02:07:15.801631+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin'",
-    "created_at": "2026-12-31T02:07:15.660717+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin'",
-    "created_at": "2026-12-31T02:07:15.473600+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Could Havana invoke Cuba’s ‘War of the Whole Peopl'): https://free-calendars-printable.com/wp-content/uploads/2026/12/january-2027-calendar-printable-free (page: https://calendargrid2027.z13.web.core.windows.net/printable-elegant-january-2027-horizontal-calendar - only 0 of 8 key entities in the source page)",
-    "created_at": "2026-12-31T02:07:15.291951+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Could Havana invoke Cuba’s ‘War of the Whole Peopl'): https://calendarway.com/wp-content/uploads/2026/12/free-printable-january-2027-calendar.png (page: https://calendar2027home.z13.web.core.windows.net/blank-calendar-printable-jan-2027/ | January 2027  - only 0 of 8 key entities in the source page)",
-    "created_at": "2026-12-31T02:07:15.290887+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Could Havana invoke Cuba’s ‘War of the Whole Peopl'): https://paulprintable.com/wp-content/uploads/2026/12/printable-fillable-calendar-january-2027.jpg (page: https://calendar2027home.z13.web.core.windows.net/printable-blank-calendar-for-january-2027/ | Print - only 0 of 8 key entities in the source page)",
-    "created_at": "2026-12-31T02:07:15.289848+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Could Havana invoke Cuba’s ‘War of the Whole Peopl'): https://paulprintable.com/wp-content/uploads/2026/12/january-2027-free-printable-calendar.jpg (page: https://calendargrid2027.z13.web.core.windows.net/printable-january-2027-calendar-first-friday/ | Ja - only 0 of 8 key entities in the source page)",
-    "created_at": "2026-12-31T02:07:15.288807+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin'",
-    "created_at": "2026-12-31T02:07:15.286518+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin'",
-    "created_at": "2026-12-31T02:07:15.156896+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 0 result(s) for 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin'",
-    "created_at": "2026-12-31T02:07:14.958434+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGd (Google News page did not resolve)",
-    "created_at": "2026-12-31T02:07:14.781249+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Could Havana invoke Cuba’s ‘War of the Whole People’ doctrin' - rejected (no og:image)",
-    "created_at": "2026-12-31T02:07:14.562673+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXV) - skipping, og:image would be the logo",
-    "created_at": "2026-12-31T02:07:14.560385+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo: story 1/12 tried: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - no usable photo, trying the next story",
-    "created_at": "2026-12-31T02:07:14.075983+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - rejected (no real photo found for this story)",
-    "created_at": "2026-12-31T02:07:14.075069+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: no real photo found for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' (5 download(s) tried)",
-    "created_at": "2026-12-31T02:07:14.074093+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1056094862/photo/christie-brinkley-and-son-jack-paris-brinkley-cook",
-    "created_at": "2026-12-31T02:07:14.073273+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1056094862/photo/christie-brinkley-and-son-jack-paris-brinkley-cook-seen-out-walking-in-tribeca-on-october-31.jpg?s=6 REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:07:14.072449+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/2A5N6RD/2019-daytime-beauty-awards-featuring-christie-brinkley-jack-paris-",
-    "created_at": "2026-12-31T02:07:14.071495+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/2A5N6RD/2019-daytime-beauty-awards-featuring-christie-brinkley-jack-paris-brinkley-cook-where-los-angeles-california-united- REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:07:14.070575+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/2A0MGXE/los-angeles-ca-20th-sep-2019-christie-brinkley-jack-paris-brinkley",
-    "created_at": "2026-12-31T02:07:14.069609+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/2A0MGXE/los-angeles-ca-20th-sep-2019-christie-brinkley-jack-paris-brinkley-cook-at-the-2019-daytime-beauty-awards-inside-at- REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:07:14.068676+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (c8.alamy.com)): https://c8.alamy.com/comp/2A5NRMM/2019-daytime-beauty-awards-featuring-michele-elyzabeth-jack-paris-",
-    "created_at": "2026-12-31T02:07:14.067601+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://c8.alamy.com/comp/2A5NRMM/2019-daytime-beauty-awards-featuring-michele-elyzabeth-jack-paris-brinkley-cook-christie-brinkley-where-los-angeles- REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:07:14.066534+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g5388d8445e448b74621a7f5011d4eabc8959bdf24915d2a2cbcea82c9ebbb38414e72b0ca6b (page: https://pixabay.com/photos/wolf-in-sheeps-clothing-wolf-sheep-2577813/ | wolf, sheep, disguise, camo - page does not name the entity (DECEPTIVE))",
-    "created_at": "2026-12-31T02:07:14.065553+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'DECEPTIVE'",
-    "created_at": "2026-12-31T02:07:14.063352+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'DECEPTIVE'",
-    "created_at": "2026-12-31T02:07:13.849388+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'DECEPTIVE'",
-    "created_at": "2026-12-31T02:07:13.652487+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' - trying entity search 'DECEPTIVE'",
-    "created_at": "2026-12-31T02:07:13.420027+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide-1024x576.jpg",
-    "created_at": "2026-12-31T02:07:13.419147+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide-1024x576.jpg REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:07:13.418205+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The photo shows Donald Trump and Xi Jinping standing together, which has no connection to the subject of a war on Iran.)",
-    "created_at": "2026-12-31T02:07:13.416757+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png",
-    "created_at": "2026-12-31T02:07:03.962399+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:07:03.961509+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The photo shows Donald Trump at a desk, which does not depict a war on Iran.)",
-    "created_at": "2026-12-31T02:07:03.960175+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: candidate rejected (download/verify failed): https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png",
-    "created_at": "2026-12-31T02:04:33.795192+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png REJECTED download_failed",
-    "created_at": "2026-12-31T02:04:33.793716+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: candidate rejected (download/verify failed): https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/30/NPPP/93427547007-123026-trump-go",
-    "created_at": "2026-12-31T02:04:33.586540+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/30/NPPP/93427547007-123026-trump-golf-02.JPG?width=1320&height=890&fit=crop&format=pj REJECTED download_failed",
-    "created_at": "2026-12-31T02:04:33.584996+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/g0b80233c1a117cb0bbb0d5c9798b1133fca020307f4d72493762bae8b18dc2099d917bd8cc1",
-    "created_at": "2026-12-31T02:04:33.471857+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g0b80233c1a117cb0bbb0d5c9798b1133fca020307f4d72493762bae8b18dc2099d917bd8cc1984ae152a61aa0324fcdb9a7f5403fb6305d5efc888c2e8991 REJECTED topic_mismatch",
-    "created_at": "2026-12-31T02:04:33.470708+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: NO - photo rejected for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' (. The photo shows Donald Trump speaking in front of an American flag, whereas the headline is about a \"deceptive war on Iran,\" so the image does not d)",
-    "created_at": "2026-12-31T02:04:33.469160+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'TRUMP'",
-    "created_at": "2026-12-31T02:03:17.912404+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'TRUMP'",
-    "created_at": "2026-12-31T02:03:17.751446+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'TRUMP'",
-    "created_at": "2026-12-31T02:03:17.581719+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: topical search found nothing for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing' - trying entity search 'TRUMP'",
-    "created_at": "2026-12-31T02:03:17.434531+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.gettyimages.com.au)): https://www.broadwaymontreal.ca/wp-content/uploads/2023/11/Capture-decran-2023-11-19-223025.jpg",
-    "created_at": "2026-12-31T02:03:17.433446+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.broadwaymontreal.ca/wp-content/uploads/2023/11/Capture-decran-2023-11-19-223025.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:03:17.432472+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1503490364/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&",
-    "created_at": "2026-12-31T02:03:17.431164+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1503490364/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&c=jtfCIvEJatgeOMvV0BHcuLJDlLzHIMiGwhpTA_2GEvg= REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:03:17.430105+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1496775125/photo/p-nk-summer-carnival-2023-opening-night-bolton.jpg",
-    "created_at": "2026-12-31T02:03:17.429034+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1496775125/photo/p-nk-summer-carnival-2023-opening-night-bolton.jpg?s=594x594&w=gi&k=20&c=dWQrZXpEPI4m8TevfAusaS6d1UZ REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:03:17.427934+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (media.gettyimages.com)): https://media.gettyimages.com/id/1503490222/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&",
-    "created_at": "2026-12-31T02:03:17.426850+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://media.gettyimages.com/id/1503490222/photo/p-nk-performs-in-berlin.jpg?s=1024x1024&w=gi&k=20&c=RXU4fGbyUl_ZgY-PvrGE0D_lNAKHQowkFfTMaFkCIOM= REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:03:17.425841+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g74af722ab345bbad83a987e8d5ffdd1d2d86f2373a8e6e5a983aa96c86187a640a546d930ab (page: https://pixabay.com/photos/little-boy-window-waiting-bored-731165/ | boy, child, kid, window, raindr - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:17.424687+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP S'",
-    "created_at": "2026-12-31T02:03:17.422307+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP S'",
-    "created_at": "2026-12-31T02:03:17.300532+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP S'",
-    "created_at": "2026-12-31T02:03:17.139605+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.wikihow.com/images/f/fb/Tell-Military-Time-Step-7.jpg (page: How to Tell Military Time: 7 Steps (with Pictures) - wikiHow - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:16.944734+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/gd68bc5f0c7d1906a5d0ccb8666f892a75070449f2b18cf7970174b4d0665999e780c9e748d5 (page: https://pixabay.com/photos/little-boy-window-waiting-bored-731165/ | boy, child, kid, window, raindr - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:16.943560+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 1 candidate(s) for 'INSIDE TRUMP S DECEPTIVE WAR'",
-    "created_at": "2026-12-31T02:03:16.941142+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP S DECEPTIVE WAR'",
-    "created_at": "2026-12-31T02:03:16.814482+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP S DECEPTIVE WAR'",
-    "created_at": "2026-12-31T02:03:16.575364+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://i2.wp.com/s2.studylib.net/store/data/015285902_1-dd1c84dbfb44b57c16a835ad9ab65e42.png (page: https://www.scribd.com/doc/233892445/Navy-Enlisted-Evaluation-Brag-Sheet | Navy Eval Brag Sheet Temp - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:16.401621+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://image2.slideserve.com/4610024/brag-sheet-instructions-l.jpg (page: https://phpmyadmin.muycomputerpro.com/art/practice-exercises/navy-eval-brag-sheet-template.html | PP - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:16.400490+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://screenshots.scribd.com/Scribd/252_100_85/326/44365712/1.jpeg (page: https://www.slideserve.com/justis/fitness-reports-and-brag-sheets-powerpoint-ppt-presentation | Navy - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:16.399022+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://www.templateradar.com/media/apptemplates_origin/Navy_Brag_Sheet_-_ET2_Jane_Doe-1.jpg (page: https://www.scribd.com/document/44365712/Blank-Brag-Sheet-New | Free Navy Brag Sheet Google Docs Tem - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:16.397915+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://pixabay.com/get/g7a824fbd4a2ed071211bf98303bcbc2633d59dcc738538649058f9d54f292c85a7cb2909103 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:16.396803+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
-    "created_at": "2026-12-31T02:03:16.394413+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
-    "created_at": "2026-12-31T02:03:16.267684+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN'",
-    "created_at": "2026-12-31T02:03:16.078540+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): http://www.quickmeme.com/img/fe/fea041a83fc82d12ac3a1000fef789c6354dc2f51e89b2c2351d557fced1951f.jpg (page: https://www.pinterest.com/pin/dec-26-to-dec-30-that-week-in-between-christmas-new-years--23559462425 - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:15.872352+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://img.buzzfeed.com/buzzfeed-static/static/2017-12/27/11/asset/buzzfeed-prod-fastlane-02/sub-bu (page: http://www.quickmeme.com/meme/3sbwoo | 16 Tweets That Sum Up That Weird Week Between Christmas And N - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:15.870880+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://thefunnybeavercomd030b.zapwp.com/wp-content/uploads/2026/12/week-between-christmas-new-years (page: https://www.boredpanda.com/week-between-christmas-new-year-funny-tweets/ | 18 Week Between Christmas - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:15.869588+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washing'): https://images.cartoonstock.com/lowres/hobbies-leisure-christmas_holiday-xmas_holiday-xmas-break-new (page: https://cheezburger.com/47789317/25-monday-work-memes-for-employees-working-that-weird-week-between- - only 0 of 7 key entities in the source page)",
-    "created_at": "2026-12-31T02:03:15.868407+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
-    "created_at": "2026-12-31T02:03:15.866135+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
-    "created_at": "2026-12-31T02:03:15.717609+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 0 result(s) for 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post'",
-    "created_at": "2026-12-31T02:03:15.535297+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "article images: page fetch failed for https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU1 (Google News page did not resolve)",
-    "created_at": "2026-12-31T02:03:15.355549+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post' - rejected (no og:image)",
-    "created_at": "2026-12-31T02:03:15.136033+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "og:image: no publisher redirect (Google News page, final URL https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFB) - skipping, og:image would be the logo",
-    "created_at": "2026-12-31T02:03:15.133042+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Iran war updates: Houthis bomb Jazan, dozens wounded in Yeme' - skipped (already prepared in the ready queue)",
-    "created_at": "2026-12-31T02:03:14.686909+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "prepared ready post: 'Iran war updates: Houthis bomb Jazan, dozens wounded in Yeme' for card 'Marko XD' (queue now 1)",
-    "created_at": "2026-12-31T02:03:14.127377+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Iran war updates: Houthis bomb Jazan, dozens wounded in Yeme' - ACCEPTED real photo (from pixabay)",
-    "created_at": "2026-12-31T02:02:10.495291+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo category: war news",
-    "created_at": "2026-12-31T02:02:10.494138+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: ACCEPTED relevant photo for 'Iran war updates: Houthis bomb Jazan, dozens wounded in Yeme': https://pixabay.com/get/g8dd9c758d11b2105f5291be9fbc7efe1f7e3d92a48f60d268efb9d0cd213053a1cd7dfa6628 (from pixabay, query 'Iran war updates Houthis bomb', page: https://pixabay.com/photos/apocalypse-catastrophe-end-time-2273069/ | explosion, fire, smoke, flame, - matches 2 key entities (bomb, war))",
-    "created_at": "2026-12-31T02:02:10.492985+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g8dd9c758d11b2105f5291be9fbc7efe1f7e3d92a48f60d268efb9d0cd213053a1cd7dfa6628805ebd3fc4288d065563891f36242e6f85371e768f2fb39885 ACCEPTED vision_ok",
-    "created_at": "2026-12-31T02:02:10.491526+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: YES - photo matches 'Iran war updates: Houthis bomb Jazan, dozens wound' (. The photo shows an intense explosion, which aligns with the news headline about a bombing attack.)",
-    "created_at": "2026-12-31T02:02:10.489725+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Iran war updates Houthis bomb'",
-    "created_at": "2026-12-31T02:00:37.351033+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Iran war updates Houthis bomb'",
-    "created_at": "2026-12-31T02:00:37.215173+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "wikimedia: search HTTP 429 for 'Iran war updates Houthis bomb'",
-    "created_at": "2026-12-31T02:00:37.038522+00:00",
-    "card": ""
-  },
-  {
-    "level": "warning",
-    "message": "PHOTO SOURCE DISABLED: wikimedia - 3 consecutive failures (HTTP 429) - auto-retry after 2027-01-01T02:00:37.037100+00:00",
-    "created_at": "2026-12-31T02:00:37.037109+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "wikimedia: search HTTP 429 for 'Iran war updates Houthis bomb' - retrying once after 5s",
-    "created_at": "2026-12-31T02:00:31.976708+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Iran war updates Houthis bomb'",
-    "created_at": "2026-12-31T02:00:31.910299+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock host (www.alamy.com)): https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-",
-    "created_at": "2026-12-31T02:00:31.711876+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.alamy.com/aggregator-api/download?url=https://c8.alamy.com/comp/2J7GKMD/highly-detailed-vector-map-of-iran-with-administrative-regions-mai REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:00:31.710137+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (watermarked_stock_preview - stock page host (www.alamy.com)): https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg",
-    "created_at": "2026-12-31T02:00:31.708776+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=bing-images url=https://www.worldatlas.com/r/w1200/upload/e7/db/95/ir-01.jpg REJECTED watermarked_stock_preview",
-    "created_at": "2026-12-31T02:00:31.707751+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war updates: Houthis bomb Jazan, dozens wound'): https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg (page: https://hercegbosna.org/forum/svijet/napad-na-iran-t27514.html?start=600 | OSINT News — Live Geopoli - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:00:31.706454+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Iran war updates: Houthis bomb Jazan, dozens wound'): https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg (page: https://www.pizzint.watch/intel | 50 Facts About Iran - OhMyFacts - only 1 of 11 key entities in the source page)",
-    "created_at": "2026-12-31T02:00:31.705150+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Iran war updates: Houthis bomb Jazan, dozens wounded in Yeme'",
-    "created_at": "2026-12-31T02:00:31.702215+00:00",
     "card": ""
   }
 ]

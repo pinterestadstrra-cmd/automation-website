@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1207,
-  "last_run": "2026-12-31T07:52:02.589244+00:00",
+  "runs": 1208,
+  "last_run": "2026-12-31T09:15:25.578216+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 29,
-      "fail": 435,
+      "fail": 436,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T02:08:44.619294+00:00"
+      "last_run": "2026-12-31T09:26:51.492089+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 425,
+      "fail": 426,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T02:19:16.453259+00:00"
+      "last_run": "2026-12-31T09:33:24.325717+00:00"
     },
     "bbk177944": {
       "success": 65,
-      "fail": 393,
+      "fail": 394,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-31T02:23:58.009320+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-31T09:41:37.195954+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-31T02:08:44.619296+00:00",
+    "Marko XD": "2026-12-31T09:26:51.492091+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-31T02:19:16.453263+00:00",
-    "bbk177944": "2026-12-31T02:23:58.009321+00:00"
+    "Ethan Mendoza": "2026-12-31T09:33:24.325720+00:00",
+    "bbk177944": "2026-12-31T09:41:37.195958+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-31",
-      "count": 1
+      "count": 2
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-31",
-      "count": 1
+      "count": 2
     },
     "bbk177944": {
       "date": "2026-12-31",
-      "count": 1
+      "count": 2
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-31T07:52:02.590854+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-31T09:15:25.579744+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 17,
+      "fails": 18,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 5,
+      "fails": 6,
       "next_retry": ""
     }
   },
@@ -714,86 +714,96 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war updates: Houthis bomb Jazan, dozens wounded in Yemen’s Taiz - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g8dd9c758d11b2105f5291be9fbc7efe1f7e3d92a48f60d268efb9d0cd213053a1cd7dfa6628805ebd3fc4288d065563891f36242e6f85371e768f2fb39885599_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "explosion, fire, smoke, flame, blast, inferno, apocalypse, catastrophe, destruction, devastation, disaster, burning, heat, cloud, dark, orange, dramatic, war, bomb, armageddon",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0ctWV9QSUNXd0NxbS15aTBySEV0ZXpmUXJha1AyVGRnbTY4dVJLYk9ORFlnOENvMkZFdFFVM2FGNkxxLUFmWlFBZFNkZ1R2RGVpdU5rSnNqMmZVRk0zaWJGVmVJSWlkTVZCclhycnBZTk4xQkxzMzZfZWozVUstc0NleDNXNjlaRjE0b2djOUZ2WnItRkFsYmtSYVFiMDJQdmFCYTlKMjA1VlZ3cS1STXVXZXg1b2FIX2xJc1dqRdIBxAFBVV95cUxOR0JYV0dCWWhEcTZIZGtSVlRlaVYzZnI0Mk9SYTNVM0dqSUN6US1oM3ltTUg5RWp2MlRGREtMSWsxcEJiM1IyYTRWU2RoMUVEc1A5R0dnRG5FMjdYdkZOejVHczh0VkhXM2x0R0toT1g4aWFTazhqN2NUdzlZYlhyaHhQb2hqVlNtR3Etc1NiQ2xYWGhzd3prQzVmUEpyYzY2Yk1Za0ZTbnlZNFAwUVNuUXlGVXVVeWlfb1dWZk9NSEI3OEhK?oc=5",
-        "hook": "The situation is escalating fast right now. Houthis just struck Jazan while dozens are wounded in Taiz. This is moving quickly—read the latest:",
-        "strict_photo": true,
-        "prepared_at": "2026-12-31T02:03:14.127353+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/ga42865de6427236b2bb8efba7949db081679e72a962f6ea32921529f82f588f60c4db08636d61023dc54856d67dd75c88a6991aa36dbc6d7eab7ebd605034892_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
-        "hook": "Is Cuba about to activate its ultimate \"War of the Whole People\" military doctrine?! This changes everything. 🇨🇺🚨",
-        "strict_photo": true,
-        "prepared_at": "2026-12-31T02:08:40.323590+00:00"
-      }
-    ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border - AP News",
-        "photo_url": "http://www.vidiani.com/maps/maps_of_africa/maps_of_sudan/sudan_detailed_political_map_with_cities_roads_and_rivers_for_free.jpg",
+        "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
+        "photo_url": "https://i.pinimg.com/originals/29/01/f0/2901f0cdabe06290ea4612a66ed5c28a.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Sudan",
+        "photo_alt": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E0NUp4ZTFYZ01DdzBGRlk2UkM5eG4ybExDcnlxWDVBdXI3ZDlKcVdMTlhfZkVsWlhRRXhJYWl5UV9vN3NLc3d3MmhWaTZ4XzdMbnRPQW9URWM1bFJDNXd0MDNlLUpZWFBlMVNOVmp5emw2MGpWVllvYjBaS1NxVmZKR1pNdlFiQXRxQTNhcTNtbTJnNEJkRHM1OTdpT1VNOHlfeXJ4MENCcUNKc3M?oc=5",
-        "hook": "This could change everything. Heavy fighting just erupted along the Sudan-Ethiopia border, and fears of a massive regional war are spiking right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5yRnV6eDF1YTdCdU41QVRQNW9UbEdqd2h0MUc1WURvZk1WNmE5V0tlem9iaXVSVkxSVmxkMEVDaFg2dmgwQV9kN1RsRlNpanNSVkVFZjdGeTVta3dVeWZmWXhxT2NVXzdKMS1CTTFQTXVVNjctZmhLUzFaR1F2TFNPMU5tS0FZd0JRNUw2d2NFLVF4?oc=5",
+        "hook": "How Tehran’s secret plans and ONE critical mistake totally flipped the Iran war. This NYT deep dive is wild",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T02:14:14.261087+00:00"
+        "prepared_at": "2026-12-31T09:29:06.153836+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Khanna calls out lack of ‘anti-war voices’ in Senate committee assignments - The Hill",
-        "photo_url": "https://cdn.pixabay.com/photo/2020/06/21/09/48/hill-5324149_1280.jpg",
+        "headline": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
+        "photo_url": "https://media.nbclosangeles.com/2026/03/46668496021-1080pnbcstations.jpg?quality=85&strip=all&resize=1200%2C675",
         "photo_source": "bing-images",
-        "photo_alt": "Hill",
+        "photo_alt": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LRE9tWEFsVXQtR05LdmZYUUxjaWlib3ZnZ2ZsMmpCV09RYzdpWmZoZm5PeWdjT0RnZXhhNUVzQzNQTk1HdTViRHhBX1hBNk1INS14V3hxWlZWMHh5NzJqOVowamRCRlpzOHJuamx2Skl4TEt2dzE1SEFQdjV1Z9IBgwFBVV95cUxQenNsWm9kVHIyUFp3YXdRYkUyN1FyR2V4SDNLSy1PVlVIT3YtTG1KbDJKZkdoMVpJY045aE9DVC1pcXZfQmZodFhqaC1adXQ3YmNtOFdUZksxeWh0V3pycTRNVjhscXBxV3VHUm1vOE1DZ2NPakFwWkxKVnZramlDYU90RQ?oc=5",
-        "hook": "Ro Khanna is furious about the total absence of anti-war voices on crucial Senate committees right now. This is a massive blind spot—you need to see what he’s saying about this!",
+        "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+        "hook": "Woah. This Washington Post deep dive into Trump's war on Iran changes everything we thought we knew. You need to read this right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T02:19:08.524956+00:00"
+        "prepared_at": "2026-12-31T09:33:20.544502+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
-        "photo_url": "https://pixabay.com/get/gb9da82bdcf2024cb43146b6494966fb4be063a6fb499d7cf085a998b54b367516fb8612f6a8a31365b832364a20684b725707fce09a862913e90cff6cbbbbeb4_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "donald-trump, trump, president, politician, speech, campaign, podium, microphone, flag, american-flag, usa, america, patriotism, politics, republican, leadership, gesture, suit, outdoor, public-speaking",
+        "headline": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap - Al Jazeera",
+        "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-        "hook": "Wait, did this really happen behind closed doors?! 🤯 This new WaPo investigation exposes the shocking reality of Trump's Iran strategy. You need to read this right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+        "hook": "Wait, is it actually happening?! A Russia-Ukraine ceasefire just kicked off after brutal attacks and a massive prisoner swap. History in the making right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T02:20:26.924773+00:00"
+        "prepared_at": "2026-12-31T09:38:52.115519+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Trump sends formal war powers notification on Cuba to Congress - NBC News",
-        "photo_url": "https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump sends formal war powers notification on Cuba to Congress",
+        "headline": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes - The Guardian",
+        "photo_url": "https://pixabay.com/get/gafaa584eaa4e21879d7a1912d48bf3f5a0e93edbe0c9e02b7f1be42de9f524261940b79c423ef7a756f64e5439d549f7d6317a36b812f4a5126a91427fd98065_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "ukraine, flag, soldier, war, military, helmet, battle, conflict, defense, resistance, patriotism, freedom, crisis, support, blue, yellow, map, army, nation, europe",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw3a21FUnZDVEtfLUNydzV0WXFxbHFrbElnMXFoeENuNzFWalBIR2RvRnZaQlpob2FyYV9SN09WRTF5Z0QwVnpSbWVmMnJ1RWZ6N21QTkFvMVc0TDJJcjVySGRkM0NQVXI5aFhXR1E2T2xzd2JvSXRDLUdNaUc0NGZYdnp1X3M3WUZQdmFHY0xLSDdaVGt0dmdHcnMxVHZRUEhQejRkbXJkQkUyWmlfckN3WDBaaVVERDNtYTV3?oc=5",
-        "hook": "🚨 JUST IN: Trump just sent a formal war powers notification on Cuba straight to Congress. This is massive.",
+        "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2xUeVZQYU5IRXBBUHNFR1FZTm8xM0dHOTVUWWRfZ1RYalpfOVJVeVVYZnBoeG5VMGtIMHVLTC1Qcm1qVzJieVZpQ21ZLWRTWl9Kd1pqMGlrcjF2dW9fOVV1eS1henEzRmFzNlVyTFdSX2dnMFB3bHNUMjR4bHRJVFFoZ2lWWElBeFlnUWVzdER6enVvcTYtLTZUWQ?oc=5",
+        "hook": "(Punchy, dramatic, clickbait-y, real",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T02:23:51.776023+00:00"
+        "prepared_at": "2026-12-31T09:41:34.247980+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes - Al Jazeera",
+        "photo_url": "https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXNOSVdXRVYtWXZwWTI3Z3l6ejlNTVc5V3lrNk5xeTlnT1JtVmxKb0Y1SmdPMGt4ZWlCVmR6Nng5VnpnV2xWcWVCTHNUSTJSd3R6dDVxclFieklmb3VmbkthQ1hPOW44NGY3Qi1qTkJVTlUwRjNvdWR1OGY4ZlM3bm0yaDBTa3EtTnd5TzRxeGhOY03SAcgBQVVfeXFMUElkeEg5RzN4aENxQnhMLWRPVS1uY00zODFweFkwcDhNY2lLYTN1ZWVVVmlpYndITEJEX0lyNW5QZ09HMThxZFpFbzMzM2RyMWpveThWYS05ajBuWDI5aVZvQ0FZVTJpV2FtVHJtcHdJdTdRNEZzcVBrTWl2c3czR09sZ3hiYzFKZGp0dVhlWUdhSTMwd2Z0MnJjNXR5eml5bEhFZncwNkpSUlRYVFNVczdSRzVFMjRCQm96d3ZKYi1xeE55TjZrN2o?oc=5",
+        "hook": "🚨 Things are escalating FAST. Araghchi just announced Iran is \"fully ready\" for war as Trump weighs potential strikes right now. This is moving so quickly.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-31T09:20:15.356598+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Trump reportedly mulling new attacks on Iran - The Guardian",
+        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
+        "hook": "Wait, what",
+        "strict_photo": true,
+        "prepared_at": "2026-12-31T09:26:48.750775+00:00"
       }
     ]
   },
   "photo_sources": {
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "og_image": {
       "success": 28,
       "failures": 61,
@@ -804,13 +814,13 @@
       "disabled_until": "",
       "status": "up"
     },
-    "bing": {
-      "success": 5222,
-      "failures": 1,
+    "google_images": {
+      "success": 5240,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-31T09:04:45.755224+00:00",
-      "last_check": "2026-12-31T09:04:45.755230+00:00",
+      "last_error": "",
+      "last_success": "2026-12-31T09:38:54.384301+00:00",
+      "last_check": "2026-12-31T09:38:54.384319+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -826,53 +836,33 @@
     },
     "article_images": {
       "success": 28,
-      "failures": 1500,
-      "consecutive": 0,
+      "failures": 1506,
+      "consecutive": 6,
       "last_error": "Google News page did not resolve",
       "last_success": "2026-12-31T09:04:46.109896+00:00",
-      "last_check": "2026-12-31T09:04:46.109902+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 5223,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-31T09:04:45.589580+00:00",
-      "last_check": "2026-12-31T09:04:45.589586+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2832,
-      "failures": 76,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-31T09:04:45.409635+00:00",
-      "last_check": "2026-12-31T09:04:45.409640+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+      "last_check": "2026-12-31T09:38:53.144529+00:00",
+      "disabled_until": "2027-01-01T09:26:52.459764+00:00",
+      "status": "down"
     },
     "pixabay": {
-      "success": 5682,
+      "success": 5699,
       "failures": 382,
-      "consecutive": 1,
+      "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2026-12-31T02:22:12.433031+00:00",
-      "last_check": "2026-12-31T09:04:45.198043+00:00",
+      "last_success": "2026-12-31T09:38:54.250463+00:00",
+      "last_check": "2026-12-31T09:38:54.250479+00:00",
       "disabled_until": "",
-      "status": "down"
+      "status": "up"
+    },
+    "bing": {
+      "success": 5239,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-31T09:38:54.542196+00:00",
+      "last_check": "2026-12-31T09:38:54.542214+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "wikimedia": {
       "success": 81,
@@ -883,6 +873,16 @@
       "last_check": "2026-12-31T09:04:45.298111+00:00",
       "disabled_until": "2027-01-01T02:00:37.037100+00:00",
       "status": "down"
+    },
+    "openverse": {
+      "success": 2844,
+      "failures": 79,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-31T09:33:27.248708+00:00",
+      "last_check": "2026-12-31T09:38:53.395239+00:00",
+      "disabled_until": "2027-01-01T09:38:53.395255+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
