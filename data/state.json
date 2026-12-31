@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1205,
-  "last_run": "2026-12-31T00:37:40.698243+00:00",
+  "runs": 1206,
+  "last_run": "2026-12-31T01:58:49.032488+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 29,
-      "fail": 434,
+      "fail": 435,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-30T21:50:39.925992+00:00"
+      "last_run": "2026-12-31T02:08:44.619294+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 424,
+      "fail": 425,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2026-12-30T22:08:14.704359+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2026-12-31T02:19:16.453259+00:00"
     },
     "bbk177944": {
       "success": 65,
-      "fail": 392,
+      "fail": 393,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-30T22:13:28.443870+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-31T02:23:58.009320+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-30T21:50:39.925994+00:00",
+    "Marko XD": "2026-12-31T02:08:44.619296+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-30T22:08:14.704360+00:00",
-    "bbk177944": "2026-12-30T22:13:28.443871+00:00"
+    "Ethan Mendoza": "2026-12-31T02:19:16.453263+00:00",
+    "bbk177944": "2026-12-31T02:23:58.009321+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-30",
-      "count": 4
+      "date": "2026-12-31",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-30",
-      "count": 4
+      "date": "2026-12-31",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-30",
-      "count": 4
+      "date": "2026-12-31",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-31T00:37:40.699866+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-31T01:58:49.033830+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,15 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 16,
+      "fails": 17,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 7,
+      "fails": 8,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 4,
+      "fails": 5,
       "next_retry": ""
     }
   },
@@ -714,105 +714,135 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
+    "Marko XD": [
       {
         "topic": "war news",
-        "headline": "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
-        "photo_url": "https://pixabay.com/get/g4e03c89ce6acc4aa14ff83285ab0b149600f7724abd13ae4f4d7bec0138cc20c9a48bede584e679de41e92985db734c2a72af1b9dc6bd6f2d53f0a71088bd15c_1280.jpg",
+        "headline": "Iran war updates: Houthis bomb Jazan, dozens wounded in Yemen’s Taiz - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g8dd9c758d11b2105f5291be9fbc7efe1f7e3d92a48f60d268efb9d0cd213053a1cd7dfa6628805ebd3fc4288d065563891f36242e6f85371e768f2fb39885599_1280.jpg",
         "photo_source": "pixabay",
-        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
+        "photo_alt": "explosion, fire, smoke, flame, blast, inferno, apocalypse, catastrophe, destruction, devastation, disaster, burning, heat, cloud, dark, orange, dramatic, war, bomb, armageddon",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
-        "hook": "Whoa. The White House just sent an official war powers notification regarding Cuba straight to Congress. This is developing fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0ctWV9QSUNXd0NxbS15aTBySEV0ZXpmUXJha1AyVGRnbTY4dVJLYk9ORFlnOENvMkZFdFFVM2FGNkxxLUFmWlFBZFNkZ1R2RGVpdU5rSnNqMmZVRk0zaWJGVmVJSWlkTVZCclhycnBZTk4xQkxzMzZfZWozVUstc0NleDNXNjlaRjE0b2djOUZ2WnItRkFsYmtSYVFiMDJQdmFCYTlKMjA1VlZ3cS1STXVXZXg1b2FIX2xJc1dqRdIBxAFBVV95cUxOR0JYV0dCWWhEcTZIZGtSVlRlaVYzZnI0Mk9SYTNVM0dqSUN6US1oM3ltTUg5RWp2MlRGREtMSWsxcEJiM1IyYTRWU2RoMUVEc1A5R0dnRG5FMjdYdkZOejVHczh0VkhXM2x0R0toT1g4aWFTazhqN2NUdzlZYlhyaHhQb2hqVlNtR3Etc1NiQ2xYWGhzd3prQzVmUEpyYzY2Yk1Za0ZTbnlZNFAwUVNuUXlGVXVVeWlfb1dWZk9NSEI3OEhK?oc=5",
+        "hook": "The situation is escalating fast right now. Houthis just struck Jazan while dozens are wounded in Taiz. This is moving quickly—read the latest:",
         "strict_photo": true,
-        "prepared_at": "2026-12-30T22:00:08.586424+00:00"
+        "prepared_at": "2026-12-31T02:03:14.127353+00:00"
       },
       {
         "topic": "war news",
-        "headline": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian",
-        "photo_url": "https://moderndiplomacy.eu/wp-content/uploads/2023/06/russian-army.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russian",
+        "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/ga42865de6427236b2bb8efba7949db081679e72a962f6ea32921529f82f588f60c4db08636d61023dc54856d67dd75c88a6991aa36dbc6d7eab7ebd605034892_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEFTRWgzYktYdm1DbV9PUE9BQkNDQTBlaHZrSmNkbWtydnB2TnhHNExQakhzX09rZlhHUzE2bWkwcGI5Q3BLVEtUYklfM1BuZ0ZkYW0wNDJDYVBicG1fbWxDRDFvcDllOG5wZkRVbnBKNnRkdVFxcmFSZUtNUnRXbVcxUVhQZmxRUmdSaWp1VU1ZbExTaTlEUHVwdV9YdHpjUmZsN3RWTTFDV0wyeGJHUXBScw?oc=5",
-        "hook": "Lured with the promise of a normal job, but forced onto the front lines instead. 🚨 The shocking reality behind Russia's record recruitment of foreign fighters is finally coming to light.",
+        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
+        "hook": "Is Cuba about to activate its ultimate \"War of the Whole People\" military doctrine?! This changes everything. 🇨🇺🚨",
         "strict_photo": true,
-        "prepared_at": "2026-12-30T22:08:10.907349+00:00"
+        "prepared_at": "2026-12-31T02:08:40.323590+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border - AP News",
+        "photo_url": "http://www.vidiani.com/maps/maps_of_africa/maps_of_sudan/sudan_detailed_political_map_with_cities_roads_and_rivers_for_free.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Sudan",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E0NUp4ZTFYZ01DdzBGRlk2UkM5eG4ybExDcnlxWDVBdXI3ZDlKcVdMTlhfZkVsWlhRRXhJYWl5UV9vN3NLc3d3MmhWaTZ4XzdMbnRPQW9URWM1bFJDNXd0MDNlLUpZWFBlMVNOVmp5emw2MGpWVllvYjBaS1NxVmZKR1pNdlFiQXRxQTNhcTNtbTJnNEJkRHM1OTdpT1VNOHlfeXJ4MENCcUNKc3M?oc=5",
+        "hook": "This could change everything. Heavy fighting just erupted along the Sudan-Ethiopia border, and fears of a massive regional war are spiking right now.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-31T02:14:14.261087+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Khanna calls out lack of ‘anti-war voices’ in Senate committee assignments - The Hill",
+        "photo_url": "https://cdn.pixabay.com/photo/2020/06/21/09/48/hill-5324149_1280.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Hill",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LRE9tWEFsVXQtR05LdmZYUUxjaWlib3ZnZ2ZsMmpCV09RYzdpWmZoZm5PeWdjT0RnZXhhNUVzQzNQTk1HdTViRHhBX1hBNk1INS14V3hxWlZWMHh5NzJqOVowamRCRlpzOHJuamx2Skl4TEt2dzE1SEFQdjV1Z9IBgwFBVV95cUxQenNsWm9kVHIyUFp3YXdRYkUyN1FyR2V4SDNLSy1PVlVIT3YtTG1KbDJKZkdoMVpJY045aE9DVC1pcXZfQmZodFhqaC1adXQ3YmNtOFdUZksxeWh0V3pycTRNVjhscXBxV3VHUm1vOE1DZ2NPakFwWkxKVnZramlDYU90RQ?oc=5",
+        "hook": "Ro Khanna is furious about the total absence of anti-war voices on crucial Senate committees right now. This is a massive blind spot—you need to see what he’s saying about this!",
+        "strict_photo": true,
+        "prepared_at": "2026-12-31T02:19:08.524956+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g0473dc0a0e7f0d9798de71ba0c8f089ea86f6b6b9931d0f86cf1d17fb56b493a2beac34170e82d72681f1fd8a1c9e416d430ced8645c94de88634b63ed76a8b4_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
-        "hook": "Wait, is Cuba actually about to activate the \"War of the Whole People\" doctrine?! This is massive.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-30T22:10:49.615323+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want - The Guardian",
-        "photo_url": "https://extra.ie/wp-content/uploads/2026/05/Cuba_Skyline_2.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want - The Guardian",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5",
-        "hook": "Cuba just proved Trump is a lame duck before he even takes office—completely ignoring what American voters actually wanted! You will not believe how this is playing out.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-30T22:13:25.861016+00:00"
-      }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
         "headline": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
-        "photo_url": "https://wtop.com/wp-content/uploads/2026/12/Trump_53657-scaled.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "TRUMP",
+        "photo_url": "https://pixabay.com/get/gb9da82bdcf2024cb43146b6494966fb4be063a6fb499d7cf085a998b54b367516fb8612f6a8a31365b832364a20684b725707fce09a862913e90cff6cbbbbeb4_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "donald-trump, trump, president, politician, speech, campaign, podium, microphone, flag, american-flag, usa, america, patriotism, politics, republican, leadership, gesture, suit, outdoor, public-speaking",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-        "hook": "Inside Trump’s secret playbook on Iran. The Washington Post just dropped a bombshell investigation you need",
+        "hook": "Wait, did this really happen behind closed doors?! 🤯 This new WaPo investigation exposes the shocking reality of Trump's Iran strategy. You need to read this right now.",
         "strict_photo": true,
-        "prepared_at": "2026-12-30T21:48:00.263862+00:00"
+        "prepared_at": "2026-12-31T02:20:26.924773+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Iran war live: Houthis bomb Jazan, dozens wounded in Yemen’s Taiz - Al Jazeera",
-        "photo_url": "https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg",
+        "headline": "Trump sends formal war powers notification on Cuba to Congress - NBC News",
+        "photo_url": "https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png",
         "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Houthis bomb Jazan, dozens wounded in Yemen’s Taiz - Al Jazeera",
+        "photo_alt": "Trump sends formal war powers notification on Cuba to Congress",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0ctWV9QSUNXd0NxbS15aTBySEV0ZXpmUXJha1AyVGRnbTY4dVJLYk9ORFlnOENvMkZFdFFVM2FGNkxxLUFmWlFBZFNkZ1R2RGVpdU5rSnNqMmZVRk0zaWJGVmVJSWlkTVZCclhycnBZTk4xQkxzMzZfZWozVUstc0NleDNXNjlaRjE0b2djOUZ2WnItRkFsYmtSYVFiMDJQdmFCYTlKMjA1VlZ3cS1STXVXZXg1b2FIX2xJc1dqRdIBxAFBVV95cUxOR0JYV0dCWWhEcTZIZGtSVlRlaVYzZnI0Mk9SYTNVM0dqSUN6US1oM3ltTUg5RWp2MlRGREtMSWsxcEJiM1IyYTRWU2RoMUVEc1A5R0dnRG5FMjdYdkZOejVHczh0VkhXM2x0R0toT1g4aWFTazhqN2NUdzlZYlhyaHhQb2hqVlNtR3Etc1NiQ2xYWGhzd3prQzVmUEpyYzY2Yk1Za0ZTbnlZNFAwUVNuUXlGVXVVeWlfb1dWZk9NSEI3OEhK?oc=5",
-        "hook": "The Iran conflict is escalating FAST right now. Houthis just hit Jazan and dozens are wounded in Taiz. You need to see this.",
+        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw3a21FUnZDVEtfLUNydzV0WXFxbHFrbElnMXFoeENuNzFWalBIR2RvRnZaQlpob2FyYV9SN09WRTF5Z0QwVnpSbWVmMnJ1RWZ6N21QTkFvMVc0TDJJcjVySGRkM0NQVXI5aFhXR1E2T2xzd2JvSXRDLUdNaUc0NGZYdnp1X3M3WUZQdmFHY0xLSDdaVGt0dmdHcnMxVHZRUEhQejRkbXJkQkUyWmlfckN3WDBaaVVERDNtYTV3?oc=5",
+        "hook": "🚨 JUST IN: Trump just sent a formal war powers notification on Cuba straight to Congress. This is massive.",
         "strict_photo": true,
-        "prepared_at": "2026-12-30T21:50:36.367673+00:00"
+        "prepared_at": "2026-12-31T02:23:51.776023+00:00"
       }
     ]
   },
   "photo_sources": {
-    "article_images": {
-      "success": 27,
-      "failures": 1491,
-      "consecutive": 15,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-30T09:06:32.986719+00:00",
-      "last_check": "2026-12-30T22:10:50.530988+00:00",
-      "disabled_until": "2026-12-31T15:33:55.472844+00:00",
-      "status": "down"
+    "pixabay": {
+      "success": 5682,
+      "failures": 381,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-31T02:22:12.433031+00:00",
+      "last_check": "2026-12-31T02:22:12.433037+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
-    "wikimedia": {
-      "success": 81,
-      "failures": 112,
-      "consecutive": 4,
+    "bing": {
+      "success": 5221,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-31T02:22:12.765937+00:00",
+      "last_check": "2026-12-31T02:22:12.765943+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2831,
+      "failures": 76,
+      "consecutive": 3,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-27T14:03:36.367118+00:00",
-      "last_check": "2026-12-30T09:06:31.705681+00:00",
-      "disabled_until": "2026-12-31T00:51:33.207701+00:00",
-      "status": "down"
+      "last_success": "2026-12-30T15:36:20.333574+00:00",
+      "last_check": "2026-12-30T15:38:06.404459+00:00",
+      "disabled_until": "2026-12-31T15:38:06.404465+00:00",
+      "status": "disabled"
+    },
+    "unsplash": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
+    "google_images": {
+      "success": 5222,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-31T02:22:12.608164+00:00",
+      "last_check": "2026-12-31T02:22:12.608175+00:00",
+      "disabled_until": "",
+      "status": "up"
     },
     "pexels": {
       "success": 0,
@@ -834,55 +864,25 @@
       "disabled_until": "",
       "status": "down"
     },
-    "bing": {
-      "success": 5192,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-30T22:10:51.347606+00:00",
-      "last_check": "2026-12-30T22:10:51.347613+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 5641,
-      "failures": 381,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-30T22:10:50.773022+00:00",
-      "last_check": "2026-12-30T22:10:50.773030+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2831,
-      "failures": 76,
+    "wikimedia": {
+      "success": 81,
+      "failures": 115,
       "consecutive": 3,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-30T15:36:20.333574+00:00",
-      "last_check": "2026-12-30T15:38:06.404459+00:00",
-      "disabled_until": "2026-12-31T15:38:06.404465+00:00",
+      "last_success": "2026-12-27T14:03:36.367118+00:00",
+      "last_check": "2026-12-31T02:00:37.037089+00:00",
+      "disabled_until": "2027-01-01T02:00:37.037100+00:00",
       "status": "disabled"
     },
-    "google_images": {
-      "success": 5193,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-30T22:10:50.903784+00:00",
-      "last_check": "2026-12-30T22:10:50.903791+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "unsplash": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
+    "article_images": {
+      "success": 27,
+      "failures": 1500,
+      "consecutive": 24,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-30T09:06:32.986719+00:00",
+      "last_check": "2026-12-31T02:20:27.821166+00:00",
+      "disabled_until": "2026-12-31T15:33:55.472844+00:00",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
