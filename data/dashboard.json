@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:55:05.551085+00:00",
+  "generated_at": "2026-12-31T09:04:47.092675+00:00",
   "last_run": "2026-12-31T07:52:02.589244+00:00",
   "runs": 1207,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-31T14:08:44.619296+06:00",
-        "2026-12-31T14:23:44.619296+06:00",
-        "2026-12-31T14:38:44.619296+06:00",
-        "2026-12-31T14:53:44.619296+06:00",
-        "2026-12-31T15:08:44.619296+06:00"
+        "2026-12-31T15:08:44.619296+06:00",
+        "2026-12-31T15:23:44.619296+06:00",
+        "2026-12-31T15:38:44.619296+06:00",
+        "2026-12-31T15:53:44.619296+06:00",
+        "2026-12-31T16:08:44.619296+06:00"
       ],
       "next_post_times": [
-        "2026-12-31T14:01:00+06:00",
         "2026-12-31T16:10:00+06:00",
         "2026-12-31T17:54:00+06:00",
         "2026-12-31T20:04:00+06:00",
-        "2026-12-31T21:59:00+06:00"
+        "2026-12-31T21:59:00+06:00",
+        "2027-01-01T00:01:00+06:00"
       ],
       "success": 29,
       "fail": 435,
@@ -175,18 +175,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-31T14:04:16.453263+06:00",
-        "2026-12-31T14:19:16.453263+06:00",
-        "2026-12-31T14:34:16.453263+06:00",
-        "2026-12-31T14:49:16.453263+06:00",
-        "2026-12-31T15:04:16.453263+06:00"
+        "2026-12-31T15:19:16.453263+06:00",
+        "2026-12-31T15:34:16.453263+06:00",
+        "2026-12-31T15:49:16.453263+06:00",
+        "2026-12-31T16:04:16.453263+06:00",
+        "2026-12-31T16:19:16.453263+06:00"
       ],
       "next_post_times": [
-        "2026-12-31T14:03:00+06:00",
         "2026-12-31T15:51:00+06:00",
         "2026-12-31T17:56:00+06:00",
         "2026-12-31T19:56:00+06:00",
-        "2026-12-31T21:51:00+06:00"
+        "2026-12-31T21:51:00+06:00",
+        "2026-12-31T23:55:00+06:00"
       ],
       "success": 34,
       "fail": 425,
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2026-12-31T14:08:58.009321+06:00",
-        "2026-12-31T14:23:58.009321+06:00",
-        "2026-12-31T14:38:58.009321+06:00",
-        "2026-12-31T14:53:58.009321+06:00",
-        "2026-12-31T15:08:58.009321+06:00"
+        "2026-12-31T15:08:58.009321+06:00",
+        "2026-12-31T15:23:58.009321+06:00",
+        "2026-12-31T15:38:58.009321+06:00",
+        "2026-12-31T15:53:58.009321+06:00",
+        "2026-12-31T16:08:58.009321+06:00"
       ],
       "next_post_times": [
         "2026-12-31T15:30:00+06:00",
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 27,
+      "status": "up",
+      "success": 28,
       "failures": 61,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-30T09:06:32.931366+00:00",
+      "last_success": "2026-12-31T09:04:46.034315+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 5682,
-      "failures": 381,
+      "failures": 382,
       "last_error": "HTTP 400",
       "last_success": "2026-12-31T02:22:12.433031+00:00",
       "disabled_until": ""
@@ -372,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 81,
-      "failures": 115,
+      "failures": 116,
       "last_error": "HTTP 429",
       "last_success": "2026-12-27T14:03:36.367118+00:00",
       "disabled_until": "2027-01-01T02:00:37.037100+00:00"
@@ -380,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 2831,
+      "status": "up",
+      "success": 2832,
       "failures": 76,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-30T15:36:20.333574+00:00",
-      "disabled_until": "2026-12-31T15:38:06.404465+00:00"
+      "last_success": "2026-12-31T09:04:45.409635+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 5221,
+      "success": 5222,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-31T02:22:12.765937+00:00",
+      "last_success": "2026-12-31T09:04:45.755224+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 5222,
+      "success": 5223,
       "failures": 0,
       "last_error": "",
-      "last_success": "2026-12-31T02:22:12.608164+00:00",
+      "last_success": "2026-12-31T09:04:45.589580+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 27,
+      "status": "up",
+      "success": 28,
       "failures": 1500,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-30T09:06:32.986719+00:00",
-      "disabled_until": "2026-12-31T15:33:55.472844+00:00"
+      "last_success": "2026-12-31T09:04:46.109896+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-30T09:06:31.560011+00:00",
+  "photo_sources_checked_at": "2026-12-31T09:04:45.036929+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2026-12-31T07:52:02.590854+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2026-12-31T09:04:47.093382+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-31T09:04:47.094219+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,109 @@
     "open": false
   },
   "trending": [
-    "Travel plans for 2027",
-    "Fetterman named to Foreign Relations Committee",
+    "Will Stancil leaves Bluesky",
     "What book are you currently reading?",
     "Russia strikes Ukraine before truce",
+    "Travel plans for 2027",
+    "Personal 2026 year in review",
     "Week between the holidays",
-    "New Mexico report on Epstein ranch",
-    "Democratic Socialists' Cuba statement",
-    "Car crashes through Hobby Lobby",
-    "Storm postpones Rose Parade",
-    "NFL announces Pro Bowl selections"
+    "Fetterman named to Foreign Relations Committee",
+    "NSA names vulnerable encryption algorithms",
+    "Sherritt stock rises amid Cuba tensions",
+    "New Mexico report on Epstein ranch"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2026-12-31T09:04:46.865074+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2026-12-31T09:04:46.864130+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2026-12-31T09:04:46.826701+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2026-12-31T09:04:46.825807+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2026-12-31T09:04:46.824904+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2026-12-31T09:04:46.824030+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2026-12-31T09:04:46.823064+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2026-12-31T09:04:46.822169+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2026-12-31T09:04:46.821170+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2026-12-31T09:04:46.819908+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2026-12-31T09:04:46.320647+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2026-12-31T09:04:46.109905+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2026-12-31T09:04:45.409644+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2026-12-31T07:55:05.553340+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): ['Travel plans for 2027', 'Fetterman named to Foreign Relations Committee', 'What book are you currently reading?', 'Russia strikes Ukraine before truce', 'Week between the holidays']",
+      "created_at": "2026-12-31T07:55:05.547815+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -665,96 +790,6 @@
       "level": "info",
       "message": "photo: skipped (host d.ibtimes.co.uk failed recently): https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png",
       "created_at": "2026-12-31T02:22:12.777367+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: skipped (host www.usatoday.com failed recently): https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/30/NPPP/93427547007-123026-trump-go",
-      "created_at": "2026-12-31T02:22:12.776032+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump sends formal war powers notification on Cuba'): https://pixabay.com/get/g7eee8a14ad5f1355b5fd7196d3abd6fffabbe7a65bc99fe8f33c9033fc8d140d781bddf4165 (page: https://pixabay.com/photos/trump-president-usa-america-flag-2546104/ | donald-trump, trump, presiden - only 1 of 10 key entities in the source page)",
-      "created_at": "2026-12-31T02:22:12.772952+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Trump sends formal war powers notification on Cuba to Congre'",
-      "created_at": "2026-12-31T02:22:12.768409+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Trump sends formal war powers notification on Cuba to Congre'",
-      "created_at": "2026-12-31T02:22:12.609728+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Trump sends formal war powers notification on Cuba to Congre'",
-      "created_at": "2026-12-31T02:22:12.433078+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide-1024x576.jpg",
-      "created_at": "2026-12-31T02:22:12.224488+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide-1024x576.jpg REJECTED topic_mismatch",
-      "created_at": "2026-12-31T02:22:12.223312+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Trump sends formal war powers notification on Cuba' (This image is a digitally manipulated or AI-generated composite showing Donald Trump and Xi Jinping in an unlikely setting (with a Miami sign in the b)",
-      "created_at": "2026-12-31T02:22:12.221823+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (vision NO): https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png",
-      "created_at": "2026-12-31T02:20:41.147743+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://images.inkl.com/s3/article/lead_image/24209553/donald-trump.png REJECTED topic_mismatch",
-      "created_at": "2026-12-31T02:20:41.146697+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "vision: NO - photo rejected for 'Trump sends formal war powers notification on Cuba' (. The photo shows Donald Trump at a desk, but it does not depict or document the specific recent news event regarding a formal war powers notification)",
-      "created_at": "2026-12-31T02:20:41.145205+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png",
-      "created_at": "2026-12-31T02:20:28.605590+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png REJECTED download_failed",
-      "created_at": "2026-12-31T02:20:28.604109+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: candidate rejected (download/verify failed): https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/30/NPPP/93427547007-123026-trump-go",
-      "created_at": "2026-12-31T02:20:28.449269+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo_pick: source=bing-images url=https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/30/NPPP/93427547007-123026-trump-golf-02.JPG?width=1320&height=890&fit=crop&format=pj REJECTED download_failed",
-      "created_at": "2026-12-31T02:20:28.447357+00:00",
       "card": ""
     }
   ]
