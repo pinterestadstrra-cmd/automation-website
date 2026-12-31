@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1209,
-  "last_run": "2026-12-31T16:16:52.750728+00:00",
+  "runs": 1210,
+  "last_run": "2026-12-31T17:22:14.967754+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 29,
-      "fail": 436,
+      "fail": 437,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T09:26:51.492089+00:00"
+      "last_run": "2026-12-31T17:39:57.098812+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 426,
+      "fail": 427,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T09:33:24.325717+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2026-12-31T17:53:06.600124+00:00"
     },
     "bbk177944": {
-      "success": 65,
+      "success": 66,
       "fail": 394,
-      "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T09:41:37.195954+00:00"
+      "last_ok": true,
+      "last_error": "",
+      "last_run": "2026-12-31T18:04:26.867108+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-31T09:26:51.492091+00:00",
+    "Marko XD": "2026-12-31T17:39:57.098815+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-31T09:33:24.325720+00:00",
-    "bbk177944": "2026-12-31T09:41:37.195958+00:00"
+    "Ethan Mendoza": "2026-12-31T17:53:06.600130+00:00",
+    "bbk177944": "2026-12-31T18:04:26.867111+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -363,7 +363,7 @@
     },
     "Marko XD": {
       "date": "2026-12-31",
-      "count": 2
+      "count": 3
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
@@ -371,20 +371,20 @@
     },
     "Ethan Mendoza": {
       "date": "2026-12-31",
-      "count": 2
+      "count": 3
     },
     "bbk177944": {
       "date": "2026-12-31",
-      "count": 2
+      "count": 3
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2026-12-31T16:16:52.752183+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2026-12-31T17:22:14.969182+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,15 +646,11 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 18,
-      "next_retry": ""
-    },
-    "bbk177944": {
-      "fails": 9,
+      "fails": 19,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 6,
+      "fails": 7,
       "next_retry": ""
     }
   },
@@ -714,116 +710,86 @@
     }
   },
   "ready_queue": {
-    "Ethan Mendoza": [
+    "Marko XD": [
       {
         "topic": "war news",
-        "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
-        "photo_url": "https://i.pinimg.com/originals/29/01/f0/2901f0cdabe06290ea4612a66ed5c28a.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
+        "headline": "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://pixabay.com/get/gbc79fa589fb87a566b93daed0943718a90fb989b7ab1514b7dac0699666726f8d8ce751f1233a1807872091f66401aa6a20f510f659f15835803ffb855d927f9_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5yRnV6eDF1YTdCdU41QVRQNW9UbEdqd2h0MUc1WURvZk1WNmE5V0tlem9iaXVSVkxSVmxkMEVDaFg2dmgwQV9kN1RsRlNpanNSVkVFZjdGeTVta3dVeWZmWXhxT2NVXzdKMS1CTTFQTXVVNjctZmhLUzFaR1F2TFNPMU5tS0FZd0JRNUw2d2NFLVF4?oc=5",
-        "hook": "How Tehran’s secret plans and ONE critical mistake totally flipped the Iran war. This NYT deep dive is wild",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
+        "hook": "Wait, what is happening?! The White House just sent an official war powers notification regarding Cuba straight to Congress. This is massive breaking news.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T09:29:06.153836+00:00"
+        "prepared_at": "2026-12-31T17:34:03.585772+00:00"
       },
       {
         "topic": "war news",
-        "headline": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
-        "photo_url": "https://media.nbclosangeles.com/2026/03/46668496021-1080pnbcstations.jpg?quality=85&strip=all&resize=1200%2C675",
+        "headline": "Russia-Ukraine war: New year ceasefire appears to hold - BBC",
+        "photo_url": "https://ichef.bbci.co.uk/images/ic/1200x675/p0bvs4dq.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
+        "photo_alt": "BBC",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-        "hook": "Woah. This Washington Post deep dive into Trump's war on Iran changes everything we thought we knew. You need to read this right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+        "hook": "Silence on the front lines? 🤯 \n\nReports are coming in that the New Year ceasefire in the Russia-Ukraine war is actually holding. This could be massive.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T09:33:20.544502+00:00"
+        "prepared_at": "2026-12-31T17:39:51.122162+00:00"
+      }
+    ],
+    "Ethan Mendoza": [
+      {
+        "topic": "war news",
+        "headline": "Khanna calls out lack of ‘anti-war voices’ in Senate committee assignments - The Hill",
+        "photo_url": "https://images.pexels.com/photos/464311/pexels-photo-464311.jpeg?cs=srgb&dl=pexels-francesco-ungaro-464311.jpg&fm=jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Hill",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LRE9tWEFsVXQtR05LdmZYUUxjaWlib3ZnZ2ZsMmpCV09RYzdpWmZoZm5PeWdjT0RnZXhhNUVzQzNQTk1HdTViRHhBX1hBNk1INS14V3hxWlZWMHh5NzJqOVowamRCRlpzOHJuamx2Skl4TEt2dzE1SEFQdjV1Z9IBgwFBVV95cUxQenNsWm9kVHIyUFp3YXdRYkUyN1FyR2V4SDNLSy1PVlVIT3YtTG1KbDJKZkdoMVpJY045aE9DVC1pcXZfQmZodFhqaC1adXQ3YmNtOFdUZksxeWh0V3pycTRNVjhscXBxV3VHUm1vOE1DZ2NPakFwWkxKVnZramlDYU90RQ?oc=5",
+        "hook": "Wait, are there ANY anti-war voices left in the Senate?! Ro Khanna is calling out the alarming lack of them on key committees right now. This is a massive blind spot.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-31T17:48:19.318494+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g0a24b65f5f72c7b13fd92bd3e1076705626e5d56d00c315665ce6e03d8ce9608bcee8e4fee8a726419f984ab27885131df7fb89941ac2771c007db00da832b12_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "europe, map, atlas, cartography, geography, country, border, political, european, mediterranean, balkan, germany, france, italy, spain, greece, turkey, ukraine, travel, vintage",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0JTUU9hbTdLeG5uaTF3TjNMUFV6YWdLeWdkWWtTTDV0R0NlUS1IZ3BnZDJ1aUZyMHJodmxHemt4SFF6RlU2ZFhRWlY5RktPWkx4VEN3RkxDSnNoNUNvdW41Z1N4QUExaG5VamdxT0I5ejZRUG1kLUVLd21iR3ROdTRyejh3M3d5R2JDVlZrcnAwQVhydl9CRGJFZm1LeWFOSEY5T0Yyd29CM01rdGxKV9IBtgFBVV95cUxNRFVuc3hqR2xBbWRHSnhUZm1Ock82UGRldlYyczdqRzJDUU4yMnl6dDluQ0k4SVczY1hhWUxaUDc5UEw5UDhtaTUxVUpjNXhMekNjTDdUU0xhQWJiLXZVNFZzUUJGU1pZcmVXOFZ1S0NnSEhKMVkzYUMzVlY0WkNDQU5iOUM3ajBnN2UzZTFsSXA3cEloZ0dfcEpZMVR6cW10V2ZMRkNkZERKUVFnZUNncU04Y0p5Zw?oc=5",
+        "hook": "700 prisoners swapped! 🤯 Amid fierce accusations of broken truces, this massive exchange just went down.",
+        "strict_photo": true,
+        "prepared_at": "2026-12-31T17:53:00.146676+00:00"
       }
     ],
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap - Al Jazeera",
-        "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-        "hook": "Wait, is it actually happening?! A Russia-Ukraine ceasefire just kicked off after brutal attacks and a massive prisoner swap. History in the making right now.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-31T09:38:52.115519+00:00"
-      },
-      {
-        "topic": "war news",
-        "headline": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes - The Guardian",
-        "photo_url": "https://pixabay.com/get/gafaa584eaa4e21879d7a1912d48bf3f5a0e93edbe0c9e02b7f1be42de9f524261940b79c423ef7a756f64e5439d549f7d6317a36b812f4a5126a91427fd98065_1280.jpg",
+        "headline": "‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war - EWTN News",
+        "photo_url": "https://pixabay.com/get/g0b1ff76d9fc4df676b80d6b922e4d72aa8a5e3574d16aeae332f8ff2b3ec116cd2098bca7a357048ae5014ab69f64d8d0225c03ae6ae140be759b2fde4a2fc08_1280.jpg",
         "photo_source": "pixabay",
-        "photo_alt": "ukraine, flag, soldier, war, military, helmet, battle, conflict, defense, resistance, patriotism, freedom, crisis, support, blue, yellow, map, army, nation, europe",
+        "photo_alt": "bible, book, open-book, scripture, religion, faith, christianity, worship, church, wooden, table, reading, study, devotion, spiritual, interior, page, text, rustic, holy",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2xUeVZQYU5IRXBBUHNFR1FZTm8xM0dHOTVUWWRfZ1RYalpfOVJVeVVYZnBoeG5VMGtIMHVLTC1Qcm1qVzJieVZpQ21ZLWRTWl9Kd1pqMGlrcjF2dW9fOVV1eS1henEzRmFzNlVyTFdSX2dnMFB3bHNUMjR4bHRJVFFoZ2lWWElBeFlnUWVzdER6enVvcTYtLTZUWQ?oc=5",
-        "hook": "(Punchy, dramatic, clickbait-y, real",
+        "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWI5ZGdaNlYxb1pJU2NrMzdFSldqaVpNUzZ2WXJ3aG82LTdaYWZiMmJHSWFpOG5nVXBpTmtMX3JYbWY4MTZDd1NNQl93QzhkNGI0WEdFZGtpczNrR0laRW5MX2VLOU42NVJOSnNZS2tDbk1wbG5aOWpFUUFBWmltR3lyMTJfUzl6WjJBSXFrVHlJQjktdFVuMjE0YVlVVlQzcmZBa01wREV2MmlVeENHTWpwZkpVZw?oc=5",
+        "hook": "Polish bishops just dropped a bombshell new handbook telling parishes how to prepare for war. This is wild.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T09:41:34.247980+00:00"
-      }
-    ],
-    "Marko XD": [
-      {
-        "topic": "war news",
-        "headline": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes - Al Jazeera",
-        "photo_url": "https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
-        "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXNOSVdXRVYtWXZwWTI3Z3l6ejlNTVc5V3lrNk5xeTlnT1JtVmxKb0Y1SmdPMGt4ZWlCVmR6Nng5VnpnV2xWcWVCTHNUSTJSd3R6dDVxclFieklmb3VmbkthQ1hPOW44NGY3Qi1qTkJVTlUwRjNvdWR1OGY4ZlM3bm0yaDBTa3EtTnd5TzRxeGhOY03SAcgBQVVfeXFMUElkeEg5RzN4aENxQnhMLWRPVS1uY00zODFweFkwcDhNY2lLYTN1ZWVVVmlpYndITEJEX0lyNW5QZ09HMThxZFpFbzMzM2RyMWpveThWYS05ajBuWDI5aVZvQ0FZVTJpV2FtVHJtcHdJdTdRNEZzcVBrTWl2c3czR09sZ3hiYzFKZGp0dVhlWUdhSTMwd2Z0MnJjNXR5eml5bEhFZncwNkpSUlRYVFNVczdSRzVFMjRCQm96d3ZKYi1xeE55TjZrN2o?oc=5",
-        "hook": "🚨 Things are escalating FAST. Araghchi just announced Iran is \"fully ready\" for war as Trump weighs potential strikes right now. This is moving so quickly.",
-        "strict_photo": true,
-        "prepared_at": "2026-12-31T09:20:15.356598+00:00"
+        "prepared_at": "2026-12-31T17:58:20.327704+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Trump reportedly mulling new attacks on Iran - The Guardian",
-        "photo_url": "https://ohmyfacts.com/wp-content/uploads/2024/06/50-facts-about-iran-1719729668.jpg",
+        "headline": "Trump Busted Demanding Good News Only on His War Fiasco - The Daily Beast",
+        "photo_url": "https://images.inkl.com/s3/article/lead_image/24220467/trump-signing-papers.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Iran",
+        "photo_alt": "Trump Busted Demanding Good News Only on His War Fiasco - The Daily Beast",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
-        "hook": "Wait, what",
+        "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm5feHhvbE0zRGxiaDJPV0VEejZHMWRwdG1KbklFNEhUbk1rRGhhNldUR3BETTd4ZklsRnRpRnBwNUYxajVYS1lHaWJxN1pKa3U3U2V1dS1rOEpjM1FVdkVwUVFsTjFLU1Vwb3NqaUo0bDlLTFZrVkhwRml5eFEtOEM0ZmV0a2NGOUFZdDVB?oc=5",
+        "hook": "Wait, he actually did this?! Trump reportedly demanded staff feed him ONLY good news about his absolute war fiasco. You can't make this up.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T09:26:48.750775+00:00"
+        "prepared_at": "2026-12-31T18:04:22.136486+00:00"
       }
     ]
   },
   "photo_sources": {
-    "pexels": {
-      "success": 0,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
-      "disabled_until": "",
-      "status": "not_configured"
-    },
-    "og_image": {
-      "success": 28,
-      "failures": 61,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-31T09:04:46.034315+00:00",
-      "last_check": "2026-12-31T09:04:46.034322+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "google_images": {
-      "success": 5240,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-31T09:38:54.384301+00:00",
-      "last_check": "2026-12-31T09:38:54.384319+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
     "unsplash": {
       "success": 0,
       "failures": 0,
@@ -833,36 +799,6 @@
       "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
-    },
-    "article_images": {
-      "success": 28,
-      "failures": 1506,
-      "consecutive": 6,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-31T09:04:46.109896+00:00",
-      "last_check": "2026-12-31T09:38:53.144529+00:00",
-      "disabled_until": "2027-01-01T09:26:52.459764+00:00",
-      "status": "down"
-    },
-    "pixabay": {
-      "success": 5699,
-      "failures": 382,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-31T09:38:54.250463+00:00",
-      "last_check": "2026-12-31T09:38:54.250479+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 5239,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-31T09:38:54.542196+00:00",
-      "last_check": "2026-12-31T09:38:54.542214+00:00",
-      "disabled_until": "",
-      "status": "up"
     },
     "wikimedia": {
       "success": 81,
@@ -874,6 +810,26 @@
       "disabled_until": "2027-01-01T02:00:37.037100+00:00",
       "status": "down"
     },
+    "google_images": {
+      "success": 5298,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2026-12-31T18:02:56.817644+00:00",
+      "last_check": "2026-12-31T18:02:56.817659+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
+      "success": 0,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "disabled_until": "",
+      "status": "not_configured"
+    },
     "openverse": {
       "success": 2844,
       "failures": 79,
@@ -883,6 +839,46 @@
       "last_check": "2026-12-31T09:38:53.395239+00:00",
       "disabled_until": "2027-01-01T09:38:53.395255+00:00",
       "status": "disabled"
+    },
+    "article_images": {
+      "success": 28,
+      "failures": 1522,
+      "consecutive": 22,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-31T09:04:46.109896+00:00",
+      "last_check": "2026-12-31T18:02:55.918093+00:00",
+      "disabled_until": "2027-01-01T09:26:52.459764+00:00",
+      "status": "down"
+    },
+    "bing": {
+      "success": 5297,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2026-12-31T18:02:57.083346+00:00",
+      "last_check": "2026-12-31T18:02:57.083363+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pixabay": {
+      "success": 5784,
+      "failures": 385,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2026-12-31T18:02:56.343581+00:00",
+      "last_check": "2026-12-31T18:02:56.343595+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 28,
+      "failures": 63,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-31T09:04:46.034315+00:00",
+      "last_check": "2026-12-31T18:01:16.675949+00:00",
+      "disabled_until": "",
+      "status": "down"
     }
   },
   "posted_photo_urls": [
