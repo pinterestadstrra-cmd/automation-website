@@ -1,6 +1,54 @@
 [
   {
     "level": "info",
+    "message": "worker run finished",
+    "created_at": "2027-01-01T11:46:46.235987+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "trending (bluesky): ['Tesla humanoid robots video', 'Roberts year-end report urges respect', 'Israeli military campaign in Gaza', 'Trump raises tariffs on Canadian cars', 'Yellow ice warnings across UK']",
+    "created_at": "2027-01-01T11:46:46.230417+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "no card due - nothing published this run",
+    "created_at": "2027-01-01T11:46:46.141297+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: groq ok (openai/gpt-oss-120b)",
+    "created_at": "2027-01-01T11:46:46.139627+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: gemini ok (gemini-4-hydrogen)",
+    "created_at": "2027-01-01T11:46:45.846136+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+    "created_at": "2027-01-01T11:44:33.058759+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "[health] No Bluesky accounts - posts and replies are skipped",
+    "created_at": "2027-01-01T11:44:33.057453+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "worker run #1215 started (--only blogger)",
+    "created_at": "2027-01-01T11:44:33.055669+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
     "created_at": "2027-01-01T09:29:20.049451+00:00",
     "card": ""
@@ -2950,53 +2998,5 @@
     "message": "card 'Marko XD': settings type=bluesky_post posts/day=12 posts/run=1 interval=15m image_ratio=16:9 tone=dramatic spread=even replies: own=True others=True 0/run lookback=7d days=[0, 1, 2, 3, 4, 5, 6] jitter=10m week_cap=0 month_cap=0 retry=30m/2 replies/day=0",
     "created_at": "2027-01-01T03:31:16.443021+00:00",
     "card": "Marko XD"
-  },
-  {
-    "level": "info",
-    "message": "prepared ready post: 'Russia-Ukraine war: New year ceasefire appears to hold - BBC' for card 'Marko XD' (queue now 2)",
-    "created_at": "2027-01-01T03:31:16.441734+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo candidate: 'Russia-Ukraine war: New year ceasefire appears to hold - BBC' - ACCEPTED real photo (from pixabay)",
-    "created_at": "2027-01-01T03:30:14.972535+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "promo category: war news",
-    "created_at": "2027-01-01T03:30:14.971932+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: ACCEPTED relevant photo for 'Russia-Ukraine war: New year ceasefire appears to hold - BBC': https://pixabay.com/get/g0e114bbec215356ec26dbd879f5d2c2f5d48a4e91730056aa9d188b896f3c29632d4bb93dc5 (from pixabay, query 'Russia Ukraine war', page: https://pixabay.com/photos/ukraine-russia-flags-conflict-war-7480294/ | ukraine, russia, flags, conf - matches 3 key entities (russia, ukraine, war))",
-    "created_at": "2027-01-01T03:30:14.971255+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo_pick: source=pixabay url=https://pixabay.com/get/g0e114bbec215356ec26dbd879f5d2c2f5d48a4e91730056aa9d188b896f3c29632d4bb93dc5330b8a7fcd363fae13805f962d95601ef4a5157328947d7355 ACCEPTED vision_ok",
-    "created_at": "2027-01-01T03:30:14.970392+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "vision: budget used (6 checks) - keyword check decides this candidate",
-    "created_at": "2027-01-01T03:30:14.969118+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "bing-images: 4 candidate(s) for 'Russia Ukraine war'",
-    "created_at": "2027-01-01T03:30:14.623572+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "google-images: 0 candidate(s) for 'Russia Ukraine war'",
-    "created_at": "2027-01-01T03:30:14.465229+00:00",
-    "card": ""
   }
 ]
