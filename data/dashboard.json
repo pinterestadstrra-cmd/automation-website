@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:57:08.721080+00:00",
+  "generated_at": "2027-01-01T09:29:20.480293+00:00",
   "last_run": "2027-01-01T03:21:03.880439+00:00",
   "runs": 1214,
   "stats": {
@@ -103,18 +103,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-01T10:01:21.545647+06:00",
-        "2027-01-01T10:16:21.545647+06:00",
-        "2027-01-01T10:31:21.545647+06:00",
-        "2027-01-01T10:46:21.545647+06:00",
-        "2027-01-01T11:01:21.545647+06:00"
+        "2027-01-01T15:31:21.545647+06:00",
+        "2027-01-01T15:46:21.545647+06:00",
+        "2027-01-01T16:01:21.545647+06:00",
+        "2027-01-01T16:16:21.545647+06:00",
+        "2027-01-01T16:31:21.545647+06:00"
       ],
       "next_post_times": [
-        "2027-01-01T10:07:00+06:00",
-        "2027-01-01T11:51:00+06:00",
-        "2027-01-01T13:56:00+06:00",
         "2027-01-01T16:03:00+06:00",
-        "2027-01-01T18:08:00+06:00"
+        "2027-01-01T18:08:00+06:00",
+        "2027-01-01T19:50:00+06:00",
+        "2027-01-01T22:06:00+06:00",
+        "2027-01-02T00:00:00+06:00"
       ],
       "success": 29,
       "fail": 439,
@@ -175,18 +175,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-01T10:00:23.730827+06:00",
-        "2027-01-01T10:15:23.730827+06:00",
-        "2027-01-01T10:30:23.730827+06:00",
-        "2027-01-01T10:45:23.730827+06:00",
-        "2027-01-01T11:00:23.730827+06:00"
+        "2027-01-01T15:30:23.730827+06:00",
+        "2027-01-01T15:45:23.730827+06:00",
+        "2027-01-01T16:00:23.730827+06:00",
+        "2027-01-01T16:15:23.730827+06:00",
+        "2027-01-01T16:30:23.730827+06:00"
       ],
       "next_post_times": [
-        "2027-01-01T10:05:00+06:00",
-        "2027-01-01T12:06:00+06:00",
-        "2027-01-01T13:50:00+06:00",
         "2027-01-01T16:01:00+06:00",
-        "2027-01-01T18:06:00+06:00"
+        "2027-01-01T18:06:00+06:00",
+        "2027-01-01T20:08:00+06:00",
+        "2027-01-01T22:03:00+06:00",
+        "2027-01-02T00:01:00+06:00"
       ],
       "success": 34,
       "fail": 429,
@@ -247,18 +247,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-01T10:12:08.592939+06:00",
-        "2027-01-01T10:27:08.592939+06:00",
-        "2027-01-01T10:42:08.592939+06:00",
-        "2027-01-01T10:57:08.592939+06:00",
-        "2027-01-01T11:12:08.592939+06:00"
+        "2027-01-01T15:42:08.592939+06:00",
+        "2027-01-01T15:57:08.592939+06:00",
+        "2027-01-01T16:12:08.592939+06:00",
+        "2027-01-01T16:27:08.592939+06:00",
+        "2027-01-01T16:42:08.592939+06:00"
       ],
       "next_post_times": [
-        "2027-01-01T12:27:00+06:00",
         "2027-01-01T15:46:00+06:00",
         "2027-01-01T19:50:00+06:00",
         "2027-01-01T23:40:00+06:00",
-        "2027-01-02T03:36:00+06:00"
+        "2027-01-02T03:36:00+06:00",
+        "2027-01-02T07:48:00+06:00"
       ],
       "success": 66,
       "fail": 396,
@@ -331,12 +331,12 @@
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
       "ok": false,
@@ -363,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "down",
-      "success": 28,
+      "status": "up",
+      "success": 29,
       "failures": 63,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-31T09:04:46.034315+00:00",
+      "last_success": "2027-01-01T09:29:18.936503+00:00",
       "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 5861,
-      "failures": 386,
+      "failures": 387,
       "last_error": "HTTP 400",
       "last_success": "2027-01-01T03:54:06.114583+00:00",
       "disabled_until": ""
@@ -395,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 81,
-      "failures": 119,
+      "failures": 120,
       "last_error": "HTTP 429",
       "last_success": "2026-12-27T14:03:36.367118+00:00",
       "disabled_until": "2027-01-02T03:25:47.071971+00:00"
@@ -403,31 +403,31 @@
     {
       "name": "openverse",
       "label": "Openverse",
-      "status": "disabled",
-      "success": 2844,
+      "status": "up",
+      "success": 2845,
       "failures": 79,
       "last_error": "HTTP 429",
-      "last_success": "2026-12-31T09:33:27.248708+00:00",
-      "disabled_until": "2027-01-01T09:38:53.395255+00:00"
+      "last_success": "2027-01-01T09:29:18.401342+00:00",
+      "disabled_until": ""
     },
     {
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 5362,
+      "success": 5363,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2027-01-01T03:54:06.413962+00:00",
+      "last_success": "2027-01-01T09:29:18.693274+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 5363,
+      "success": 5364,
       "failures": 0,
       "last_error": "",
-      "last_success": "2027-01-01T03:54:06.255296+00:00",
+      "last_success": "2027-01-01T09:29:18.542288+00:00",
       "disabled_until": ""
     },
     {
@@ -443,22 +443,28 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 28,
+      "status": "up",
+      "success": 29,
       "failures": 1541,
       "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-31T09:04:46.109896+00:00",
-      "disabled_until": "2027-01-01T09:26:52.459764+00:00"
+      "last_success": "2027-01-01T09:29:18.989616+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2026-12-31T09:04:45.036929+00:00",
+  "photo_sources_checked_at": "2027-01-01T09:29:16.984036+00:00",
   "issues": [
     {
       "level": "error",
       "code": "health",
       "message": "Blogger refresh token missing - cannot publish",
       "time": "2027-01-01T03:21:03.881427+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2027-01-01T09:29:20.481537+00:00"
     }
   ],
   "dry_run": false,
@@ -467,19 +473,97 @@
     "open": false
   },
   "trending": [
+    "New Year's Day snow and sleet",
+    "Works from 1931 enter public domain",
     "2026 year in reading",
+    "Make a weird little guy in 2027",
+    "Year-end personal stats for 2026",
     "Tesla humanoid robots video",
     "Roberts year-end report urges respect",
-    "White House eyes Communist Control Act against DSA",
     "Trump raises tariffs on Canadian cars",
-    "Name a quote from a book",
-    "New Year's Eve private fireworks",
-    "Make a weird little guy in 2027",
-    "Protests against war on Cuba",
-    "El Niño storms batter California"
+    "Russia strikes Ukraine before truce",
+    "Protests against war on Cuba"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 5/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2027-01-01T09:29:20.049451+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2027-01-01T09:29:20.048202+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2027-01-01T09:29:20.047079+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2027-01-01T09:29:20.045999+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2027-01-01T09:29:20.044737+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse up (ok)",
+      "created_at": "2027-01-01T09:29:20.043582+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2027-01-01T09:29:20.042439+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2027-01-01T09:29:20.041271+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2027-01-01T09:29:20.040046+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2027-01-01T09:29:20.038535+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2027-01-01T09:29:19.607171+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2027-01-01T09:29:18.989628+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: openverse - answering again",
+      "created_at": "2027-01-01T09:29:18.401359+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -700,84 +784,6 @@
       "level": "info",
       "message": "photo: topical search found nothing for 'Trump raises US auto tariffs on Canada in trade wa' - trying entity search 'Canada'",
       "created_at": "2027-01-01T03:53:31.080949+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png (page: https://www.inkl.com/news/trump-weighs-military-action-against-cuba-as-his-only-saturday-truth-socia - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:31.080123+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide.jpg (page: https://www.ibtimes.co.uk/trump-attacks-republican-impeachment-critics-1840030 | Congress sends Chin - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:31.079216+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://images.inkl.com/s3/article/lead_image/24220467/trump-signing-papers.jpg (page: https://chinaaid.org/news/congress-sends-bill-trump-targeting-chinas-forced-organ-harvesting-religio - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:31.078301+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://protrumpnews.com/wp-content/uploads/2025/12/54999922305_fd0938464c_k.jpg (page: https://www.inkl.com/news/trump-signs-death-bets-ban-as-61-new-polymarket-accounts-wager-on-cuba-str - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:31.077374+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://pixabay.com/get/gc5226cbe82578700be84d41aacce3e0fd8f33cf79910b4696979c566dd7d4a6d7a05fc81f82 (page: https://pixabay.com/photos/trump-president-usa-america-flag-2546104/ | donald-trump, trump, presiden - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:31.076415+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'Trump raises US'",
-      "created_at": "2027-01-01T03:53:31.073558+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'Trump raises US'",
-      "created_at": "2027-01-01T03:53:30.900472+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'Trump raises US'",
-      "created_at": "2027-01-01T03:53:30.764551+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://d.ibtimes.co.uk/en/full/1851773/president-donald-trump.png (page: https://www.inkl.com/news/trump-weighs-military-action-against-cuba-as-his-only-saturday-truth-socia - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:30.578220+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://chinaaid.org/wp-content/uploads/2026/12/Trump-Xi-Miami-G20-Summit-wide.jpg (page: https://www.ibtimes.co.uk/trump-attacks-republican-impeachment-critics-1840030 | Congress sends Chin - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:30.577356+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://images.inkl.com/s3/article/lead_image/24220467/trump-signing-papers.jpg (page: https://chinaaid.org/news/congress-sends-bill-trump-targeting-chinas-forced-organ-harvesting-religio - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:30.576487+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://protrumpnews.com/wp-content/uploads/2025/12/54999922305_fd0938464c_k.jpg (page: https://www.inkl.com/news/trump-signs-death-bets-ban-as-61-new-polymarket-accounts-wager-on-cuba-str - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:30.575571+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'Trump raises US auto tariffs on Canada in trade wa'): https://pixabay.com/get/g1f5f105fef34c5db56dd04fa1f0a9a1454f8b2b61cd67b8877011bbbbda1a4b8ebf9967e5ce (page: https://pixabay.com/photos/trump-president-usa-america-flag-2546104/ | donald-trump, trump, presiden - only 1 of 9 key entities in the source page)",
-      "created_at": "2027-01-01T03:53:30.574662+00:00",
       "card": ""
     }
   ]
