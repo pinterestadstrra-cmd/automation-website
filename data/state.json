@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 1215,
-  "last_run": "2027-01-01T11:44:33.055645+00:00",
+  "last_run": "2027-01-01T11:42:23.589858+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 29,
-      "fail": 439,
+      "fail": 440,
       "last_ok": false,
-      "last_error": "Bluesky login failed - check account / app password",
-      "last_run": "2027-01-01T03:31:21.545645+00:00"
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2027-01-01T11:47:54.996399+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 429,
+      "fail": 430,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2027-01-01T03:45:23.730824+00:00"
+      "last_run": "2027-01-01T12:11:14.545786+00:00"
     },
     "bbk177944": {
       "success": 66,
-      "fail": 396,
+      "fail": 397,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2027-01-01T03:57:08.592937+00:00"
+      "last_run": "2027-01-01T12:12:45.607943+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2027-01-01T03:31:21.545647+00:00",
+    "Marko XD": "2027-01-01T11:47:54.996404+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2027-01-01T03:45:23.730827+00:00",
-    "bbk177944": "2027-01-01T03:57:08.592939+00:00"
+    "Ethan Mendoza": "2027-01-01T12:11:14.545790+00:00",
+    "bbk177944": "2027-01-01T12:12:45.607946+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2027-01-01T11:44:33.057441+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2027-01-01T11:42:23.591470+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 21,
+      "fails": 22,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 9,
+      "fails": 10,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 2,
-      "next_retry": "2027-01-01T04:27:08.592166+00:00"
+      "fails": 3,
+      "next_retry": ""
     }
   },
   "posted_promo_accounts": {
@@ -716,101 +716,131 @@
   "ready_queue": {
     "bbk177944": [
       {
-        "topic": "war news",
-        "headline": "Trump triggers Cold War-era anti-communist law to target ties to Cuba - Al Jazeera",
-        "photo_url": "https://protrumpnews.com/wp-content/uploads/2025/12/54999922305_fd0938464c_k.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Trump triggers Cold War-era anti-communist law to target ties to Cuba - Al Jazeera",
+        "topic": "USA political news",
+        "headline": "'Next year in Havana!' Marco Rubio stands on the cusp of his Cuba goal - USA Today",
+        "photo_url": "https://pixabay.com/get/g21f2a8efec8c5cbf6826d45326718cb8253d12b4033cf1a996570b472cf1d2800dbb3b472cc248fb53ff90a39a34a9c8659aa6bed81b850fe33241365e67d1dd_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEVmcURNQ2RVTkNzcngwbHRBV0JIakhGbjFETUJPR0djMzVyZjZObTVBX1lnOEtzYW5uZlFRMkxlY3IwWWZPVzFzZ0Y4RmczUjk2dXdsOGg5b0Q5QWZ4T1owWmxLR0JVa0dPZUpPajZmYnhfX1lBMHY4bWE5RkRULTRYSmJFNHFkV2N2bnpMQnZSaVlFU1pqc2JWemVNajVCOWlmR3VNc29JblBWaHfSAbMBQVVfeXFMT1lIRDhZNjVkN3FJamRlcHh0bFdpU0o2eE1ScWtLSjA4N1lkaHo4WUdkNDBXRnl2SGZER04zU2c4NndlM21XU181a3hyX2x5MEVLLU5KdzdfTGxaZ2Z3VUlJbVF0UDdkc1Vlay1pMmRyZzFNbzZnTHVDbWx0UUJNNEJfc19XMWJrUUhsYWhTWWRjaHYzbmZEUVdFbEFVTjBtZEdLemhBRGJBZ0ZpY1VPd2R6X2s?oc=5",
-        "hook": "Trump just activated a Cold War-era anti-communist law. You will not believe what he's targeting Cuba for. 🤯",
+        "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONnQ4d2J1YVppeEZOcnIwNkVHNHpuTTU2bUtSelpFU01jU0xoeU9pV1V2ci1BbVQzR1UzVUhqRmJMZERDaGRCZVRSQXhLckxmb2FhdnkxOTZrYm9wQlFBMVVNMnExSC12TGV2UHdHd200YWw5Z2xCWlhrQmI0aFB5TkluQjk5bU5QSWhLa1BzQXFmejJyU1RRS0FOUlpwU0U?oc=5",
+        "hook": "Marco Rubio is literally on the verge of his ultimate Cuba dream. The fallout from this is going to be massive.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T03:53:27.990228+00:00"
+        "prepared_at": "2027-01-01T12:12:26.996491+00:00"
       },
       {
         "topic": "war news",
         "headline": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
-        "photo_url": "https://www.thesun.co.uk/wp-content/uploads/2026/12/bbc-logo-displayed-bbc-headquarters-1129942693.jpg?w=960",
+        "photo_url": "https://static.the-independent.com/2026/12/31/13/Trump_6518_.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "BBC",
+        "photo_alt": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
-        "hook": "Trade war just hit the fast lane. Trump is officially slapping massive new tariffs on Canadian autos. This is going to get messy.",
+        "hook": "Trade war just exploded. Trump just slapped massive new auto tariffs on Canada—everything changes starting now.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T03:57:04.625346+00:00"
+        "prepared_at": "2027-01-01T12:12:41.189967+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
-        "topic": "USA political news",
-        "headline": "They witnessed Cuba's revolution. Will they live to see its end? - USA Today",
-        "photo_url": "https://pixabay.com/get/g7f8523e6ac06a524c14d025c2f6c39abf8b895ff33d2e4c45291c3fc5aa24814736b362c83d0acd65c4327e5c0912dcf176bc439f5d910abc541277f594b3a4d_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
+        "topic": "war news",
+        "headline": "Ukraine reports six civilians killed during new year truce with Russia - Al Jazeera",
+        "photo_url": "https://images.rtl.fr/~c/2000v2000/rtl/www/1492798-ukraine.png",
+        "photo_source": "bing-images",
+        "photo_alt": "Ukraine reports six civilians killed during new year truce with Russia",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaExVS0lEUFRDbjh4empxNVg2OTJaSjIxYjdqSzV2VnZJbmNuOFJYaEZOWklhX1V0TWk3T1pIWGFHYTl4VFU4TEt0MXd4aGRpNUZUQ0t5cW9rYmRsa3V6b3Q1aHJiOVJOX3BVTFEtSEF6eGVsZG4tNGVDTGlrTXI1dGxWZnZvcml0MjRzQ2RUXzkyU25jdW5mOTF6cVRJb3NxUG5fc2VwS2dzX0hEb3c0N3k4RFQ0WGo5UHBZbVhLdHZMS1E?oc=5",
-        "hook": "They lived through the dawn of Cuba’s revolution. Now, they might actually witness its end. 🤯🇨🇺 This is history unfolding right in front of us. You need to read this piece.",
+        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUtvdzdDaWtVVUJDa2QyTllEU2xjMXJmcVQ3bkpOeUx3aWpLMTZuSE5CMFNzQ1ZkZFQyb2dMZTAyMjZ5NU5Pc2FTRzlxcjI5T3dTTTJhamM1ZTRQTkI2T0p6b0ZCaFpnZVBrcTRkNXJ1WWM5X2VmdnlJU1lqNWtpcWpYRFVISXN1ZWVPbFpubzByUEJhMV9vNVZiMVBMb0h2b1p1TzluSHp5MEszYWVN0gG0AUFVX3lxTE1hYWd0ejZtM0xWR0d6UnR1TzZkZGtWb3Z6bmJtWm1qMFR2aHdlZjVPSjBGemRVbmI0T0VFbzFJZG5mcFZwSjFSbDFnQXVSTW8zV2xaRjFDQ0hva3QyeU5BMkpodGdzZ0pGY2N3UzNIS1dRclpHRm5jTjBJYnE2YzY0MHpXVG4zVWtpdWU3OFlONnFaUURPZzN2LXRHZWRwU21VWHJXYkFXN09idDBJQ0hScVhKUw?oc=5",
+        "hook": "Six civilians dead. Just like that. The \"truce\" didn't even make it. This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T03:37:55.902473+00:00"
+        "prepared_at": "2027-01-01T11:58:11.206064+00:00"
       },
       {
         "topic": "war news",
-        "headline": "White House looks at using Cold War-era law to punish allies of Cuban government - Politico",
-        "photo_url": "https://pixabay.com/get/gda930c13a90ec3c78c48ff0ccb65f38ac785a9328e3d283d70fc1ca5e2fed7318231f0542fd8ff2eebe90e3c9a98541e5dffb8ed0311858230282e98ab6e05fe_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "child, girl, portrait, winter, cold, scarf, hood, fur-hood, jacket, coat, warm, outdoor, blonde, blue-eye, face, closeup, fashion, seasonal, cozy, looking-at-camera",
+        "headline": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve - The New York Times",
+        "photo_url": "https://moewalls.com/wp-content/uploads/2021/09/gears-of-war-thumb-728x410.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "War",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTNNV1l2dzNfMXotMXpzcjFHZjQwSjhZTkUyc3U5ZUZMTjdxQnNod0VlckxVTm1MUWtCZm5nSmlWRmVUeWMzWWxDaXhtYW1mSGM3UUY2NnpQM3VCbW9IZTBuVE15TEtId0tfS3Y2R05jS0pUZ2xzajVCU2tJQ3h6bC1IN2FaOE1uRVpwXzVMa2NZbHlSM2ZHLXRPUl91RTdlTmpGdF9tS1FnbHdWOFFhQmJqcnBUMllTaUdkVGQ1Y0p1cGRHcGlSMGxB?oc=5",
-        "hook": "The White House is seriously considering a Cold War law to go after Cuba's allies. This could change everything.",
+        "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5",
+        "hook": "War has just reached the heart of Saudi Arabia’s capital. \n\nExplosions are rattling Riyadh, shattering the sense of safety and leaving residents terrified. This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T03:45:20.650334+00:00"
+        "prepared_at": "2027-01-01T12:11:03.368036+00:00"
       }
     ],
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options - Al Jazeera",
-        "photo_url": "https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options - Al Jazeera",
+        "headline": "Iran war live: 4 tankers reported hit around Hormuz; Tehran to host talks - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/g3af1b0bc747924938a00fe909f33fdd159abcbdd5b7ddb4e6b03b214cda2547cdfaac92a6f173205de28f67fac95c7d9b3a66a70a08b0d2f5d80aa71117b1f7f_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVJpMHUzMFkwT0xWYVN0SGx4bkFiaDY2MDdfMFFUdGRkWGpUMF85MDdJRWhZMmhmT0FNR3ZYcV9PejlIR2xaX3ZNd0ZreFJKRHQyYjl6X24taFZvZWFTUXdST3V4MlM0Q3ItWGpfN2VXUE5KZnd0OEg3TU9VUHFpSXo1TlU1ZUtyQXNfMlR1TG9Td3diWkpzNE5EX19kWUN2UElHcmUtRDNIRXNrdDEtbWY0dU95QjYxZXpUUNIBwgFBVV95cUxQc2duS09aRFY0dDR0VnRiVjhOMDRPX09zVWV5SmVnUnJrbjhTNHJzcnp5TkxrQzJoQkQxVS1HYWJlOGg3YmFyOFJ0NHBCdGZuZzcxdENtRmJfejZReXFMNVh1Ty1ycGd3YzRfd3V4WGtPb3NRRG56NHZGaDdHTmFkOFJocjB6b3Job2tzV0RNRklFMHZKMU1nX0Jlc2VZb09XRFlXeHFsQWc3RU4zeW1oLWtOT2lpNUxtWWg5RXFITW5rZw?oc=5",
-        "hook": "Wait, what is actually happening right now?! Trump just dropped a massive update on Iran, saying \"nothing imminent\" as the US weighs its next moves. This situation is moving FAST.",
+        "hook": "FOUR oil tankers just hit near the Strait of Hormuz?! This is escalating insanely fast. Developing right now:",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T03:25:35.393824+00:00"
+        "prepared_at": "2027-01-01T11:45:53.427186+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Russia-Ukraine war: New year ceasefire appears to hold - BBC",
-        "photo_url": "https://pixabay.com/get/g0e114bbec215356ec26dbd879f5d2c2f5d48a4e91730056aa9d188b896f3c29632d4bb93dc5330b8a7fcd363fae13805f962d95601ef4a5157328947d7355240_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "ukraine, russia, flags, conflict, war, diplomacy, peace, territories, ukraine, conflict, conflict, conflict, conflict, conflict, diplomacy",
+        "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC",
+        "photo_url": "https://davaitrip.com/photos/b/russia-visa-for-us-citizens.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC",
         "photo_creator": "",
         "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-        "hook": "Guns actually falling silent? A New Year ceasefire in the Russia-Ukraine war is shockingly holding right now. 🤯",
+        "hook": "Wait, actually? More prisoners are coming home right now as the New Year ceasefire miraculously holds! 🤯 This is huge.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T03:31:16.441718+00:00"
+        "prepared_at": "2027-01-01T11:47:51.066639+00:00"
       }
     ]
   },
   "photo_sources": {
-    "bing": {
-      "success": 5363,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2027-01-01T09:29:18.693274+00:00",
-      "last_check": "2027-01-01T09:29:18.693282+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "wikimedia": {
+      "success": 81,
+      "failures": 120,
+      "consecutive": 4,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-27T14:03:36.367118+00:00",
+      "last_check": "2027-01-01T09:29:17.311111+00:00",
+      "disabled_until": "2027-01-02T03:25:47.071971+00:00",
+      "status": "down"
     },
     "article_images": {
       "success": 29,
-      "failures": 1541,
-      "consecutive": 0,
+      "failures": 1547,
+      "consecutive": 6,
       "last_error": "Google News page did not resolve",
       "last_success": "2027-01-01T09:29:18.989616+00:00",
-      "last_check": "2027-01-01T09:29:18.989623+00:00",
+      "last_check": "2027-01-01T12:12:27.959866+00:00",
+      "disabled_until": "2027-01-02T11:47:55.975955+00:00",
+      "status": "down"
+    },
+    "og_image": {
+      "success": 29,
+      "failures": 63,
+      "consecutive": 0,
+      "last_error": "HTTP 429",
+      "last_success": "2027-01-01T09:29:18.936503+00:00",
+      "last_check": "2027-01-01T09:29:18.936512+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2855,
+      "failures": 82,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2027-01-01T11:58:13.000022+00:00",
+      "last_check": "2027-01-01T12:04:02.375903+00:00",
+      "disabled_until": "2027-01-02T12:04:02.375917+00:00",
+      "status": "disabled"
+    },
+    "google_images": {
+      "success": 5382,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2027-01-01T12:12:28.171368+00:00",
+      "last_check": "2027-01-01T12:12:28.171376+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -824,13 +854,13 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "og_image": {
-      "success": 29,
-      "failures": 63,
+    "bing": {
+      "success": 5381,
+      "failures": 1,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2027-01-01T09:29:18.936503+00:00",
-      "last_check": "2027-01-01T09:29:18.936512+00:00",
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2027-01-01T12:12:28.344073+00:00",
+      "last_check": "2027-01-01T12:12:28.344084+00:00",
       "disabled_until": "",
       "status": "up"
     },
@@ -844,43 +874,13 @@
       "disabled_until": "",
       "status": "not_configured"
     },
-    "wikimedia": {
-      "success": 81,
-      "failures": 120,
-      "consecutive": 4,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-27T14:03:36.367118+00:00",
-      "last_check": "2027-01-01T09:29:17.311111+00:00",
-      "disabled_until": "2027-01-02T03:25:47.071971+00:00",
-      "status": "down"
-    },
     "pixabay": {
-      "success": 5861,
-      "failures": 387,
-      "consecutive": 1,
+      "success": 5878,
+      "failures": 388,
+      "consecutive": 0,
       "last_error": "HTTP 400",
-      "last_success": "2027-01-01T03:54:06.114583+00:00",
-      "last_check": "2027-01-01T09:29:17.203655+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 5364,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2027-01-01T09:29:18.542288+00:00",
-      "last_check": "2027-01-01T09:29:18.542297+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "openverse": {
-      "success": 2845,
-      "failures": 79,
-      "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2027-01-01T09:29:18.401342+00:00",
-      "last_check": "2027-01-01T09:29:18.401354+00:00",
+      "last_success": "2027-01-01T12:12:28.065571+00:00",
+      "last_check": "2027-01-01T12:12:28.065580+00:00",
       "disabled_until": "",
       "status": "up"
     }
