@@ -1,8 +1,8 @@
 {
   "run_card_now": "",
   "test_card_now": "",
-  "runs": 1213,
-  "last_run": "2027-01-01T03:07:50.741340+00:00",
+  "runs": 1214,
+  "last_run": "2027-01-01T03:21:03.880439+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 29,
-      "fail": 438,
+      "fail": 439,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T22:55:29.941544+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2027-01-01T03:31:21.545645+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 428,
+      "fail": 429,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T23:04:05.404802+00:00"
+      "last_run": "2027-01-01T03:45:23.730824+00:00"
     },
     "bbk177944": {
       "success": 66,
-      "fail": 395,
+      "fail": 396,
       "last_ok": false,
       "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2026-12-31T23:07:13.396450+00:00"
+      "last_run": "2027-01-01T03:57:08.592937+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2026-12-31T22:55:29.941548+00:00",
+    "Marko XD": "2027-01-01T03:31:21.545647+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2026-12-31T23:04:05.404805+00:00",
-    "bbk177944": "2026-12-31T23:07:13.396452+00:00"
+    "Ethan Mendoza": "2027-01-01T03:45:23.730827+00:00",
+    "bbk177944": "2027-01-01T03:57:08.592939+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -362,29 +362,29 @@
       "count": 2
     },
     "Marko XD": {
-      "date": "2026-12-31",
-      "count": 4
+      "date": "2027-01-01",
+      "count": 1
     },
     "Marko XD (copy)": {
       "date": "2026-12-03",
       "count": 1
     },
     "Ethan Mendoza": {
-      "date": "2026-12-31",
-      "count": 4
+      "date": "2027-01-01",
+      "count": 1
     },
     "bbk177944": {
-      "date": "2026-12-31",
-      "count": 4
+      "date": "2027-01-01",
+      "count": 1
     }
   },
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2027-01-01T03:07:50.742925+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2027-01-01T03:21:03.881427+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,16 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 20,
+      "fails": 21,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 8,
+      "fails": 9,
       "next_retry": ""
     },
     "bbk177944": {
-      "fails": 1,
-      "next_retry": "2026-12-31T23:37:13.395434+00:00"
+      "fails": 2,
+      "next_retry": "2027-01-01T04:27:08.592166+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -717,100 +717,90 @@
     "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Trump sends formal war powers notification on Cuba to Congress - NBC News",
-        "photo_url": "https://bloximages.chicago2.vip.townnews.com/crossville-chronicle.com/content/tncms/assets/v3/editorial/2/74/27461ff1-8999-5d61-bc07-cc7e93e6783b/6b344e6c6c501.image.jpg",
+        "headline": "Trump triggers Cold War-era anti-communist law to target ties to Cuba - Al Jazeera",
+        "photo_url": "https://protrumpnews.com/wp-content/uploads/2025/12/54999922305_fd0938464c_k.jpg",
         "photo_source": "bing-images",
-        "photo_alt": "Trump sends formal war powers notification on Cuba to Congress - NBC News",
+        "photo_alt": "Trump triggers Cold War-era anti-communist law to target ties to Cuba - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw3a21FUnZDVEtfLUNydzV0WXFxbHFrbElnMXFoeENuNzFWalBIR2RvRnZaQlpob2FyYV9SN09WRTF5Z0QwVnpSbWVmMnJ1RWZ6N21QTkFvMVc0TDJJcjVySGRkM0NQVXI5aFhXR1E2T2xzd2JvSXRDLUdNaUc0NGZYdnp1X3M3WUZQdmFHY0xLSDdaVGt0dmdHcnMxVHZRUEhQejRkbXJkQkUyWmlfckN3WDBaaVVERDNtYTV3?oc=5",
-        "hook": "WHOA. Trump just sent a formal war powers notification on Cuba straight to Congress. This is massive.",
+        "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEVmcURNQ2RVTkNzcngwbHRBV0JIakhGbjFETUJPR0djMzVyZjZObTVBX1lnOEtzYW5uZlFRMkxlY3IwWWZPVzFzZ0Y4RmczUjk2dXdsOGg5b0Q5QWZ4T1owWmxLR0JVa0dPZUpPajZmYnhfX1lBMHY4bWE5RkRULTRYSmJFNHFkV2N2bnpMQnZSaVlFU1pqc2JWemVNajVCOWlmR3VNc29JblBWaHfSAbMBQVVfeXFMT1lIRDhZNjVkN3FJamRlcHh0bFdpU0o2eE1ScWtLSjA4N1lkaHo4WUdkNDBXRnl2SGZER04zU2c4NndlM21XU181a3hyX2x5MEVLLU5KdzdfTGxaZ2Z3VUlJbVF0UDdkc1Vlay1pMmRyZzFNbzZnTHVDbWx0UUJNNEJfc19XMWJrUUhsYWhTWWRjaHYzbmZEUVdFbEFVTjBtZEdLemhBRGJBZ0ZpY1VPd2R6X2s?oc=5",
+        "hook": "Trump just activated a Cold War-era anti-communist law. You will not believe what he's targeting Cuba for. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T23:05:28.974347+00:00"
+        "prepared_at": "2027-01-01T03:53:27.990228+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? - Al Jazeera",
-        "photo_url": "https://pixabay.com/get/g57e8ed0ec981a13ab7ea267863775ac6866c91c18c7dd4db1b17230b36e37fc60f4e3d211a640ad045694393359afd610320ff825ad05ac7a843b025041d5c7c_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
+        "headline": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
+        "photo_url": "https://www.thesun.co.uk/wp-content/uploads/2026/12/bbc-logo-displayed-bbc-headquarters-1129942693.jpg?w=960",
+        "photo_source": "bing-images",
+        "photo_alt": "BBC",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
-        "hook": "Is Cuba actually about to activate its ultimate \"War of the Whole People\" military doctrine?! 🤯 This is a massive escalation—you need to read this right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+        "hook": "Trade war just hit the fast lane. Trump is officially slapping massive new tariffs on Canadian autos. This is going to get messy.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T23:07:10.376427+00:00"
+        "prepared_at": "2027-01-01T03:57:04.625346+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
-        "topic": "war news",
-        "headline": "Russia-Ukraine war: New year ceasefire appears to hold - BBC",
-        "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine",
+        "topic": "USA political news",
+        "headline": "They witnessed Cuba's revolution. Will they live to see its end? - USA Today",
+        "photo_url": "https://pixabay.com/get/g7f8523e6ac06a524c14d025c2f6c39abf8b895ff33d2e4c45291c3fc5aa24814736b362c83d0acd65c4327e5c0912dcf176bc439f5d910abc541277f594b3a4d_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "havana, cuba, classic-car, vintage-car, american-car, street, cityscape, architecture, colonial, building, facade, landmark, capitol, urban, travel, tourism, road, retro, historic, car",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-        "hook": "The guns have finally gone silent. \n\nAfter years of relentless brutal fighting, a New Year ceasefire in Ukraine is actually holding right now. I cannot believe what I'm reading.",
+        "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaExVS0lEUFRDbjh4empxNVg2OTJaSjIxYjdqSzV2VnZJbmNuOFJYaEZOWklhX1V0TWk3T1pIWGFHYTl4VFU4TEt0MXd4aGRpNUZUQ0t5cW9rYmRsa3V6b3Q1aHJiOVJOX3BVTFEtSEF6eGVsZG4tNGVDTGlrTXI1dGxWZnZvcml0MjRzQ2RUXzkyU25jdW5mOTF6cVRJb3NxUG5fc2VwS2dzX0hEb3c0N3k4RFQ0WGo5UHBZbVhLdHZMS1E?oc=5",
+        "hook": "They lived through the dawn of Cuba’s revolution. Now, they might actually witness its end. 🤯🇨🇺 This is history unfolding right in front of us. You need to read this piece.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T22:59:54.728535+00:00"
+        "prepared_at": "2027-01-01T03:37:55.902473+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap - Al Jazeera",
-        "photo_url": "https://www.wine-searcher.com/images/region/ukraine-1507-1-3.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Ukraine",
+        "headline": "White House looks at using Cold War-era law to punish allies of Cuban government - Politico",
+        "photo_url": "https://pixabay.com/get/gda930c13a90ec3c78c48ff0ccb65f38ac785a9328e3d283d70fc1ca5e2fed7318231f0542fd8ff2eebe90e3c9a98541e5dffb8ed0311858230282e98ab6e05fe_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "child, girl, portrait, winter, cold, scarf, hood, fur-hood, jacket, coat, warm, outdoor, blonde, blue-eye, face, closeup, fashion, seasonal, cozy, looking-at-camera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-        "hook": "Finally. A Russia-Ukraine ceasefire has officially started—coming right on the heels of brutal attacks and a massive prisoner swap. Everything could change right now.",
+        "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTNNV1l2dzNfMXotMXpzcjFHZjQwSjhZTkUyc3U5ZUZMTjdxQnNod0VlckxVTm1MUWtCZm5nSmlWRmVUeWMzWWxDaXhtYW1mSGM3UUY2NnpQM3VCbW9IZTBuVE15TEtId0tfS3Y2R05jS0pUZ2xzajVCU2tJQ3h6bC1IN2FaOE1uRVpwXzVMa2NZbHlSM2ZHLXRPUl91RTdlTmpGdF9tS1FnbHdWOFFhQmJqcnBUMllTaUdkVGQ1Y0p1cGRHcGlSMGxB?oc=5",
+        "hook": "The White House is seriously considering a Cold War law to go after Cuba's allies. This could change everything.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T23:04:02.413192+00:00"
+        "prepared_at": "2027-01-01T03:45:20.650334+00:00"
       }
     ],
     "Marko XD": [
       {
         "topic": "war news",
-        "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
-        "photo_url": "https://pixabay.com/get/g32a8f9257d438cce057ee8fbba9112d262a2e6aa92ccfe297f92b8ef2a4695a002dcc13dcbac7b335071b4980cf2a8891ec1a40863940aa7e97ab4629a00b5a7_1280.jpg",
-        "photo_source": "pixabay",
-        "photo_alt": "azadi tower, architecture, tehran, city view, urban design, urbanism, travel, tourism, asia, iran, tehran, tehran, tehran, iran, iran, iran, iran, iran",
+        "headline": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options - Al Jazeera",
+        "photo_url": "https://cdn.britannica.com/67/183667-050-DBEF72B0/World-Data-Locator-Map-Iran.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options - Al Jazeera",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
-        "hook": "Tehran's secret plans were completely airtight—until ONE critical mistake changed the entire course of the war. NYT just dropped the inside story.",
+        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVJpMHUzMFkwT0xWYVN0SGx4bkFiaDY2MDdfMFFUdGRkWGpUMF85MDdJRWhZMmhmT0FNR3ZYcV9PejlIR2xaX3ZNd0ZreFJKRHQyYjl6X24taFZvZWFTUXdST3V4MlM0Q3ItWGpfN2VXUE5KZnd0OEg3TU9VUHFpSXo1TlU1ZUtyQXNfMlR1TG9Td3diWkpzNE5EX19kWUN2UElHcmUtRDNIRXNrdDEtbWY0dU95QjYxZXpUUNIBwgFBVV95cUxQc2duS09aRFY0dDR0VnRiVjhOMDRPX09zVWV5SmVnUnJrbjhTNHJzcnp5TkxrQzJoQkQxVS1HYWJlOGg3YmFyOFJ0NHBCdGZuZzcxdENtRmJfejZReXFMNVh1Ty1ycGd3YzRfd3V4WGtPb3NRRG56NHZGaDdHTmFkOFJocjB6b3Job2tzV0RNRklFMHZKMU1nX0Jlc2VZb09XRFlXeHFsQWc3RU4zeW1oLWtOT2lpNUxtWWg5RXFITW5rZw?oc=5",
+        "hook": "Wait, what is actually happening right now?! Trump just dropped a massive update on Iran, saying \"nothing imminent\" as the US weighs its next moves. This situation is moving FAST.",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T22:51:50.805991+00:00"
+        "prepared_at": "2027-01-01T03:25:35.393824+00:00"
       },
       {
         "topic": "war news",
-        "headline": "How a looming hard-right wave could threaten Europe’s postwar order - NBC News",
-        "photo_url": "https://pixabay.com/get/gf79161a6c147124f92ee80aa9cdbd0fb43aabf40905ec04a32fb7107b5773468673193f624e3b2ac6fcd3140c96e867e_1280.jpg",
+        "headline": "Russia-Ukraine war: New year ceasefire appears to hold - BBC",
+        "photo_url": "https://pixabay.com/get/g0e114bbec215356ec26dbd879f5d2c2f5d48a4e91730056aa9d188b896f3c29632d4bb93dc5330b8a7fcd363fae13805f962d95601ef4a5157328947d7355240_1280.jpg",
         "photo_source": "pixabay",
-        "photo_alt": "cologne, cathedral, ruin, destruction, bombing, war, postwar, reconstruction, cityscape, aerial, rhein, germany, historic, black-and-white, damage, urban, landmark, europe, aftermath, world-war-two",
+        "photo_alt": "ukraine, russia, flags, conflict, war, diplomacy, peace, territories, ukraine, conflict, conflict, conflict, conflict, conflict, diplomacy",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUklwOUF6eF9wQnkzNENEWC1RYUliUy1OZDZPLWpLdElxUF92X3pCcnYySHBpTG5fdDdYRm1ndWZYdnc0Rm82NVQ4ZXg1TlVsU2EtQlFlRlYyaHRld2xpWm54eHdPOGVpWU52V25oSjRTR0hDZHo5MkNldDVMRkJKN1hxdUsyaXJzSl9WM0hUNmdPZVcwcWlrcC1oRjJqeG9lN3hTb3A4SXI1Y2I1ZlNXWXpJU1AzQQ?oc=5",
-        "hook": "Europe’s postwar order is on the line. \n\nAs a massive hard-right wave surges across the continent, everything we know about European politics is about to change. You need to read this.",
+        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+        "hook": "Guns actually falling silent? A New Year ceasefire in the Russia-Ukraine war is shockingly holding right now. 🤯",
         "strict_photo": true,
-        "prepared_at": "2026-12-31T22:55:25.105031+00:00"
+        "prepared_at": "2027-01-01T03:31:16.441718+00:00"
       }
     ]
   },
   "photo_sources": {
-    "openverse": {
-      "success": 2844,
-      "failures": 79,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-31T09:33:27.248708+00:00",
-      "last_check": "2026-12-31T09:38:53.395239+00:00",
-      "disabled_until": "2027-01-01T09:38:53.395255+00:00",
-      "status": "disabled"
-    },
-    "pexels": {
+    "unsplash": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874377+00:00",
+      "last_check": "2026-12-04T03:38:09.874382+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
@@ -824,65 +814,75 @@
       "disabled_until": "",
       "status": "down"
     },
-    "wikimedia": {
-      "success": 81,
-      "failures": 116,
+    "google_images": {
+      "success": 5363,
+      "failures": 0,
       "consecutive": 0,
-      "last_error": "HTTP 429",
-      "last_success": "2026-12-27T14:03:36.367118+00:00",
-      "last_check": "2026-12-31T09:04:45.298111+00:00",
+      "last_error": "",
+      "last_success": "2027-01-01T03:54:06.255296+00:00",
+      "last_check": "2027-01-01T03:54:06.255314+00:00",
       "disabled_until": "",
       "status": "up"
     },
-    "unsplash": {
+    "bing": {
+      "success": 5362,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2027-01-01T03:54:06.413962+00:00",
+      "last_check": "2027-01-01T03:54:06.413981+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "openverse": {
+      "success": 2844,
+      "failures": 79,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-31T09:33:27.248708+00:00",
+      "last_check": "2026-12-31T09:38:53.395239+00:00",
+      "disabled_until": "2027-01-01T09:38:53.395255+00:00",
+      "status": "disabled"
+    },
+    "article_images": {
+      "success": 28,
+      "failures": 1541,
+      "consecutive": 41,
+      "last_error": "Google News page did not resolve",
+      "last_success": "2026-12-31T09:04:46.109896+00:00",
+      "last_check": "2027-01-01T03:53:29.076467+00:00",
+      "disabled_until": "2027-01-01T09:26:52.459764+00:00",
+      "status": "down"
+    },
+    "pixabay": {
+      "success": 5861,
+      "failures": 386,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2027-01-01T03:54:06.114583+00:00",
+      "last_check": "2027-01-01T03:54:06.114599+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "pexels": {
       "success": 0,
       "failures": 0,
       "consecutive": 0,
       "last_error": "",
       "last_success": "",
-      "last_check": "2026-12-04T03:38:09.874382+00:00",
+      "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
     },
-    "pixabay": {
-      "success": 5807,
-      "failures": 385,
-      "consecutive": 0,
-      "last_error": "HTTP 400",
-      "last_success": "2026-12-31T23:05:31.027762+00:00",
-      "last_check": "2026-12-31T23:05:31.027768+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "article_images": {
-      "success": 28,
-      "failures": 1529,
-      "consecutive": 29,
-      "last_error": "Google News page did not resolve",
-      "last_success": "2026-12-31T09:04:46.109896+00:00",
-      "last_check": "2026-12-31T23:05:30.146124+00:00",
-      "disabled_until": "2027-01-01T09:26:52.459764+00:00",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 5320,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2026-12-31T23:05:31.190901+00:00",
-      "last_check": "2026-12-31T23:05:31.190906+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "bing": {
-      "success": 5319,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2026-12-31T23:05:31.387478+00:00",
-      "last_check": "2026-12-31T23:05:31.387484+00:00",
-      "disabled_until": "",
-      "status": "up"
+    "wikimedia": {
+      "success": 81,
+      "failures": 119,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2026-12-27T14:03:36.367118+00:00",
+      "last_check": "2027-01-01T03:25:47.071959+00:00",
+      "disabled_until": "2027-01-02T03:25:47.071971+00:00",
+      "status": "disabled"
     }
   },
   "posted_photo_urls": [
