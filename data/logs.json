@@ -1,6 +1,84 @@
 [
   {
     "level": "info",
+    "message": "health check done: 4/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+    "created_at": "2027-01-02T08:53:51.119281+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+    "created_at": "2027-01-02T08:53:51.118671+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+    "created_at": "2027-01-02T08:53:51.118076+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: google_images up (ok)",
+    "created_at": "2027-01-02T08:53:51.117471+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: bing up (ok)",
+    "created_at": "2027-01-02T08:53:51.116843+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: openverse down (HTTP 429)",
+    "created_at": "2027-01-02T08:53:51.116232+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: wikimedia down (HTTP 429)",
+    "created_at": "2027-01-02T08:53:51.115597+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+    "created_at": "2027-01-02T08:53:51.114945+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: pixabay down (HTTP 400)",
+    "created_at": "2027-01-02T08:53:51.114307+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
+    "message": "health check: og_image up (BBC og:image verified)",
+    "created_at": "2027-01-02T08:53:51.113323+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+    "created_at": "2027-01-02T08:53:50.908662+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+    "created_at": "2027-01-02T08:53:50.722792+00:00",
+    "card": ""
+  },
+  {
+    "level": "warning",
+    "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+    "created_at": "2027-01-02T08:53:50.670514+00:00",
+    "card": ""
+  },
+  {
+    "level": "info",
     "message": "worker run finished",
     "created_at": "2027-01-02T08:24:14.787557+00:00",
     "card": ""
@@ -2919,84 +2997,6 @@
     "level": "info",
     "message": "pixabay: 5 result(s) for 'Carney Weighs Pushing'",
     "created_at": "2027-01-02T01:16:57.478195+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://i.pinimg.com/originals/e3/d6/67/e3d667aae40d207a15ce6b61c0e0c315.jpg (page: https://www.yourcelebritymagazines.com/products/jannik-sinner-how-to-spend-it-magazine-april-2024 |  - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.354155+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://media.tennistalker.it/2025/05/Sinner-BNL.jpg (page: https://www.pinterest.com/pin/tennis-magazine-0324-jannik-sinner--577586720991544033/ | Jannik Sinne - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.352924+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://icdn.football-italia.net/wp-content/uploads/2024/09/sinner-cover.jpg (page: https://magazine.tennistalker.it/en/2025/05/11/Jannik-Sinner--the-return-of-the-champion-4--180-rpm- - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.351652+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://icdn.football-italia.net/wp-content/uploads/2025/07/corriere-dello-sport-071923814.jpg (page: https://football-italia.net/today-papers-sinner-dominates-headlines/ | Today's Papers - Legendary Si - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.350336+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://pixabay.com/get/gd31ebf08e448fb0ccad971f03e218817c7b911cbeaf49a00f3e52dd74a13a71dcd7513f8eeb (page: https://pixabay.com/photos/trump-president-usa-america-flag-2546104/ | donald-trump, trump, presiden - only 1 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.349028+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: bing-images 'Carney Weighs Pushing Back Trump' (4 result(s))",
-    "created_at": "2027-01-02T01:16:57.347604+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo search cache hit: google-images 'Carney Weighs Pushing Back Trump' (0 result(s))",
-    "created_at": "2027-01-02T01:16:57.346180+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "pixabay: 5 result(s) for 'Carney Weighs Pushing Back Trump'",
-    "created_at": "2027-01-02T01:16:57.242331+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://static.b24.co/fotos/large/562453-adf627fecc8650d021c60925d5fdabf6-x-5502250-e81d40766eca4990 (page: https://www.bdoutdoors.com/forums/classifieds/1994-bayliner-trophy-walkaround-hard-top.49087/ | 1994 - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.083352+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://dailyboats.com/bimg/3/7/9/8/8/9/boat/1_large.jpg (page: https://www.boat24.com/en/powerboats/bayliner/bayliner-trophy/detail/562453/ | 1994 Bayliner Boats T - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.082003+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): https://www.bdoutdoors.com/forums/data/attachments/2179/2179022-7a4bd42d35ac35af64ee90ffb677d8b3.jpg (page: https://www.facebook.com/marketplace/item/640843705063194/ | Southern California - 1994 Bayliner Tro - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.080698+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (irrelevant to 'Carney Weighs Pushing Back, as Trump Escalates Tra'): http://img.scgpix.com/listimg/img1_0517/03/img_S5ps6lVhX2tZuLE.jpg (page: https://www.bdoutdoors.com/forums/classifieds/1994-bayliner-trophy-walkaround-hard-top.49087/ | Bayl - only 0 of 11 key entities in the source page)",
-    "created_at": "2027-01-02T01:16:57.079360+00:00",
-    "card": ""
-  },
-  {
-    "level": "info",
-    "message": "photo: rejected (vision NO): https://pixabay.com/get/gdf9e0420ce415ce8ea8936bc7312f15aae38ddd608c179b81e64d63bc2283f88c548b300b3f",
-    "created_at": "2027-01-02T01:16:57.077842+00:00",
     "card": ""
   }
 ]

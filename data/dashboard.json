@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:24:14.784317+00:00",
+  "generated_at": "2027-01-02T08:53:51.361500+00:00",
   "last_run": "2027-01-02T08:22:02.379526+00:00",
   "runs": 1220,
   "stats": {
@@ -7,7 +7,7 @@
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 0
+    "accounts": 3
   },
   "settings": {
     "paused": "False",
@@ -103,11 +103,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-02T14:28:09.112510+06:00",
-        "2027-01-02T14:43:09.112510+06:00",
         "2027-01-02T14:58:09.112510+06:00",
         "2027-01-02T15:13:09.112510+06:00",
-        "2027-01-02T15:28:09.112510+06:00"
+        "2027-01-02T15:28:09.112510+06:00",
+        "2027-01-02T15:43:09.112510+06:00",
+        "2027-01-02T15:58:09.112510+06:00"
       ],
       "next_post_times": [
         "2027-01-02T15:58:00+06:00",
@@ -175,11 +175,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-02T14:26:09.325891+06:00",
-        "2027-01-02T14:41:09.325891+06:00",
         "2027-01-02T14:56:09.325891+06:00",
         "2027-01-02T15:11:09.325891+06:00",
-        "2027-01-02T15:26:09.325891+06:00"
+        "2027-01-02T15:26:09.325891+06:00",
+        "2027-01-02T15:41:09.325891+06:00",
+        "2027-01-02T15:56:09.325891+06:00"
       ],
       "next_post_times": [
         "2027-01-02T15:59:00+06:00",
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-02T14:31:48.526957+06:00",
-        "2027-01-02T14:46:48.526957+06:00",
         "2027-01-02T15:01:48.526957+06:00",
         "2027-01-02T15:16:48.526957+06:00",
-        "2027-01-02T15:31:48.526957+06:00"
+        "2027-01-02T15:31:48.526957+06:00",
+        "2027-01-02T15:46:48.526957+06:00",
+        "2027-01-02T16:01:48.526957+06:00"
       ],
       "next_post_times": [
         "2027-01-02T15:56:00+06:00",
@@ -303,25 +303,48 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [],
-  "accounts_detail": [],
+  "account_handles": [
+    "markoxd.bsky.social",
+    "ethanmendoza.bsky.social",
+    "bbk177944.bsky.social"
+  ],
+  "accounts_detail": [
+    {
+      "handle": "markoxd.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "ethanmendoza.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    },
+    {
+      "handle": "bbk177944.bsky.social",
+      "enabled": true,
+      "posts_limit": 0,
+      "posts_today": 0
+    }
+  ],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
-      "ok": true,
-      "detail": "10 key(s) configured"
+      "ok": false,
+      "detail": "no GEMINI_API_KEYS secret"
     },
     "groq": {
-      "ok": true,
-      "detail": "2 key(s) configured"
+      "ok": false,
+      "detail": "no GROQ_API_KEYS secret"
     },
     "blogger": {
-      "ok": true,
-      "detail": "refresh token present"
+      "ok": false,
+      "detail": "no BLOGGER_REFRESH_TOKEN secret"
     },
     "bluesky": {
-      "ok": false,
-      "detail": "no BLUESKY_ACCOUNTS secret"
+      "ok": true,
+      "detail": "3 account(s)"
     },
     "threads": {
       "ok": false,
@@ -340,19 +363,19 @@
     {
       "name": "og_image",
       "label": "Article og:image",
-      "status": "disabled",
-      "success": 29,
+      "status": "up",
+      "success": 30,
       "failures": 66,
       "last_error": "HTTP 429",
-      "last_success": "2027-01-01T09:29:18.936503+00:00",
-      "disabled_until": "2027-01-03T07:16:14.580927+00:00"
+      "last_success": "2027-01-02T08:53:50.670496+00:00",
+      "disabled_until": ""
     },
     {
       "name": "pixabay",
       "label": "Pixabay",
-      "status": "up",
+      "status": "down",
       "success": 6010,
-      "failures": 394,
+      "failures": 395,
       "last_error": "HTTP 400",
       "last_success": "2027-01-02T07:43:47.854238+00:00",
       "disabled_until": ""
@@ -372,7 +395,7 @@
       "label": "Wikimedia Commons",
       "status": "disabled",
       "success": 83,
-      "failures": 125,
+      "failures": 126,
       "last_error": "HTTP 429",
       "last_success": "2027-01-02T07:16:33.159806+00:00",
       "disabled_until": "2027-01-03T07:24:51.656731+00:00"
@@ -382,7 +405,7 @@
       "label": "Openverse",
       "status": "disabled",
       "success": 2855,
-      "failures": 82,
+      "failures": 83,
       "last_error": "HTTP 429",
       "last_success": "2027-01-01T11:58:13.000022+00:00",
       "disabled_until": "2027-01-02T12:04:02.375917+00:00"
@@ -391,20 +414,20 @@
       "name": "bing",
       "label": "Bing Images",
       "status": "up",
-      "success": 5478,
+      "success": 5479,
       "failures": 1,
       "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2027-01-02T07:43:47.792593+00:00",
+      "last_success": "2027-01-02T08:53:50.547146+00:00",
       "disabled_until": ""
     },
     {
       "name": "google_images",
       "label": "Google Images",
       "status": "up",
-      "success": 5479,
+      "success": 5480,
       "failures": 0,
       "last_error": "",
-      "last_success": "2027-01-02T07:43:47.658749+00:00",
+      "last_success": "2027-01-02T08:53:50.390375+00:00",
       "disabled_until": ""
     },
     {
@@ -420,22 +443,34 @@
     {
       "name": "article_images",
       "label": "Article body images",
-      "status": "disabled",
-      "success": 29,
+      "status": "up",
+      "success": 30,
       "failures": 1577,
       "last_error": "Google News page did not resolve",
-      "last_success": "2027-01-01T09:29:18.989616+00:00",
-      "disabled_until": "2027-01-02T11:47:55.975955+00:00"
+      "last_success": "2027-01-02T08:53:50.722778+00:00",
+      "disabled_until": ""
     }
   ],
   "photo_sources_all_down": false,
-  "photo_sources_checked_at": "2027-01-01T09:29:16.984036+00:00",
+  "photo_sources_checked_at": "2027-01-02T08:53:49.594111+00:00",
   "issues": [
     {
       "level": "warning",
       "code": "health",
       "message": "No Bluesky accounts - posts and replies are skipped",
       "time": "2027-01-02T08:22:02.381176+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Gemini keys missing - articles cannot be written",
+      "time": "2027-01-02T08:53:51.362227+00:00"
+    },
+    {
+      "level": "error",
+      "code": "health",
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2027-01-02T08:53:51.362832+00:00"
     }
   ],
   "dry_run": false,
@@ -444,19 +479,109 @@
     "open": false
   },
   "trending": [
+    "Miller claims Iran assassination plot",
     "Schumer vows to rein in Trump's Iran war",
     "Iran shuts down internet",
-    "Yellow ice warnings across UK",
     "Trump says Iran strike not imminent",
     "2027 game face meme",
-    "Miller claims Iran assassination plot",
+    "Yellow ice warnings across UK",
     "2026 year in reading",
     "Boreen daily trivia game",
     "Musk's plan for automated factories",
-    "Stewart Brand dies at 88"
+    "Viral AI-generated gameplay video"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "health check done: 4/9 photo sources up; all_photo_sources_down=False; bluesky=down; blogger blog=live, api=reachable (account restricted - appeal is the route)",
+      "created_at": "2027-01-02T08:53:51.119281+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: article_images up (0 body image candidate(s) on probe page)",
+      "created_at": "2027-01-02T08:53:51.118671+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: unsplash not_configured (no UNSPLASH_ACCESS_KEY secret (optional))",
+      "created_at": "2027-01-02T08:53:51.118076+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: google_images up (ok)",
+      "created_at": "2027-01-02T08:53:51.117471+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: bing up (ok)",
+      "created_at": "2027-01-02T08:53:51.116843+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: openverse down (HTTP 429)",
+      "created_at": "2027-01-02T08:53:51.116232+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: wikimedia down (HTTP 429)",
+      "created_at": "2027-01-02T08:53:51.115597+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pexels not_configured (no key - Pexels new-key issuance paused)",
+      "created_at": "2027-01-02T08:53:51.114945+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: pixabay down (HTTP 400)",
+      "created_at": "2027-01-02T08:53:51.114307+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "health check: og_image up (BBC og:image verified)",
+      "created_at": "2027-01-02T08:53:51.113323+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "bluesky login failed for markoxd.bsky.social: 401 AccountTakedown: Account has been taken down",
+      "created_at": "2027-01-02T08:53:50.908662+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: article_images - answering again",
+      "created_at": "2027-01-02T08:53:50.722792+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "PHOTO SOURCE RE-ENABLED: og_image - answering again",
+      "created_at": "2027-01-02T08:53:50.670514+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2027-01-02T08:24:14.787557+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Schumer vows to rein in Trump's Iran war\", 'Iran shuts down internet', 'Yellow ice warnings across UK', 'Trump says Iran strike not imminent', '2027 game face meme']",
+      "created_at": "2027-01-02T08:24:14.780901+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "no card due - nothing published this run",
@@ -665,96 +790,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://www.interstatelumber.com/uploads/images/Services/flatbed-new.jpg?v=1705962163906 (page: Job Site Delivery - only 0 of 10 key entities in the source page)",
       "created_at": "2027-01-02T07:43:47.800464+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://pixabay.com/get/g5151c68729ebdf85ee852a83c02bc73bd2ab5a4cd328d235f43dbb87ff6950d0d3d56a4b7ec (page: https://pixabay.com/photos/ribblehead-viaduct-viaduct-bridge-2443085/ | ribblehead-viaduct, viaduct, - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:47.799056+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'UK withdraws embassy'",
-      "created_at": "2027-01-02T07:43:47.796467+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'UK withdraws embassy'",
-      "created_at": "2027-01-02T07:43:47.661471+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'UK withdraws embassy'",
-      "created_at": "2027-01-02T07:43:47.511044+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://doggiebreeds.com/wp-content/uploads/2017/04/Dog-Breeds-Alphabetical-With-Pictures.jpg (page: https://www.101dogbreeds.com/best-dog-breeds-for-families | The Most Favorite Dog Breeds A to Z With - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:47.310817+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://static.vecteezy.com/system/resources/previews/009/640/097/original/dog-breeds-collection-vec (page: https://doggiebreeds.com/dog-breeds-a-to-z/ | Dog Breeds Collection 9640097 Vector Art at Vecteezy - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:47.309427+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://i.etsystatic.com/43152122/r/il/8961c9/5428404280/il_fullxfull.5428404280_g9yd.jpg (page: https://www.vecteezy.com/vector-art/9640097-dog-breeds-collection | Dog Breeds Poster | Popular Dogs - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:47.307696+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://englishilm.com/wp-content/uploads/2025/06/Breeds-of-dogs.png (page: https://www.etsy.com/listing/1593629539/dog-breeds-poster-popular-dogs | Dog Breeds with Pictures |  - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:47.306271+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://pixabay.com/get/ga582db3ddc62a83f6b467c5c03805a40801144317fa87fed065758ef5e0172ab34767916eb9 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:47.304867+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'UK withdraws embassy staff Iran'",
-      "created_at": "2027-01-02T07:43:47.302152+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'UK withdraws embassy staff Iran'",
-      "created_at": "2027-01-02T07:43:47.143297+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'UK withdraws embassy staff Iran'",
-      "created_at": "2027-01-02T07:43:47.024182+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://cdn1.epicgames.com/spt-assets/6d34282a26c544df88ccc57505cdd2f0/silent-hill-f-1sv38.jpg (page: https://gamingbolt.com/silent-hill-f-director-wants-it-to-be-a-succulent-silent-hill-meal-for-new-an - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:46.779796+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://static1.thegamerimages.com/wordpress/wp-content/uploads/2023/05/silenthilltownsign-cropped.j (page: https://store.epicgames.com/tr/p/silent-hill-f-714aed | Silent Hill Game Ps4 | Silent Hill F Ps5 – P - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:46.778553+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/11/silent-hill-monsters.jpg (page: https://www.playstation.com/en-vn/games/silent-hill-2/ | What Does Each Silent Hill Game Do Best? - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:46.777292+00:00",
       "card": ""
     }
   ]
