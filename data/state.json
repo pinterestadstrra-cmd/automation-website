@@ -2,7 +2,7 @@
   "run_card_now": "",
   "test_card_now": "",
   "runs": 1218,
-  "last_run": "2027-01-02T01:09:46.407566+00:00",
+  "last_run": "2027-01-02T00:40:27.229315+00:00",
   "bsky_post_counts": {
     "2026-12-03": {
       "markoxd.bsky.social": 6,
@@ -317,10 +317,10 @@
     },
     "Marko XD": {
       "success": 29,
-      "fail": 441,
+      "fail": 442,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2027-01-01T19:06:39.902937+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2027-01-02T00:53:09.152613+00:00"
     },
     "Marko XD (copy)": {
       "success": 0,
@@ -331,26 +331,26 @@
     },
     "Ethan Mendoza": {
       "success": 34,
-      "fail": 431,
+      "fail": 432,
       "last_ok": false,
-      "last_error": "Bluesky account blocked/suspended - login refused",
-      "last_run": "2027-01-01T19:07:52.257955+00:00"
+      "last_error": "Bluesky login failed - check account / app password",
+      "last_run": "2027-01-02T01:04:39.355124+00:00"
     },
     "bbk177944": {
       "success": 67,
-      "fail": 397,
-      "last_ok": true,
-      "last_error": "",
-      "last_run": "2027-01-01T19:07:53.964179+00:00"
+      "fail": 398,
+      "last_ok": false,
+      "last_error": "Bluesky account blocked/suspended - login refused",
+      "last_run": "2027-01-02T01:21:07.604418+00:00"
     }
   },
   "file_card_runs": {
     "BlueSky Trend": "2026-11-24T01:06:35.755799+00:00",
     "Adsterra Blogger": "2026-12-03T03:09:19.986654+00:00",
-    "Marko XD": "2027-01-01T19:06:39.902940+00:00",
+    "Marko XD": "2027-01-02T00:53:09.152616+00:00",
     "Marko XD (copy)": "2026-12-03T06:32:44.477480+00:00",
-    "Ethan Mendoza": "2027-01-01T19:07:52.257959+00:00",
-    "bbk177944": "2027-01-01T19:07:53.964182+00:00"
+    "Ethan Mendoza": "2027-01-02T01:04:39.355127+00:00",
+    "bbk177944": "2027-01-02T01:21:07.604422+00:00"
   },
   "file_card_runs_today": {
     "BlueSky Trend": {
@@ -381,10 +381,10 @@
   "consecutive_failures": 0,
   "issues": [
     {
-      "level": "warning",
+      "level": "error",
       "code": "health",
-      "message": "No Bluesky accounts - posts and replies are skipped",
-      "time": "2027-01-02T01:09:46.409288+00:00"
+      "message": "Blogger refresh token missing - cannot publish",
+      "time": "2027-01-02T00:40:27.231088+00:00"
     }
   ],
   "posted_urls": [],
@@ -646,12 +646,16 @@
       "next_retry": "2026-12-03T07:02:44.475838+00:00"
     },
     "Ethan Mendoza": {
-      "fails": 23,
+      "fails": 24,
       "next_retry": ""
     },
     "Marko XD": {
-      "fails": 11,
+      "fails": 12,
       "next_retry": ""
+    },
+    "bbk177944": {
+      "fails": 1,
+      "next_retry": "2027-01-02T01:51:07.603217+00:00"
     }
   },
   "posted_promo_accounts": {
@@ -710,68 +714,144 @@
     }
   },
   "ready_queue": {
-    "Marko XD": [
+    "bbk177944": [
       {
         "topic": "war news",
-        "headline": "Iran war live: Tehran to host regional talks; 4 tankers hit around Hormuz - Al Jazeera",
-        "photo_url": "https://www.aljazeera.com/wp-content/uploads/2026/02/000_97WK6YJ-1771759054.jpg?resize=770%2C513&quality=80",
-        "photo_source": "bing-images",
-        "photo_alt": "Iran war live: Tehran to host regional talks; 4 tankers hit around Hormuz - Al Jazeera",
+        "headline": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack? - Al Jazeera",
+        "photo_url": "https://pixabay.com/get/ga29ba328c20c166be85a304fc7905a9f595fad8531f13cb1e42dc03a04dbaf691af3828cdb27c339d65fbd37afd24170ffde72473ca7e48d8b600ce75d1b6003_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "donald-trump, trump, president, politician, speech, campaign, podium, microphone, flag, american-flag, usa, america, patriotism, politics, republican, leadership, gesture, suit, outdoor, public-speaking",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVJpMHUzMFkwT0xWYVN0SGx4bkFiaDY2MDdfMFFUdGRkWGpUMF85MDdJRWhZMmhmT0FNR3ZYcV9PejlIR2xaX3ZNd0ZreFJKRHQyYjl6X24taFZvZWFTUXdST3V4MlM0Q3ItWGpfN2VXUE5KZnd0OEg3TU9VUHFpSXo1TlU1ZUtyQXNfMlR1TG9Td3diWkpzNE5EX19kWUN2UElHcmUtRDNIRXNrdDEtbWY0dU95QjYxZXpUUNIBwgFBVV95cUxQc2duS09aRFY0dDR0VnRiVjhOMDRPX09zVWV5SmVnUnJrbjhTNHJzcnp5TkxrQzJoQkQxVS1HYWJlOGg3YmFyOFJ0NHBCdGZuZzcxdENtRmJfejZReXFMNVh1Ty1ycGd3YzRfd3V4WGtPb3NRRG56NHZGaDdHTmFkOFJocjB6b3Job2tzV0RNRklFMHZKMU1nX0Jlc2VZb09XRFlXeHFsQWc3RU4zeW1oLWtOT2lpNUxtWWg5RXFITW5rZw?oc=5",
-        "hook": "Four oil tankers just hit in the Strait of Hormuz, and Tehran is calling emergency regional talks right now. This is escalating fast.",
+        "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEV2b1RYaFRLcWxBZHlfR2VScjBJZUF3Tml5VGp3WXNMU3B1RmxsY2l4TWR0ZXlsY1BDZVVEbTBhMFJvdU9LNmwxd19zTjVIb0hfd3d4aEFKSFNTeGRwako0el9TY2NaeG9oODJhRG1xamdRY3dpdno0TXFRTW1SM3lydjVzNy1rSlFVdWE5TktWU1MtUlFpVTJUY0JXWklqRmhHeVA1S2piY3BPcTN0YklZa9IBuAFBVV95cUxQNXhHMUVrQVZpNW54ak9WRVN5U2pXRm4yaE5qbVUxeTU1QVp1OGsxUFV0OTdXdkFISEdaY3NGUlpYTXl5d0ZKZmNDUm5xcml0RGZERGJNSmh2c0cyMnM3bnV1VFpNQW1Dd0txNHdJanljUVFqZXZmQzFMaEhoRnJTbmpHWUZOclF3U2FiZ3htVHhCa19VcWNKLUI3MWVldFYybFF6aG9Nb2w1eHRjRmdEM0ZnZzhKX2V0?oc=5",
+        "hook": "Wait, Trump is actually pulling out a Cold War anti-communist law right now?! This changes everything.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T19:05:54.045238+00:00"
+        "prepared_at": "2027-01-02T01:12:06.592252+00:00"
       },
       {
         "topic": "war news",
-        "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
-        "photo_url": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
+        "headline": "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
+        "photo_url": "https://pixabay.com/get/g2d567b1e60ff09f4f19f3c5a8164b8cedc972b068d3a8f933d2e896d07f1927ee73dfc55ed4cd53850e457f9f87c0243b2383186a4a977c18849a9161b7520c9_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "house, home, facade, exterior, stone-house, country-house, architecture, residence, mansion, chimney, window, shingle, stonework, masonry, porch, landscape, shrub, autumn, sky, outdoor",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
-        "hook": "One critical mistake just changed everything we thought we knew about the Iran war. You have to read how Tehran's secret plans unraveled. 🤯👇",
+        "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
+        "hook": "🚨 WHOA. The White House just officially sent a war powers notification regarding Cuba straight to Congress. This is massive.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T19:06:33.985043+00:00"
+        "prepared_at": "2027-01-02T01:21:03.991378+00:00"
+      }
+    ],
+    "Marko XD": [
+      {
+        "topic": "war news",
+        "headline": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran - Al Jazeera",
+        "photo_url": "https://globalpost.com/wp-content/uploads/2025/06/Iran-1-1024x683.jpg",
+        "photo_source": "bing-images",
+        "photo_alt": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGstSlY1R1FSSHEwbE1handONmdWb2xFM1JKLTZ4Y29mT2h4OHQ2UkxxeDlIeXBCNHVwQjFOVm81THdZWG1EMnpvMEthaXNqUmxvRGpqWUN1QXFvTDVXYlAxWjQwQkxFRTFSTHZnYnFtN0gzZlRGa1hZd3llLTFJR0hRNUdhVUxSNUVYMEFqNnVNa2p5NC1LUnZXTldwdGtsTl9USm5pbUhBbkVmbWVlek5JQ0tOUk4x0gG-AUFVX3lxTFAzV2k4VE9tTmRHOTRCaG9RSG9ZbjQzME5PNUlIY0lQQUhmVVBnWWxHS0s2ZFRnU3BRVW5neWtfTkdnZWxJd0F3a1QtVjhWUU1kbzd5NHFJRGZSeElnS0o5eEhDN002SlFCV2d6NnE1eXlEZjFrelZ2Z09vQnRvNlBBYTFxSjBENEhQTktTcTZLcHg1WlFEaWR5eVYzTFo3YWJudlJKTGp2UUZGV293ZTdoMEJROW1RbWM4RzZHd2c?oc=5",
+        "hook": "🚨 Massive escalation: US and Israel just launched a wave of fresh air strikes as huge blasts rock Iran right now. This is unfolding live.",
+        "strict_photo": true,
+        "prepared_at": "2027-01-02T00:45:34.261550+00:00"
+      },
+      {
+        "topic": "war news",
+        "headline": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations - AP News",
+        "photo_url": "https://assets.foxnews.com/images/fox-news/og/og-fox-news.png",
+        "photo_source": "bing-images",
+        "photo_alt": "News",
+        "photo_creator": "",
+        "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+        "hook": "Six dead as Russian attacks hit Ukraine—and both sides are already pointing fingers over shattered ceasefire promises. This is escalating fast.",
+        "strict_photo": true,
+        "prepared_at": "2027-01-02T00:53:02.172283+00:00"
       }
     ],
     "Ethan Mendoza": [
       {
         "topic": "war news",
-        "headline": "Attacks Bring War Home to the Saudi Capital, Stirring Fear and Resolve - The New York Times",
-        "photo_url": "https://static01.nyt.com/images/2026/09/19/multimedia/19int-saudi-explosions-wktl/19int-saudi-explosions-wktl-superJumbo.jpg?quality=75&auto=avif",
-        "photo_source": "bing-images",
-        "photo_alt": "Attacks Bring War Home to the Saudi Capital, Stirring Fear and Resolve - The New York Times",
+        "headline": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+        "photo_url": "https://pixabay.com/get/gc4b2bd9fe3c55a1706a7cb885890d0586e313ad24d7ca6c75865f32674d116b8f99c40218621589aee85667add982aa5a8a4187b9ad9868bccb5fba8da3bae04_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "moraine-lake, banff, alberta, canada, rocky-mountain, canadian-rockies, national-park, lake, turquoise, mountain, snowcapped, forest, pine, shoreline, cloud, dramatic-sky, landscape, nature, travel, scenic",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5",
-        "hook": "Explosions just rocked the Saudi capital. The war is right on their doorstep now—and everything is about to change.",
+        "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+        "hook": "The US just slapped massive new tariffs on Canadian autos. This trade war is escalating FAST and it’s going to impact everything. 🚨",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T19:06:54.634694+00:00"
+        "prepared_at": "2027-01-02T00:59:03.576681+00:00"
       },
       {
         "topic": "war news",
-        "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC",
-        "photo_url": "https://static.themoscowtimes.com/image/article_640/89/fb1761bc02b746199f43ce84703036ae.jpg",
-        "photo_source": "bing-images",
-        "photo_alt": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC",
+        "headline": "White House looks at using Cold War-era law to punish allies of Cuban government - Politico",
+        "photo_url": "https://pixabay.com/get/gee04a689fe519a06bbd4263687650c8237d1c93c6bb7655e7d724f0ffe8ffa8b53074333dbe847ebe316a08b05ff29b556d1a4af518c2ab5b7a69837579b981e_1280.jpg",
+        "photo_source": "pixabay",
+        "photo_alt": "cat, calico, feline, pet, animal, snow, winter, snowdrift, outdoors, cold, sunlight, fluffy, fur, whisker, paw, sitting, looking, tricolor, orange, white",
         "photo_creator": "",
-        "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-        "hook": "New year, new hope! 🇺🇦🇷🇺 Another massive prisoner exchange is happening right now as the fragile ceasefire actually holds. This is the breakthrough nobody expected.",
+        "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTNNV1l2dzNfMXotMXpzcjFHZjQwSjhZTkUyc3U5ZUZMTjdxQnNod0VlckxVTm1MUWtCZm5nSmlWRmVUeWMzWWxDaXhtYW1mSGM3UUY2NnpQM3VCbW9IZTBuVE15TEtId0tfS3Y2R05jS0pUZ2xzajVCU2tJQ3h6bC1IN2FaOE1uRVpwXzVMa2NZbHlSM2ZHLXRPUl91RTdlTmpGdF9tS1FnbHdWOFFhQmJqcnBUMllTaUdkVGQ1Y0p1cGRHcGlSMGxB?oc=5",
+        "hook": "The White House is seriously considering a Cold War-era law to punish Cuba's allies. This could change everything.",
         "strict_photo": true,
-        "prepared_at": "2027-01-01T19:07:48.841690+00:00"
+        "prepared_at": "2027-01-02T01:04:33.946749+00:00"
       }
     ]
   },
   "photo_sources": {
+    "openverse": {
+      "success": 2855,
+      "failures": 82,
+      "consecutive": 3,
+      "last_error": "HTTP 429",
+      "last_success": "2027-01-01T11:58:13.000022+00:00",
+      "last_check": "2027-01-01T12:04:02.375903+00:00",
+      "disabled_until": "2027-01-02T12:04:02.375917+00:00",
+      "status": "disabled"
+    },
+    "bing": {
+      "success": 5450,
+      "failures": 1,
+      "consecutive": 0,
+      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
+      "last_success": "2027-01-02T01:20:03.144558+00:00",
+      "last_check": "2027-01-02T01:20:03.144576+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
     "article_images": {
       "success": 29,
-      "failures": 1551,
-      "consecutive": 10,
+      "failures": 1570,
+      "consecutive": 29,
       "last_error": "Google News page did not resolve",
       "last_success": "2027-01-01T09:29:18.989616+00:00",
-      "last_check": "2027-01-01T19:06:55.491336+00:00",
+      "last_check": "2027-01-02T01:18:29.267953+00:00",
       "disabled_until": "2027-01-02T11:47:55.975955+00:00",
+      "status": "down"
+    },
+    "pixabay": {
+      "success": 5983,
+      "failures": 391,
+      "consecutive": 0,
+      "last_error": "HTTP 400",
+      "last_success": "2027-01-02T01:20:02.749654+00:00",
+      "last_check": "2027-01-02T01:20:02.749668+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "google_images": {
+      "success": 5451,
+      "failures": 0,
+      "consecutive": 0,
+      "last_error": "",
+      "last_success": "2027-01-02T01:20:02.865747+00:00",
+      "last_check": "2027-01-02T01:20:02.865761+00:00",
+      "disabled_until": "",
+      "status": "up"
+    },
+    "og_image": {
+      "success": 29,
+      "failures": 65,
+      "consecutive": 2,
+      "last_error": "HTTP 429",
+      "last_success": "2027-01-01T09:29:18.936503+00:00",
+      "last_check": "2027-01-02T00:41:25.067457+00:00",
+      "disabled_until": "",
       "status": "down"
     },
     "wikimedia": {
@@ -803,56 +883,6 @@
       "last_check": "2026-12-04T03:38:09.874377+00:00",
       "disabled_until": "",
       "status": "not_configured"
-    },
-    "openverse": {
-      "success": 2855,
-      "failures": 82,
-      "consecutive": 3,
-      "last_error": "HTTP 429",
-      "last_success": "2027-01-01T11:58:13.000022+00:00",
-      "last_check": "2027-01-01T12:04:02.375903+00:00",
-      "disabled_until": "2027-01-02T12:04:02.375917+00:00",
-      "status": "disabled"
-    },
-    "og_image": {
-      "success": 29,
-      "failures": 64,
-      "consecutive": 1,
-      "last_error": "HTTP 429",
-      "last_success": "2027-01-01T09:29:18.936503+00:00",
-      "last_check": "2027-01-01T19:05:54.835336+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "bing": {
-      "success": 5385,
-      "failures": 1,
-      "consecutive": 0,
-      "last_error": "HTTPSConnectionPool(host='www.bing.com', port=443): Read timed out. (read timeout=20)",
-      "last_success": "2027-01-01T19:06:56.112675+00:00",
-      "last_check": "2027-01-01T19:06:56.112691+00:00",
-      "disabled_until": "",
-      "status": "up"
-    },
-    "pixabay": {
-      "success": 5881,
-      "failures": 389,
-      "consecutive": 1,
-      "last_error": "HTTP 400",
-      "last_success": "2027-01-01T19:06:41.006080+00:00",
-      "last_check": "2027-01-01T19:06:55.599198+00:00",
-      "disabled_until": "",
-      "status": "down"
-    },
-    "google_images": {
-      "success": 5386,
-      "failures": 0,
-      "consecutive": 0,
-      "last_error": "",
-      "last_success": "2027-01-01T19:06:55.760221+00:00",
-      "last_check": "2027-01-01T19:06:55.760232+00:00",
-      "disabled_until": "",
-      "status": "up"
     }
   },
   "posted_photo_urls": [
