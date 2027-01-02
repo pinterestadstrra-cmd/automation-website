@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-02T07:46:48.585207+00:00",
-  "last_run": "2027-01-02T07:16:02.804588+00:00",
-  "runs": 1219,
+  "generated_at": "2027-01-02T08:24:14.784317+00:00",
+  "last_run": "2027-01-02T08:22:02.379526+00:00",
+  "runs": 1220,
   "stats": {
     "blogger_today": 0,
     "replies_today": 0,
     "total_posts": 0,
     "total_replies": 0,
-    "accounts": 3
+    "accounts": 0
   },
   "settings": {
     "paused": "False",
@@ -103,18 +103,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-02T13:58:09.112510+06:00",
-        "2027-01-02T14:13:09.112510+06:00",
         "2027-01-02T14:28:09.112510+06:00",
         "2027-01-02T14:43:09.112510+06:00",
-        "2027-01-02T14:58:09.112510+06:00"
+        "2027-01-02T14:58:09.112510+06:00",
+        "2027-01-02T15:13:09.112510+06:00",
+        "2027-01-02T15:28:09.112510+06:00"
       ],
       "next_post_times": [
-        "2027-01-02T14:07:00+06:00",
         "2027-01-02T15:58:00+06:00",
         "2027-01-02T17:53:00+06:00",
         "2027-01-02T20:02:00+06:00",
-        "2027-01-02T22:07:00+06:00"
+        "2027-01-02T22:07:00+06:00",
+        "2027-01-02T23:54:00+06:00"
       ],
       "success": 29,
       "fail": 443,
@@ -175,18 +175,18 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-02T13:56:09.325891+06:00",
-        "2027-01-02T14:11:09.325891+06:00",
         "2027-01-02T14:26:09.325891+06:00",
         "2027-01-02T14:41:09.325891+06:00",
-        "2027-01-02T14:56:09.325891+06:00"
+        "2027-01-02T14:56:09.325891+06:00",
+        "2027-01-02T15:11:09.325891+06:00",
+        "2027-01-02T15:26:09.325891+06:00"
       ],
       "next_post_times": [
-        "2027-01-02T14:08:00+06:00",
         "2027-01-02T15:59:00+06:00",
         "2027-01-02T17:54:00+06:00",
         "2027-01-02T20:04:00+06:00",
-        "2027-01-02T22:09:00+06:00"
+        "2027-01-02T22:09:00+06:00",
+        "2027-01-03T00:09:00+06:00"
       ],
       "success": 34,
       "fail": 433,
@@ -247,11 +247,11 @@
       "runs_today": 1,
       "posts_today": 0,
       "next_runs": [
-        "2027-01-02T14:01:48.526957+06:00",
-        "2027-01-02T14:16:48.526957+06:00",
         "2027-01-02T14:31:48.526957+06:00",
         "2027-01-02T14:46:48.526957+06:00",
-        "2027-01-02T15:01:48.526957+06:00"
+        "2027-01-02T15:01:48.526957+06:00",
+        "2027-01-02T15:16:48.526957+06:00",
+        "2027-01-02T15:31:48.526957+06:00"
       ],
       "next_post_times": [
         "2027-01-02T15:56:00+06:00",
@@ -303,31 +303,8 @@
       "bsky_image_ratio": "16:9"
     }
   ],
-  "account_handles": [
-    "markoxd.bsky.social",
-    "ethanmendoza.bsky.social",
-    "bbk177944.bsky.social"
-  ],
-  "accounts_detail": [
-    {
-      "handle": "markoxd.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "ethanmendoza.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    },
-    {
-      "handle": "bbk177944.bsky.social",
-      "enabled": true,
-      "posts_limit": 0,
-      "posts_today": 0
-    }
-  ],
+  "account_handles": [],
+  "accounts_detail": [],
   "threads_accounts_detail": [],
   "health": {
     "gemini": {
@@ -339,12 +316,12 @@
       "detail": "2 key(s) configured"
     },
     "blogger": {
-      "ok": false,
-      "detail": "no BLOGGER_REFRESH_TOKEN secret"
+      "ok": true,
+      "detail": "refresh token present"
     },
     "bluesky": {
-      "ok": true,
-      "detail": "3 account(s)"
+      "ok": false,
+      "detail": "no BLUESKY_ACCOUNTS secret"
     },
     "threads": {
       "ok": false,
@@ -455,10 +432,10 @@
   "photo_sources_checked_at": "2027-01-01T09:29:16.984036+00:00",
   "issues": [
     {
-      "level": "error",
+      "level": "warning",
       "code": "health",
-      "message": "Blogger refresh token missing - cannot publish",
-      "time": "2027-01-02T07:16:02.806741+00:00"
+      "message": "No Bluesky accounts - posts and replies are skipped",
+      "time": "2027-01-02T08:22:02.381176+00:00"
     }
   ],
   "dry_run": false,
@@ -469,17 +446,65 @@
   "trending": [
     "Schumer vows to rein in Trump's Iran war",
     "Iran shuts down internet",
+    "Yellow ice warnings across UK",
     "Trump says Iran strike not imminent",
     "2027 game face meme",
     "Miller claims Iran assassination plot",
     "2026 year in reading",
-    "First LetterboxdFriday of 2027",
+    "Boreen daily trivia game",
     "Musk's plan for automated factories",
-    "Viral AI-generated gameplay video",
     "Stewart Brand dies at 88"
   ],
   "recent_posts": [],
   "logs": [
+    {
+      "level": "info",
+      "message": "no card due - nothing published this run",
+      "created_at": "2027-01-02T08:24:14.455929+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: groq ok (openai/gpt-oss-120b)",
+      "created_at": "2027-01-02T08:24:14.452717+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: gemini ok (gemini-3.5-flash-lite)",
+      "created_at": "2027-01-02T08:24:14.140686+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "ai health: Gemini 10 key(s), Groq 2 key(s) configured",
+      "created_at": "2027-01-02T08:22:02.382523+00:00",
+      "card": ""
+    },
+    {
+      "level": "warning",
+      "message": "[health] No Bluesky accounts - posts and replies are skipped",
+      "created_at": "2027-01-02T08:22:02.381187+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run #1220 started (--only blogger)",
+      "created_at": "2027-01-02T08:22:02.379547+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "worker run finished",
+      "created_at": "2027-01-02T07:46:48.587497+00:00",
+      "card": ""
+    },
+    {
+      "level": "info",
+      "message": "trending (bluesky): [\"Schumer vows to rein in Trump's Iran war\", 'Iran shuts down internet', 'Trump says Iran strike not imminent', '2027 game face meme', 'Miller claims Iran assassination plot']",
+      "created_at": "2027-01-02T07:46:48.582051+00:00",
+      "card": ""
+    },
     {
       "level": "info",
       "message": "card 'bbk177944' ran (skipped: Bluesky account blocked/suspended - login refused)",
@@ -730,54 +755,6 @@
       "level": "info",
       "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/11/silent-hill-monsters.jpg (page: https://www.playstation.com/en-vn/games/silent-hill-2/ | What Does Each Silent Hill Game Do Best? - only 0 of 10 key entities in the source page)",
       "created_at": "2027-01-02T07:43:46.777292+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://fingerguns.net/wp-content/uploads/2022/10/Silent_Hill_2_Key_Art.jpg (page: https://www.cbr.com/every-silent-hill-game-best-features/ | Everything Revealed During The Silent Hi - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:46.775981+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://pixabay.com/get/g4c90b0cf3b54e1a4c3aa89a1220c5c3b1348e335fef71c1594bcbf93a7c484324bc9978daf3 (page: https://pixabay.com/photos/iranian-architecture-isfahan-city-5243948/ | iranian architecture, isfaha - only 1 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:46.774550+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 4 candidate(s) for 'UK withdraws embassy staff from Iran as Trump weighs major m'",
-      "created_at": "2027-01-02T07:43:46.771764+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'UK withdraws embassy staff from Iran as Trump weighs major m'",
-      "created_at": "2027-01-02T07:43:46.590493+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "pixabay: 5 result(s) for 'UK withdraws embassy staff from Iran as Trump weighs major m'",
-      "created_at": "2027-01-02T07:43:46.470041+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "photo: rejected (irrelevant to 'UK withdraws embassy staff from Iran as Trump weig'): https://images.sftcdn.net/images/t_app-cover-l,f_auto/p/983aa1c5-1a01-45d6-a84d-c895a09a0dd1/1102883 (page: Baby Hazel Easter Fun APK for Android - Download - only 0 of 10 key entities in the source page)",
-      "created_at": "2027-01-02T07:43:46.005452+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "bing-images: 1 candidate(s) for 'UK withdraws embassy staff from Iran as Trump weighs major m'",
-      "created_at": "2027-01-02T07:43:46.002420+00:00",
-      "card": ""
-    },
-    {
-      "level": "info",
-      "message": "google-images: 0 candidate(s) for 'UK withdraws embassy staff from Iran as Trump weighs major m'",
-      "created_at": "2027-01-02T07:43:45.841928+00:00",
       "card": ""
     }
   ]
